@@ -1,5 +1,8 @@
 # PeptideMT design guide
 
+[Issue tracking](ISSUE_TRACKING.md) records the internal tracker,
+GitHub issue mappings and recovery status.
+
 Updated: **2026-11-10**. This is the maintained design source of truth.
 It supports scientific discussion rather than replacing it with a completed
 specification. The bounded W1 core is implemented; one installed Macrel CPU
