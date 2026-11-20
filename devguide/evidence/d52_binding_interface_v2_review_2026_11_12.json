@@ -1,0 +1,101 @@
+{
+  "date": "2026-11-12",
+  "parent_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "owner_issue": "https://github.com/uibcdf/bindingmt/issues/112",
+  "authority": "Investigator requests assessment of the published second BindingInterface revision. Standing English devguide upkeep applies.",
+  "status": "Favorable source/design review; recommend a bounded implementation plan after finite first-profile owner decisions, with runtime qualification separate.",
+  "design_commit": "5aa21b1aaf27ee7708e5a7bb4fe58bd0300d49f0",
+  "owner_post": "https://github.com/uibcdf/bindingmt/issues/112#issuecomment-6834362774",
+  "reviewed_scope": "Complete 1001-line design and owning record, current eight-comment thread, prior published consumer requests and selected exact owner-source checks.",
+  "source_records": [
+    {
+      "key": "issue",
+      "url": "https://api.github.com/repos/uibcdf/bindingmt/issues/112",
+      "fetched_content_sha256": "7a2b963313492ed9213796cea4e1cfa65042424121c4dbd0e57f03955becf4be"
+    },
+    {
+      "key": "comments",
+      "url": "https://api.github.com/repos/uibcdf/bindingmt/issues/112/comments?per_page=100",
+      "fetched_content_sha256": "7a3f848d6f4479dae2f79df19237fb777fad2638d62de44a4b4ce9b5843262d8"
+    },
+    {
+      "key": "design",
+      "url": "https://github.com/uibcdf/bindingmt/blob/5aa21b1aaf27ee7708e5a7bb4fe58bd0300d49f0/devguide/binding_interface_design.md",
+      "fetched_content_sha256": "d56d236f9d3319fea044c86a2ab69e104e90d8a87e0dd5b1e53f03f601e6cd59"
+    },
+    {
+      "key": "record",
+      "url": "https://github.com/uibcdf/bindingmt/blob/5aa21b1aaf27ee7708e5a7bb4fe58bd0300d49f0/devguide/pending_proposals/binding_interface_public_contract.md",
+      "fetched_content_sha256": "c59ec9066b1050cdb781235ee70e56b0228d9617b322b68fbe556259885c9110"
+    },
+    {
+      "key": "commit",
+      "url": "https://api.github.com/repos/uibcdf/bindingmt/commits/5aa21b1aaf27ee7708e5a7bb4fe58bd0300d49f0",
+      "fetched_content_sha256": "b313e8b9537f17e7735b03a59034f06964b1aecb8a5d37b04a1355f6d1b9facf"
+    },
+    {
+      "key": "molsys-interactions",
+      "url": "https://github.com/uibcdf/molsysmt/blob/ff25f120243319ca9515009b4971e24a2eb0dc22/molsysmt/interactions/result.py",
+      "fetched_content_sha256": "15c3b61391ec6d0e49648a3be2602af9268eae670bbb8284bec9ac18444aa0fd"
+    },
+    {
+      "key": "pisa-guide",
+      "url": "https://github.com/uibcdf/topomt/blob/3a8ee979db8de6f6345de74558a878bb96ba3234/docs/content/user/pisa.md",
+      "fetched_content_sha256": "e337d0c722d49faacd60bbe042b7b8f3c9b8ba9cd8521d1b001ff1ebf9151462"
+    },
+    {
+      "key": "pisa-protocol",
+      "url": "https://github.com/uibcdf/topomt/blob/3a8ee979db8de6f6345de74558a878bb96ba3234/tests/data/original_local/pisa/protocol.json",
+      "fetched_content_sha256": "0933dab29474f92b68c36f1bc3bce814d0cd7d9df34192797a15953165b4505c"
+    },
+    {
+      "key": "provider-record",
+      "url": "https://github.com/uibcdf/topomt/blob/3a8ee979db8de6f6345de74558a878bb96ba3234/topomt/provider_output.py",
+      "fetched_content_sha256": "fdf5600d617e430e90e3a16cd9e119cf0b36caa32b402cd2b39125c34a10e9c1"
+    },
+    {
+      "key": "pisa-recovery",
+      "url": "https://github.com/uibcdf/topomt/blob/3a8ee979db8de6f6345de74558a878bb96ba3234/topomt/load_provider_output.py",
+      "fetched_content_sha256": "63f4d2750280ef2f60edc9cf21ba35b6e626f4dc402d312a70bb181d707cb6ed"
+    },
+    {
+      "key": "pisa-output",
+      "url": "https://github.com/uibcdf/topomt/blob/3a8ee979db8de6f6345de74558a878bb96ba3234/topomt/third_party/pisa/output.py",
+      "fetched_content_sha256": "f7c5483d3d40e2c13fdd3618992ddb2115e1e8b7d65122409c93f9861270e57d"
+    },
+    {
+      "key": "canonical-guide",
+      "url": "https://github.com/uibcdf/molsyssuite/blob/main/MOLSYSSUITE_GUIDE.md",
+      "fetched_content_sha256": "5f7008788d5e830e0f7d528afa35c072e1e81430e1170c181329196932683b93"
+    }
+  ],
+  "request_disposition": {
+    "analysis_level_outcomes": "Incorporated, including completed-zero, no analysis, original failure and current parser/recovery failure distinction.",
+    "public_assurances": "Incorporated as proposed preserved_evidence, molecular_correspondence and current_finding; native recovery remains an explicit separate owner operation.",
+    "fact_check_precondition_matrix": "Supplied, with source candidates and pending owner cells identified.",
+    "concrete_pisa_route": "Positive/empty/failure inputs, binary analysis-aware workflow and participant reported-contact footprint supplied.",
+    "peptidemt_cases": "Explicit K/N effective export, native/derived chemistry including moved existing members, and observable-specific comparison controls.",
+    "independent_increments": "Data core, PISA, native pharmacophoric receiving and consumer controls remain separately qualified; BindingSite #111 independent."
+  },
+  "selected_source_findings": [
+    "MolSysMT between_selections exists at the cited source with disjoint sets and explicit exclusive=True behavior.",
+    "MolSysMT to_dict is numeric occurrence/coverage inspection, not complete typed native serialization.",
+    "TopoMT load_provider_output is source-bound and restores saved context without frame/state overrides.",
+    "TopoMT ProviderRun.load verifies archive/hash/run integrity, not original scientific outcome or current applicability by itself.",
+    "The protocol JSON lists the positive/empty/failure PISA fixture names/hashes; actual ZIP bytes were not fetched or checked."
+  ],
+  "blocking_assessment": "No new PeptideMT scientific/architectural blocker identified for preparing the first plan; finite owner admission and actual receiving still required.",
+  "proposed_refinements": [
+    "Omit or explicitly mark context_policy=require_match as inapplicable in the data-only preserved_evidence example.",
+    "Add a profile-agreed existing-interface/valid-empty-contact-group control, distinct from unknown group, absent finding and unavailable correspondence."
+  ],
+  "scope_limits": [
+    "Proposed API names/schema not accepted or executed",
+    "No saved owner result recovery or scientific computation",
+    "No fixture ZIP/model/weight loading or GPU use",
+    "No owner/environment modification",
+    "No new public reply in this assessment"
+  ],
+  "scientific_pending": "P1-B exact K site and remaining P1 information policies, owner chemistry, provider receiving and later scientific execution retain their prior status.",
+  "preservation": "Prior source/design/publication/native scientific receipts, acceptances, historical custody and concurrent work retained."
+}

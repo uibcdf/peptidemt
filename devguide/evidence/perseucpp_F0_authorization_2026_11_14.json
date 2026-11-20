@@ -1,0 +1,39 @@
+{
+  "decision": "D66",
+  "date_local": "2026-11-14",
+  "recorded_at_utc": "2026-11-14T23:27:51.184035+00:00",
+  "authority": "Investigator continua after the concrete F0 proposal to test PerseuCPP control-flow/result receiving with estimator doubles before model receiving, preserving original featurization. Commission this bounded model-free development pilot; routine technical handling follows D49.",
+  "owner_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "reviewed_proposal": "devguide/perseucpp_readiness_2026_11_14.md#concrete-next-pilot-proposed-for-review",
+  "proposal_sha256": "43bed09ca4de4ad91b0144202abef0b1889497af02db773e07caa45eea6f85a9",
+  "scope": [
+    "Private isolated provider candidate with a noninteractive artificial-table entry and unchanged native feature/training definitions",
+    "Execute only original/candidate inference control-flow with invented tables and explicit estimator doubles",
+    "Development-tool common AssessmentSet adapter demonstration; no public provider API/admission",
+    "Eight proposed control obligations plus meaningful invalid/partial/refusal/replay tests and local receipt"
+  ],
+  "exclusions": [
+    "pretrained/model/PCA/array-weight acquisition or deserialization, real inference or native feature calculation",
+    "training, descriptor repairs, new scientific preprocessing/chemistry/selection/admission",
+    "GPU or new engine/dependency installation",
+    "changing original native source, D62 runtime or accepted scientific evidence",
+    "publication/remote fork/commits/push/release or author contact"
+  ],
+  "artificial_contract": "Invented feature names/values and explicit F0 identities only; numerical stage doubles are not learned models. Proposed receiving names/gates do not admit native PerseuCPP inputs or actual artifacts.",
+  "resource_limits": {
+    "cpu_ids": [
+      0
+    ],
+    "threads": 1,
+    "aggregate_rss_stop_bytes": 536870912,
+    "min_available_host_memory_bytes": 8589934592,
+    "virtual_address_space_bytes": 8589934592,
+    "wall_seconds": 120,
+    "cpu_seconds": 60,
+    "output_bytes": 8388608,
+    "maximum_invented_occurrences_per_control": 8
+  },
+  "scientific_model_budget": 0,
+  "D59_remaining": 0,
+  "D63_remaining": 0
+}

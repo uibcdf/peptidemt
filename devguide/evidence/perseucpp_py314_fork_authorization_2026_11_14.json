@@ -1,0 +1,44 @@
+{
+  "decision": "D68",
+  "recorded_at_utc": "2026-11-15T00:27:40.027253+00:00",
+  "date_local": "2026-11-14",
+  "authority": "Investigator explicitly requests a PerseuCPP fork and testing with Python 3.14 and our ecosystem, challenging the historical-worker-first recommendation. This commissions a separate private local Git fork/candidate and bounded modern import/load/native feature/inference technical feasibility. A historical runtime is not a prerequisite. Routine limits/diagnosis follow D49.",
+  "owner_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "scope": [
+    "Separate actual local Git source fork at pinned original commit, retain source/model provenance, guard interactive entry and expose a finite noninteractive technical route.",
+    "Use already present named Python 3.14 scientific stack read-only, in isolated sequential no-bytecode child processes, without global changes.",
+    "One load-only inspection of each exact artifact; if received, one native control run over four prespecified canonical sequences, CPP once and efficiency on positive subset only.",
+    "Retain warnings/failures/diagnosed fixes, code changes and complete local receipt, update maintained documentation/checkpoint."
+  ],
+  "exclusions": [
+    "GPU, fitting/training, descriptor/scientific chemistry/preprocessing repairs, independent accuracy/uptake/calibration or provider scientific admission",
+    "Modification of original snapshots, models, historical receipts or shared/frozen environments",
+    "Remote/public fork creation or source/model redistribution, new commits/push/releases or external contact"
+  ],
+  "limits": {
+    "wall_seconds": 180,
+    "cpu_seconds": 120,
+    "address_space_bytes": 8589934592,
+    "rss_stop_bytes": 2147483648,
+    "max_output_bytes": 33554432,
+    "cpu_ids": [
+      0
+    ],
+    "threads": 1,
+    "nice": 10,
+    "min_available_memory_bytes": 8589934592,
+    "min_free_disk_bytes": 8589934592
+  },
+  "initial_bounded_attempts": {
+    "exact_artifact_deserializations": 4,
+    "CPP_prediction_batches": 1,
+    "CPP_predicted_unique_rows": 4,
+    "efficiency_prediction_batches_max": 1,
+    "efficiency_predicted_rows_max": 4,
+    "note": "Two load-only file operations, then two native-process loads. Separate fresh technical scope; no reused D59/D63 allowance. Diagnose any failure before bounded retry; preserve all attempts."
+  },
+  "D59_remaining": 0,
+  "D63_remaining": 0,
+  "scientific_interpretation": "Chosen engineering inputs have no assigned biological truth labels; output is not a scientific benchmark or new resource acceptance.",
+  "technical_inputs": "Four prespecified unique canonical controls, no biological truth labels. Exact sequences/input hashes stay in the private receipt."
+}

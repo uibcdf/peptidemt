@@ -1,0 +1,195 @@
+{
+  "date": "2026-11-11",
+  "status": "Investigator-requested plan prepared; later scientific decisions and work orders remain staged.",
+  "parent_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "authority": "Plan authorship and existing D52 documentary preparation; conditional scientific choices, implementation and runs require their established agreements.",
+  "owner_status_snapshot": [
+    {
+      "repository": "uibcdf/dockingmt",
+      "number": 108,
+      "url": "https://github.com/uibcdf/dockingmt/issues/108",
+      "state": "open",
+      "comments": 0,
+      "updated_at": "2026-11-11T20:06:47Z",
+      "labels": [
+        "component:molsysmt",
+        "proposal",
+        "component:molsysviewer",
+        "component:peptidemt",
+        "component:topomt",
+        "needs-triage"
+      ]
+    },
+    {
+      "repository": "uibcdf/dockingmt",
+      "number": 109,
+      "url": "https://github.com/uibcdf/dockingmt/issues/109",
+      "state": "open",
+      "comments": 0,
+      "updated_at": "2026-11-11T20:07:10Z",
+      "labels": [
+        "component:molsysmt",
+        "proposal",
+        "component:peptidemt",
+        "needs-triage"
+      ]
+    },
+    {
+      "repository": "uibcdf/dockingmt",
+      "number": 110,
+      "url": "https://github.com/uibcdf/dockingmt/issues/110",
+      "state": "open",
+      "comments": 0,
+      "updated_at": "2026-11-11T20:07:26Z",
+      "labels": [
+        "component:molsysmt",
+        "proposal",
+        "component:peptidemt",
+        "needs-triage"
+      ]
+    },
+    {
+      "repository": "uibcdf/molsysmt",
+      "number": 685,
+      "url": "https://github.com/uibcdf/molsysmt/issues/685",
+      "state": "open",
+      "comments": 3,
+      "updated_at": "2026-11-11T06:35:43Z",
+      "labels": [
+        "api",
+        "component:peptidemt",
+        "chemistry"
+      ]
+    }
+  ],
+  "accepted_before_this_plan": [
+    "Fixed 1YCR chemistry/state/stereo hypothesis",
+    "Provider-native predictions toward full chemical system",
+    "HADDOCK3/Boltz-2 selected for preparation",
+    "Owner-team implementation responsibilities"
+  ],
+  "not_accepted_by_plan": [
+    "Known-site/holo information profile recommendation",
+    "Exact site/template/MSA/conformer choices",
+    "Public API or generic result schema",
+    "Sampling and numerical scientific cutoffs",
+    "Refinement/affinity/generation methods",
+    "New model/GPU/installation/download/resource authority",
+    "BindingMT rename"
+  ],
+  "steps": [
+    {
+      "id": "P1",
+      "deliverable": "Agree permitted information",
+      "owner": "PeptideMT/investigators",
+      "state": "open",
+      "dependencies": [],
+      "completed": false
+    },
+    {
+      "id": "P2",
+      "deliverable": "Define native prediction to full chemistry",
+      "owner": "PeptideMT requirements; molecular/provider owners",
+      "state": "open",
+      "dependencies": [
+        "P1 profile"
+      ],
+      "completed": false
+    },
+    {
+      "id": "P3",
+      "deliverable": "Define evaluation and consumer receiving",
+      "owner": "PeptideMT with supported owner operations",
+      "state": "open",
+      "dependencies": [
+        "P1",
+        "P2"
+      ],
+      "completed": false
+    },
+    {
+      "id": "P4",
+      "deliverable": "Review experimental admissibility and independence",
+      "owner": "PeptideMT",
+      "state": "open",
+      "dependencies": [],
+      "completed": false
+    },
+    {
+      "id": "P5",
+      "deliverable": "Receive independent chemistry/physical/complex routes",
+      "owner": "MolSysMT and DockingMT owner teams",
+      "state": "owner-dependent",
+      "dependencies": [
+        "Relevant owner delivery and P1-P3 obligations"
+      ],
+      "completed": false
+    },
+    {
+      "id": "P6",
+      "deliverable": "Freeze qualification and exact execution prescriptions",
+      "owner": "Respective owners and PeptideMT consumer",
+      "state": "conditional",
+      "dependencies": [
+        "P1-P3",
+        "Relevant P5 delivery",
+        "Scientific/implementation/resource agreement"
+      ],
+      "completed": false
+    },
+    {
+      "id": "P7",
+      "deliverable": "Perform finite technical consumer receiving",
+      "owner": "Respective provider owner plus PeptideMT consumer",
+      "state": "conditional",
+      "dependencies": [
+        "P6",
+        "Exact execution authority"
+      ],
+      "completed": false
+    },
+    {
+      "id": "P8",
+      "deliverable": "Receive complete-chemistry derivatives and reviewed refinement",
+      "owner": "MolSysMT; applicable DockingMT refinement; PeptideMT interpretation",
+      "state": "conditional",
+      "dependencies": [
+        "P5-C",
+        "Usable P7 outputs",
+        "Reviewed P2/P6 route"
+      ],
+      "completed": false
+    },
+    {
+      "id": "P9",
+      "deliverable": "Evaluate an exposed-reference structural demonstration",
+      "owner": "PeptideMT scientific workflow using owner tools",
+      "state": "conditional",
+      "dependencies": [
+        "P1-P3",
+        "Usable receiving",
+        "Reviewed finite scientific plan"
+      ],
+      "completed": false
+    },
+    {
+      "id": "P10",
+      "deliverable": "Receive independently evaluated selection utility",
+      "owner": "PeptideMT/investigators",
+      "state": "future-review",
+      "dependencies": [
+        "P4 feasibility",
+        "Applicable qualified providers",
+        "Separate utility work order"
+      ],
+      "completed": false
+    }
+  ],
+  "independent_dependencies": [
+    "Rename is not a provider gate",
+    "Chemistry, HADDOCK3 and Boltz-2 are received separately",
+    "Native reduced output may remain an intermediate while full chemistry is pending"
+  ],
+  "publication_or_git_authority_from_request": false,
+  "scientific_runs_performed": []
+}

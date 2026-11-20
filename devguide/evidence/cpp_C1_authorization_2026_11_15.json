@@ -1,0 +1,54 @@
+{
+  "decision": "D72",
+  "case": "C1",
+  "date_local": "2026-11-15",
+  "owner_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "authority": "Investigator explicitly accepts the proposed C1 case and clarifies the goal as sequence CPP-class probability rather than quantitative physicochemical properties. The prior proposal specifies three canonical sequence queries, two saved LightCPP rows, at most seven fresh sequence-stage evaluations and three artifact-file loads. D49 delegates technical execution and diagnosed retries within this commissioned scope.",
+  "accepted_scope": [
+    "R9 RRRRRRRRR, penetratin RQIKIWFQNRRMKWKK, Tat49-57 RKKRRQRRR as standalone canonical sequence-core hypotheses beside Wender Table 1, distinct from modified experimental specimens.",
+    "Separate native CPP outputs, optional percentage-scale display of finite [0,1] model scores, no calibrated biological-probability claim.",
+    "Faithful saved D59/D63 R9/penetratin reuse with original provenance; one new LightCPP Tat query; three Perseu CPP rows and at most three conditional auxiliary efficiency rows.",
+    "Exact-route model-free receiving of a matching current LightCPP candidate when required; existing dependency artifacts only, no new scientific engines or changes to original/shared prefixes.",
+    "Faithful receiving, engine-free replay, bounded ledgers and scientific interpretation; no repeated accepted campaigns."
+  ],
+  "not_adopted": [
+    "A calibrated percentage of real-world CPP behavior, quantitative uptake/permeability/delivery or other physicochemical property prediction.",
+    "Independent benchmark, CPP negatives, new cutoff/selector/ensemble/winner, training or optimization.",
+    "Optional Arg-fraction heuristic: omit from executed C1, leave separate future discussion.",
+    "Full-molecule scores, chemical projection/preparation, L surrogate for D-r9, other sequences/assays/families/models.",
+    "GPU, downloads, new engine installation, public attachment/post/contact, commit/push/release."
+  ],
+  "score_semantics": "The intended target is CPP class membership. Native model-assigned class scores/probabilities may be displayed as 100*score, with raw values preserved and calibration explicitly unestablished. This is neither measured CPP prevalence nor a justified claim that x percent of identical peptides/cells will penetrate.",
+  "original_proposal": "devguide/cpp_first_scientific_case_proposal_2026_11_15.md",
+  "original_proposal_record_sha256": "ae9d7ea5f739f49f227c114c156e020d379b03fc1e58dc973e30f33850309803",
+  "limits": {
+    "cpu_ids": [
+      0
+    ],
+    "threads": 1,
+    "nice": 10,
+    "wall_seconds": 120,
+    "cpu_seconds": 60,
+    "address_space_bytes": 8589934592,
+    "rss_stop_bytes": 2147483648,
+    "min_available_memory_bytes": 8589934592,
+    "min_free_disk_bytes": 8589934592,
+    "max_output_bytes": 33554432
+  },
+  "per_worker_output_bytes": 16777216,
+  "new_scientific_ledger_max": {
+    "artifact_file_loads": 3,
+    "LightCPP_unique_rows": 1,
+    "Perseu_CPP_unique_rows": 3,
+    "Perseu_efficiency_unique_rows": 3,
+    "total_sequence_stage_evaluations": 7
+  },
+  "old_remaining": {
+    "D59": 0,
+    "D63": 0,
+    "D70_open_allowance": 0
+  },
+  "current_route_choice": "New task-owned current 37-file LightCPP source candidate with existing D62 inherited scientific closure, received model-free; exact D70 corrected worker for Perseu. No engine download/installation or original-prefix mutation.",
+  "runtime_fixture_layout": "New regular runtime-file cap 4 MiB, separate receiving custody; pre-existing interpreter aliases are references, not new case outputs. First logical-output-limit stop and relocation retained.",
+  "publication": "No raw native values/receipts/inventory/attachments, remote issue/comment/contact, commit/push/release."
+}

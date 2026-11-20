@@ -1,0 +1,45 @@
+{
+  "date": "2026-11-12",
+  "parent_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "authority": "Investigator explicitly requests review/improvement and publication of our draft response to BindingInterface revision 2 in BindingMT #112.",
+  "status": "Improved favorable consumer response published and verified through exact native comment readback.",
+  "publication": {
+    "id": 6834795711,
+    "url": "https://github.com/uibcdf/bindingmt/issues/112#issuecomment-6834795711",
+    "issue_url": "https://api.github.com/repos/uibcdf/bindingmt/issues/112",
+    "created_at": "2026-11-12T20:14:48Z",
+    "body_matches": true,
+    "right_issue": true,
+    "attribution_present": true
+  },
+  "body_sha256": "08b08c12ba41ef5163155cb382a6a53ab7dc0747365e129a0c87cd2b2c4604e2",
+  "draft_copy_sha256": "b8655e12ca61923004b04620d489f9d8a9241a7deeb5beca4adaba556c7fce35",
+  "body_words": 652,
+  "reviewed_design_commit": "5aa21b1aaf27ee7708e5a7bb4fe58bd0300d49f0",
+  "attribution": {
+    "project": "PeptideMT",
+    "repository": "https://github.com/uibcdf/peptidemt"
+  },
+  "owner_followups": [
+    "https://github.com/uibcdf/bindingmt/issues/112#issuecomment-6834704067",
+    "https://github.com/uibcdf/bindingmt/issues/112#issuecomment-6834726114"
+  ],
+  "refinements": [
+    "Incorporate both latest revision-2 owner reviews and preserve favorable planning disposition.",
+    "Explicitly acknowledge both K/N evaluation-only reference pose, selective chemistry reassessment and separate comparison meanings.",
+    "Recognize TopoMT now supplies the h-bonds evaluated-empty and other-bonds exact-membership controls, rather than requesting them again.",
+    "Incorporate confirmed original failed-capture status/stage and distinguish unavailable external assets from corrupt native bundles.",
+    "Keep declaration-only match-policy clarification, finite first-profile agreements and later consumer receiving independent."
+  ],
+  "first_profile_disposition": "Earlier requests are incorporated at design level; support bounded planning with finite public inputs, assurance scopes and owner checks still to close. Recognize the owner-supplied h-bonds evaluated-empty, other-bonds exact membership and original failed-capture controls.",
+  "remaining_suggestions": [
+    "Clarify or omit require_match in the data-only preserved_evidence example",
+    "Record a nonempty known-group selection policy and distinct invalid/unknown/evaluated-empty outcomes",
+    "Clarify missing external references versus incomplete/corrupt native bundle recovery"
+  ],
+  "limits": "Favorable planning feedback is not a frozen class/schema, implemented/qualified API, scientific acceptance or fresh execution budget. Consumer P1-B, chemistry and provider receiving retain their actual status. BindingSite #111 remains independent.",
+  "scope": "One new authorized public comment; no prior comment/issue/label edit, owner source/environment change or scientific execution.",
+  "disclosure": "Public-source contribution without private host inventory, native receipts, attachments or secrets.",
+  "new_scientific_execution": [],
+  "preservation": "Prior review/publication/native scientific evidence, historical custody, accepted artifacts and concurrent work retained."
+}

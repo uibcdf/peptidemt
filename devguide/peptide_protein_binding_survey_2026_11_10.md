@@ -9,6 +9,11 @@ accepted by this review. [D53 T1a](mdm2_t1a_qualification.md) remains completed;
 Source identities and observation limits are in the
 [review receipt](evidence/peptide_protein_binding_survey_2026_11_10.json).
 
+Later destination review: the [peptide-specialist shortlist](peptide_specialist_shortlist_2026_11_10.md) gives current
+source/weight metadata, resource unknowns and differentiated priorities for the
+investigator's additional named methods. This earlier survey retains its dated
+evidence and scopes.
+
 ## Main finding and change to the earlier recommendation
 
 **Binder-design tools deserve serious consideration alongside docking.** Some

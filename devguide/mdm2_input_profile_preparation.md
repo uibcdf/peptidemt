@@ -1,6 +1,16 @@
 # 1YCR input profile: owner-supported preparation specification
 
-Status: **preparation delivered; chemical recipe not yet executable/accepted**,
+Latest point-2 representation direction, 2026-11-11: [provider-native predictions toward complete chemistry](mdm2_pose_provider_discussion_2026_11_11.md#accepted-provider-inclusive-chemistry-direction--2026-11-11) is accepted. Preserve each provider's supported input/output representation and limitations, then receive mapped completion and appropriate refinement/assessment on the fixed target chemistry. Exact routes remain to be agreed. Point 2 is in documentary discussion; model/provider execution remains held.
+
+Retained point-1 continuation, 2026-11-11: [fixed state/stereo and actual intermediate](mdm2_1ycr_state_stereo_preparation_2026_11_11.md). The investigator selects explicit OXT removal/new-N amidation and the residue/stereo baseline. Receptor cap geometry and maps pass; full capped chemistry and peptide amide remain pending owner composition. Point 2 stays held. Earlier source-phase statements below retain their dated scope.
+
+Destination continuation: the [concrete recipe/provider proposal](mdm2_1ycr_preparation_proposal_2026_11_10.md)
+and [method/resource review](complex_prediction_infrastructure_review_2026_11_10.md)
+extend this dated preparation. The [destination receiving record](destination_receiving_2026_11_10.md)
+supersedes source-host assumptions, without changing the original coverage
+receipt or authorizing chemical/model operations.
+
+Original source-phase status: **preparation delivered; chemical recipe not yet executable/accepted**,
 2026-11-10. Owner: [PeptideMT #33](https://github.com/uibcdf/peptidemt/issues/33).
 Read alongside the [pose-pilot proposal](mdm2_comparative_pilot_proposal.md) and
 [node feasibility report](mdm2_node_feasibility.md). The investigator commissions

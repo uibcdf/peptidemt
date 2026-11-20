@@ -5,6 +5,8 @@
 [![Python 3.11 | 3.12 | 3.13](https://img.shields.io/badge/Python-3.11%20%7C%203.12%20%7C%203.13-3776AB?logo=python&logoColor=white)](https://github.com/uibcdf/molsyssuite/blob/main/devguide/python_policy.md)
 [![License](https://img.shields.io/github/license/uibcdf/peptidemt)](https://github.com/uibcdf/peptidemt/blob/main/LICENSE)
 
+**Development is paused at investigator request — 2026-11-20.** Start with the [Forgejo restart checkpoint](devguide/restart_checkpoint_2026_11_20.md). Sources and sanitized documentation are preserved in private Forgejo; private evidence and historical qualified workers remain in local custody. Routine work on resumption uses `MolI_dev@3.14`. GitHub remains unavailable and must not be contacted. No scientific campaign resumes automatically.
+
 **Incubating MolSysSuite component; official W0 engineering baseline received.**
 
 PeptideMT is a computational peptide-design platform intended to generate,
@@ -57,6 +59,76 @@ of their models. See the [four worked cases](devguide/design_examples.md), inclu
 target-free CPP + AMP design, and the [working methodology](devguide/design_methodology.md);
 class names, APIs and storage representations remain open.
 
+The provisional [common assessment data route](docs/content/user/common_assessments.md)
+now receives results for extensible peptide functions under D54, using AMP and
+CPP-shaped profiles with synthetic data. It preserves native outputs, provenance,
+partial evidence and saved replay while retaining the existing AMP reader and
+selectors. These source controls do not qualify a live CPP predictor or a public
+package artifact.
+
+The additive [saved LightCPPgen CSV receiver](docs/content/user/common_assessments.md#import-saved-native-csv) now imports captured text into that common data contract, with synthetic source checks and engine-free replay. It does not invoke a predictor or establish scientific CPP acceptance.
+
+A [finite first real LightCPPgen case](devguide/lightcpp_first_real_receiving_2026_11_13.md) now runs three native sequence-view scores in the isolated Python 3.14 runtime and receives/replays the same output exactly. This is finite technical evidence. D60 subsequently [accepts the exact classifier for experimental CPP assessment](devguide/lightcpp_experimental_acceptance_2026_11_13.md), with its chemistry/applicability limits retained; a public execution API and independent performance validation remain separate. A [conditional CPP machine-learning portfolio review](devguide/cpp_ml_portfolio_review_2026_11_13.md) follows the investigator request for approximately five or six tools.
+
+The provisional [configured assessment API](docs/content/user/assessment_execution.md)
+now separates methods from execution and returns common multi-output evidence.
+Its first LightCPPgen adapter has source/model-free controls; live numerical
+qualification of that public execution route remains separate. Existing AMP APIs
+and accepted resource evidence are preserved.
+
+A [separate installed LightCPPgen worker](devguide/lightcpp_installed_worker_receiving_2026_11_14.md)
+now passes package/source/import receiving, controlled preflight and provider-free
+replay. No real model is loaded or scored in this step; finite live adapter
+qualification is proposed separately.
+
+The [finite public LightCPPgen adapter qualification](devguide/lightcpp_installed_adapter_qualification_2026_11_14.md)
+now matches all three retained native reference outputs exactly through the installed
+worker, with engine-free replay and actual optional attribution. Its fresh three-call
+ledger is exhausted; this adds execution-route evidence, not independent biological
+validation or another scientific-resource acceptance.
+
+The [model-free child process correction](devguide/lightcpp_worker_hygiene_2026_11_14.md)
+prevents source-adjacent bytecode and retains bounded diagnostics. Its 159 selected
+controls pass; original installed bundles and numerical qualification are preserved.
+The revised source needs matching-worker receiving before future native use.
+
+The [PerseuCPP source-only readiness audit](devguide/perseucpp_readiness_2026_11_14.md)
+keeps CPP plus conditional uptake as a complementary candidate, with explicit
+occurrence, empty-result, feature-identity, runtime and terms gaps. Its later [D66 artificial F0 pilot](devguide/perseucpp_F0_2026_11_14.md)
+now receives the control flow with unchanged original feature functions and
+invented estimators. [D67 passive F1 receiving](devguide/perseucpp_F1_2026_11_14.md)
+now verifies the exact two model files and their static metadata without loading
+objects. The later [D68 modern local fork](devguide/perseucpp_py314_fork_2026_11_14.md)
+now loads both exact models and executes their original descriptor/inference path
+on Python 3.14, with version warnings preserved. General compatibility, descriptor
+validity, permissions, native integration and scientific admission remain separate.
+
+The [D69 native assessment receiving integration](devguide/perseucpp_assessment_receiving_2026_11_14.md)
+now adds a native profile, saved CSV receiving with explicit occurrence mappings
+and a configured-method factory for trusted adapters. Its 117 controls and saved
+real-data replay pass without rerunning models. The [user guide](docs/content/user/perseucpp_receiving.md)
+describes the source API. D70 below completes the subsequent built-in live CPU route.
+
+The [D70 built-in PerseuCPP CPU adapter](devguide/perseucpp_cpu_adapter_2026_11_15.md)
+now connects explicit modern source/model/runtime bundles to `assess`. Finite
+public-route receiving and fresh saved replay pass, preserving native CPP and
+conditional efficiency meanings. The [user guide](docs/content/user/perseucpp_receiving.md)
+describes both the built-in route and explicit adapters. Scientific admission,
+independent accuracy and full-chemistry applicability remain separate.
+
+D71 [accepts the exact received PerseuCPP resource](devguide/perseucpp_experimental_acceptance_2026_11_15.md)
+for experimental CPP supporting evidence, with conditional efficiency retained
+as an auxiliary unvalidated hypothesis. The [static provenance review](devguide/perseucpp_provenance_review_2026_11_15.md)
+records source/model correspondence and remaining publication/assay gaps. No paper
+benchmark metric, calibrated uptake or complete-chemistry performance is inherited.
+
+The [D72 C1 case](devguide/cpp_C1_2026_11_15.md) now accepts and completes a
+bounded retrospective CPP-classification comparison of three canonical cores,
+with two saved observations reused and seven new sequence-stage evaluations.
+Model-assigned scores can be displayed as percentages; biological calibration,
+quantitative physicochemical/uptake prediction and complete chemistry remain
+unestablished. Exact saved replay passes; no new selector or benchmark is adopted.
+
 ## Ecosystem and admission
 
 PeptideMT is registered as a primary, incubating, actively developed scientific
@@ -79,6 +151,14 @@ The badge above follows the frozen policy's public-admission inventory; the
 executed source compatibility matrix separately covers Python 3.11–3.14.
 
 ## Development
+
+Destination continuation uses the separate `peptidemt-development` worktree,
+with historical custody preserved. The [receiving record](devguide/destination_receiving_2026_11_10.md)
+classifies the 837 historical unresolved links and the partially received global
+profile. The [D52 resource/method review](devguide/complex_prediction_infrastructure_review_2026_11_10.md)
+and [1YCR recipe proposal](devguide/mdm2_1ycr_preparation_proposal_2026_11_10.md)
+present current contracts and conditional pilots for review; they authorize no
+new chemistry, engine/model execution or GPU use.
 
 For the current development handoff and migration to another machine, start
 with the [migration checkpoint](devguide/migration_checkpoint_2026_11_10.md).

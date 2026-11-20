@@ -1,0 +1,44 @@
+{
+  "recorded_at_utc": "2026-11-13T02:37:23.005360+00:00",
+  "date_local": "2026-11-12",
+  "parent_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "authority": "Investigator requests continuation of the P4 documentary search for direct terminal-chemistry declarations. No molecular chemistry change or new receiver commissioned.",
+  "status": "Two direct source declarations located; earlier source-gap review corrected, full chemistry/P4 qualification pending.",
+  "source": {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2856455/#P29",
+    "doi": "10.1016/j.jmb.2010.03.005",
+    "article_sha256": "99f361fdab13c2971362fbe5e96b255e8a32dd5f8d605154bcd98918268f1264",
+    "locator": "P29, Discussion, Truncation of 17-28 p53",
+    "paragraph_html_sha256": "fb6d0c1267f2a86001ef045a66788d8f304ce393b3115d091617926657ae006d"
+  },
+  "author_reported_observations": {
+    "N_acetylation_present": false,
+    "C_amidation_present": false,
+    "scope": "Author blanket declaration for study peptide series; not transferred to synthetic receptor terminal chemistry or immobilized tracer attachment."
+  },
+  "review_correction": "Previous documentary review missed the explicit P29 declaration already present in the received main HTML. Current source assessment is corrected; original unassessed receiving fields and historical receipts remain unchanged.",
+  "evidence_level": "Direct author declaration, not synthesis-method inference, per-batch chemical analysis or complete molecular admission.",
+  "remaining_unknown_or_unqualified": [
+    "Complete terminal groups/atom graph and other modifications",
+    "Exact protonation/charge/counterion states",
+    "Full residue stereochemistry",
+    "Synthetic receptor termini and attachment chemistry",
+    "Chemically matched independent evaluation cohort"
+  ],
+  "numerical_effect_statement": "Author-reported capping effect with data not shown is not received as a new paired measurement record or universal conversion factor.",
+  "current_model": "Preserve the separately approved 1YCR capped 17-29 analogue. T1a cap absence and 17-28 boundary do not authorize replacing that model or relabelling its affinity.",
+  "preserved_reference_sha256": "b9af350ef8a39febcb807c18c7d56d8a11391c2c6284ab689ac9d3293007cea6",
+  "source_review_capsule_sha256": "73ab0356f8cb658c27a47bb0b0957ec83ae363d6dfe7cedd5ede3873d2ea7ff6",
+  "old_evidence_remains": {
+    "D53_quantities_and_acceptance": "Unchanged",
+    "original_chemical_identity_fields": "Unassessed historical fields unchanged",
+    "new_table_receiver": false,
+    "repeated_qualification": false
+  },
+  "scientific_execution": [],
+  "new_molecular_case_admitted": false,
+  "new_publication": false,
+  "next_documentary_step": "Source-scoped series/length/assay eligibility and exposure matrix using existing evidence; new chemical/numerical studies retain separate review.",
+  "report": "devguide/mdm2_t1a_terminal_source_addendum_2026_11_12.md",
+  "privacy": "Detailed paragraph capture, source files and host context stay in ignored local records."
+}

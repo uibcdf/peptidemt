@@ -1,0 +1,93 @@
+{
+  "date_local": "2026-11-13",
+  "recorded_at_utc": "2026-11-14T03:14:47.957845+00:00",
+  "owner_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "authority": "Investigator vamos a continuar after D59 recommendation to discuss experimental admission and the public execution contract; standing English devguide upkeep. Documentary review only.",
+  "status": "Review delivered; experimental resource admission, API and implementation proposed, not accepted.",
+  "new_scientific_decision": null,
+  "recommendation": {
+    "resource": "Exact received classifier, original refit/547, twenty native features, no anomaly, received source/artifact/runtime; experimental sequence-view CPP classification only.",
+    "api": "Small additive common assess entry with explicit method and provider resources, returning existing AssessmentSet; exact signature still hypothetical.",
+    "legacy": "Existing AMP functions, ResultSet/selectors, M1-M8 and accepted resources unchanged.",
+    "scientific_limits": "No independent local performance, calibrated uptake/delivery, affinity, selection or optimization utility; chemistry and applicability unknowns preserved."
+  },
+  "new_source_finding": {
+    "immutable_source": "4834b0744bb70126e165968bfd110d252eead66a",
+    "training": "src/training.py trains/evaluates refit with int(best_iteration * refit_multiplier).",
+    "native_route": "CLI and notebooks/3_Optimization.ipynb score refit using original top-level best_iteration; D59 exercised 547.",
+    "disposition": "Do not substitute all 601 trees or inherit publication metrics; artifact-producing multiplier/model-evaluation identity remains unverified, not a diagnosed bug."
+  },
+  "primary_sources": [
+    "https://arxiv.org/abs/2406.01617v1",
+    "https://pubmed.ncbi.nlm.nih.gov/40930190/",
+    "https://pubmed.ncbi.nlm.nih.gov/35662468/",
+    "https://github.com/gabribg88/LightCPPgen/blob/4834b0744bb70126e165968bfd110d252eead66a/src/training.py",
+    "https://github.com/gabribg88/LightCPPgen/blob/4834b0744bb70126e165968bfd110d252eead66a/notebooks/3_Optimization.ipynb"
+  ],
+  "source_access_limits": [
+    "Full journal text unavailable; version-1 preprint read, not assumed identical to final article.",
+    "Large modeling notebook fetch failed; no substitute provenance fabricated.",
+    "Bounded issue searches are not exhaustive; #33 retained, #37 future target-directed CPP design does not commission this classifier."
+  ],
+  "sources_preserved": {
+    "peptidemt_lightcpp_admission_issue_search_2026_11_13.json": "cdc6f0d1a870ed3073e2fb691f67cc7f2188e1e7fb3dda543de92f75aef00af0",
+    "peptidemt_lightcpp_admission_issues_2026_11_13.json": "5090737035085202816fa357a2c78bf62d8677625fc9ac720bce62d0da153404",
+    "peptidemt_lightcpp_admission_method_web_2026_11_13.json": "b3bb6b74f45129d110a14623cd07346c2571083163104c01085c0af718d582c6",
+    "peptidemt_lightcpp_admission_modeling_source_2026_11_13.json": "26e6dea40c9f1c6af914a8c129cd569d00fd7f3befb184c15188a1fc2a62439e",
+    "peptidemt_lightcpp_admission_web_sources_2026_11_13.json": "a63c1cdd217ecf793f928bbce2f5234394b382ae0a5f1ecc6f94fe3fc550ecf0",
+    "peptidemt_lightcpp_admission_configs_20261113.txt": "7c6a16b9932219075c6ce63e345ebcd76d161b9b48d08e73cdc38a51adb36cd9",
+    "peptidemt_lightcpp_admission_notebook3_20261113.txt": "72a55034601940fc8415883aedd64feeab72592f72f5466701044e178d0c69e1",
+    "peptidemt_lightcpp_admission_training_20261113.txt": "2d8d993b447aac2ec19bd956ebe0eca5514bebab8f88534523668595375caa65",
+    "peptidemt_cpp_qualification_sources_2026_11_12.json": "55f4d3b7c2c739148c7ca7ed8c3c16206d921c3586354a651b30fc4035663246",
+    "peptidemt_canonical_guide_20261113.md": "0188fee9330856bb1d40bdd5739c275a73471b602df20ba3a3f0ac8476677678"
+  },
+  "execution": {
+    "model_deserializations": 0,
+    "predictions": 0,
+    "native_feature_vectors": 0,
+    "GPU_use": false,
+    "scientific_tests_repeated": false,
+    "production_changes": false,
+    "environment_changes": false,
+    "new_assets_or_dependencies": false,
+    "external_publications_or_contact": false
+  },
+  "D59_ledger": {
+    "spent": 3,
+    "remaining": 0,
+    "older_six_call_plan": "Unapproved; not reused."
+  },
+  "baseline": {
+    "active_head": "359b778293a6dfcc9ef3f8f8e85a5ee038f63d0e",
+    "source_files": 29,
+    "test_files": 16,
+    "earlier_evidence_files": 322,
+    "earlier_receipts": {
+      "D55_task": {
+        "manifest_sha256": "fc5a83a14c21dab8afc7e5dd99fe35c162f41fdcdc5d5ea11384ff96c64cf2eb",
+        "verified_files": 82
+      },
+      "D56_task": {
+        "manifest_sha256": "7a240329e49590428128efe2d2eade899e8468a470d50cefbcdedd7cb195b27b",
+        "verified_files": 35
+      },
+      "D57_task": {
+        "manifest_sha256": "91b382256618728665bb569b334d147160fd4c84545c726a54958697cead49b5",
+        "verified_files": 28
+      },
+      "D58_task": {
+        "manifest_sha256": "541aad1592ee573b17f729db585ed199ce46cffce98ca642a4f03f9df96b9ba5",
+        "verified_files": 60
+      },
+      "task": {
+        "manifest_sha256": "3c748c3592a67856499a7b90583d67eeafc55a0353788ce8323d6474ac419264",
+        "verified_files": 46
+      }
+    },
+    "original_artifact_sha256": "496583aca6d0237179cfb58e7f78331785c8aa3538ce0c77c233e785f8fe7799",
+    "historical_T1a_sha256": "b9af350ef8a39febcb807c18c7d56d8a11391c2c6284ab689ac9d3293007cea6"
+  },
+  "next_step": "Discuss restricted experimental admission, then the minimal additive API and a model-free implementation order. No implementation/live qualification commissioned here.",
+  "private_receipt": "Ignored local record includes original fetched sources/failures, detailed host observations, identities, before copies and preservation checks; original receipts unchanged.",
+  "report": "devguide/lightcpp_admission_api_proposal_2026_11_13.md"
+}

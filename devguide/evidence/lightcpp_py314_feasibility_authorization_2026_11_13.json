@@ -1,0 +1,34 @@
+{
+  "recorded_at_utc": "2026-11-13T06:03:36.211708+00:00",
+  "date_local": "2026-11-13",
+  "decision": "D55",
+  "owner_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "authority": "Investigator explicitly directs procede after the Python 3.14 fork/feasibility assessment. Commission the first bounded source-only compatibility phase: isolated modern runtime, native imports/CLI and synthetic feature checks, plus only diagnosed minimal compatibility fixes in a separate local candidate.",
+  "upstream_commit": "4834b0744bb70126e165968bfd110d252eead66a",
+  "scope": "Source-only local candidate; Python 3.14 external environment may acquire/install modern dependencies. PeptideMT shared profile and accepted resources stay unchanged. No remote fork/publication is commissioned.",
+  "limits": {
+    "threads": 1,
+    "wall_seconds": 600,
+    "rss_stop_bytes": 2147483648,
+    "min_available_memory_bytes": 8589934592,
+    "min_free_disk_bytes": 4294967296,
+    "max_output_bytes": 67108864,
+    "cpu_ids": [
+      0
+    ],
+    "cpu_seconds": 300,
+    "address_space_bytes": 8589934592,
+    "task_disk_cap_bytes": 10737418240
+  },
+  "allowed_model_evaluations": 0,
+  "excluded": [
+    "Pretrained weights or model binary acquisition/loading",
+    "pickle/learned parameter/PCA loads",
+    "Any prediction, artificial model training or generation/optimization",
+    "GPU",
+    "Scientific changes to feature formulas/order/preprocessing/iteration policy",
+    "Remote fork/commit/push/release/publication or author contact",
+    "Global shared-environment/cache/RC repair or replacement"
+  ],
+  "operator_route": "Existing native Mamba 2.10.0 with explicit task prefix/cache, no RC, override conda-forge channel, under existing PeptideMT supervision. Optional SDK generator excludes unselected specialized scientific environments; no fake member inventory/adoption is created."
+}

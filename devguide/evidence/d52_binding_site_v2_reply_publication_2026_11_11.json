@@ -1,0 +1,34 @@
+{
+  "date_local": "2026-11-11",
+  "authority": "Investigator explicitly asks to review/improve the revision-2 response draft and publish it in BindingMT #111.",
+  "parent_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "status": "Favorable consumer design review published and read back exactly; runtime/source-pinned qualification remains separate.",
+  "publication": {
+    "id": 6814181022,
+    "url": "https://github.com/uibcdf/bindingmt/issues/111#issuecomment-6814181022",
+    "issue_url": "https://api.github.com/repos/uibcdf/bindingmt/issues/111",
+    "created_at": "2026-11-12T04:06:57Z",
+    "body_matches": true,
+    "attribution_present": true
+  },
+  "body_sha256": "3c52f97361aef41d49c58e8c359356d5c529ddc80d61326f778e0446037136c6",
+  "reviewed_design_commit": "c299cd5cfacd737f785d65814da026f63bdbb777",
+  "attribution": {
+    "project": "PeptideMT",
+    "repository": "https://github.com/uibcdf/peptidemt"
+  },
+  "disposition": "The earlier four PeptideMT design concerns are considered incorporated in this draft. Recommend independently closable B/C increments, with exercised profile agreements and receiving still required.",
+  "refinements": [
+    "State explicitly that the earlier four design concerns are incorporated; remaining work is profile agreements and receiving, rather than another general redesign.",
+    "Describe public API sketches/examples without implying execution or implementation.",
+    "Scope the 256-atom limit to the documented PharmacophoreMT capture profile, not BindingMT or all consumers.",
+    "Keep this favorable consumer design review distinct from runtime availability, API qualification, frozen shared schema and scientific input decisions."
+  ],
+  "next_consumer_input": "Concrete case-P permitted-information specification; exact MDM2 site and other scientific choices remain separate.",
+  "limits": "No class/schema frozen, runtime availability claimed, API/consumer scientifically qualified or new scientific input/run selected. PharmacophoreMT limit is scoped to the documented capture profile.",
+  "scope": "One new authorized public comment; no existing issue/comment body or label modified.",
+  "disclosure": "Public source-based contribution, no private inventory, host detail, native receipt or attachment published.",
+  "new_scientific_execution": [],
+  "new_owner_source_or_environment_changes": [],
+  "preservation": "Historical custody, old review/publication/native scientific receipts and accepted artifacts remain unchanged."
+}

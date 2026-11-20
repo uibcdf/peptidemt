@@ -1,5 +1,7 @@
 # Reporting protocol
 
+Current internal work uses the private Forgejo tracker and full `https://git.uibcdf.org/MolI/peptidemt/issues/<number>` URLs. Follow [the issue map](ISSUE_TRACKING.md); imported numbers retain GitHub identity, and the historical convention below does not authorize GitHub interaction. The local lifecycle and common ownership rules remain unchanged. [Current continuity](forgejo_continuity_2026_11_19.md).
+
 This repository implements the common issue-backed lifecycle defined by
 `uibcdf/molsyssuite` in its `devguide/reporting_protocol.md`.
 

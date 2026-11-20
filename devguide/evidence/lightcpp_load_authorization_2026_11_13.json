@@ -1,0 +1,39 @@
+{
+  "recorded_at_utc": "2026-11-13T06:46:55.482353+00:00",
+  "date_local": "2026-11-13",
+  "decision": "D57",
+  "owner_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "authority": "Investigator explicitly directs vamos a continuar immediately after the concrete D56 proposal for one isolated CPU load-only attempt and zero predictions. Commission that unchanged technical preflight only.",
+  "reviewed_proposal": "devguide/lightcpp_artifact_receiving_2026_11_13.md",
+  "reviewed_proposal_sha256": "2b8c6dd3df37f7483a61ae8cdf6d5d8cfdf0570f7a0c574305b24e974891f75a",
+  "reviewed_original_copy": "Retained in private new receipt before maintained status changes.",
+  "artifact_sha256": "496583aca6d0237179cfb58e7f78331785c8aa3538ce0c77c233e785f8fe7799",
+  "source_commit": "4834b0744bb70126e165968bfd110d252eead66a",
+  "scope": "One initial restricted deserialization attempt in the already received D55 Python 3.14.10 environment, using native CLI selection rules, metadata-only mapping/type/feature/iteration/native-handle/resource inspection. Preserve the original artifact, settings, sources, environments and scientific evidence.",
+  "limits": {
+    "threads": 1,
+    "wall_seconds": 120,
+    "rss_stop_bytes": 536870912,
+    "min_available_memory_bytes": 8589934592,
+    "min_free_disk_bytes": 4294967296,
+    "max_output_bytes": 16777216,
+    "cpu_ids": [
+      0
+    ],
+    "cpu_seconds": 60,
+    "address_space_bytes": 8589934592,
+    "OMP_THREAD_LIMIT": 1
+  },
+  "initial_deserialization_attempts": 1,
+  "model_evaluations": 0,
+  "excluded": [
+    "Predictions including warm-up, synthetic or biological scoring",
+    "Feature calculations, anomaly fitting, training, GA or GPU",
+    "New artifact/dependency acquisition, installations or source/environment changes",
+    "Model reset/rebuild, reserialization/export or changes to learned weights/selection/iteration rules",
+    "Automatic fallback loader, extracted-refit substitute or Python 3.11 reference",
+    "Remote fork, commit/push/release/publication or author contact",
+    "Scientific CPP model acceptance or transfer of the unapproved six-prediction budget"
+  ],
+  "retry_rule": "No automatic second deserialization; any diagnosed continuation retains failure, identity, spent attempt and its own bounded declaration under the approved scope and standing D49. No larger allocation or scientific change inferred."
+}

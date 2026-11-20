@@ -1,5 +1,36 @@
 # Scientific resources: catalogue and Discussions
 
+**Current investigator pause — 2026-11-20:** Start with the [Forgejo restart checkpoint](restart_checkpoint_2026_11_20.md). Only the authorized checkpoint closure, source commit/push to private Forgejo and verification may finish before the pause; further development, scientific or catalogue work waits for explicit resumption. GitHub remains unavailable and must not be contacted. Scientific acceptances, exact workers and spent allowances remain unchanged.
+
+Historical state, **2026-11-15**: **Paused by the investigators — 2026-11-15.** The [restart checkpoint](restart_checkpoint_2026_11_15.md) is the first reading for any future session. Preserve the active detached development worktree and all uncommitted work. No origin/GitHub interaction, auth probe, publication, source commit/push or scientific/provider work proceeds during the pause. After explicit resumption and account recovery, reconcile the partial catalogue before completing it; database discussion and additional predictor implementation remain later phases. The partial catalogue phase is sealed locally; do not replay its old /tmp-dependent publisher or mutate its receipt. Remaining operations and recoverable text custody are listed in the checkpoint.
+
+Current investigator-commissioned catalogue completion, **2026-11-15**: The [catalogue access and backup review](catalogue_access_review_2026_11_15.md) records nine new data threads and one CPPsite3 reply before a native HTTP 403 restricted further publication. CLI account LMMV fails access; the investigator test #71 used dprada. Public #71/repository respond 200 while #14/LMMV profile respond 404; deletion/root cause is not established. A verified private text backup preserves 50 discussion texts and three comments. The catalogue is **not complete remotely**; preserve native IDs and resolve access before reconciliation/resumption. Database design and additional predictor implementation wait for later investigator discussion. The prepared inventory covers 123 resources (77 tools/workflows and 46 data/benchmarks); coverage of source gaps is documentary, not runtime/scientific acceptance. Earlier publication counts below remain dated observations.
+
+Current catalogue/data/portfolio proposal assessment, **2026-11-15**: The [catalogue/data/portfolio assessment](cpp_catalogue_data_portfolio_proposal_2026_11_15.md) supports extending the existing Discussions catalogue, designing an optional multi-family peptide evidence index, and investigating four to six additional complementary CPP predictors. It recommends GraphCPP/CPP2Vec readiness first and preserves chemistry/context, source lineage and native outputs. These are recommendations for discussion: no database/API design, named model admission, implementation, publication or new execution is adopted. C1 and its spent ledger remain unchanged. Preserve existing category/label and one-resource routing; cross-link source datasets rather than duplicate them by predictor. Coverage includes deferred/inaccessible discoveries with explicit unknowns. Existing discussion identities below remain dated receipts, not a fresh live inventory. No new card, label, category, Discussion or public write is created.
+
+Latest experimental resource scope, **2026-11-15**: [D71 PerseuCPP acceptance](perseucpp_experimental_acceptance_2026_11_15.md) adopts native CPP supporting evidence with auxiliary conditional efficiency. The [static provenance review](perseucpp_provenance_review_2026_11_15.md) records exact 546-feature repository/source/artifact agreement and unresolved publication/assay identity. No new card, label, Discussion, attachment or public post is created.
+
+Earlier built-in CPU route, **2026-11-15**: [D70 PerseuCPP adapter](perseucpp_cpu_adapter_2026_11_15.md) has finite modern technical receiving through `assess`, with conditional outputs, exact retained-by-view agreement, diagnostics and attribution. No new resource card/Discussion, scientific admission, private attachment or inventory is published.
+
+Earlier native receiving, **2026-11-14**: [D69 common PerseuCPP receiving](perseucpp_assessment_receiving_2026_11_14.md) preserves saved native data/occurrences/conditional failures and provides explicit-adapter method construction. No engine run, resource card/Discussion, scientific admission, native attachment or private inventory is published.
+
+Earlier modern execution, **2026-11-14**: [D68 local PerseuCPP fork](perseucpp_py314_fork_2026_11_14.md) actually loads original models and executes original descriptors plus finite CPP/conditional efficiency inference on Python 3.14. Technical feasibility changes; scientific admission, native receiving and terms remain open. No public resource card/Discussion, model/receipt attachment or external post occurs.
+
+Earlier passive receiving, **2026-11-14**: [D67 PerseuCPP F1](perseucpp_F1_2026_11_14.md) receives exact original model bytes and bounded static class/version/feature metadata with zero object/array loads or predictions. No resource card/Discussion/public post or scientific admission is added. Detailed metadata and host inventory remain local.
+
+Earlier artificial receiving, **2026-11-14**: [D66 PerseuCPP F0](perseucpp_F0_2026_11_14.md) exercises conditional results/occurrences/partial failures with invented tables and estimator doubles. It creates no resource card/label/Discussion, accepted scientific provider, native-model execution or public post. Original card identities and the dated documentary intake remain unchanged.
+
+Latest documentary review, **2026-11-14**: the [PerseuCPP source-only audit](perseucpp_readiness_2026_11_14.md) receives its conditional CPP/uptake contract and concrete source/readiness gaps. Candidate admission, F0 implementation and external feedback remain proposals. D61 supplies the common source API; D63 and D64 retain their exact distinct numerical/model-free scopes. No new card, category, label, Discussion, external issue or publication is created. The dated 2026-11-13 disposition below retains its original phase meaning.
+
+Latest local disposition, **2026-11-13**: [D60 LightCPPgen experimental classifier acceptance](lightcpp_experimental_acceptance_2026_11_13.md) and a [conditional six-tool CPP portfolio review](cpp_ml_portfolio_review_2026_11_13.md), following the investigator request. Existing resource discussions and category/label policy are preserved. No new card, publication, additional model admission or API implementation is made; public execution design remains pending.
+
+Latest intake, **2026-11-10**: [twenty-one target-directed/binder and peptide
+resource cards](target_binder_resource_cards.md) are now published, with a
+[navigation reply in existing catalogue #9](https://github.com/uibcdf/peptidemt/discussions/9#discussioncomment-19534961).
+The twenty earlier conversations remain unchanged. [Publication/readback
+receipt](evidence/target_binder_discussions_2026_11_10.json). Historical counts
+and reorganization receipts below retain their original dates and scopes.
+
 Status: **investigator-approved label-based reorganization implemented**,
 2026-10-30. All nineteen existing discussions are retained. Five family/role
 labels classify fourteen resource cards; five existing indexes remain navigation
@@ -339,6 +370,51 @@ main-branch files. The [publication receipt](evidence/scientific_resource_discus
 verifies all three updates, the retained nineteen earlier records and the two
 affected searches (eight AMP resources; three dataset/benchmark entries).
 The earlier count table remains its explicitly dated historical observation.
+
+## Target-directed and peptide candidate intake — 2026-11-10
+
+The investigator commissions public curation of the two named model lists.
+Twenty-one individual **Models and Tools** conversations are now published;
+the [card record](target_binder_resource_cards.md) preserves their self-contained
+scientific summaries and links the detailed working reviews. The existing
+catalogue #9 receives an additive navigation reply, preserving its opening post.
+The [receipt](evidence/target_binder_discussions_2026_11_10.json) verifies all
+native bodies/categories/roles and all twenty older conversations. Source files
+remain local pending separate source publication; no nonexistent main-branch
+review links were published. No private inventory, receipts or attachments
+accompany the public cards.
+
+| Resource | Conversation | Maintained card | Labels |
+| --- | --- | --- | --- |
+| RFdiffusion | [#39](https://github.com/uibcdf/peptidemt/discussions/39) | [Record](target_binder_resource_cards.md#rfdiffusion) | `role:generation` |
+| BindCraft | [#40](https://github.com/uibcdf/peptidemt/discussions/40) | [Record](target_binder_resource_cards.md#bindcraft) | `role:generation`, `role:search` |
+| ProteinMPNN | [#41](https://github.com/uibcdf/peptidemt/discussions/41) | [Record](target_binder_resource_cards.md#proteinmpnn) | `role:generation` |
+| AlphaFold2 / Multimer | [#42](https://github.com/uibcdf/peptidemt/discussions/42) | [Record](target_binder_resource_cards.md#alphafold2--multimer) | `role:prediction` |
+| BoltzGen | [#43](https://github.com/uibcdf/peptidemt/discussions/43) | [Record](target_binder_resource_cards.md#boltzgen) | `role:generation` |
+| RFdiffusion2 | [#44](https://github.com/uibcdf/peptidemt/discussions/44) | [Record](target_binder_resource_cards.md#rfdiffusion2) | `role:generation` |
+| RFdiffusion3 | [#45](https://github.com/uibcdf/peptidemt/discussions/45) | [Record](target_binder_resource_cards.md#rfdiffusion3) | `role:generation` |
+| AlphaProteo | [#46](https://github.com/uibcdf/peptidemt/discussions/46) | [Record](target_binder_resource_cards.md#alphaproteo) | `role:generation` |
+| BoltzDesign1 | [#47](https://github.com/uibcdf/peptidemt/discussions/47) | [Record](target_binder_resource_cards.md#boltzdesign1) | `role:generation`, `role:search` |
+| Chroma | [#48](https://github.com/uibcdf/peptidemt/discussions/48) | [Record](target_binder_resource_cards.md#chroma) | `role:generation` |
+| RFantibody | [#49](https://github.com/uibcdf/peptidemt/discussions/49) | [Record](target_binder_resource_cards.md#rfantibody) | `role:generation` |
+| DiffAb | [#50](https://github.com/uibcdf/peptidemt/discussions/50) | [Record](target_binder_resource_cards.md#diffab) | `role:generation`, `role:prediction` |
+| PepMLM | [#51](https://github.com/uibcdf/peptidemt/discussions/51) | [Record](target_binder_resource_cards.md#pepmlm) | `role:generation` |
+| PepPrCLIP | [#52](https://github.com/uibcdf/peptidemt/discussions/52) | [Record](target_binder_resource_cards.md#pepprclip) | `role:generation`, `role:search` |
+| EvoBind2 | [#53](https://github.com/uibcdf/peptidemt/discussions/53) | [Record](target_binder_resource_cards.md#evobind2) | `role:generation`, `role:search` |
+| DiffPepBuilder | [#54](https://github.com/uibcdf/peptidemt/discussions/54) | [Record](target_binder_resource_cards.md#diffpepbuilder) | `role:generation` |
+| RFpeptides | [#55](https://github.com/uibcdf/peptidemt/discussions/55) | [Record](target_binder_resource_cards.md#rfpeptides) | `role:generation` |
+| PepGLAD | [#56](https://github.com/uibcdf/peptidemt/discussions/56) | [Record](target_binder_resource_cards.md#pepglad) | `role:generation`, `role:prediction` |
+| PepFlow (Li et al., ICML 2024) | [#57](https://github.com/uibcdf/peptidemt/discussions/57) | [Record](target_binder_resource_cards.md#pepflow-li-et-al-icml-2024) | `role:generation` |
+| BOND-PEP | [#58](https://github.com/uibcdf/peptidemt/discussions/58) | [Record](target_binder_resource_cards.md#bond-pep) | `role:generation` |
+| PepTune | [#59](https://github.com/uibcdf/peptidemt/discussions/59) | [Record](target_binder_resource_cards.md#peptune) | `role:generation`, `role:search` |
+
+Observed native totals after this intake: 41 conversations, including 37 in
+Models and Tools, three in Datasets and Benchmarks and one in Literature and
+Resources. Existing-role native counts are 27 generation, eight prediction and
+seven search; roles overlap. These are dated observations, not future completeness
+promises or scientific qualification. No category, family or role vocabulary
+was added. Macrocycles, antibody design, modified chemistry, inaccessible assets
+and unreceived providers retain their explicit limits and revisit conditions.
 
 ## Category intake forms
 

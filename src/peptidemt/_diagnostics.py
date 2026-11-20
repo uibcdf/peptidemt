@@ -45,6 +45,10 @@ class AttributionWarning(CatalogWarning):
         )
 
 
+class AssessmentFailureWarning(MacrelFailureWarning):
+    catalog_key = "AssessmentFailureWarning"
+
+
 class HydrAMPFailureWarning(MacrelFailureWarning):
     catalog_key = "HydrAMPFailureWarning"
 

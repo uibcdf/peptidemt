@@ -1,0 +1,217 @@
+{
+  "date_local": "2026-11-14",
+  "recorded_at_utc": "2026-11-14T17:23:28.533828+00:00",
+  "decision": "D62",
+  "owner_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "status": "Private installed worker received for examined model-free uses; real numerical qualification unexecuted.",
+  "authority": "devguide/evidence/lightcpp_installed_worker_authorization_2026_11_14.json",
+  "source_api_decision": "D61",
+  "accepted_resource_decision": "D60",
+  "installation": {
+    "manager": "Mamba 2.10.0",
+    "mode": "Exact explicit offline artifacts, separate cache and prefix, no RC, explicit conda-forge strict priority. Specialized scientific environment outside generic suite document generator.",
+    "conda_records": 41,
+    "python_distributions": 17,
+    "downloaded_bytes": 0,
+    "scientific_wheels": "Exact two previously received LightGBM/peptides files; no new weights or scientific algorithm.",
+    "private_wheels": {
+      "peptides-0.5.0-py3-none-any.whl": "f4d18e6b9c5b570f14d0d8812450e8a23dccd944588b13e34fe30192b2ab2051",
+      "peptidemt-0.1.0+119.g359b778-py3-none-any.whl": "95179fb327712d1747182dff9a2e8a8dcabc2eb8efdf4844771b2123e8433d14",
+      "lightgbm-4.7.0-py3-none-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl": "d23e922acd891e77212e4d0fbcee9ba973c96dee479491341d05ba595357ebb7",
+      "depdigest-0.15.2+3.g5e93eaf-py3-none-any.whl": "965dcc99f857779162269871631c9e4340991dbee811477c1562f5b673217b6e",
+      "smonitor-0.23.0+3.g4a4cd1e-py3-none-any.whl": "ed5895899c9a3224a3d3ac1151d29ce850709c2a01310f6e83c885632637f40c"
+    },
+    "source_packages": [
+      {
+        "name": "smonitor",
+        "observed_version": "0.23.0+3.g4a4cd1e",
+        "source_head": "4a4cd1e415ea57e50c22925c36c2e727772fb3ab",
+        "source_dirty": false,
+        "python_files": 43,
+        "module_manifest_sha256": "c017876edb51b20baef0f11d6b250b4ff50d1a136940b8e1e9b7c572670ae9e0"
+      },
+      {
+        "name": "depdigest",
+        "observed_version": "0.15.2+3.g5e93eaf",
+        "source_head": "5e93eaff314fe7cddf4eee89842977023b3a8b00",
+        "source_dirty": false,
+        "python_files": 17,
+        "module_manifest_sha256": "ee268cf199b575440a04ed93f533809676b09068f09a40abeb6fa4de40cdad32"
+      },
+      {
+        "name": "peptidemt",
+        "observed_version": "0.1.0+119.g359b778",
+        "source_head": "359b778293a6dfcc9ef3f8f8e85a5ee038f63d0e",
+        "source_dirty": true,
+        "python_files": 32,
+        "module_manifest_sha256": "f6a1abcae2429ee6581e8bb4941cf0719d54e3c0e71b030dcf799609ac33a9a4"
+      }
+    ],
+    "version_route": "Documented Versioningit PKG-INFO fallback on private frozen copies; not public sdists/releases or new published provider floor.",
+    "existing_prefixes_modified": false,
+    "pip_check": "No broken requirements found."
+  },
+  "receiving": {
+    "named_assertions": 33,
+    "scope": "Source/origin/version/build identities, actual installed public fixture API, conditional fields/context/duplicates/replay and isolated-worker identity refusal. Not independent scientific tests.",
+    "scientific_distribution_versions": {
+      "lightgbm": "4.7.0",
+      "numpy": "2.5.4",
+      "pandas": "3.1.1",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "biopython": "1.88",
+      "peptides": "0.5.0"
+    },
+    "all_examined_imports_inside_new_prefix": true,
+    "PeptideMT_python_files_match": 32,
+    "full_support_Python_manifests_match": true,
+    "runtime_file_comparison": {
+      "files": 12,
+      "direct_hash_matches": 11,
+      "sole_difference": "bin/python3.14",
+      "relocation_only": true,
+      "changed_bytes": 47
+    },
+    "intentional_preflight_refusal": {
+      "failure": "native_failure/ValueError at identity",
+      "started": true,
+      "model_loads_started": 0,
+      "predictions_started": 0,
+      "predictions_completed": 0,
+      "real_model_submitted": false
+    },
+    "availability": {
+      "status": "passed",
+      "scope": "Actual installed DepDigest guards on an explicitly declared worker-namespace no-op; not native context/model entry.",
+      "guarded_keys": [
+        "lightgbm",
+        "numpy",
+        "pandas",
+        "scipy",
+        "sklearn",
+        "Bio",
+        "peptides"
+      ],
+      "scientific_modules_loaded": false,
+      "model_loads": 0,
+      "predictions": 0
+    },
+    "saved_replay": {
+      "status": "passed",
+      "scope": "Fresh installed provider-free saved read, exact data, status and occurrence replay.",
+      "values": 6,
+      "inputs": 2,
+      "model_loads": 0,
+      "predictions": 0,
+      "scientific_or_support_imports": 0,
+      "new_attribution": 0
+    }
+  },
+  "resources": {
+    "create": {
+      "started": true,
+      "returncode": 0,
+      "failure": null,
+      "wall_seconds": 8.752819515997544,
+      "peak_sampled_process_tree_rss_bytes": 215584768,
+      "retained_output_bytes": 2009776382,
+      "retry": false,
+      "rss_scope": "supervisor_and_descendants"
+    },
+    "build": {
+      "started": true,
+      "returncode": 0,
+      "failure": null,
+      "wall_seconds": 4.292003519018181,
+      "peak_sampled_process_tree_rss_bytes": 116277248,
+      "retained_output_bytes": 28330,
+      "retry": false,
+      "rss_scope": "supervisor_and_descendants"
+    },
+    "install": {
+      "started": true,
+      "returncode": 0,
+      "failure": null,
+      "wall_seconds": 3.3964636489981785,
+      "peak_sampled_process_tree_rss_bytes": 115675136,
+      "retained_output_bytes": 1781,
+      "retry": false,
+      "rss_scope": "supervisor_and_descendants"
+    },
+    "probe": {
+      "started": true,
+      "returncode": 0,
+      "failure": null,
+      "wall_seconds": 8.29239033604972,
+      "peak_sampled_process_tree_rss_bytes": 257527808,
+      "retained_output_bytes": 644,
+      "retry": false,
+      "rss_scope": "supervisor_and_descendants"
+    },
+    "guards": {
+      "started": true,
+      "returncode": 0,
+      "failure": null,
+      "wall_seconds": 3.4310228649992496,
+      "peak_sampled_process_tree_rss_bytes": 50008064,
+      "retained_output_bytes": 717,
+      "retry": false,
+      "rss_scope": "supervisor_and_descendants"
+    },
+    "replay": {
+      "started": true,
+      "returncode": 0,
+      "failure": null,
+      "wall_seconds": 1.637445094063878,
+      "peak_sampled_process_tree_rss_bytes": 43552768,
+      "retained_output_bytes": 645,
+      "retry": false,
+      "rss_scope": "supervisor_and_descendants"
+    }
+  },
+  "scientific_execution": {
+    "model_deserializations": 0,
+    "scalar_predictions": 0,
+    "scientific_feature_vectors": 0,
+    "GPU": false,
+    "training_GA_anomaly_fit": false,
+    "accepted_campaigns_repeated": false
+  },
+  "first_live_qualification_proposal": {
+    "status": "Proposed only; not commissioned by this model-free receiving",
+    "question": "Finite exact native-output receiving through the new public installed adapter, not independent biological accuracy.",
+    "inputs": "Same exact D59 R8/R9/penetratin views/ordering/occurrence mapping, unchanged chemistry/context declarations.",
+    "artifact_deserializations_proposed": 1,
+    "maximum_started_scalar_predictions_proposed": 3,
+    "native_policy": "Original refit, explicit 547 iterations, twenty features/order, no anomaly.",
+    "comparison": "Reuse retained D59 native output; exact binary64/CSV/ID correspondence first, no repeated direct-native batch or warm-up.",
+    "replay_predictions": 0,
+    "live_limits_proposed": {
+      "cpu_ids": [
+        0
+      ],
+      "threads": 1,
+      "OMP_THREAD_LIMIT": 1,
+      "aggregate_rss_stop_bytes": 536870912,
+      "min_available_host_memory_bytes": 8589934592,
+      "virtual_address_space_bytes": 8589934592,
+      "wall_seconds": 120,
+      "cpu_seconds": 60,
+      "output_bytes": 16777216,
+      "records": 3,
+      "input_bytes": 16384
+    },
+    "D59_remaining": 0,
+    "older_six_call_plan": "Unapproved and unused."
+  },
+  "warnings_and_limits": [
+    "Successful build retains setuptools license-table deprecation for future packaging cleanup.",
+    "Unresolved dependency/model redistribution notices unchanged; private source wheels not published.",
+    "Package/source/metadata/preflight receiving does not demonstrate actual pickle loading or numerical parity.",
+    "Attribution coverage and later real evidence remain separate; no new scientific credit from fixtures or replay.",
+    "OpenCASTp remains pending global-profile work, irrelevant here."
+  ],
+  "private_receipt": "Detailed host/origin/manager/source inventories, native logs, synthetic outputs, relocations, hashes and original before copies retained locally; no original native receipt rewritten.",
+  "report": "devguide/lightcpp_installed_worker_receiving_2026_11_14.md"
+}

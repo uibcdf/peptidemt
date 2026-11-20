@@ -1,0 +1,160 @@
+{
+  "recorded_at_utc": "2026-11-13T02:52:43.400100+00:00",
+  "date_local": "2026-11-12",
+  "parent_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "authority": "Investigator requests continuation of P4 with a source-scoped series/substitution/truncation eligibility matrix. Documentary metadata review under D52; no new scientific execution or molecular case.",
+  "status": "Source-stratified matrix delivered; candidate quantitative questions remain proposals, P4 partial.",
+  "source_reference_sha256": "b9af350ef8a39febcb807c18c7d56d8a11391c2c6284ab689ac9d3293007cea6",
+  "derivation": "Read existing source table/row, entity/occurrence/evidence, alias and outcome-status fields. No source extraction or molecular parsing; no numerical ranking/statistics or measurement-codec execution.",
+  "source_blocks": {
+    "fixed_length": "HTML rows 3-15 in T1/T3; original T1 row-7 parent alias retained",
+    "truncation": "HTML rows 17-21 in each table; row 16 separates the blocks"
+  },
+  "groups": [
+    {
+      "table": "T1",
+      "block": "fixed_length",
+      "source_entities": 12,
+      "source_occurrences": 26,
+      "reported_evidence": 24,
+      "targets": {
+        "MDM2": {
+          "source_occurrences": 13,
+          "reported_evidence": 12,
+          "quantified": 12,
+          "not_quantified": 0,
+          "roles": {
+            "parent": 1,
+            "reported_single_Ala_substitution": 11
+          }
+        },
+        "MDMX": {
+          "source_occurrences": 13,
+          "reported_evidence": 12,
+          "quantified": 12,
+          "not_quantified": 0,
+          "roles": {
+            "parent": 1,
+            "reported_single_Ala_substitution": 11
+          }
+        }
+      }
+    },
+    {
+      "table": "T1",
+      "block": "truncation",
+      "source_entities": 5,
+      "source_occurrences": 10,
+      "reported_evidence": 10,
+      "targets": {
+        "MDM2": {
+          "source_occurrences": 5,
+          "reported_evidence": 5,
+          "quantified": 5,
+          "not_quantified": 0,
+          "roles": {
+            "reported_truncation": 5
+          }
+        },
+        "MDMX": {
+          "source_occurrences": 5,
+          "reported_evidence": 5,
+          "quantified": 5,
+          "not_quantified": 0,
+          "roles": {
+            "reported_truncation": 5
+          }
+        }
+      }
+    },
+    {
+      "table": "T3",
+      "block": "fixed_length",
+      "source_entities": 13,
+      "source_occurrences": 26,
+      "reported_evidence": 26,
+      "targets": {
+        "MDM2": {
+          "source_occurrences": 13,
+          "reported_evidence": 13,
+          "quantified": 11,
+          "not_quantified": 2,
+          "roles": {
+            "parent": 1,
+            "reported_single_Ala_substitution": 12
+          }
+        },
+        "MDMX": {
+          "source_occurrences": 13,
+          "reported_evidence": 13,
+          "quantified": 11,
+          "not_quantified": 2,
+          "roles": {
+            "parent": 1,
+            "reported_single_Ala_substitution": 12
+          }
+        }
+      }
+    },
+    {
+      "table": "T3",
+      "block": "truncation",
+      "source_entities": 5,
+      "source_occurrences": 10,
+      "reported_evidence": 10,
+      "targets": {
+        "MDM2": {
+          "source_occurrences": 5,
+          "reported_evidence": 5,
+          "quantified": 5,
+          "not_quantified": 0,
+          "roles": {
+            "reported_truncation": 5
+          }
+        },
+        "MDMX": {
+          "source_occurrences": 5,
+          "reported_evidence": 5,
+          "quantified": 5,
+          "not_quantified": 0,
+          "roles": {
+            "reported_truncation": 5
+          }
+        }
+      }
+    }
+  ],
+  "population": {
+    "source_occurrences": 72,
+    "source_entities": 35,
+    "reported_evidence": 70,
+    "aliases_retained": 2,
+    "unquantified_outcomes_retained": 4
+  },
+  "derived_view_coverage": {
+    "every_original_occurrence_once": true,
+    "all_original_evidence_links_retained": true
+  },
+  "proposed_first_question": "Discuss full-length PMI/MDM2 as a finite within-series quantitative retrospective candidate; p53 with unavailable outcomes is a distinct sensitivity question. This selects neither a cohort nor a method and does not activate T1b/3EQS.",
+  "still_pending": [
+    "Exact future claim and study population",
+    "Full molecular/chemical domain admission",
+    "Endpoint/metric, ties, missing-outcome and missing-score policies",
+    "Actual provider/method and model-specific training/template exposure",
+    "Independent evaluation and selection utility"
+  ],
+  "source_exposure": "Existing results and structural context were reviewed before method choice; no blind or independent benchmark established.",
+  "MDMX_role": "Separate measured target; no co-target/off-target/selectivity objective adopted.",
+  "original_measurements_or_chemistry_fields_modified": false,
+  "old_source_receiver_or_qualification_repeated": false,
+  "new_scientific_cohort_adopted": false,
+  "new_molecular_case_admitted": false,
+  "scientific_execution": [],
+  "derivation_artifact_hashes": {
+    "summary": "a86a42c7f47f577074d7a5c02e001809d2b07eed93e18671c476c3936d85e68b",
+    "private_row_view": "4a1c85c19a507766e731398df1d7342fb53aace90b8f9eb97bac1b34edd90e14",
+    "inspection_script": "c9b6913d535a9aae9022894114646ba65b405723c7ce29052dfd34b3eb176e5e"
+  },
+  "report": "devguide/mdm2_p4_cohort_eligibility_matrix_2026_11_12.md",
+  "privacy": "Row-level matrix, detailed source inventory and host/workspace observations remain in ignored local custody; no new public posting or dataset release."
+}

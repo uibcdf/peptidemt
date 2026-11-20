@@ -11,9 +11,9 @@ docking; the earlier HADDOCK3-first recommendation is not a selected protocol.
 Owner: [PeptideMT #33](https://github.com/uibcdf/peptidemt/issues/33), under
 [D52 preparation](target_directed_demonstrator.md).
 Inputs: [experimental/provider review](target_directed_evidence_review.md).
-The [T1a proposal](mdm2_t1a_proposal.md) remains unchanged and awaits investigator
-review. This analysis selects or executes no model and adds no implementation
-commission. [Source receipt](evidence/target_directed_method_review.json).
+The unchanged [T1a proposal](mdm2_t1a_proposal.md) preserves its pre-approval
+state; the later D53 approval and qualification govern current receiving. This
+analysis selects or executes no model and adds no implementation commission. [Source receipt](evidence/target_directed_method_review.json).
 
 ## Scientific recommendation
 

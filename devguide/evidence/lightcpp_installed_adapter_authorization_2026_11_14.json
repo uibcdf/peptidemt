@@ -1,0 +1,48 @@
+{
+  "decision": "D63",
+  "recorded_at_utc": "2026-11-14T22:02:58.840572+00:00",
+  "date_local": "2026-11-14",
+  "authority": "Investigator continua immediately after D62 delivery and its concrete next proposal: one artifact load and three predictions via the installed public API compared with retained D59 native output. Commission this finite independent consumer-route qualification; bounded routine handling follows D49.",
+  "reviewed_proposal": "devguide/lightcpp_installed_worker_receiving_2026_11_14.md#proposed-first-real-installed-adapter-qualification",
+  "proposal_sha256": "22feccb3475e96947c0a82ed2a966e465b05a45e64f5d38faf1fcd709655653f",
+  "owner_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "resource_scope": "Existing exact D60 accepted experimental classifier, D61 adapter and D62 received runtime, no new model or chemistry.",
+  "new_case_ledger": {
+    "artifact_deserialization_limit": 1,
+    "maximum_started_scalar_predictions": 3,
+    "calls_initially_spent": 0,
+    "remaining_initially": 3,
+    "direct_native_reference_predictions": 0,
+    "old_D59_remaining": 0,
+    "older_six_call_plan": "Unapproved; not used or replenished."
+  },
+  "inputs": "Exact D59 R8/R9/penetratin occurrences, sequence views/IDs/order and unknown chemistry/context preserved.",
+  "native_policy": "Original refit_model, explicit num_iteration=547, native twenty features/order, no anomaly.",
+  "acceptance": "Faithful finite native CSV/ID/length and exact binary64 values against saved D59, explicit failures/counters, actual optional host attribution and fresh engine-free saved replay. No score ordering/cutoff/positive label required.",
+  "limits": {
+    "wall_seconds": 120,
+    "cpu_seconds": 60,
+    "address_space_bytes": 8589934592,
+    "rss_stop_bytes": 536870912,
+    "max_output_bytes": 16777216,
+    "cpu_ids": [
+      0
+    ],
+    "threads": 1,
+    "nice": 10,
+    "min_available_memory_bytes": 8589934592,
+    "min_free_disk_bytes": 17179869184,
+    "max_records": 3,
+    "max_input_bytes": 16384,
+    "max_model_evaluations": 3
+  },
+  "exclusions": [
+    "new model/provider/family/chemistry/selector",
+    "calibration or independent biological benchmark",
+    "direct-native batch repetition, warm-up or extra predictions",
+    "training, GA, anomaly fitting, model reset/export, GPU",
+    "dependency/environment/source changes",
+    "publication, commit/push/release or third-party contact"
+  ],
+  "retry_rule": "Preserve every attempt and spent call. Diagnose discrepancy/failure before additional calls; no automatic budget refill."
+}

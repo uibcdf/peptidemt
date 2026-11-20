@@ -1,0 +1,116 @@
+{
+  "recorded_at_utc": "2026-11-13T04:26:13.672638+00:00",
+  "date_local": "2026-11-12",
+  "decision": "D54",
+  "owner_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "authority": "devguide/evidence/common_assessment_receiving_authorization_2026_11_12.json",
+  "status": "Source implementation and bounded synthetic receiving passed; not a built/installed artifact, full CI matrix, model or scientific applicability qualification.",
+  "implemented_public_names": [
+    "OutputDefinition",
+    "AssessmentProfile",
+    "AssessmentRun",
+    "AssessmentSet",
+    "AssessmentValue",
+    "macrel_assessment_profile",
+    "lightcpp_assessment_profile",
+    "import_macrel_assessments"
+  ],
+  "schema": "peptidemt.assessments@1",
+  "tests": {
+    "passed": 122,
+    "new_common_receiving": 35,
+    "existing_W1": 51,
+    "existing_HydrAMP_data_reader": 35,
+    "package_import": 1,
+    "selection": "tests/test_assessment_receiving.py tests/test_w1_core.py tests/test_hydramp_receiving.py tests/test_import.py",
+    "fresh_reader": "All scientific/support engines and network blocked; replay/profile creation succeeds",
+    "pytest_receptor": "Actual llm profile; native exit code 0",
+    "scientific_model_evaluations": 0
+  },
+  "quality": {
+    "ruff_check": "passed",
+    "ruff_format_check": "passed"
+  },
+  "final_test_resources": {
+    "started": true,
+    "returncode": 0,
+    "failure": null,
+    "wall_seconds": 2.044752615969628,
+    "peak_sampled_process_tree_rss_bytes": 167522304,
+    "retained_output_bytes": 18666,
+    "retry": false,
+    "rss_scope": "supervisor_and_descendants"
+  },
+  "execution_envelope": {
+    "threads": 1,
+    "wall_seconds": 180,
+    "rss_stop_bytes": 2147483648,
+    "min_available_memory_bytes": 8589934592,
+    "min_free_disk_bytes": 4294967296,
+    "max_output_bytes": 16777216,
+    "cpu_ids": [
+      0
+    ],
+    "cpu_seconds": 120,
+    "virtual_address_space_bytes": 8589934592
+  },
+  "execution_authority": "D54 data-only commission and D49 standing bounded routine checks; no old model allowance reused.",
+  "source_sha256": {
+    "src/peptidemt/_hydramp_cli.py": "5fb5ee24580075fa9b9bc494e86eb24a06f0a3604079033d76f07c5c3707097a",
+    "src/peptidemt/_macrel_worker.py": "a68618f31051a572ddb8db14d84f0cef47f8a17a8ed1517c8cb76922dfae59fe",
+    "src/peptidemt/_attribution.py": "59f4c36927cdeb826509f3e8fb49c7d4c0ac9f39251efba5e0146fb90360c947",
+    "src/peptidemt/hydramp.py": "8fd61d440d92c05f4ec6c7ab4c302d4ff4f69bab3ab706af0267bfc6c0eebd58",
+    "src/peptidemt/assessment_profiles.py": "d4e8e9c277b4292bc5ed03cbeeeb9bfdfa5bcafe84a7b5ef0fa3d5dfe7a5f609",
+    "src/peptidemt/analogue.py": "9b9cb9db9017f4ebf48435e4d6c2ecd8fbd9e251661844405c9c2afbcacff7e4",
+    "src/peptidemt/macrel.py": "712276ea427fc364af6cd301e5eebe4df1be50dfb73d2b6ff78a2b841a9b8b41",
+    "src/peptidemt/selection.py": "cccef6e4c1b212453fcaf2aa3793e0799ec38eb290d39047781769edee5b11c9",
+    "src/peptidemt/assessments.py": "9384e95b33a9bd39acd70fe4dbf1e93febb4124fc08b4cb4eecdeca41a735f98",
+    "src/peptidemt/_diagnostics.py": "2b543e6cf674133eae91af3fe6a57dcb47c2bab316b5a6c406635fb9d03fb9a6",
+    "src/peptidemt/_smonitor.py": "16b7a911dfe16f9e1378a3a0dfb600784bb186fc4faa5248df3a13f32f591055",
+    "src/peptidemt/inputs.py": "0d56b4089d95fadeda2b1f9152a0e8520ee8d2d4c6ee8efbae49bf2344e07b4e",
+    "src/peptidemt/_hydramp_worker.py": "b39b0fbb778fffe1bb29ee78381bcd29e57f03f20ad617096ebab9b0c591ac01",
+    "src/peptidemt/results.py": "a5302c4ece2199a854aa3c8a924511f59b22cf6f836e1ccb78107555a6bafb84",
+    "src/peptidemt/_hydramp_process.py": "5d03f493f54bbef4397561dfd80a773cea696c295da0b899fc2b57e6bbf706a6",
+    "src/peptidemt/_analogue_worker.py": "20b03c1b42cb42503af1f31475fd0f85a1af297899ff8704d29c7e41bfe8e6e3",
+    "src/peptidemt/_molsysmt.py": "55f471fba95a3b3f5c005b6b7c6e7505e4a42241adca24566876eaab3ae16aa1",
+    "src/peptidemt/_analogue_receiving.py": "1ffc5d64c16003b16cec9612df837ee54edd2fd42d221890d9b26649b8490d8f",
+    "src/peptidemt/__init__.py": "354f1e312356590ea7aa11a5cd39300f0721b3f2f900924f0dd68673263316ee",
+    "src/peptidemt/_hydramp_receiving.py": "3a8efc281cc0a3cc114f481d5ab51429a5587c851781a82c3d3cf284463951a8",
+    "src/peptidemt/_hydramp_analogue_cli.py": "f145e4c296adc13eede900e861ddc16d11731e830e780e35118817aa095f1e3b",
+    "src/peptidemt/_depdigest.py": "714c699978ccabfaee43db53d7f59162f720224bfe2423ef6f9dd2d6967012ad",
+    "src/peptidemt/_macrel_cli.py": "ca004126f5d01331846b591f93e0fee5e529f2004f618f19d28834984e61a566",
+    "src/peptidemt/_data.py": "47de27e65ccacef39926cac46a41a1ed58b41a6a5ae6d6bd24f3e958fb19627b",
+    "src/peptidemt/_private/__init__.py": "af7e51046a1234f1c18a29e38315fc590bc9d5f1b97b04c117583bda36764634",
+    "src/peptidemt/_private/smonitor/meta.py": "e056bb2ed425e482d7db1db7a06c17eb5e112bf4d1261a26cf8e243172cc0c0c",
+    "src/peptidemt/_private/smonitor/catalog.py": "e6b864a1689052efb16ff669de1ef4454094c1c26b5b0dcdb46103fe76824cd9",
+    "src/peptidemt/_private/smonitor/__init__.py": "8e00d3c40168c3bb1fc81170f2bd31177a042cace19a5f6ade6a1d8616244ade"
+  },
+  "selected_test_sha256": {
+    "tests/test_assessment_receiving.py": "57c54ee9957918f7516c6cd2ea415a69b59f90c8ab74021ea964b430b06414d5",
+    "tests/test_w1_core.py": "359107f02961b3472a02599262385c07b0df7dda0ed97f1e73c0a1a02f60aa58",
+    "tests/test_hydramp_receiving.py": "1310914586a44c26274563ed06909fe59a01c1607d2db85406ffa736ab16ad54",
+    "tests/test_import.py": "f26a38380144173f87eb4659865ea3e4b069f72ca51a3cc21d87f728210b315b"
+  },
+  "compatibility": "Legacy inputs/results/selection modules unchanged. Additive import retains original saved JSON; original AMP receiving and selectors pass unchanged tests.",
+  "provider_limits": "Native-shaped data profiles and synthetic controls only. No LightCPPgen weights, source execution, installation, calibration or biological acceptance. Later six predictions remain unapproved.",
+  "ecosystem_review": "Reuse existing domain data/JSON/provenance tools. No new normalization, optional engine execution, operational warning, physical conversion, live attribution or generic storage boundary; corresponding owner review remains required when those boundaries appear.",
+  "actual": {
+    "GPU": false,
+    "weights_or_PCA_loads": 0,
+    "neural_or_learned_evaluations": 0,
+    "engine_or_environment_changes": false,
+    "accepted_campaigns_repeated": false,
+    "scientific_publication_or_author_contact": false,
+    "commit_push_release": false
+  },
+  "report": "devguide/common_assessment_receiving_implementation_2026_11_12.md",
+  "user_guide": "docs/content/user/common_assessments.md",
+  "limitations": [
+    "Source-only Python 3.14 selected controls; no installed artifact or complete supported-minor matrix",
+    "Profiles/identity/maps are retained declarations, not source verification or chemical equivalence",
+    "Raw native file acquisition/worker and real CPP model receiving remain separate",
+    "No physical-quantity interpreter or new selector",
+    "No global candidate grade, calibrated model or joint biological inference"
+  ],
+  "historical_preservation": "All old evidence/receipts and T1a saved reference preserved; original proposal bytes copied before status update; custody unchanged."
+}

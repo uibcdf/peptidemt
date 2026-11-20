@@ -55,3 +55,38 @@ def test_rss_includes_child_created_by_secondary_thread():
         child.stdout.close()
         thread.join(timeout=5)
         assert not thread.is_alive()
+
+
+def test_requested_stream_files_are_captured_and_count_toward_output_guard(tmp_path):
+    from types import SimpleNamespace
+
+    path = Path(__file__).resolve().parents[2] / "src/peptidemt/_hydramp_process.py"
+    spec = importlib.util.spec_from_file_location("capture_supervision", path)
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    limits = SimpleNamespace(
+        wall_seconds=5,
+        threads=1,
+        min_available_memory_bytes=1,
+        min_free_disk_bytes=1,
+        rss_stop_bytes=512 * 1024**2,
+        max_output_bytes=4096,
+    )
+    stdout = tmp_path / "stdout.log"
+    stderr = tmp_path / "stderr.log"
+    with stdout.open("wb") as out, stderr.open("wb") as err:
+        observed = module.supervise(
+            [
+                sys.executable,
+                "-I",
+                "-B",
+                "-c",
+                "import os,time; os.write(2,b'problem\\xff'); os.write(1,b'x'*8192); time.sleep(30)",
+            ],
+            tmp_path,
+            limits,
+            stdout=out,
+            stderr=err,
+        )
+    assert observed["started"] is True and observed["failure"] == "output_limit"
+    assert stdout.read_bytes() == b"x" * 8192 and stderr.read_bytes() == b"problem\xff"

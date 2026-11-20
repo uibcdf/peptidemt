@@ -10,6 +10,21 @@ describe the dated preparation. [D53 T1a is now completed](mdm2_t1a_qualificatio
 The next [T1b proposal](mdm2_t1b_proposal.md) preserves its molecular/chemical
 unknowns and distinguishes the next admission question from predictive evidence.
 
+## Later P4 source correction — 2026-11-12
+
+The [P4 terminal-source addendum](mdm2_t1a_terminal_source_addendum_2026_11_12.md) corrects the earlier documentary assessment: Li 2010 P29 explicitly reports absent N-acetylation and C-amidation in its study peptides. Original T1a unassessed fields/receipts remain unchanged. These source observations do not qualify complete chemistry or change the accepted capped 1YCR analogue. P4 continues; no new receiver, predictor or molecular case is commissioned. [Source/authority record](evidence/d52_p4_t1a_terminal_declaration_2026_11_12.json).
+Earlier dated source-gap statements below are superseded for these two capping
+observations only. Full chemical/stereochemical identity remains unqualified.
+
+## Later P4 domain review — 2026-11-12
+
+The [first P4 eligibility matrix](mdm2_p4_experimental_eligibility_2026_11_12.md)
+uses existing T1a fields for a new molecular/assay-domain question while owner
+implementations mature. It distinguishes the 17–28 competitor, 15–29 tracer and
+selected 17–29 analogue without revising the original receiving. The later
+experimental analogue remains separate. This does not adopt a numerical panel
+or an independent benchmark; P4 remains in progress.
+
 ## Finding and recommended progression
 
 A bounded historical MDM2 evidence pilot is feasible. A qualified peptide
@@ -33,8 +48,9 @@ at least three independent measurements. Manual reconciliation finds 36 displaye
 peptide rows: 18 per table, 35 reported peptide labels after recognizing the
 PMI A4 self-substitution as its WT repeat. The two p53 substitutions F19A/W23A
 are unquantified for both targets. Table 3's caption count conflicts with its
-displayed rows. Explicit terminal/stereochemical identities remain unresolved
-in the reviewed text; synthesis chemistry is not used to infer them. The linked
+displayed rows. At that review stage terminal/stereochemical source assessment
+was incomplete. The subsequent P29 addendum above resolves the two capping
+observations; it does not qualify full terminal/stereochemical identity. The linked
 DOC supplement could not be received: one ordinary request returns a browser
 challenge HTML page, not a document. Its content remains uninspected.
 

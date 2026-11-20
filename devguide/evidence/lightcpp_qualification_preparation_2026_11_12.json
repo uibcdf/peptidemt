@@ -1,0 +1,153 @@
+{
+  "recorded_at_utc": "2026-11-13T05:37:45.926796+00:00",
+  "date_local": "2026-11-12",
+  "owner_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "authority": "Investigator directs procede after D54 delivery and the stated next front of exact LightCPPgen terms/artifact/isolated runtime preparation. Documentary source/metadata review and a concrete staged proposal only; no inference of engine/model execution or installation authority.",
+  "status": "Qualification preparation delivered; Stage A passive artifact/model-free worker receiving proposed, not authorized/executed. B/C model loads and six predictions separately unapproved.",
+  "provider": {
+    "source_commit": "4834b0744bb70126e165968bfd110d252eead66a",
+    "repository_default_branch": "master",
+    "archived": false,
+    "artifact_path": "models/LightCPP_20.pickle",
+    "artifact_size_bytes": 2263608,
+    "artifact_git_blob_sha1": "ceadadec06f641a3fddcb0e03276e108fcca4705",
+    "file_sha256": null,
+    "inspected_history": [
+      {
+        "sha": "3db2bc70b0a8276c8e6d52e6a5f9f91411dfd7cf",
+        "date": "2024-08-09T11:57:21Z",
+        "message": "Added the trained model with 20 features inside models."
+      }
+    ],
+    "notebook_contract": "Code expects a dict with refit_model and best_iteration; actual artifact bytes/type remain unreceived."
+  },
+  "terms": {
+    "LightCPPgen": "Pinned README declares MIT; standalone notice/weight-specific terms not received. Do not infer either unrestricted closure or an additional prohibition.",
+    "peptides_0_3_2": {
+      "release_commit": "d9c3b6d5fe2b7623b71c8a33f77570ccc6a968e9",
+      "observation": "setup.cfg and PyPI metadata declare MIT; COPYING and long description contain GPLv3. Version-specific discrepancy retained, no definitive legal/compatibility conclusion.",
+      "current_metadata_does_not_override_old_release": true
+    },
+    "intended_scope": "Private technical receiving/evaluation only, no redistribution, upstream-code incorporation, public packaging or remote sequence submission.",
+    "external_reporting": "Only LightCPPgen model-access #1 exists in the bounded refreshed inventory; peptides license-issue search failed. Questions retained locally; no author contact/publication."
+  },
+  "proposed_worker": {
+    "python_minor": "3.11",
+    "host_python_minor": "3.14",
+    "seed_from_pinned_upstream_requirements": {
+      "numpy": "1.25.2",
+      "pandas": "2.1.1",
+      "scipy": "1.11.3",
+      "lightgbm": "4.1.0",
+      "scikit-learn": "1.3.1",
+      "biopython": "1.81",
+      "peptides": "0.3.2",
+      "joblib": "1.3.2"
+    },
+    "solved_or_locked": false,
+    "reason": "NumPy 1.25.2 official release notes support 3.9-3.11; not a received 3.14 recipe. Separate native process, not PeptideMT baseline downgrade.",
+    "new_isolated_prefix_and_cache": true,
+    "global_environment_change": false,
+    "native_peptides_calls_by_class": {
+      "Featurizer": [],
+      "Featurizer_old": [
+        621
+      ],
+      "Individual": []
+    },
+    "unneeded_for_inspected_score_path": [
+      "RDKit",
+      "iFeatureOmegaCLI",
+      "SHAP",
+      "XGBoost",
+      "training FASTA",
+      "notebooks",
+      "GPU toolkit",
+      "PeptideMT package in native child"
+    ]
+  },
+  "published_candidate_distributions": [
+    {
+      "name": "lightgbm-4.1.0-py3-none-manylinux_2_28_x86_64.whl",
+      "expected_sha256": "47578cff4bc8116b62adc02437bf2b49dcc7ad4e8e3dd8dad3fe88e694d74d93",
+      "received": false
+    },
+    {
+      "name": "peptides-0.3.2-py3-none-any.whl",
+      "expected_sha256": "dde39d85c0dd7d54f01f2a98a9a9e9d1799855e15bfdc047e6aacde37bafa54e",
+      "received": false
+    }
+  ],
+  "host_observation": "Passive Linux x86-64/libc/OpenMP and prefix metadata supports platform plausibility only. No 3.11 prefix in inspected inventory; detailed host state remains private.",
+  "thread_issue": "Pinned training config declares 16; actual saved artifact setting unknown. Propose affinity/BLAS/OMP_NUM_THREADS=1 plus OMP_THREAD_LIMIT=1, with actual native runtime/thread receiving before use.",
+  "proposed_stages": {
+    "A": {
+      "scope": "Passive exact source/model/dependency acquisition and notices/hash receiving, intended-use disposition before install, then isolated model-free worker creation/closure/origins.",
+      "model_loads": 0,
+      "predictions": 0,
+      "approved": false,
+      "resources": {
+        "cpu_ids": [
+          0
+        ],
+        "threads": 1,
+        "min_available_memory_bytes": 8589934592,
+        "rss_stop_bytes": 2147483648,
+        "address_space_bytes": 8589934592,
+        "wall_seconds": 600,
+        "cpu_seconds": 300,
+        "max_output_bytes": 67108864,
+        "task_disk_cap_bytes": 10737418240
+      }
+    },
+    "B_C": {
+      "scope": "Later model/feature/type/iteration/CPU preflight, then direct-native and consumer three-view batches. No warm-up/hidden fitting.",
+      "maximum_scalar_predictions": 6,
+      "approved": false,
+      "earlier_review_only_resources": {
+        "cpu_ids": [
+          0
+        ],
+        "threads": 1,
+        "min_available_memory_bytes": 4294967296,
+        "rss_stop_bytes": 536870912,
+        "address_space_bytes": 8589934592,
+        "per_child_wall_seconds": 120,
+        "per_child_cpu_seconds": 60,
+        "per_child_output_bytes": 16777216
+      }
+    }
+  },
+  "suite_update": {
+    "issue175": {
+      "state": "closed",
+      "updated_at": "2026-11-13T02:13:54Z",
+      "published_source": "fd99881a05151c0a1e7136e2deea7d88feac8629",
+      "scope": "Central naming/tool delivery, not destination replacement receiving. Preserve legacy prefix."
+    },
+    "issue82": {
+      "state": "open",
+      "shared_prefix_pause_preserved": true
+    },
+    "OpenCASTp": "Still unrelated to this CPP route; no profile repair proposed."
+  },
+  "actual": {
+    "model_or_package_binaries_received": false,
+    "model_or_pickle_loads": 0,
+    "predictions": 0,
+    "scientific_imports": false,
+    "solver_or_environment_changes": false,
+    "GPU_use": false,
+    "scientific_checks_repeated": false,
+    "publication_or_contact": false
+  },
+  "known_access_limits": [
+    "Some GitHub tags/code-search routes and initial LightGBM alias failed; version-tag/pinned source and actual repo path supplied bounded evidence",
+    "Direct NumPy/PyPI/docs opens failed; official source release notes succeeded",
+    "GNU FAQ open timed out; no private-use legal conclusion derived from it",
+    "No artifact/runtime qualification inferred from published sizes, tags, hashes, source notebook or metadata"
+  ],
+  "source_capsule_sha256": "55f4d3b7c2c739148c7ca7ed8c3c16206d921c3586354a651b30fc4035663246",
+  "report": "devguide/lightcpp_cpu_qualification_plan_2026_11_12.md",
+  "preservation": "D54 source/122-test proof, accepted scientific bundles/cases/budgets, all original evidence and historical custody unchanged. No new decision number or execution authority."
+}

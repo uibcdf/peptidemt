@@ -1,0 +1,130 @@
+{
+  "date_local": "2026-11-12",
+  "recorded_at_utc": "2026-11-13T01:39:19.910674+00:00",
+  "parent_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "authority": {
+    "investigator_reply": "procede",
+    "context": "Immediately follows the recommendation to adopt C15 rather than C14 as the regional annotation for K, with operational parameters pending."
+  },
+  "status": "C15 regional annotation accepted; actual provider mapping/restraints and P1 remain partial.",
+  "accepted": {
+    "kind": "regional receptor-residue annotation",
+    "local_name": "C15",
+    "source": {
+      "entry": "1YCR",
+      "revision": "1.5",
+      "coordinate_model": "1",
+      "auth_asym_id": "A",
+      "coordinate_sha256": "03f62994ea1ff55d98c0d9d835b706319e523367fce56d9deb51b850c83e47a8"
+    },
+    "members": [
+      {
+        "auth_asym_id": "A",
+        "auth_seq_id": 50,
+        "residue_name": "MET"
+      },
+      {
+        "auth_asym_id": "A",
+        "auth_seq_id": 54,
+        "residue_name": "LEU"
+      },
+      {
+        "auth_asym_id": "A",
+        "auth_seq_id": 57,
+        "residue_name": "LEU"
+      },
+      {
+        "auth_asym_id": "A",
+        "auth_seq_id": 58,
+        "residue_name": "GLY"
+      },
+      {
+        "auth_asym_id": "A",
+        "auth_seq_id": 61,
+        "residue_name": "ILE"
+      },
+      {
+        "auth_asym_id": "A",
+        "auth_seq_id": 62,
+        "residue_name": "MET"
+      },
+      {
+        "auth_asym_id": "A",
+        "auth_seq_id": 67,
+        "residue_name": "TYR"
+      },
+      {
+        "auth_asym_id": "A",
+        "auth_seq_id": 72,
+        "residue_name": "GLN"
+      },
+      {
+        "auth_asym_id": "A",
+        "auth_seq_id": 73,
+        "residue_name": "HIS"
+      },
+      {
+        "auth_asym_id": "A",
+        "auth_seq_id": 75,
+        "residue_name": "VAL"
+      },
+      {
+        "auth_asym_id": "A",
+        "auth_seq_id": 91,
+        "residue_name": "PHE"
+      },
+      {
+        "auth_asym_id": "A",
+        "auth_seq_id": 93,
+        "residue_name": "VAL"
+      },
+      {
+        "auth_asym_id": "A",
+        "auth_seq_id": 96,
+        "residue_name": "HIS"
+      },
+      {
+        "auth_asym_id": "A",
+        "auth_seq_id": 99,
+        "residue_name": "ILE"
+      },
+      {
+        "auth_asym_id": "A",
+        "auth_seq_id": 100,
+        "residue_name": "TYR"
+      }
+    ],
+    "provenance": "Literature supplied, explicitly structurally/1YCR reference informed; C14 plus separately justified Q72.",
+    "meaning": "Candidate binding region. Not a requirement that every member contacts the peptide, an exclusion of contacts outside it or an energetic-hotspot claim."
+  },
+  "proposal_parent": {
+    "path": "devguide/evidence/d52_mdm2_k_site_proposal_2026_11_12.json",
+    "sha256": "eb3bd77dd287151c6341050d9a3d41e8ca0ca8049316c8ed564a4ec64d8e2561",
+    "disposition": "Earlier proposal remains immutable with its then-unapproved status; this is the subsequent adoption."
+  },
+  "other_alternatives": {
+    "C14": "Retained proposal history, not selected as the current K annotation.",
+    "reference_distance_footprint": "Not selected or computed."
+  },
+  "still_pending": [
+    "Prepared/provider atom/group/sequence maps",
+    "Atom expansion/accessibility policy",
+    "HADDOCK active/passive/ambiguity/exclusion settings",
+    "Boltz pocket distance/force or alternative guidance",
+    "Hard/soft mathematical regional predicate",
+    "Receptor template/flexibility",
+    "Peptide starts/MSAs and remaining P1 information"
+  ],
+  "not_authorized": [
+    "New molecular preparation or geometry",
+    "Engine/model/weight acquisition or execution",
+    "GPU use",
+    "New scientific campaign",
+    "Public post/commit/push/release"
+  ],
+  "provider_application_approved": false,
+  "next_documentary_proposal": "devguide/mdm2_k_site_provider_translation_2026_11_12.md",
+  "K_N_boundary": "C15 and derived localization considered only for K; N excludes them and K-derived cues. Both reserve reference partner geometry for evaluation; holo/training/template/human exposure remains explicit.",
+  "new_scientific_execution": [],
+  "preservation": "Original proposal/native receipts, accepted chemistry, T0/T1a/M1-M8 and historical custody remain intact."
+}

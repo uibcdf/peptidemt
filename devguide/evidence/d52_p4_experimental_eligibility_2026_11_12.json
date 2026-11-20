@@ -1,0 +1,60 @@
+{
+  "recorded_at_utc": "2026-11-13T02:27:24.765311+00:00",
+  "date_local": "2026-11-12",
+  "parent_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "authority": "Investigator redirects PeptideMT to another independent front, clarifying BindingMT is working on BindingSite/BindingInterface before providers. Existing D52/P4 scope allows source/assay eligibility review.",
+  "status": "First P4 documentary domain review delivered; source-gap/admissibility and independence review remain in progress.",
+  "owner_priority_source": "Investigator clarification in this turn; no new provider-roadmap verification or delivery date claim.",
+  "current_priority": "P4 experimental source/assay eligibility, independent of BindingMT/MolSysMT implementation.",
+  "preserved_agreements": [
+    "C15 and consumer application design direction",
+    "Fixed 1YCR capped/state/stereo hypothesis",
+    "Accepted T0 and T1a evidence",
+    "D35-D36/M1-M8 and accepted HydrAMP/Macrel resources"
+  ],
+  "existing_reference": {
+    "sha256": "b9af350ef8a39febcb807c18c7d56d8a11391c2c6284ab689ac9d3293007cea6",
+    "reviewed_fields": [
+      "T3 parent series/literal display/chemical fields",
+      "source_context paragraphs P39 and P40"
+    ],
+    "scope": "New domain question from saved fields only; no re-extraction or replay qualification."
+  },
+  "observations": [
+    "T1a p53 parent is 17-28, with literal ETFSDLWKLLPE; current selected structural analogue is 17-29.",
+    "The p53 15-29 sensor-chip reagent in the T1a assay is distinct from the measured competitor.",
+    "T1a chemical fields remain unassessed; its pH 7.4/room-temperature competition assay is not the current capped analogue experimental system.",
+    "Yadahalli 2019 supplies a closer capped 17-29 peptide context but MDM2 2-125 and separate method-specific observations.",
+    "No matched molecular/assay benchmark or independent selection-utility evidence is established by this first review."
+  ],
+  "sources": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2856455/",
+      "doi": "10.1016/j.jmb.2010.03.005",
+      "basis": "Original D53 source-pinned fields/HTML context; live main page gives browser challenge."
+    },
+    {
+      "url": "https://www.nature.com/articles/s41598-018-36589-5",
+      "doi": "10.1038/s41598-018-36589-5",
+      "basis": "Primary main methods readable; individual table 2/3 pages unavailable."
+    }
+  ],
+  "source_capsule_sha256": "a826c6a7ef0ff0f16d5c1dbc99c24221add4a271a58ec49a6cebfc0794e62d49",
+  "prior_receipt_hashes": {
+    "devguide/evidence/mdm2_t1a_qualification.json": "156652a053840efe34fec2c0a0ce026654e5e936130381c523c180afd263775f",
+    "devguide/evidence/mdm2_t1a_authorization.json": "41b2e0d0f7f522dd8a1c625f49139e77a5e66c995556e0c8be6909e702ef6495",
+    "devguide/evidence/mdm2_t1a_closeout.json": "e7b2f03f31c1a7abe99959718b4e93ed595beae39a53b35b5bd08b437a8d6d16"
+  },
+  "next_documentary_step": "Seek direct terminal-chemistry declarations for existing T1a source entities; maintain the later paper as a distinct stratum and document unavailable facts. No automatic new numerical receiver or molecular case.",
+  "still_unselected": [
+    "Future quantitative molecular/assay cohort",
+    "Affinity endpoint and predictor",
+    "Independent evaluation evidence/protocol",
+    "T1b/3EQS or any new molecular case"
+  ],
+  "scientific_execution": [],
+  "reference_receiving_or_qualification_repeated": false,
+  "new_publication": false,
+  "report": "devguide/mdm2_p4_experimental_eligibility_2026_11_12.md",
+  "privacy": "Raw article/measurement artifacts, detailed source inventory and host state remain in ignored local records."
+}

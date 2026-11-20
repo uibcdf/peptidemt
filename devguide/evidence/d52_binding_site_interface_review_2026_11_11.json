@@ -1,0 +1,81 @@
+{
+  "date_local": "2026-11-11",
+  "recorded_at_utc": "2026-11-12 01:58:18 UTC",
+  "parent_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "authority": "Investigator asks whether BindingSite and Interface should differ, how they relate and which component should own each. Standing English devguide maintenance applies.",
+  "status": "Conceptual/ownership analysis delivered; recommendation under discussion, no class/schema or ownership transfer accepted.",
+  "recommendation": [
+    "Keep BindingSite declarations distinct from interface associations/realizations.",
+    "Relate them by attributed references, correspondence and derived footprint views, not subclassing or a universal union of two sites.",
+    "Preserve TopoMT accepted participant/relation/interface contract and reuse its existing work.",
+    "BindingMT composes molecular/topographic results for binding-interface questions; a distinct BindingInterface domain result is conditional on an actual additional contract.",
+    "No second generic Interface registry or immediate Interface implementation prerequisite for the first BindingSite core."
+  ],
+  "scientific_limits": [
+    "A site may span receptor subunits and need not identify a partner or pose.",
+    "An interface association may be declared/unlocalized; registering endpoints alone is not inferred interface evidence.",
+    "Contact/buried-surface footprints are criterion-dependent and are not automatically whole functional sites.",
+    "Geometric interfaces/contacts do not establish biological binding or affinity; binding free energy has its own whole-system/state/condition contract."
+  ],
+  "source_files": [
+    {
+      "url": "https://github.com/uibcdf/bindingmt/blob/0ab5102e9221f42894a22dc27a0ee4570923d8d9/devguide/binding_site_design.md",
+      "sha256": "d3dd93673e682af95634d3d11b9fb101960df8e231e30f1fc4f9bdedef2e9cee"
+    },
+    {
+      "url": "https://github.com/uibcdf/topomt/blob/3a8ee979db8de6f6345de74558a878bb96ba3234/devguide/topography_conceptual_contract.md",
+      "sha256": "a1ce10280a7a80f052fa7415ed62690672951fdc035ca8176d6caef88bb494b4"
+    },
+    {
+      "url": "https://github.com/uibcdf/topomt/blob/3a8ee979db8de6f6345de74558a878bb96ba3234/devguide/DFND/interfaces.md",
+      "sha256": "beece70839087e4da3c1df0d17cd1be56f8b1c5bd53b0e0c8010c22f74b9275a"
+    },
+    {
+      "url": "https://github.com/uibcdf/bindingmt/blob/0ab5102e9221f42894a22dc27a0ee4570923d8d9/devguide/SCIENTIFIC_SCOPE.md",
+      "sha256": "8c5ffb21df17da8720c0ee538e5cb3bef5a939003a1b595df783184e1deae708"
+    }
+  ],
+  "owner_issue_states": [
+    {
+      "url": "https://github.com/uibcdf/topomt/issues/60",
+      "state": "open",
+      "updated_at": "2026-11-11T00:58:05Z"
+    },
+    {
+      "url": "https://github.com/uibcdf/topomt/issues/61",
+      "state": "open",
+      "updated_at": "2026-11-11T00:58:08Z"
+    },
+    {
+      "url": "https://github.com/uibcdf/topomt/issues/194",
+      "state": "closed",
+      "updated_at": "2026-11-11T22:47:18Z"
+    },
+    {
+      "url": "https://github.com/uibcdf/topomt/issues/165",
+      "state": "open",
+      "updated_at": "2026-11-11T22:38:56Z"
+    },
+    {
+      "url": "https://github.com/uibcdf/bindingmt/issues/111",
+      "state": "open",
+      "updated_at": "2026-11-12T01:50:39Z"
+    }
+  ],
+  "delivery_boundary": "TopoMT #60/#61 remain open for public context/support/relations. #194 source-level PISA adapter delivery is not native Interface admission; #165 assessment remains separate.",
+  "related_consumer_reviews": [
+    {
+      "url": "https://github.com/uibcdf/bindingmt/issues/111#issuecomment-6812006751",
+      "updated_at": "2026-11-12T01:50:18Z"
+    },
+    {
+      "url": "https://github.com/uibcdf/bindingmt/issues/111#issuecomment-6812012062",
+      "updated_at": "2026-11-12T01:50:39Z"
+    }
+  ],
+  "publication": [],
+  "scientific_execution": [],
+  "new_owner_source_changes": [],
+  "case_status": "Exact MDM2 P1-B site and later scientific/provider contracts remain pending.",
+  "preservation": "Historical custody, accepted campaigns, original scientific artifacts and all prior evidence/receipts retained."
+}

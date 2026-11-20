@@ -4,6 +4,12 @@ from pathlib import Path
 
 PACKAGE_ROOT = Path(__file__).resolve().parents[2]
 CATALOG = {
+    "AssessmentFailureWarning": {
+        "code": "PEP-WARN-RUN-003",
+        "source": "peptidemt.assessment.execution",
+        "category": "execution",
+        "level": "WARNING",
+    },
     "HydrAMPFailureWarning": {
         "code": "PEP-WARN-RUN-002",
         "source": "peptidemt.hydramp.execution",
@@ -36,6 +42,10 @@ CATALOG = {
     },
 }
 CODES = {
+    "PEP-WARN-RUN-003": {
+        "user_message": "Assessment failed at {stage} ({cause_type}).",
+        "user_hint": "Inspect the preserved run; no fallback or retry was attempted.",
+    },
     "PEP-WARN-RUN-002": {
         "user_message": "HydrAMP generation failed at '{stage}' ({cause_type}).",
         "user_hint": "Inspect receipt provenance; no scores were invented and no retry was attempted.",
@@ -58,6 +68,7 @@ CODES = {
     },
 }
 SIGNALS = {
+    "peptidemt.assessment.execution": {"extra_required": ["stage", "cause_type"]},
     "peptidemt.hydramp.execution": {"extra_required": ["stage", "cause_type"]},
     "peptidemt.hydramp.attribution": {"extra_required": ["cause_type"]},
     "peptidemt.macrel.attribution": {"extra_required": ["cause_type"]},

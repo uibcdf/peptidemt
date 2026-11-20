@@ -1,0 +1,69 @@
+{
+  "date": "2026-11-11",
+  "authority": "Investigator explicitly agrees to HADDOCK3/Boltz-2 selection, then requests public-API/placement discussion. Subsequent questions seek clarification; placement remains a proposal.",
+  "selected_for_preparation": [
+    "HADDOCK3",
+    "Boltz-2"
+  ],
+  "proposed_owner": "DockingMT for physical docking and fixed-identity complex prediction, with distinct operations and optional adapters; PeptideMT consumes them.",
+  "placement_status": "under discussion; no new component or API accepted",
+  "issues": [
+    {
+      "url": "https://github.com/uibcdf/moli/issues/84",
+      "title": "Study provider-neutral integration of scientific AI models for end-to-end discovery (RFD4 reference case)",
+      "state": "open",
+      "updated_at": "2026-11-06T01:33:18Z",
+      "comment_count": 0,
+      "body_sha256": "12a218abec7694fd8f46e97876b849a7c746738ab3cf438fbdf4143939483b65"
+    },
+    {
+      "url": "https://github.com/uibcdf/praxis/issues/18",
+      "title": "Study scientific-model Capabilities and provider-neutral Protocol bindings",
+      "state": "open",
+      "updated_at": "2026-11-06T01:33:24Z",
+      "comment_count": 0,
+      "body_sha256": "4adc890005e238c6926344484ebd72a4d3e66d8c5927977562cd42bfa96f909d"
+    },
+    {
+      "url": "https://github.com/uibcdf/dockingmt/issues/33",
+      "title": "Validate native MolSysMT SDF/PDBQT integration and define the chemical preparation profile",
+      "state": "open",
+      "updated_at": "2026-11-10T19:19:24Z",
+      "comment_count": 84,
+      "body_sha256": "4979b94229fdc6fa54bbad457f778394da30da86dffe8dbb8265853c9ae3057e"
+    }
+  ],
+  "provider_sources": [
+    {
+      "repository": "jwohlwend/boltz",
+      "sha": "b1ebfc46ecf57f5414e0d1a6f9027bbb122c53bc",
+      "path": "README.md",
+      "sha256": "79149435313841e6f9cc0c8b581259f3952a2469cbe6f9a733f7143b557025c2"
+    },
+    {
+      "repository": "jwohlwend/boltz",
+      "sha": "b1ebfc46ecf57f5414e0d1a6f9027bbb122c53bc",
+      "path": "docs/prediction.md",
+      "sha256": "b9cb2ff437389864bde02e7e9fd9fbcc7de189ca2e240a5f3fb6261ca595a795"
+    }
+  ],
+  "docking_source": {
+    "repository": "uibcdf/dockingmt",
+    "sha": "7845cd041faf4ec00854e98a8178af265af480bb",
+    "originally_inspected_runtime_sha": "7b1139178ebad827e7b433cadbb34fc0f5467dad",
+    "runtime_changes_between": [],
+    "owner_concurrent_dirty_documentation_preserved": true
+  },
+  "not_commissioned": [
+    "Owner code/API changes",
+    "Engine installation or weights",
+    "Inference or GPU use",
+    "New repository or API freeze",
+    "Publication, commits or pushes"
+  ],
+  "preserved": [
+    "Full-chemistry endpoint and fixed 1YCR chemistry",
+    "MolSysMT team ownership/wait",
+    "Prior evidence, scientific acceptances and historical custody"
+  ]
+}

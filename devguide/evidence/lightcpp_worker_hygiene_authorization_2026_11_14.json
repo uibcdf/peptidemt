@@ -1,0 +1,25 @@
+{
+  "decision": "D64",
+  "date_local": "2026-11-14",
+  "recorded_at_utc": "2026-11-14T22:28:12.142940+00:00",
+  "authority": "Investigator vamos a continuar after the concrete D63 next step to correct child cache handling and diagnostics using model-free tests. Routine bounded implementation/checks under D49; no new scientific question, model or budget.",
+  "owner_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "scope": [
+    "Explicit no-bytecode isolated child launch for LightCPPgen",
+    "Optional bounded process stdout/stderr receiving and native failure traceback",
+    "Meaningful regression controls with invented modules and no models",
+    "Documentation/checkpoint and private preservation receipt"
+  ],
+  "unchanged_scientific_route": "Original refit/547/twenty features/no anomaly; no chemistry, thresholds or result profile changes.",
+  "exclusions": [
+    "model or pickle/PCA loading, scientific features or scalar predictions",
+    "GPU/training/GA/fitting",
+    "changing original provider source, model, D62 environment or D63 receipt",
+    "new provider/integration/scientific acceptance",
+    "publication/commits/push/release or third-party contact"
+  ],
+  "D59_remaining": 0,
+  "D63_remaining": 0,
+  "model_allowance": 0,
+  "resource_profile": "Serial CPU0, one numerical thread, 512 MiB sampled aggregate RSS, 8 GiB available-host reserve and virtual limit, 180s wall/120s CPU; 192 MiB test-file allowance for already diagnosed Python 3.14 venv fixture, not model output."
+}

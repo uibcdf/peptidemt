@@ -39,6 +39,69 @@ Receiving and selecting results
 
 .. autofunction:: peptidemt.select
 
+Common assessment receiving
+----------------------------
+
+.. autoclass:: peptidemt.OutputDefinition
+   :members:
+
+.. autoclass:: peptidemt.AssessmentProfile
+   :members:
+
+.. autoclass:: peptidemt.AssessmentRun
+   :members:
+
+.. autoclass:: peptidemt.AssessmentSet
+   :members:
+
+.. autoclass:: peptidemt.AssessmentValue
+   :members:
+
+.. autofunction:: peptidemt.macrel_assessment_profile
+
+.. autofunction:: peptidemt.lightcpp_assessment_profile
+
+.. autofunction:: peptidemt.perseucpp_assessment_profile
+
+.. autofunction:: peptidemt.import_perseucpp_assessments
+
+.. autoclass:: peptidemt.PerseuCPPBundle
+   :members:
+
+.. autofunction:: peptidemt.perseucpp_method
+
+.. autofunction:: peptidemt.import_lightcpp_assessments
+
+.. autofunction:: peptidemt.import_macrel_assessments
+
+Configured functional assessment
+--------------------------------
+
+.. autoclass:: peptidemt.AssessmentMethod
+   :members:
+
+.. autoclass:: peptidemt.AssessmentExecution
+   :members:
+
+.. autoclass:: peptidemt.AssessmentAdapter
+   :members:
+
+.. autoclass:: peptidemt.AssessmentRequest
+   :members:
+
+.. autoclass:: peptidemt.AssessmentLimits
+   :members:
+
+.. autoclass:: peptidemt.PythonAssessmentExecution
+   :members:
+
+.. autoclass:: peptidemt.LightCPPBundle
+   :members:
+
+.. autofunction:: peptidemt.assess
+
+.. autofunction:: peptidemt.lightcpp_method
+
 Selecting the optional Macrel route
 -----------------------------------
 

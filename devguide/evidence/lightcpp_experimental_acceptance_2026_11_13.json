@@ -1,0 +1,62 @@
+{
+  "date_local": "2026-11-13",
+  "recorded_at_utc": "2026-11-14T03:35:20.985389+00:00",
+  "owner_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "new_execution": {
+    "model_loads": 0,
+    "predictions": 0,
+    "scientific_feature_computations": 0,
+    "GPU_use": false,
+    "installations": false,
+    "production_source_changes": false,
+    "environment_changes": false,
+    "training_or_generation": false,
+    "publication_or_author_contact": false
+  },
+  "preservation": {
+    "baseline_head": "359b778293a6dfcc9ef3f8f8e85a5ee038f63d0e",
+    "source_files": 29,
+    "test_files": 16,
+    "prior_evidence_files": 323,
+    "original_artifact_sha256": "496583aca6d0237179cfb58e7f78331785c8aa3538ce0c77c233e785f8fe7799",
+    "historical_T1a_sha256": "b9af350ef8a39febcb807c18c7d56d8a11391c2c6284ab689ac9d3293007cea6",
+    "historical_custody": "Untouched",
+    "original_receipts": "Retained and hash-verified; no path rewrites."
+  },
+  "decision": "D60",
+  "status": "Accepted experimental CPP-classification resource",
+  "authority": "Investigator explicitly agrees to the immediately preceding narrow experimental-classifier admission proposal, then requests consideration of a broader five-or-six-tool CPP machine-learning portfolio. This agreement accepts decision 1 only; public API decision 2 remains open.",
+  "reviewed_proposal": {
+    "path": "devguide/lightcpp_admission_api_proposal_2026_11_13.md",
+    "sha256": "7317610ed72938dc747a8f666da3dd39ba283c738d7d88890343f2f43e0e0284",
+    "preserved_original": "Original bytes retained in the private receipt before the later disposition update."
+  },
+  "accepted_contract": {
+    "scope": "Exploratory CPP-classification assessment of explicitly declared compatible canonical sequence views; not permanently limited to D59 references.",
+    "source_commit": "4834b0744bb70126e165968bfd110d252eead66a",
+    "artifact_sha256": "496583aca6d0237179cfb58e7f78331785c8aa3538ce0c77c233e785f8fe7799",
+    "native_route": "score --no-anomaly; original refit_model, explicit num_iteration=547; native twenty-feature order.",
+    "runtime": {
+      "lightgbm": "4.7.0",
+      "numpy": "2.5.4",
+      "pandas": "3.1.1",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "biopython": "1.88",
+      "peptides": "0.5.0"
+    },
+    "profile": "Existing D54/D58 common LightCPPgen profile and occurrence/view/raw-output/failure contracts remain unchanged.",
+    "chemistry": "Explicit unresolved chemistry retained; current profile still marks explicit parent chemistry unassessed. No silent reinterpretation, repair or global AMP preprocessing.",
+    "interpretation": "Native classifier output, not validated uptake, cytosolic delivery, calibrated probability, affinity, safety, selection or optimization utility.",
+    "provenance_limit": "Training refit-multiplier versus CLI/optimization iteration policy distinction remains unresolved for publication-metric transfer."
+  },
+  "authority_not_supplied": [
+    "Public execution API acceptance or implementation",
+    "New model inference/load budgets; D59 still three spent/zero remaining",
+    "New thresholds/selectors, GA, fitting, training or generation",
+    "Other named CPP resource admission or integration",
+    "Runtime/source/model changes, GPU, publication, redistribution or third-party contact"
+  ],
+  "next_discussion": "Public API contract, informed by proposed heterogeneous CPP providers.",
+  "report": "devguide/lightcpp_experimental_acceptance_2026_11_13.md"
+}

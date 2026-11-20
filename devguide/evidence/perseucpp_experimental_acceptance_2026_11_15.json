@@ -1,0 +1,98 @@
+{
+  "decision": "D71",
+  "date_local": "2026-11-15",
+  "recorded_at_utc": "2026-11-15T20:04:34.316840+00:00",
+  "owner_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "status": "Accepted exact native resource for experimental CPP supporting evidence, conditional efficiency auxiliary and unvalidated.",
+  "authority": "Investigator explicitly agrees with the detailed PerseuCPP recommendation and directs continuing. Accept exact received native resource for experimental CPP supporting evidence, conditional efficiency retained as auxiliary unvalidated hypothesis. Continue static article/SI/source/label provenance review without new models.",
+  "report": "devguide/perseucpp_experimental_acceptance_2026_11_15.md",
+  "prior_proposal": "devguide/perseucpp_scientific_use_review_2026_11_15.md",
+  "prior_proposal_evidence_sha256": "6bd1626aff944626c5f2e947ad1506ae6520ca0db51a04f46dd54361ccc4b530",
+  "technical_evidence": "devguide/evidence/perseucpp_cpu_adapter_2026_11_15.json",
+  "accepted_resource": {
+    "source_commit": "e838b63fdb8125ac155048e75ef7df00b03e059b",
+    "qualified_script_sha256": "0ea42b510231edb27bd9f8373ca5aa50072e5ccb172cc6034a65a2f26f59fc6c",
+    "utils_sha256": "0fbe20e6afc6d8d7112b05487c91d3e7d15cf441ec3368c4b9bbc1910399605e",
+    "models": {
+      "PERSEU-Efficiency.pkl": {
+        "sha256": "3aa99f8cb7ca7ad377882268559475f309e91b2fe0937b18307d65629a716135",
+        "ordered_features": 5,
+        "ordered_feature_sha256": "7ebda08d60d738f20ca5535eae3c4805ab265a9de6d67541a8c92498145249cd"
+      },
+      "PERSEU-MODEL.pkl": {
+        "sha256": "66a5b3623c23bcb7fe09f023994b33853d29959e4f7aab27c1a9d35871c3e1f6",
+        "ordered_features": 546,
+        "ordered_feature_sha256": "e6a691d7bf3f3e1d2dbba984991099fc5e10675edf69eea173ab6644ba3dacf7"
+      }
+    },
+    "runtime": {
+      "python": "3.14.10",
+      "packages": {
+        "numpy": "2.5.4",
+        "pandas": "3.1.1",
+        "scipy": "1.18.1",
+        "scikit-learn": "1.9.1",
+        "biopython": "1.88",
+        "joblib": "1.6.0",
+        "threadpoolctl": "3.7.0",
+        "depdigest": "0.15.2+3.g5e93eaf",
+        "smonitor": "0.23.0+3.g4a4cd1e",
+        "ackredit": "0.12.2+2.g0bb26ec"
+      }
+    },
+    "consumer_source_manifest_sha256": "d57cca773ff4fb7bd545e4f2c6d98ef7990e892d1870f234c434355357120a8a",
+    "consumer_source_files": 37,
+    "consumer_code_files_sha256": {
+      "src/peptidemt/_assessment_process.py": "587a8b5875b154b3b86366a21104bb2cb349de9b6f77893fe7c7f6c44f323cae",
+      "src/peptidemt/lightcpp.py": "457009d0d15e30cdf69f6f9a0061ad778c4a7e0ce91b03525d51d5fc9c23183c",
+      "src/peptidemt/perseucpp.py": "7afc5c3d486fed5e42c076744aa2487cad886f87e14f3626b8fb8c5d70bce5fb",
+      "src/peptidemt/_perseucpp_worker.py": "dc1b179c9d30e2600b9276091f97f9e06a78b64547e5eea133ef366e60b1a241",
+      "src/peptidemt/perseucpp_receiving.py": "b21634c6318cdffe4743f257b8f0693fa4a9acfc27c3be739c1b97952e799567",
+      "src/peptidemt/__init__.py": "d1f37b5c3bd66bae3ccab61c271574963c8c31d8c8fe3096399329ff8414b62d",
+      "tests/test_perseucpp_execution.py": "11d08593ce8a84ce7e049be417bc9322e60997867d0e3d120d0a74dc8dfa4046"
+    },
+    "scoring": "Native ExtraTrees 546/5 features, classes [0,1], column1, inclusive 0.5; both original artifacts load, efficiency only on CPP-positive views. No feature repair/conversion/training.",
+    "receiving": "Exact native fields/CSV/features, all occurrences, independent row/view correspondence, started/completed stage/load ledgers, partial/empty/conditional outcomes, attribution and fresh engine-free replay."
+  },
+  "accepted_uses": [
+    "Method-specific native CPP score/label as experimental supporting evidence for explicitly compatible canonical sequence views.",
+    "Conditional efficiency retained with its native meaning/condition as auxiliary unvalidated hypothesis.",
+    "Future concrete bounded cases are not permanently limited to four technical references; D49 delegates routine checks/retries inside commissioned scientific scope."
+  ],
+  "excluded_claims": [
+    "Independent biological accuracy, calibrated probabilities, quantitative uptake/cytosolic delivery, passive permeability, affinity, safety, cargo performance, full chemistry or useful optimization.",
+    "Published 522-feature or other variant benchmark metric inheritance.",
+    "Efficiency as primary eligibility gate or optimization objective.",
+    "New selector, threshold, ensemble vote/average, general chemistry projection or silent input repair.",
+    "Historical equivalence, general cross-version/sklearn vendor support or public platform/distribution qualification."
+  ],
+  "interpretation_obligations": [
+    "Preserve original input, actual view, all chemistry/context unknowns; current unsupported explicit chemistry remains unassessed.",
+    "Preserve native scientific/source conventions; material view/model/preprocessing/chemistry/interpretation changes return to review.",
+    "Do not rewrite original D70 bundle/use_reference/fingerprint/receipts. New result can cite D71 while recording its actual bundle and executed identities.",
+    "Count both loads, unique CPP rows and conditional efficiency rows; occurrence fan-out adds no evaluations.",
+    "No new model/credit operations during saved reading.",
+    "Native sequence-only output does not condition on retained unused cell/cargo/assay context."
+  ],
+  "authority_limits": {
+    "new_model_deserializations_native_features_predictions": 0,
+    "training_fitting_GPU": false,
+    "new_cohort_case_metric_selector_API_environment": false,
+    "D70_prior_spent_loads_CPP_efficiency": [
+      4,
+      8,
+      4
+    ],
+    "D59_remaining": 0,
+    "D63_remaining": 0,
+    "no_old_allowance_replenished": true,
+    "future_run": "Concrete question/inputs/interpretation and fresh bounded native-stage ledger; no unspecified campaign or open budget created."
+  },
+  "unresolved": [
+    "522 vs546 publication-variant provenance, descriptor/header/normalization interpretation, assay labels and source overlap/calibration.",
+    "Code/model/data and redistribution terms; no external-publication/contact authority."
+  ],
+  "static_continuation": "devguide/evidence/perseucpp_provenance_review_2026_11_15.json",
+  "other_acceptances": "D60 LightCPP and AMP/HydrAMP/MDM2/D35-M1\u2013M8 unchanged; additional CPP basket providers remain candidates.",
+  "remote_fork_commit_push_release_publication_contact": false
+}

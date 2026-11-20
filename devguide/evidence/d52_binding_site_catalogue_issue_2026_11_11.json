@@ -1,0 +1,53 @@
+{
+  "date": "2026-11-11",
+  "parent_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "authority": "Investigator explicitly asks to publish a detailed BindingMT implementation issue for a binding-site catalogue and reusable public objects/contracts for other MolSysSuite components.",
+  "status": "Authorized owner implementation request published and read back; detailed scientific/API choices and suite adoption remain under owner review.",
+  "issue": {
+    "url": "https://github.com/uibcdf/bindingmt/issues/111",
+    "number": 111,
+    "title": "Implement a provider-neutral binding-site catalogue and reusable public API for MolSysSuite",
+    "state": "open",
+    "labels": [
+      "component:molsysmt",
+      "component:peptidemt",
+      "component:pharmacophoremt",
+      "component:topomt",
+      "needs-triage",
+      "proposal"
+    ],
+    "created_at": "2026-11-11T21:53:27Z"
+  },
+  "body_sha256": "347d002dbdcc31171df9d2f4c4eec96ffdc48435024e35066988e75283df8081",
+  "verified": {
+    "body_matches": true,
+    "title_matches": true,
+    "labels_match": true,
+    "assignees": 0,
+    "milestone": null
+  },
+  "requested_deliverables": [
+    "BindingMT-led binding-domain catalogue and public declaration/inspection API",
+    "Explicit view, defining criterion/provenance and application",
+    "Partial views, molecular/structure/chemical-state correspondence, units and lifecycle",
+    "Faithful portable records and inspectable provider projections",
+    "Owner review, MolSysSuite agreement/adoption and staged meaningful qualification"
+  ],
+  "authority_boundary": "Publication requests owner design/implementation. It does not itself establish owner acceptance, a frozen schema/API, suite-wide adoption, an exact MDM2 site or new scientific runs.",
+  "related_owner_issues": [
+    "https://github.com/uibcdf/bindingmt/issues/55",
+    "https://github.com/uibcdf/bindingmt/issues/108",
+    "https://github.com/uibcdf/bindingmt/issues/109",
+    "https://github.com/uibcdf/bindingmt/issues/110",
+    "https://github.com/uibcdf/topomt/issues/59",
+    "https://github.com/uibcdf/topomt/issues/62",
+    "https://github.com/uibcdf/topomt/issues/139",
+    "https://github.com/uibcdf/pharmacophoremt/issues/87",
+    "https://github.com/uibcdf/pharmacophoremt/issues/103"
+  ],
+  "routing": "Canonical repository verified as uibcdf/bindingmt. Labels are the four related registered components, proposal and needs-triage. The sole missing component:pharmacophoremt label was created through the official central tool; no self/unregistered label was invented.",
+  "disclosure": "Public source-based issue only; no private inventory, host detail, native receipt or attachment published.",
+  "preservation": "Original receipts and accepted evidence retained. No existing issue/comment, owner source file or scientific artifact rewritten.",
+  "new_scientific_execution": [],
+  "new_source_commits_or_pushes": []
+}

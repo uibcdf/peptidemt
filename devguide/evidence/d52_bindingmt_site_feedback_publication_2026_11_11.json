@@ -1,0 +1,34 @@
+{
+  "date_local": "2026-11-11",
+  "authority": "Investigator explicitly directs publishing the revised contribution in BindingMT #111 and identifying PeptideMT development, with a repository link.",
+  "status": "One authorized review comment published and read back exactly.",
+  "issue": "https://github.com/uibcdf/bindingmt/issues/111",
+  "comment": {
+    "url": "https://github.com/uibcdf/bindingmt/issues/111#issuecomment-6811981030",
+    "id": 6811981030,
+    "issue_url": "https://api.github.com/repos/uibcdf/bindingmt/issues/111",
+    "created_at": "2026-11-12T01:48:37Z",
+    "body_matches": true,
+    "attribution_present": true
+  },
+  "body_sha256": "657def46388ededaca66db7925cf2a673bc094628da07583be42881d4e0d798e",
+  "reviewed_design_commit": "0ab5102e9221f42894a22dc27a0ee4570923d8d9",
+  "attribution": {
+    "project": "PeptideMT",
+    "repository": "https://github.com/uibcdf/peptidemt",
+    "role": "Consumer contribution arising from PeptideMT development and shared MolSysSuite contracts."
+  },
+  "contribution": [
+    "Favorable architectural/staging assessment",
+    "Public scientific criterion/evidence authorship example",
+    "Application-scoped molecular context and requested/resolved/used membership",
+    "Admission of partial/reduced representations with explicit applicability and no automatic inheritance",
+    "Auditable consumed information and independent supplied/absent-site cases",
+    "Later direct non-box provider receiving",
+    "Versioned consumer handoff and separate cross-owner adoption"
+  ],
+  "approval_limit": "Publication endorses the review contribution; it does not freeze owner APIs/schemas, establish consumer qualification, choose the MDM2 site or commission scientific execution.",
+  "preservation": "No existing issue/comment body or prior evidence rewritten; original scientific receipts and artifacts retained. Public content contains no private inventory or attachment.",
+  "new_scientific_execution": [],
+  "new_source_commits_or_pushes": []
+}

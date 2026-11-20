@@ -1,0 +1,42 @@
+{
+  "recorded_at_utc": "2026-11-13T02:16:55.820118+00:00",
+  "date_local": "2026-11-12",
+  "parent_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "authority": "Investigator says procede following the native application recommendation and explicitly asks to preserve BindingMT ownership of HADDOCK/Boltz work.",
+  "status": "Consumer application direction accepted; owner realization, numerical profiles and execution remain pending.",
+  "accepted_consumer_direction": {
+    "haddock3": "Prioritize owner review of collective regional guidance over C15 without individual required-member claims. Feasibility and actual semantics remain BindingMT work.",
+    "boltz2": "Prioritize the native C15 pocket-conditioning route with force=false, explicitly retaining per-member labels and a numerical distance prior; no distance value is selected.",
+    "comparison": "Preserve method-specific application information; no equivalence of effective constraints or confidence/score scales is assumed.",
+    "fallback": "Conventional HADDOCK active lists remain an alternative for a separate stronger-information decision, not an automatic fallback."
+  },
+  "ownership": {
+    "PeptideMT": "Scientific question, fixed chemistry hypothesis, permitted information/K-N isolation, consumer requirements, selection and interpretation; later orchestration through public owner operations.",
+    "BindingMT": "BindingSite application, HADDOCK3/Boltz-2 adapters, native restraint/conditioning translation, supported public operations, runtime supervision/integration and faithful outputs.",
+    "MolSysMT": "Molecular preparation, chemistry/topology, selection, conversion and source/prepared/provider correspondence.",
+    "TopoMT": "Topographic findings and their owner-defined supports/analyses where needed."
+  },
+  "existing_owner_routes": [
+    "https://github.com/uibcdf/bindingmt/issues/109",
+    "https://github.com/uibcdf/bindingmt/issues/110",
+    "https://github.com/uibcdf/bindingmt/issues/111"
+  ],
+  "parent_review": {
+    "path": "devguide/evidence/d52_mdm2_k_native_site_review_2026_11_12.json",
+    "sha256": "b112fbb441bd27121bd0193aab21d4d7389ed6c5217736034ebe517052037578",
+    "history": "Earlier proposal/evidence status retained unchanged; this is a subsequent direction agreement."
+  },
+  "remaining": [
+    "Actual owner-supported regional realization",
+    "Molecular and provider correspondence",
+    "Distances/atom selections/weights/stochastic exclusion and full effective configurations",
+    "Receptor template/flexibility, independent starts, MSAs and matched K/N information",
+    "Separate technical receiving and bounded execution authority"
+  ],
+  "execution_authorized_by_this_record": false,
+  "provider_implementation_in_peptidemt_authorized": false,
+  "publication_performed": false,
+  "scientific_execution": [],
+  "report": "devguide/mdm2_k_site_provider_translation_2026_11_12.md",
+  "preservation": "Original adoption/proposal/native receipts, accepted chemistry/T0/T1a/M1-M8, owner concurrent work and historical custody remain unchanged."
+}

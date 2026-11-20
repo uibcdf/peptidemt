@@ -1,0 +1,152 @@
+{
+  "recorded_at_utc": "2026-11-13T03:24:54.186893+00:00",
+  "date_local": "2026-11-12",
+  "parent_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "authority": "Investigator says ok procedamos after the proposal to prepare a bounded first CPP assessment using R8/R9 and penetratin. This explicitly starts documentary/scientific preparation, not a live new-family/model commission.",
+  "status": "CPP preparation commissioned and first proposal delivered; exact scientific profile, provider admission, implementation and execution remain pending.",
+  "prepared_question": "Faithful receiving/replay of a provider-native CPP classification score on three declared sequence views with explicit provenance/applicability and failed/unsupported outcomes.",
+  "proposed_views": [
+    {
+      "reference": "R8",
+      "sequence_view": "RRRRRRRR"
+    },
+    {
+      "reference": "R9",
+      "sequence_view": "RRRRRRRRR"
+    },
+    {
+      "reference": "penetratin",
+      "sequence_view": "RQIKIWFQNRRMKWKK"
+    }
+  ],
+  "view_scope": "Uppercase canonical sequence views, not complete molecular specimens or newly selected terminal/stereo/state recipes. Experimental tags/chirality/context stay separate.",
+  "candidate_provider": {
+    "name": "LightCPPgen 20-feature score route",
+    "source_commit": "4834b0744bb70126e165968bfd110d252eead66a",
+    "admitted": false,
+    "installed_or_imported": false,
+    "weights_received_or_loaded": false,
+    "model_git_tree_size_bytes": 2263608,
+    "documented_prediction_field": "penetration_score",
+    "proposed_initial_optional_fit": "Skip default LocalOutlierFactor fit through the documented no-anomaly route; no optimization."
+  },
+  "observed_source_limits": [
+    "README asserts MIT but no separate license file in inspected tree; weight/data use conditions unreceived",
+    "Referenced minimal optimizer requirements files absent; historical full recipe is Python 3.9 and older pins, no qualified Python 3.14/CPU profile",
+    "CLI uppercases inputs, requiring explicit D/L/view policy",
+    "Unsupported model type prints message and returns zero; consumer must distinguish failure from a score",
+    "Actual pickle/model type, feature order, numerical behavior, native threads and resources remain unreceived"
+  ],
+  "exposure_review": {
+    "scope": "Literal printed-line/subsequence search in two bounded published dataset-text files, no FASTA parser/alignment or complete training-history audit.",
+    "standalone_exact_printed_line_matches": false,
+    "related_strings_observed": "Oligoarginine segments and penetratin-containing training fusions occur; these references are not declared independent.",
+    "benchmark_admission": false
+  },
+  "primary_sources": [
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11084031/",
+      "scope": "Indexed original abstract; publisher full text unavailable"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4627450/",
+      "scope": "Indexed original Table I sequence/chirality context; live article challenged"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2819928/",
+      "scope": "Primary synthesis/label/localization methods and results read"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1133738/",
+      "scope": "Primary penetratin synthesis and endpoint context read"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12411431/",
+      "scope": "Primary fixation/surface signal abstract"
+    }
+  ],
+  "alternatives": {
+    "MLCPP_2": "Official help distinguishes CPP classification from conditional uptake output. Local runtime/API not received; no sequence submitted.",
+    "pLM4CPPs_and_CPPpred_En": "Retain prior survey gaps and availability as later alternatives; not freshly executed or requalified."
+  },
+  "proposed_later_budget": {
+    "maximum_unique_sequence_views": 3,
+    "maximum_scalar_predictions": 6,
+    "comparison": "Three direct-native plus three consumer predictions after separate implementation/profile/execution review; model-free saved replay.",
+    "cpu": 0,
+    "threads": 1,
+    "host_available_ram_reserve_bytes": 4294967296,
+    "aggregate_task_rss_stop_bytes": 536870912,
+    "virtual_address_space_bytes": 8589934592,
+    "per_child_wall_seconds": 120,
+    "per_child_cpu_seconds": 60,
+    "per_child_output_bytes": 16777216,
+    "approved_for_execution": false,
+    "measured_resource_guarantee": false
+  },
+  "actual": {
+    "model_evaluations": 0,
+    "pickle_or_weight_loads": 0,
+    "GPU_used": false,
+    "new_environment_or_model_installation": false,
+    "remote_predictions": 0,
+    "training_or_optimization": false,
+    "molecular_operations": 0,
+    "new_publication": false
+  },
+  "sources": [
+    {
+      "path": "README.md",
+      "url": "https://github.com/gabribg88/LightCPPgen/blob/4834b0744bb70126e165968bfd110d252eead66a/README.md",
+      "captured_text_sha256": "71e0a901c0ce61e488560e07b29595688470ff260e64846f84d6ae1b88c55ccb",
+      "captured_text_bytes": 9589
+    },
+    {
+      "path": "docs/PRETRAINED_OPTIMIZER.md",
+      "url": "https://github.com/gabribg88/LightCPPgen/blob/4834b0744bb70126e165968bfd110d252eead66a/docs/PRETRAINED_OPTIMIZER.md",
+      "captured_text_sha256": "50ba938d4d3a8abd54810af0885622b07df316425e988d48ee68efaae7a5f3a0",
+      "captured_text_bytes": 6178
+    },
+    {
+      "path": "scripts/lightcppgen_optimizer.py",
+      "url": "https://github.com/gabribg88/LightCPPgen/blob/4834b0744bb70126e165968bfd110d252eead66a/scripts/lightcppgen_optimizer.py",
+      "captured_text_sha256": "dc3d1672b524742b54844c1e5b8939a6f989a5a2a2d9e56eba2cccc66d9e2081",
+      "captured_text_bytes": 14357
+    },
+    {
+      "path": "src/optimization.py",
+      "url": "https://github.com/gabribg88/LightCPPgen/blob/4834b0744bb70126e165968bfd110d252eead66a/src/optimization.py",
+      "captured_text_sha256": "cb3e9cfeaccf29cf89ab41d755309714c0c96cdafe9f22c1486ffb987d4b0d50",
+      "captured_text_bytes": 31484
+    },
+    {
+      "path": "src/feature_engineering.py",
+      "url": "https://github.com/gabribg88/LightCPPgen/blob/4834b0744bb70126e165968bfd110d252eead66a/src/feature_engineering.py",
+      "captured_text_sha256": "dc4def2c419531f08d821fc29ef3bf91dda6b08aafc6460286f317d4e9fab982",
+      "captured_text_bytes": 5507
+    },
+    {
+      "path": "requirements.txt",
+      "url": "https://github.com/gabribg88/LightCPPgen/blob/4834b0744bb70126e165968bfd110d252eead66a/requirements.txt",
+      "captured_text_sha256": "bd3d23462f56eeba28c6ab99d07eac99d4958517c15fb29ecb79fadc21ec2843",
+      "captured_text_bytes": 504
+    },
+    {
+      "path": "data/MLCPP2_Training.fasta",
+      "url": "https://github.com/gabribg88/LightCPPgen/blob/4834b0744bb70126e165968bfd110d252eead66a/data/MLCPP2_Training.fasta",
+      "captured_text_sha256": "4540306db9193c3061b55f0d4438753ec45440899bd4722b24bec281c51b79f1",
+      "captured_text_bytes": 39256
+    },
+    {
+      "path": "data/MLCPP2_Independent.fasta",
+      "url": "https://github.com/gabribg88/LightCPPgen/blob/4834b0744bb70126e165968bfd110d252eead66a/data/MLCPP2_Independent.fasta",
+      "captured_text_sha256": "98dba8d5fdcb46c6bceb3c2731ddb0a119971b9b7019bb57d222251764b13b99",
+      "captured_text_bytes": 85789
+    }
+  ],
+  "source_capsule_sha256": "8fd9e3c6ddc36ca5c10bb077e6a7098b2fe93586efd382e576b3fe104423aee0",
+  "report": "devguide/cpp_first_pilot_proposal_2026_11_12.md",
+  "next_decision": "Review the classification-only endpoint/view scope and candidate readiness before any implementation or finite live pilot.",
+  "preservation": "No change to D35-D36/M1-M8, accepted AMP resources, MDM2 cases/chemistry, original receipts or historical custody. No new D-number assigned.",
+  "privacy": "Source snapshots including the small dataset-text inspection and detailed host/workspace state stay in an ignored local receipt; no raw dataset publication."
+}

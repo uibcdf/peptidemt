@@ -13,6 +13,58 @@ terms remain to qualify; this does not define all future function bindings.
 
 Navigation: [index](README.md) · [learned functional spaces](literature.md) · [scope](vision_scope.md) · [open questions](open_questions.md).
 
+## Family-extensible receiving
+
+**Investigator clarification, 2026-11-12:** AMP and CPP are the initial trial
+families; PeptideMT is intended to work with any peptide functional family.
+This reaffirms the accepted family/model independence and extensibility under
+D10-D13 and D17-D20. It does not claim that every family already has a qualified
+evaluator, generator, chemical domain or implementation.
+[Clarification record](evidence/family_extensible_receiving_clarification_2026_11_12.json).
+
+The [first CPP readiness proposal](cpp_lightcpp_readiness_2026_11_12.md) must
+therefore test a common extensible receiving direction rather than establish
+disconnected AMP and CPP result systems. Recommend three conceptual boundaries:
+
+- **Common receiving contract:** preserve subject/input occurrences, evaluated
+  molecular or sequence views and correspondence, context, defined output meaning,
+  native values/units where applicable, applicability, provenance and explicit
+  missing/failed outcomes. Its usable concepts must not be a closed AMP/CPP enum
+  or fields that require AMP probability and hemolysis for every result.
+- **Provider-specific profiles:** import/validate the original output, preprocessing,
+  parameters and artifact/runtime identity faithfully. Provider field names and
+  additional data remain available; extending coverage should not copy the entire
+  receiving/persistence architecture for each provider or family.
+- **Function/endpoint and plan interpretation:** declare what an output can assess,
+  under which context/domain, and how the particular scientific question uses it.
+  Family membership, assay endpoints and model outputs need explicit mappings;
+  selection policies remain purpose specific.
+
+These are design recommendations, not selected public classes or a frozen schema.
+Keep many-to-many mappings: one peptide may have several functions, several
+providers may assess one function, and one resource may return several outputs.
+Missing coverage remains unassessed. Values from different endpoints are not
+automatically comparable, calibrated or evidence of joint biological activity.
+No complete ontology or model for every family is an implementation prerequisite.
+
+Use the already received AMP case and proposed CPP case to review the smallest
+useful common contract. Preserve the exact accepted AMP v1 reader/validation and
+selectors; a new common route or migration needs its own reviewed compatibility
+and scientific obligations. This clarification commissions documentation, not a
+core rewrite, new predictor, training, execution or publication.
+
+The later [concrete minimum receiving proposal](common_assessment_receiving_proposal_2026_11_12.md) operationalizes this direction for review: common semantic obligations, separate provider/output findings, explicit function/requirement links, AMP/CPP mappings, additive compatibility and ten artificial control scenarios. Exact API/schema and implementation remain uncommissioned. [Proposal record](evidence/common_assessment_receiving_proposal_2026_11_12.json).
+
+D54 subsequently [accepts and implements the common receiving contract](common_assessment_receiving_implementation_2026_11_12.md) with 35 new synthetic controls and 87 existing compatibility checks. This realizes the shared data representation, not qualification of every functional family or a live CPP model.
+
+## Later D61 functional assessment implementation — 2026-11-14
+
+D61 accepts and implements the [configured functional-assessment API](assessment_execution_implementation_2026_11_14.md): inspectable method configuration separate from execution, explicit user adapters, complete occurrence/partial-output receiving and a source LightCPPgen installed-worker adapter. Profile version 1 and legacy AMP APIs remain compatible; opt-in version 2 adds native comparison operators and conditional output reasons. The final selected model-free suite passes 166 controls, including provider-free replay and artificial installed-worker preflight. No real model is loaded or scored; live installed-adapter qualification, typed quantities/residue outputs and other scientific providers remain separate. D60 and exhausted D59 calls are preserved. This adds no closed family taxonomy, scientific provider or universal objective. Other functions are exercised only by invented data/adapters, not newly admitted models.
+
+## Later public assessment API review — 2026-11-13
+
+The investigator requests a deeper [assessment API versatility review](assessment_api_versatility_review_2026_11_13.md) beyond AMP/CPP. It supports a common functional-assessment entry and optional adapters, but revises the flat LightCPPgen-shaped signature toward inspectable configured methods with separate execution settings. Fourteen documentary scenarios expose multi-label/context/quantity/conditional-output and batching obligations; source review distinguishes current scalar receiving from unimplemented richer contracts, including strict-only threshold checks. Exact public names, types, profile evolution and implementation remain proposed. D60 and all accepted contracts remain intact; no models, code changes or new call allowances are introduced. This develops the already accepted many-to-many family/model concepts and preserves existing receiving. Multi-label and hypothetical quantitative/conditional examples are documentary contract probes, not new scientific model commissions or a new ontology.
+
 ## Why this document exists
 
 PeptideMT must not be architected around just CPP, AMP and ACP. Published **multi-label** peptide predictors routinely learn many functional annotations at once. Functions may be used as (1) discriminative prediction targets, (2) sources of family-enriched proposals/distributions, or (3) conditions/rewards guiding target-directed or target-free generation. These are distinct model capabilities, not interchangeable API guarantees. A function does not require a known protein-binding mechanism; a requested molecular target is nevertheless central to many PeptideMT use cases.

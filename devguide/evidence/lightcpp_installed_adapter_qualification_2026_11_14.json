@@ -1,0 +1,211 @@
+{
+  "decision": "D63",
+  "date_local": "2026-11-14",
+  "recorded_at_utc": "2026-11-14T22:09:40.577949+00:00",
+  "owner_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "authority": "devguide/evidence/lightcpp_installed_adapter_authorization_2026_11_14.json",
+  "status": "Finite public installed-adapter numerical receiving passes; no new scientific-resource acceptance.",
+  "source": {
+    "consumer_base": "359b778293a6dfcc9ef3f8f8e85a5ee038f63d0e",
+    "consumer_python_files": 32,
+    "consumer_dirty_D61_source": "Exact module manifests retained locally; base/version alone is not identity.",
+    "native_commit": "4834b0744bb70126e165968bfd110d252eead66a",
+    "model_sha256": "496583aca6d0237179cfb58e7f78331785c8aa3538ce0c77c233e785f8fe7799",
+    "selection": "Original refit_model, explicit num_iteration=547, native twenty features/order, no anomaly.",
+    "worker": "D62 exact separate installed runtime/support/consumer wheels; 41 Conda records and 17 Python distributions.",
+    "source_changes": false,
+    "environment_changes": false
+  },
+  "inputs": "Same exact D59 R8/R9/penetratin occurrence records/provider IDs/order/views; original unknown chemistry/assay context retained.",
+  "execution": {
+    "artifact_loads_started": 1,
+    "scalar_predictions_started": 3,
+    "scalar_predictions_completed": 3,
+    "automatic_retries": 0,
+    "remaining_scalar_predictions": 0,
+    "ledger_complete": true,
+    "old_D59_remaining": 0,
+    "older_six_call_plan": "Unapproved; not used or replenished.",
+    "direct_native_reference_batch_repeated": false,
+    "feature_path": "Native feature implementation used; feature/object counts not independently instrumented in D63.",
+    "GPU": false,
+    "training_fitting_GA_generation": false,
+    "new_provider_or_chemistry": false
+  },
+  "receiving": {
+    "admission_assertions": 5,
+    "live_assertions": 22,
+    "live_checks": [
+      "Host consumer import is exact active source",
+      "Reference has exact three requested occurrences",
+      "Exact original sequence views and provider IDs",
+      "Unchanged profile admits all three declared views",
+      "Reference CPP values finite/received",
+      "Public run has no native/receiving failure",
+      "Complete one-load three-started three-completed worker ledger",
+      "Worker starts/completes under configured limits",
+      "Exact original inputs/views/order are preserved",
+      "Native CSV bytes exactly match retained D59 reference including CR/LF",
+      "Every native field/ID/order exactly matches D59",
+      "Exact received binary64 CPP value input-0",
+      "Native anomaly remains present empty/unavailable input-0",
+      "Exact received binary64 CPP value input-1",
+      "Native anomaly remains present empty/unavailable input-1",
+      "Exact received binary64 CPP value input-2",
+      "Native anomaly remains present empty/unavailable input-2",
+      "No requested context is claimed used",
+      "Actual optional host attribution captured after completed scoring",
+      "Original attribution provider version preserved",
+      "Exact result roundtrip without another adapter call",
+      "Host imports no numerical/GPU engines"
+    ],
+    "native_csv_bytes_equal": true,
+    "binary64_equal": true,
+    "tolerance": null,
+    "anomaly": "Native empty/unavailable fields preserved for all three occurrences.",
+    "saved_replay": {
+      "status": "passed",
+      "checks": {
+        "exact_original_saved_JSON": true,
+        "exact_input_occurrences_and_views": true,
+        "exact_native_CSV_including_CRLF": true,
+        "all_three_CPP_fields_received": true,
+        "three_anomaly_fields_deliberately_unavailable": true,
+        "original_complete_spent_ledger_preserved": true,
+        "original_captured_attribution_preserved": true,
+        "no_scientific_or_support_engine_loaded": true
+      },
+      "named_assertions": 8,
+      "saved_result_sha256": "37ab98b3a3d8d1c363a5d6f85038ae1a703cd7bf7e4bb8c0c88ab6de0b4a3f9d",
+      "output_views": 6,
+      "new_model_loads": 0,
+      "new_predictions": 0,
+      "new_scientific_credit": 0,
+      "blocked_engine_packages": [
+        "Bio",
+        "ackredit",
+        "depdigest",
+        "jax",
+        "lightgbm",
+        "numpy",
+        "pandas",
+        "peptides",
+        "scipy",
+        "sklearn",
+        "smonitor",
+        "tensorflow",
+        "torch"
+      ]
+    },
+    "host_numerical_GPU_engines_imported": [],
+    "observed_host_Python_warnings": 0,
+    "native_child_warning_capture": "Not returned: existing supervisor discards native child stdout/stderr. No claim that native child emitted zero warnings."
+  },
+  "resources": {
+    "admit": {
+      "started": true,
+      "returncode": 0,
+      "failure": null,
+      "wall_seconds": 2.058495710021816,
+      "peak_sampled_process_tree_rss_bytes": 48914432,
+      "retained_output_bytes": 266081,
+      "retry": false,
+      "rss_scope": "supervisor_and_descendants"
+    },
+    "live": {
+      "started": true,
+      "returncode": 0,
+      "failure": null,
+      "wall_seconds": 43.699532344006,
+      "peak_sampled_process_tree_rss_bytes": 246267904,
+      "retained_output_bytes": 322825,
+      "retry": false,
+      "rss_scope": "supervisor_and_descendants"
+    },
+    "replay": {
+      "started": true,
+      "returncode": 0,
+      "failure": null,
+      "wall_seconds": 0.9863505170214921,
+      "peak_sampled_process_tree_rss_bytes": 41373696,
+      "retained_output_bytes": 324603,
+      "retry": false,
+      "rss_scope": "supervisor_and_descendants"
+    }
+  },
+  "nested_worker_supervision": {
+    "started": true,
+    "returncode": 0,
+    "failure": null,
+    "wall_seconds": 40.91824427398387,
+    "peak_sampled_process_tree_rss_bytes": 225431552,
+    "retained_output_bytes": 9506,
+    "retry": false,
+    "rss_scope": "supervisor_and_descendants"
+  },
+  "limits": {
+    "wall_seconds": 120,
+    "cpu_seconds": 60,
+    "address_space_bytes": 8589934592,
+    "rss_stop_bytes": 536870912,
+    "max_output_bytes": 16777216,
+    "cpu_ids": [
+      0
+    ],
+    "threads": 1,
+    "nice": 10,
+    "min_available_memory_bytes": 8589934592,
+    "min_free_disk_bytes": 17179869184,
+    "max_records": 3,
+    "max_input_bytes": 16384,
+    "max_model_evaluations": 3
+  },
+  "attribution": {
+    "status": "captured",
+    "provider_version": "0.12.2+2.g0bb26ec",
+    "completed_branch": "native_scoring",
+    "scope": "One host-owned native software reference only; not provider-native hooks or full bibliography.",
+    "new_replay_scientific_credit": 0
+  },
+  "preservation": {
+    "original_sources_tests": true,
+    "earlier_evidence_JSON": true,
+    "original_model_runtime_native_source": true,
+    "D55_D62_receipts": "Original identities verified privately; no native receipt/path rewritten.",
+    "historical_T1a_sha256": "b9af350ef8a39febcb807c18c7d56d8a11391c2c6284ab689ac9d3293007cea6",
+    "primary_clone_clean": true,
+    "historical_custody_and_concurrent_work_preserved": true,
+    "initial_check": "Diagnosed new source-adjacent cache files; archived/removed only those new exact-hash files before final verification."
+  },
+  "interpretation_limits": [
+    "Familiar exposed references are not independent accuracy/training-independence evidence.",
+    "No calibrated uptake, cytosolic delivery, affinity, safety or optimization inference.",
+    "Timing is whole-operation observation, not controlled throughput or D59 performance equivalence.",
+    "Exact finite Linux/Python 3.14 case is not arbitrary-input/platform/public-release support.",
+    "Unresolved chemistry/model/dependency redistribution notices remain.",
+    "OpenCASTp global-profile item pending and unrelated."
+  ],
+  "next_step": "First source-cache/diagnostic process-hygiene correction with model-free fixtures, without more scientific calls; then continue the already requested PerseuCPP documentary readiness review. No new model/provider admission or inference.",
+  "publication_commits_push_release_contact": false,
+  "private_receipt": "Original/native/synthetic outputs, full host/source/runtime identities, logs, relocation and preservation records retained only in ignored local custody.",
+  "report": "devguide/lightcpp_installed_adapter_qualification_2026_11_14.md",
+  "diagnostic_followup": {
+    "owner": "PeptideMT",
+    "existing_owner_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+    "finding": "Current installed worker lacks retained child stdout/stderr/warning transcript.",
+    "scope": "Observability limitation, not a numerical failure; prepare a bounded model-free diagnostic improvement before any separately authorized model use.",
+    "public_post": "None; private records not disclosed."
+  },
+  "source_cache_observation": {
+    "first_final_preservation_check": "Failed: two new .pyc files appeared; original seven native-source files unchanged.",
+    "cause": "Child python -I ignores inherited PYTHONDONTWRITEBYTECODE; explicit -B/task cache missing.",
+    "new_files_archived": 2,
+    "archive_control": "Only exact-hash files absent from baseline and created during the live invocation; original bytes/timestamps retained privately before unlink.",
+    "original_seven_file_snapshot_restored": true,
+    "original_files_or_receipts_rewritten": false,
+    "additional_model_loads_or_predictions": 0,
+    "owner": "PeptideMT",
+    "existing_owner_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+    "next": "Model-free explicit -B/task-cache correction and source-write fixture before another native use; current D61/D62 source not modified here."
+  }
+}

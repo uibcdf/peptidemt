@@ -1,0 +1,234 @@
+{
+  "recorded_at_utc": "2026-11-13T06:21:13.902683+00:00",
+  "date_local": "2026-11-13",
+  "decision": "D55",
+  "owner_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "authority": "devguide/evidence/lightcpp_py314_feasibility_authorization_2026_11_13.json",
+  "authority_sha256": "29defe38e9ddf5feac30b0634b5378815878c61e8fec6798e8e68703f9ac9d2f",
+  "status": "Bounded source-only Python 3.14 compatibility passed; no pretrained-model or consumer-native qualification.",
+  "upstream_commit": "4834b0744bb70126e165968bfd110d252eead66a",
+  "source_manifest": {
+    "README.md": {
+      "sha256": "71e0a901c0ce61e488560e07b29595688470ff260e64846f84d6ae1b88c55ccb",
+      "git_blob_sha1": "ee7402b6edbf5347593b56d5cec2ac85430cb2d9",
+      "bytes": 9589
+    },
+    "requirements.txt": {
+      "sha256": "bd3d23462f56eeba28c6ab99d07eac99d4958517c15fb29ecb79fadc21ec2843",
+      "git_blob_sha1": "5b8f3f56a9207b11bf1dce11bf314cf5ccfec1ba",
+      "bytes": 504
+    },
+    "docs/PRETRAINED_OPTIMIZER.md": {
+      "sha256": "50ba938d4d3a8abd54810af0885622b07df316425e988d48ee68efaae7a5f3a0",
+      "git_blob_sha1": "1c4f6c710a80fc6d2caf59cc818b8e4670e0445d",
+      "bytes": 6178
+    },
+    "scripts/lightcppgen_optimizer.py": {
+      "sha256": "dc3d1672b524742b54844c1e5b8939a6f989a5a2a2d9e56eba2cccc66d9e2081",
+      "git_blob_sha1": "857459080123d9aed80147f4be6ce619165b739b",
+      "bytes": 14357
+    },
+    "src/optimization.py": {
+      "sha256": "cb3e9cfeaccf29cf89ab41d755309714c0c96cdafe9f22c1486ffb987d4b0d50",
+      "git_blob_sha1": "2738c9f418b16520e9ad96b41089a519090f4588",
+      "bytes": 31484
+    },
+    "data/PAAC.txt": {
+      "sha256": "23c4878a9356ab8d095a2da76205357d18804c3224c53ca9801218cdb4a66519",
+      "git_blob_sha1": "9dacb06e468576151f31d3abc72d67da07edbde0",
+      "bytes": 335
+    },
+    "data/Grantham.txt": {
+      "sha256": "0601da1c368d0d530af61cf083695d018e9c4ae47233e6d08f02399c55820d10",
+      "git_blob_sha1": "8e982b04f0b45aad081bd144289f9c3f87180d8f",
+      "bytes": 1460
+    }
+  },
+  "source_patches": 0,
+  "remote_fork_created": false,
+  "runtime": {
+    "python": "3.14.10",
+    "dependencies": {
+      "numpy": "2.5.4",
+      "pandas": "3.1.1",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "biopython": "1.88",
+      "lightgbm": "4.7.0",
+      "peptides": "0.5.0",
+      "narwhals": "2.28.0"
+    },
+    "conda_packages": 41,
+    "python_distribution_records": 14,
+    "manager": "Mamba 2.10.0; isolated prefix/cache, no RC, explicit conda-forge, strict priority",
+    "pip_installation": "Only inspected lightgbm and peptides wheels installed --no-index --no-deps; narwhals already provided transitively by conda.",
+    "closure": "pip check passed",
+    "import_origins": "All eight examined dependencies inside the new isolated prefix; no shared-profile replacement.",
+    "environment_artifacts": "Exact conda package URL/build/hash records, explicit artifact list, Python distribution records and selected executable/import file identities retained in ignored local receipt."
+  },
+  "controls": {
+    "check_count": 38,
+    "checks": [
+      "isolated Python 3.14.10 prefix",
+      "source snapshot matches immutable manifest",
+      "numpy origin inside isolated environment",
+      "pandas origin inside isolated environment",
+      "scipy origin inside isolated environment",
+      "sklearn origin inside isolated environment",
+      "Bio origin inside isolated environment",
+      "lightgbm origin inside isolated environment",
+      "peptides origin inside isolated environment",
+      "narwhals origin inside isolated environment",
+      "provider module origin is exact candidate",
+      "CLI help exits zero",
+      "CLI help advertises score and optimize",
+      "pure native input view 'ACDEFG'",
+      "pure native input view ' acd\\nefg '",
+      "pure native input view 'MACDEFG'",
+      "five native invalid/short inputs refused",
+      "20 distinct native declared feature names",
+      "control 0: exact columns, shape and finite numerical view",
+      "control 1: exact columns, shape and finite numerical view",
+      "control 2: exact columns, shape and finite numerical view",
+      "control 3: exact columns, shape and finite numerical view",
+      "control 4: exact columns, shape and finite numerical view",
+      "control 5: exact columns, shape and finite numerical view",
+      "control 6: exact columns, shape and finite numerical view",
+      "control 7: exact columns, shape and finite numerical view",
+      "analytical KR-fraction invariant: ACDEFG",
+      "analytical KR-fraction invariant: KRKRKR",
+      "analytical KR-fraction invariant: ACDEFGHIKLMNPQRSTVWY",
+      "analytical one IR pair / three gap2 pairs",
+      "cached repeat: exact feature values/dtypes/ordering",
+      "fresh instance: exact feature values/dtypes/ordering",
+      "source snapshot matches immutable manifest",
+      "same source after execution",
+      "numerical pools limited to one thread",
+      "CPU 0 affinity",
+      "no forbidden operation attempted",
+      "10 finite native feature vectors, zero predictions"
+    ],
+    "input_controls": 8,
+    "native_input_validation_controls": 8,
+    "repeat_controls": 2,
+    "feature_vectors": 10,
+    "forbidden_attempts": [],
+    "cpu_affinity": [
+      0
+    ],
+    "os_thread_count": 1
+  },
+  "scope_limits": "38 assertions within one bounded native probe, not independent scientific tests; selected 20-feature class only. Ten synthetic vectors, zero predictions. No old-featurizer/notebook/GA or full model qualification.",
+  "supervision": {
+    "binary-dependency-download-v1": {
+      "started": true,
+      "returncode": 0,
+      "failure": null,
+      "wall_seconds": 3.3322511870064773,
+      "peak_sampled_process_tree_rss_bytes": 75071488,
+      "retained_output_bytes": 4165,
+      "retry": false,
+      "rss_scope": "supervisor_and_descendants",
+      "task_logical_bytes_last_sample": 1183145496
+    },
+    "conda-modern-v1": {
+      "started": true,
+      "returncode": 0,
+      "failure": null,
+      "wall_seconds": 25.22257429099409,
+      "peak_sampled_process_tree_rss_bytes": 408195072,
+      "retained_output_bytes": 94303,
+      "retry": false,
+      "rss_scope": "supervisor_and_descendants",
+      "task_logical_bytes_last_sample": 1179458485
+    },
+    "dependency-closure-v1": {
+      "started": true,
+      "returncode": 0,
+      "failure": null,
+      "wall_seconds": 3.9225593709852546,
+      "peak_sampled_process_tree_rss_bytes": 63700992,
+      "retained_output_bytes": 2585,
+      "retry": false,
+      "rss_scope": "supervisor_and_descendants",
+      "task_logical_bytes_last_sample": 1194575336
+    },
+    "exact-binary-install-v1": {
+      "started": true,
+      "returncode": 0,
+      "failure": null,
+      "wall_seconds": 3.0604490749537945,
+      "peak_sampled_process_tree_rss_bytes": 87924736,
+      "retained_output_bytes": 4740,
+      "retry": false,
+      "rss_scope": "supervisor_and_descendants",
+      "task_logical_bytes_last_sample": 1194002844
+    },
+    "native-source-feature-controls-v1": {
+      "started": true,
+      "returncode": 0,
+      "failure": null,
+      "wall_seconds": 4.1251755700213835,
+      "peak_sampled_process_tree_rss_bytes": 202379264,
+      "retained_output_bytes": 3253,
+      "retry": false,
+      "rss_scope": "supervisor_and_descendants",
+      "task_logical_bytes_last_sample": 1194622263
+    },
+    "required-narwhals-download-v1": {
+      "started": true,
+      "returncode": 0,
+      "failure": null,
+      "wall_seconds": 5.532000334002078,
+      "peak_sampled_process_tree_rss_bytes": 76656640,
+      "retained_output_bytes": 3518,
+      "retry": false,
+      "rss_scope": "supervisor_and_descendants",
+      "task_logical_bytes_last_sample": 1183700142
+    }
+  },
+  "resource_authority": "Recorded before execution in D55 authorization; standing D49 routine-check/retry authority applies within this scope.",
+  "terms": {
+    "LightGBM_4_7_0": "Actual wheel metadata/license MIT.",
+    "peptides_0_5_0": "Actual wheel License text GPLv3, license classifier MIT; discrepancy retained and not resolved.",
+    "LightCPPgen": "Pinned README declares MIT; earlier tree inspection found no standalone license or separate weight notice.",
+    "distribution": "No redistribution/publication; no conclusion that process isolation settles license compatibility."
+  },
+  "preservation": {
+    "active_head": "359b778293a6dfcc9ef3f8f8e85a5ee038f63d0e",
+    "source_files_unchanged": 28,
+    "prior_evidence_json_unchanged": 314,
+    "shared_conda_metadata_records_unchanged": 502,
+    "native_source_files_identical_in_both_snapshots": 7,
+    "native_source_patches": 0,
+    "historical_T1a_reference_sha256": "b9af350ef8a39febcb807c18c7d56d8a11391c2c6284ab689ac9d3293007cea6",
+    "primary_clone_clean": true,
+    "accepted_D54_checks_repeated": false,
+    "historical_custody": "Untouched"
+  },
+  "actual": {
+    "weights_received": 0,
+    "model_or_pickle_loads": 0,
+    "predictions": 0,
+    "training_or_anomaly_fit": 0,
+    "GPU": false,
+    "publication_or_contact": false,
+    "PeptideMT_implementation_changed": false
+  },
+  "next_recommendation": "Review passive exact historical-model acquisition/hash/terms receiving with zero deserialization; subsequently review actual-model preflight and a finite native/consumer comparison with an explicit combined call ledger. Neither step is commissioned by D55.",
+  "limitations": [
+    "No Python 3.11 native-reference comparison",
+    "No model acquisition, deserialization, feature-name metadata check on actual model, prediction, anomaly fitting, training or generation",
+    "No empirical CPP, affinity, cellular uptake, stability or efficacy validation",
+    "Selected 20-feature class only; no old-featurizer/full-notebook/GA qualification",
+    "peptides 0.5.0 GPLv3 License text versus MIT classifier discrepancy retained; no redistribution terms closure",
+    "No PeptideMT-native CPP transport implementation or installed package qualification"
+  ],
+  "probe_sha256": "c1280b72b2a02df9972f8abd249b8f930ee16f06df15bfcbb210e05fdbf9e0c3",
+  "receipt_identity": {
+    "execution_closeout_sha256": "15f76c0471c22b5efd2b904fe2418c52939fd8d2b4d0eb3dd5700d5519bf66cc",
+    "preservation_sha256": "7823bb1e0fb5d0d5b2bcf8bbcc8b2ca239ede874395d72eb0fb14583c3bd418a",
+    "probe_result_sha256": "092d616ecb2253ae09f6713204eeaac6f76e6022302029d4875c933fb274abd8"
+  },
+  "report": "devguide/lightcpp_py314_compatibility_2026_11_13.md"
+}

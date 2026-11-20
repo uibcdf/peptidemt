@@ -1,0 +1,69 @@
+{
+  "recorded_at_utc": "2026-11-13T03:02:07.936289+00:00",
+  "date_local": "2026-11-12",
+  "parent_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "authority": "Investigator says proceed after the PMI-first documentary recommendation, and asks when CPP work starts. Prepare the finite PMI question and review existing CPP sequencing; no new family/model execution or molecular case selected.",
+  "status": "PMI discussion sheet prepared; next CPP preparation discussion recommended. Scientific work orders remain pending.",
+  "PMI": {
+    "preparation_focus": "Full-length PMI against MDM2: one reported parent plus eleven distinct Ala variants, twelve numerical evidence records from the existing source block.",
+    "proposed_question": "Can an admitted computational ranking method recover the relative reported affinity pattern within this exposed retrospective series?",
+    "endpoint_proposed": "Reported SPR-competition Kd, preserving SD and assay context.",
+    "still_pending": [
+      "Final scientific claim/population/use conditions",
+      "Actual chemistry/source-to-model correspondence",
+      "Method and admitted outputs",
+      "Metrics/uncertainty/ties/failure policy/baselines",
+      "Implementation brief and bounded execution authority"
+    ],
+    "new_molecular_case_admitted": false
+  },
+  "CPP": {
+    "question_answer": "Preparation can be the next independent front; no requirement to complete the MDM2 programme or await docking providers for a sequence-level CPP assessment.",
+    "current_received_state": "Existing literature/resource/case inventory; no CPP operation is scientifically qualified in the maintained checkpoint. AMP Macrel/HydrAMP evidence does not qualify CPP.",
+    "recommended_entry": "Review a bounded sequence-level CPP assessment, using CPP-01 R8/R9 and CPP-02 penetratin as proposed reference/counterexample contexts. Define uptake versus productive cytosolic access before choosing data/model.",
+    "existing_routes": [
+      "https://github.com/uibcdf/peptidemt/discussions/11",
+      "https://github.com/uibcdf/peptidemt/issues/37"
+    ],
+    "case_model_or_execution_selected": false,
+    "future_generators": "Require their own scope/terms/resources and CPP applicability; existing generation alone supplies no CPP claim."
+  },
+  "issues_observed": [
+    {
+      "number": 37,
+      "html_url": "https://github.com/uibcdf/peptidemt/issues/37",
+      "state": "open",
+      "updated_at": "2026-11-06T01:01:28Z",
+      "comments": 0
+    },
+    {
+      "number": 35,
+      "html_url": "https://github.com/uibcdf/peptidemt/issues/35",
+      "state": "open",
+      "updated_at": "2026-11-06T01:18:09Z",
+      "comments": 0
+    },
+    {
+      "number": 36,
+      "html_url": "https://github.com/uibcdf/peptidemt/issues/36",
+      "state": "open",
+      "updated_at": "2026-11-06T01:01:26Z",
+      "comments": 0
+    }
+  ],
+  "source_capsule_sha256": "737ea98599b4ea316d128411deb33183ef1c0059d7a98b867270dcf144bc6c9d",
+  "prior_matrix_record": {
+    "path": "devguide/evidence/d52_p4_t1a_cohort_matrix_2026_11_12.json",
+    "sha256": "1b5d911c6e617ac92c698070eeed3a13f1a524d252fc26c0d7f26e97e750e15d"
+  },
+  "proposals_not_new_decisions": [
+    "PMI numerical/molecular study",
+    "CPP case selection or priority commissioning",
+    "Predictor/generator/metric selection"
+  ],
+  "scientific_execution": [],
+  "publication_performed": false,
+  "source_reference_sha256": "b9af350ef8a39febcb807c18c7d56d8a11391c2c6284ab689ac9d3293007cea6",
+  "report": "devguide/mdm2_pmi_retrospective_question_2026_11_12.md",
+  "preservation": "Current 1YCR case, D35-D36/M1-M8, accepted resources, native receipts, original T1a and historical custody retained."
+}

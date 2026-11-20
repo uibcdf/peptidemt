@@ -1,0 +1,161 @@
+{
+  "recorded_at_utc": "2026-11-13T03:36:52.611867+00:00",
+  "date_local": "2026-11-12",
+  "owner_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "authority": "Investigator directs vamos a continuar after the first CPP proposal. Continue documentary readiness and a concrete receiving proposal under standing devguide maintenance; do not infer a live new-family/model commission.",
+  "status": "Readiness review delivered; scoped receiver/profile proposed, not implemented or scientifically accepted.",
+  "source_commit": "4834b0744bb70126e165968bfd110d252eead66a",
+  "runtime_inputs": [
+    {
+      "path": "scripts/lightcppgen_optimizer.py",
+      "git_blob_sha1": "857459080123d9aed80147f4be6ce619165b739b",
+      "tree_size_bytes": 14357,
+      "model_content_received": false,
+      "source_bytes_received": true,
+      "file_sha256": "dc3d1672b524742b54844c1e5b8939a6f989a5a2a2d9e56eba2cccc66d9e2081",
+      "captured_bytes_match_git_blob": true
+    },
+    {
+      "path": "src/optimization.py",
+      "git_blob_sha1": "2738c9f418b16520e9ad96b41089a519090f4588",
+      "tree_size_bytes": 31484,
+      "model_content_received": false,
+      "source_bytes_received": true,
+      "file_sha256": "cb3e9cfeaccf29cf89ab41d755309714c0c96cdafe9f22c1486ffb987d4b0d50",
+      "captured_bytes_match_git_blob": true
+    },
+    {
+      "path": "data/PAAC.txt",
+      "git_blob_sha1": "9dacb06e468576151f31d3abc72d67da07edbde0",
+      "tree_size_bytes": 335,
+      "model_content_received": false,
+      "source_bytes_received": true,
+      "file_sha256": "23c4878a9356ab8d095a2da76205357d18804c3224c53ca9801218cdb4a66519",
+      "captured_bytes_match_git_blob": true
+    },
+    {
+      "path": "data/Grantham.txt",
+      "git_blob_sha1": "8e982b04f0b45aad081bd144289f9c3f87180d8f",
+      "tree_size_bytes": 1460,
+      "model_content_received": false,
+      "source_bytes_received": true,
+      "file_sha256": "0601da1c368d0d530af61cf083695d018e9c4ae47233e6d08f02399c55820d10",
+      "captured_bytes_match_git_blob": true
+    },
+    {
+      "path": "models/LightCPP_20.pickle",
+      "git_blob_sha1": "ceadadec06f641a3fddcb0e03276e108fcca4705",
+      "tree_size_bytes": 2263608,
+      "model_content_received": false
+    }
+  ],
+  "static_scoring_import_closure": [
+    "numpy",
+    "pandas",
+    "lightgbm",
+    "peptides",
+    "Bio",
+    "sklearn"
+  ],
+  "not_required_by_inspected_scoring_path": [
+    "full descriptor pipeline",
+    "RDKit",
+    "iFeatureOmegaCLI",
+    "SHAP",
+    "notebooks",
+    "training FASTA when no-anomaly is used"
+  ],
+  "local_metadata_observation": {
+    "inspection": "Selected distribution metadata only, no scientific-package imports, installation or solver.",
+    "missing_distribution_metadata": [
+      "lightgbm",
+      "peptides"
+    ],
+    "runtime_qualified": false,
+    "detailed_inventory": "Ignored local receipt only"
+  },
+  "consumer_source_commit": "359b778293a6dfcc9ef3f8f8e85a5ee038f63d0e",
+  "consumer_source_file_sha256": {
+    "src/peptidemt/inputs.py": "0d56b4089d95fadeda2b1f9152a0e8520ee8d2d4c6ee8efbae49bf2344e07b4e",
+    "src/peptidemt/results.py": "a5302c4ece2199a854aa3c8a924511f59b22cf6f836e1ccb78107555a6bafb84",
+    "src/peptidemt/selection.py": "cccef6e4c1b212453fcaf2aa3793e0799ec38eb290d39047781769edee5b11c9",
+    "src/peptidemt/_data.py": "47de27e65ccacef39926cac46a41a1ed58b41a6a5ae6d6bd24f3e958fb19627b",
+    "src/peptidemt/_depdigest.py": "714c699978ccabfaee43db53d7f59162f720224bfe2423ef6f9dd2d6967012ad",
+    "src/peptidemt/__init__.py": "b901a953c98fa3ab65f462953e8d0ad3c7e292f195d88754dd42c3cb149e89ae",
+    "pyproject.toml": "bc208819950a55a8c37191860682016f4fd713f12a344ada048459cdc4580f7f"
+  },
+  "observed_consumer_gaps": [
+    "InputRecord issues/provider_sequence have AMP-specific leading-M/length/chemistry admission",
+    "ResultSet peptidemt.results@1 requires AMP/hemolysis fields/labels",
+    "select supports only accepted AMP-first and hemolysis-first policies"
+  ],
+  "proposed_receiving": {
+    "kind": "Small provider-specific detached CPP score receiver; no universal framework/public API selected",
+    "inputs": "Three unchanged uppercase canonical reference views with separate source/assay/chemistry context and occurrence identity",
+    "native_fields": [
+      "id",
+      "sequence",
+      "length",
+      "penetration_score",
+      "anomaly_score"
+    ],
+    "anomaly_disabled": true,
+    "blank_anomaly_is_zero": false,
+    "ranking_or_calibration": false,
+    "engine_free_saved_replay": true,
+    "existing_AMP_contract_changes": false
+  },
+  "native_source_cautions": [
+    "CLI make_context loads model before input validation; data-only refusal checks must not invoke it",
+    "Unsupported model type prints a message and returns zero; actual type/feature preflight is needed before later scoring",
+    "Fourth prediction argument 1 is models_number, not native threads; thread/resource limits need actual qualification"
+  ],
+  "unresolved": [
+    "Exact code/model/data terms and notices",
+    "Missing referenced requirements-optimizer files and unqualified minimal isolated runtime",
+    "Actual model bytes/SHA-256/type/objective/features/dependency contract",
+    "Scientific input/output agreement and scoped receiver implementation authority",
+    "Any later exact profile/execution agreement and measured fit"
+  ],
+  "external_feedback": {
+    "existing_issue": "https://github.com/gabribg88/LightCPPgen/issues/1",
+    "scope": "Only issue in bounded all-state inventory; historical inference discussion read",
+    "prepared_topics": [
+      "missing minimal requirements files",
+      "code/model/data terms",
+      "artifact model/feature/runtime contract",
+      "explicit unsupported-type failure and thread control"
+    ],
+    "published_or_contacted": false,
+    "authority": "Existing explicit external-publication permission rule applies"
+  },
+  "policy_sources": [
+    {
+      "url": "https://github.com/uibcdf/molsyssuite/blob/main/devguide/optional_engine_integration.md",
+      "captured_text_sha256": "5edaee824d28d66e69344361be9eaba0fabcfd8c537c55c5f1ab88277c075c95"
+    },
+    {
+      "url": "https://github.com/uibcdf/molsyssuite/blob/main/devguide/python_policy.md",
+      "captured_text_sha256": "74e69f508aae4967acedfd690e88b48b8809e922c34a8bc688933dfe7da9f3cc"
+    }
+  ],
+  "guide_state": "Canonical new profile name molsyssuite_dev@3.14 and paused #82/#175 migration observed; preserve existing scoped legacy prefix without mutation.",
+  "paper_access_limits": "Primary publisher indexing identifies open access; direct publisher full text returned 403 and PubMed open only a footer. No full benchmark/exact article license/training audit claimed.",
+  "proposed_future_scalar_predictions": {
+    "maximum": 6,
+    "approved": false,
+    "changed_or_spent_here": false
+  },
+  "actual": {
+    "source_text_and_metadata_only": true,
+    "model_bytes_received_or_loaded": false,
+    "model_evaluations": 0,
+    "new_packages_or_environments": false,
+    "scientific_package_imports": false,
+    "GPU_use": false,
+    "molecular_operations": false,
+    "new_publications": false
+  },
+  "report": "devguide/cpp_lightcpp_readiness_2026_11_12.md",
+  "preservation": "Original CPP source/receipt, all earlier evidence, accepted AMP/MDM2 contracts, T1a reference, historical custody and concurrent work retained. No new D-number."
+}

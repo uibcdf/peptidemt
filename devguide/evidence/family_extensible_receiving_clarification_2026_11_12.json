@@ -1,0 +1,27 @@
+{
+  "recorded_at_utc": "2026-11-13T03:44:45.320534+00:00",
+  "date_local": "2026-11-12",
+  "owner_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "authority": "Investigator explicitly clarifies that AMP and CPP are trial families and PeptideMT must work with any peptide family. Standing English devguide maintenance applies.",
+  "accepted_direction": "Family-extensible product scope, consistent with D10-D13 and D17-D20; initial qualified families/providers do not define the platform catalogue.",
+  "refined_proposal": "A small common extensible receiving contract, with thin provider-native import/validation profiles and explicit function/endpoint/application semantics, instead of disconnected CPP versus AMP result systems. Exact API/schema/migration remains proposed.",
+  "design_requirements": [
+    "Function concepts independent of providers and current model availability",
+    "Preserve native values, source/context, molecular view/correspondence, applicability, missing/failed outcomes and provenance",
+    "Many-to-many family/resource/output mappings; one multilabel model is one attributed resource, not independent confirmations",
+    "Selection policies are scientific-plan specific; no cross-family score averaging or automatic joint-activity inference",
+    "Existing accepted AMP schema/readers/selectors remain intact; any future migration requires reviewed compatibility"
+  ],
+  "status": "Scope clarification recorded and current CPP proposal refined; no implementation, new scientific family/model qualification or execution commissioned.",
+  "supersedes": "The interpretation of the earlier provider-specific receiver recommendation as a separate family result architecture. Native provider-specific fidelity remains necessary.",
+  "prior_receipt_preservation": "All original CPP readiness/preparation JSON and local receipts retain their historical bytes.",
+  "actual": {
+    "code_changes": false,
+    "model_evaluations": 0,
+    "environment_changes": false,
+    "GPU_use": false,
+    "publications": false
+  },
+  "report": "devguide/functional_families.md#family-extensible-receiving",
+  "next_step": "Review the minimum common receiving contract using the existing AMP evidence and proposed CPP case as stress tests before implementation."
+}

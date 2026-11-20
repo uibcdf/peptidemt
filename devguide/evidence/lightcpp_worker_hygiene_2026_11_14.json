@@ -1,0 +1,186 @@
+{
+  "decision": "D64",
+  "date_local": "2026-11-14",
+  "recorded_at_utc": "2026-11-14T22:40:03.295353+00:00",
+  "owner_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "authority": "devguide/evidence/lightcpp_worker_hygiene_authorization_2026_11_14.json",
+  "status": "Source/stand-in and temporary installed-layout model-free receiving passed; frozen scientific worker unchanged.",
+  "changes": {
+    "source_files": [
+      "src/peptidemt/_hydramp_process.py",
+      "src/peptidemt/lightcpp.py",
+      "src/peptidemt/_lightcpp_worker.py"
+    ],
+    "test_files": [
+      "tests/test_lightcpp_execution.py",
+      "devtools/tests/test_process_supervision.py"
+    ],
+    "original_sha256": {
+      "src/peptidemt/_hydramp_process.py": "5d03f493f54bbef4397561dfd80a773cea696c295da0b899fc2b57e6bbf706a6",
+      "src/peptidemt/lightcpp.py": "daa02b104d12963700822b73684ddf4e7356dcb7b5c9608e52d00dcd0508e41c",
+      "src/peptidemt/_lightcpp_worker.py": "1d40cb3003f7ca9b62e4c8d46f6dc6da0e49701e90e950967c9cef9ecbb09024",
+      "tests/test_lightcpp_execution.py": "481e0ee6304cd148d0f3d90e014e56f589d18fb94b1c9b886a5ce8a54f66c515",
+      "devtools/tests/test_process_supervision.py": "2fb1adb58b1bcacf9c133fbf1b653235ecd767a2c8a7e4a26ee351db5e7dcfec"
+    },
+    "final_sha256": {
+      "src/peptidemt/_hydramp_process.py": "cefd8623b039ae7a3b88814e4f22e1e67861baf4baff4355870a4ce614e99325",
+      "src/peptidemt/lightcpp.py": "186f47195dc2c67d17f4d46c6ce92102e6a25d15cf3c20954be1551eb7b1c17a",
+      "src/peptidemt/_lightcpp_worker.py": "c69ce764ed00db7be34ee0105f8d7e0acdd38c604ad768a0dddd9470d5853244",
+      "tests/test_lightcpp_execution.py": "e409eb8657fa34eb37b193443a4ad8c3a53a7c17d3b0dfbe1150924b8f7fcdeb",
+      "devtools/tests/test_process_supervision.py": "1f573162ad4a7c7e73f3cee1d2c844a4edd774f139cdea1da4e7a5a4150ab920"
+    },
+    "behavior": [
+      "Explicit python -I -B child command",
+      "Opt-in file-descriptor stdout/stderr capture in existing private supervisor; defaults preserved",
+      "Per-stream prefix retention min(64 KiB, max_output_bytes), exact base64 bytes plus derived UTF-8 replacement text and explicit truncation/termination facts",
+      "Caught native failure traceback to stderr; existing state/CSV/failure codes retained"
+    ],
+    "scientific_policy": "No model, feature, chemistry, threshold/profile/schema, native refit/547/no-anomaly or attribution change."
+  },
+  "verification": {
+    "unique_selected_cases": 159,
+    "all_latest_selected_evidence_passed": true,
+    "new_regression_cases": 4,
+    "original_red_regressions": "Four expected failures; retained.",
+    "first_broad_run": "158 passed and one unchanged CPU0/1 parent-death fixture failed under CPU0-only inherited affinity.",
+    "diagnosed_focused_retry": "Only parent-death fixture plus revised stream race control: two passed on CPU0/1 with one numerical thread. All prior failures retained.",
+    "test_coverage_manifest": "Private FINAL_TEST_COVERAGE.json identifies every final case and source run.",
+    "installed_layout": "Current matching source copied into temporary test prefix; actual model-free preflight receives traceback before native loading. Not a complete received scientific runtime.",
+    "final_lint": "All checks passed.",
+    "final_format": "275 files already formatted.",
+    "initial_lint": "Two test import-order findings corrected; attempts retained.",
+    "scope": "Technical/artificial source/process receiving; no CI/public platform matrix or model/biology qualification."
+  },
+  "resources": {
+    "format-check": {
+      "started": true,
+      "returncode": 0,
+      "failure": null,
+      "wall_seconds": 0.15408133005257696,
+      "peak_sampled_process_tree_rss_bytes": 35037184,
+      "retained_output_bytes": 445,
+      "retry": false,
+      "rss_scope": "supervisor_and_descendants"
+    },
+    "pytest-red": {
+      "started": true,
+      "returncode": 1,
+      "failure": "worker_failure",
+      "wall_seconds": 0.9875165080884472,
+      "peak_sampled_process_tree_rss_bytes": 94400512,
+      "retained_output_bytes": 13601,
+      "retry": false,
+      "rss_scope": "supervisor_and_descendants"
+    },
+    "pytest-affinity": {
+      "started": true,
+      "returncode": 0,
+      "failure": null,
+      "wall_seconds": 1.0325555059826002,
+      "peak_sampled_process_tree_rss_bytes": 118927360,
+      "retained_output_bytes": 10017,
+      "retry": false,
+      "rss_scope": "supervisor_and_descendants"
+    },
+    "lint-final": {
+      "started": true,
+      "returncode": 0,
+      "failure": null,
+      "wall_seconds": 0.153846277971752,
+      "peak_sampled_process_tree_rss_bytes": 35000320,
+      "retained_output_bytes": 436,
+      "retry": false,
+      "rss_scope": "supervisor_and_descendants"
+    },
+    "pytest-green": {
+      "started": true,
+      "returncode": 1,
+      "failure": "worker_failure",
+      "wall_seconds": 6.710437324945815,
+      "peak_sampled_process_tree_rss_bytes": 184352768,
+      "retained_output_bytes": 145048184,
+      "retry": false,
+      "rss_scope": "supervisor_and_descendants"
+    },
+    "format-write": {
+      "started": true,
+      "returncode": 0,
+      "failure": null,
+      "wall_seconds": 0.7161138670053333,
+      "peak_sampled_process_tree_rss_bytes": 37306368,
+      "retained_output_bytes": 461,
+      "retry": false,
+      "rss_scope": "supervisor_and_descendants"
+    },
+    "lint": {
+      "started": true,
+      "returncode": 1,
+      "failure": "worker_failure",
+      "wall_seconds": 0.15426927304361016,
+      "peak_sampled_process_tree_rss_bytes": 34897920,
+      "retained_output_bytes": 1431,
+      "retry": false,
+      "rss_scope": "supervisor_and_descendants"
+    },
+    "lint-fix": {
+      "started": true,
+      "returncode": 0,
+      "failure": null,
+      "wall_seconds": 0.15382113703526556,
+      "peak_sampled_process_tree_rss_bytes": 34926592,
+      "retained_output_bytes": 456,
+      "retry": false,
+      "rss_scope": "supervisor_and_descendants"
+    }
+  },
+  "resource_controls": "Serial CPU0 except diagnosed CPU0/1 fixture, one numerical thread, 512 MiB sampled aggregate RSS, 8 GiB available-host reserve/virtual ceiling, 180s wall/120s CPU; 192 MiB retained test-file cap for known Python 3.14 venv aliases.",
+  "scientific_execution": {
+    "model_deserializations": 0,
+    "predictions": 0,
+    "scientific_feature_vectors": 0,
+    "GPU": false,
+    "training_fitting_GA": false,
+    "scientific_credit_for_inference": 0,
+    "D59_remaining": 0,
+    "D63_remaining": 0
+  },
+  "source_and_runtime_receiving": {
+    "PeptideMT_source_files": 32,
+    "PeptideMT_test_files": 18,
+    "frozen_D62_prefix_modified": false,
+    "shared_original_prefixes_modified": false,
+    "temporary_test_prefix_created": true,
+    "D63_numerical_scope": "Original D61/D62 source only; D64 does not inherit numerical receiving.",
+    "next_matching_worker": "Model-free package/source/preflight receiving before future native use; preserve frozen D62 and do not rerun accepted scores automatically."
+  },
+  "preservation": {
+    "unplanned_source_test_changes": false,
+    "earlier_evidence_and_receipts": "Hash verified locally; originals and D63 generated-cache archive unchanged.",
+    "historical_T1a_sha256": "b9af350ef8a39febcb807c18c7d56d8a11391c2c6284ab689ac9d3293007cea6",
+    "original_model_sha256": "496583aca6d0237179cfb58e7f78331785c8aa3538ce0c77c233e785f8fe7799",
+    "primary_clone_clean": true,
+    "historical_custody_and_concurrent_work_preserved": true
+  },
+  "diagnostic_limits": [
+    "Output guard is sampled and may overshoot before stop; result retains bounded prefixes, not an unlimited transcript.",
+    "Raw base64 is authoritative for retained bytes; readable text uses explicit UTF-8 replacement.",
+    "Truncation/killed worker/absent old diagnostics do not establish absence of warnings.",
+    "Logs may contain native/private paths/input details; no transcript is posted."
+  ],
+  "sources": [
+    {
+      "url": "https://docs.python.org/3.14/using/cmdline.html#cmdoption-B",
+      "observation": "-B suppresses source-import bytecode writes."
+    },
+    {
+      "url": "https://docs.python.org/3.14/using/cmdline.html#cmdoption-I",
+      "observation": "Isolated mode ignores Python environment variables."
+    },
+    {
+      "canonical_guide_sha256": "0188fee9330856bb1d40bdd5739c275a73471b602df20ba3a3f0ac8476677678"
+    }
+  ],
+  "next_step": "Already requested documentary PerseuCPP source/terms/artifact/preprocessing/output-contract readiness audit; no new admission/installation/fork/adapter/inference is supplied here.",
+  "publication_commits_push_release_contact": false,
+  "report": "devguide/lightcpp_worker_hygiene_2026_11_14.md"
+}

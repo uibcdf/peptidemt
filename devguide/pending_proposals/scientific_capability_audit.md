@@ -94,6 +94,38 @@ static evidence only. No downstream molecular parser or provider fix is written.
 No case/order acceptance, coordinate acquisition, T0 implementation or scientific
 calculation follows from this preparation. The queue remains partial.
 
+## Investigator pause and local restart checkpoint — 2026-11-15
+
+The investigator confirms suspension and requests a fully local checkpoint, then a pause. Read the [restart checkpoint](../restart_checkpoint_2026_11_15.md) before further work. Original custody, dirty source/test/docs state, native partial publication IDs and text backups are retained; no origin/GitHub interaction or new scientific operation occurs. Resume only on investigator instruction after resolution, then reconcile and finish the catalogue before database discussion and new predictor implementation. This issue-backed record remains partial; no remote status update or lifecycle closure is attempted.
+
+## Catalogue completion/access review — 2026-11-15
+
+The investigator commissions catalogue completion first and reserves database discussion and predictor implementation for subsequent phases. The [access/backup review](../catalogue_access_review_2026_11_15.md) records partial publication, a native 403 and current public visibility differences, without diagnosing deletion. Original text and successful-write evidence are backed up privately (50 discussion texts/three comments). Source-backed catalogue preparation covers 123 resources, but remaining posts, reciprocal links/navigation and final native readback are pending legitimate access recovery. No alternative-account publication or new scientific operation occurs. #33 remains partial; no lifecycle closure.
+
+## Catalogue, searchable evidence and additional CPP providers — 2026-11-15
+
+The [proposal assessment](../cpp_catalogue_data_portfolio_proposal_2026_11_15.md) supports catalogue completeness, an optional multi-family evidence-search capability and staged investigation of four to six additional CPP predictors. Sequence/chemical identity, contextual outcomes, source memberships and model exposure remain distinct; GraphCPP/CPP2Vec readiness is recommended before new integration. This is assessment for discussion, not acceptance of a data architecture, named provider, public post, cohort, inference or training. Existing #33 remains partial; no lifecycle closure occurs.
+
+## CPP data-resource investigation — 2026-11-15
+
+The [resource review](../cpp_dataset_resources_2026_11_15.md) researches accessible CPP databases and provider data before further model tests. It receives 21 bounded public text files and documents actual counts, literal overlap, context-specific negative evidence, licences/access limits and one unresolved LightCPP target/header disagreement. No raw/native data is published or repaired. External source-question drafts remain private pending explicit publication authority. Important literature-data incorporation and later calibration/retraining are future investigator goals, not commissioned integration or training. C1 and prior acceptances remain intact; #33 stays partial. Next discuss a row-evidence dossier before adopting any cohort or fresh model ledger.
+
+## D72 C1 accepted/executed — 2026-11-15
+
+The [D72 case](../cpp_C1_2026_11_15.md) completes bounded three-query CPP classification with two saved observations reused, three new artifact-file loads and seven new sequence-stage evaluations. Model-assigned percentage display retains raw values and unestablished biological calibration. Both providers give high CPP scores with different descriptive orders; exact engine-free replay passes. New current LightCPP model-free receiving/diagnosed attempts and original provenance are preserved. This is finite case delivery, not independent utility/calibration/full chemistry or issue closure. Existing #33 stays partial; independent CPP/non-CPP evidence design is recommended, not a new commissioned benchmark.
+
+## Earlier first scientific CPP case proposal — 2026-11-15
+
+The [C1 preparation](../cpp_first_scientific_case_proposal_2026_11_15.md) recommends a retrospective three-core comparison beside one uptake-kinetic table, reusing two original LightCPP observations and proposing at most seven fresh sequence-stage evaluations. Scientific question, modified-specimen/core-query relation and descriptive readout remain for discussion; no execution, independent benchmark, selector or new acceptance follows. Source temperature/Tat-label discrepancies and context/chemistry/overlap gaps remain explicit. This existing #33 queue stays partial; no lifecycle closure or new issue is created.
+
+## D71 PerseuCPP experimental acceptance — 2026-11-15
+
+The investigator accepts [the narrow experimental scope](../perseucpp_experimental_acceptance_2026_11_15.md): native CPP supporting evidence and auxiliary conditional-efficiency hypotheses. The [static provenance continuation](../perseucpp_provenance_review_2026_11_15.md) matches the 546-feature repository/source/artifact order and retains unresolved publication/assay identity plus two supplementary-download timeouts. No new scientific run, selector or environment change. Existing #33 remains partial for actual utility and other capabilities; this is not issue closure.
+
+## Earlier PerseuCPP scientific-use review — 2026-11-15
+
+The [D70 follow-up](../perseucpp_scientific_use_review_2026_11_15.md) delivers the requested exact-route experimental-use assessment after technical adapter receiving. It proposes CPP supporting evidence with auxiliary conditional efficiency, records newly received final-paper provenance gaps and leaves scientific acceptance/panel/model runs pending. This existing #33 record remains partial; no new issue, acceptance, model campaign or lifecycle closure is created.
+
 ## How
 
 Compare the documented purpose and accepted conceptual responsibilities with

@@ -1,0 +1,331 @@
+{
+  "date_local": "2026-11-14",
+  "recorded_at_utc": "2026-11-14T23:15:48.803805+00:00",
+  "owner_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "authority": "devguide/evidence/perseucpp_readiness_authorization_2026_11_14.json",
+  "new_scientific_decision": null,
+  "status": "Documentary readiness review delivered; provider admission/implementation/F0 remain proposals.",
+  "source": {
+    "repository": "goalmeida05/PERSEU",
+    "commit": "e838b63fdb8125ac155048e75ef7df00b03e059b",
+    "tree": "b4b76b90cec1a33a9deff3400d3b14d0c6c833b5",
+    "tree_entries": 40,
+    "tree_truncated": false,
+    "exact_text_files": {
+      "PERSEUcpp.py": {
+        "bytes": 96508,
+        "git_blob_sha1": "ce2881176c1f5b540fa0ae7135613dc172fc9d6e",
+        "sha256": "1303279015c2a2ffbc3b683dbe61a810491da08fd1eee4405ce0979312585324",
+        "url": "https://github.com/goalmeida05/PERSEU/blob/e838b63fdb8125ac155048e75ef7df00b03e059b/PERSEUcpp.py"
+      },
+      "README.md": {
+        "bytes": 3470,
+        "git_blob_sha1": "9ea4007b88f55895d9522223335b815b27254eaa",
+        "sha256": "b973252b0ef6687be4573336584e74de511e2aa55ffd5b45958c46201ffd4823",
+        "url": "https://github.com/goalmeida05/PERSEU/blob/e838b63fdb8125ac155048e75ef7df00b03e059b/README.md"
+      },
+      "utils.py": {
+        "bytes": 3437,
+        "git_blob_sha1": "c118424340d41e38220ea6b8ceb3044deace4ab1",
+        "sha256": "0fbe20e6afc6d8d7112b05487c91d3e7d15cf441ec3368c4b9bbc1910399605e",
+        "url": "https://github.com/goalmeida05/PERSEU/blob/e838b63fdb8125ac155048e75ef7df00b03e059b/utils.py"
+      },
+      "requirements.txt": {
+        "bytes": 104,
+        "git_blob_sha1": "386702daff5211a2660a9f968829227feacfce80",
+        "sha256": "ee83817df5c5db2ecdeea077d05f26f8fc8ae517ae41b51ae56ede911e2b1e8e",
+        "url": "https://github.com/goalmeida05/PERSEU/blob/e838b63fdb8125ac155048e75ef7df00b03e059b/requirements.txt"
+      }
+    },
+    "current_main_unchanged_from_portfolio_pin": true,
+    "latest_observed_push": "2025-10-05T15:44:41Z",
+    "archived": false,
+    "artifact_receiving": "Metadata only; no model bytes, SHA-256, types/classes/features or training runtime received.",
+    "artifacts": [
+      {
+        "path": "PERSEU-Efficiency.pkl",
+        "bytes": 542820,
+        "git_blob_sha1": "c0d38ba40272950f4d6913fc147ebb6049160ebd",
+        "bytes_received": false,
+        "sha256": null,
+        "model_type_feature_names_runtime": "Unknown; not deserialized."
+      },
+      {
+        "path": "PERSEU-MODEL.pkl",
+        "bytes": 5636198,
+        "git_blob_sha1": "5a2c6e40648dee9697068a430f340c8371097b48",
+        "bytes_received": false,
+        "sha256": null,
+        "model_type_feature_names_runtime": "Unknown; not deserialized."
+      }
+    ]
+  },
+  "static_observations": {
+    "literal_values": {
+      "header_columns": 8857,
+      "header_index_19": "normH",
+      "header_index_AA": 25,
+      "top_features_with_seq_label": 548,
+      "offered_numeric_columns_after_label_removal": 546,
+      "top_features_missing_from_header": [
+        "label"
+      ],
+      "CKSAAGP_groups": 4,
+      "canonical_symbols_not_grouped": [
+        "G",
+        "P",
+        "Y"
+      ]
+    },
+    "imports": [
+      "import numpy as np",
+      "import pandas as pd",
+      "from Bio import SeqIO",
+      "from Bio.SeqUtils import ProtParamData",
+      "from Bio.SeqUtils.ProtParam import ProteinAnalysis",
+      "from sklearn.metrics import make_scorer, precision_score, recall_score",
+      "from sklearn.ensemble import ExtraTreesClassifier",
+      "from sklearn.model_selection import RepeatedKFold, cross_validate",
+      "import pickle",
+      "import pandas as pd",
+      "import utils as utils",
+      "from utils import aminos as aminos_dict",
+      "from pathlib import Path",
+      "from pathlib import Path"
+    ],
+    "findings": [
+      {
+        "id": "P01",
+        "boundary": "Occurrence/order/IDs",
+        "source_lines": [
+          561,
+          568,
+          577,
+          584,
+          587
+        ],
+        "observed": "Both readers accumulate sequence_list as a set; exact duplicates collapse, order is not an occurrence contract and FASTA IDs are not returned. Sequence-key merges do not restore occurrence multiplicity. Prior merge-only warning is refined by this earlier deduplication."
+      },
+      {
+        "id": "P02",
+        "boundary": "Input transport",
+        "source_lines": [
+          564,
+          571,
+          572,
+          948,
+          949
+        ],
+        "observed": "Only exact lowercase .fasta suffix selects FASTA. Other suffixes use pandas.read_csv default header, taking the first column; help says no header is fine but native read does not declare header=None."
+      },
+      {
+        "id": "P03",
+        "boundary": "Input/chemistry",
+        "source_lines": [
+          562,
+          566,
+          574,
+          585,
+          596,
+          609,
+          644
+        ],
+        "observed": "Specific characters are silently filtered before feature generation; no complete canonical/chemistry admission or returned exclusion ledger. Raw sequence is used for CKSAAGP while ProteinAnalysis.sequence supplies other features. Charge descriptor fixes pH7.0, not experimental chemistry. L=1 yields denominator L-1=0; no validated applicability min/max is established."
+      },
+      {
+        "id": "P04",
+        "boundary": "Zero-positive/empty flow",
+        "source_lines": [
+          850,
+          853,
+          867,
+          871
+        ],
+        "observed": "df_result is created inside the nonempty predicted-positive efficiency branch and written outside it. A zero-positive case therefore has no bound df_result in that function. This is static control-flow inference, not an executed failure."
+      },
+      {
+        "id": "P05",
+        "boundary": "Native scientific feature identity",
+        "source_lines": [
+          612,
+          613,
+          710,
+          711
+        ],
+        "observed": "Dipeptide updates begin at column offset19 while the constant header places AA at25; position19 names normH and following positions include physicochemical fields. Same arithmetic appears in training and inference. Preserve exact native convention pending artifact/training correspondence; do not silently repair it."
+      },
+      {
+        "id": "P06",
+        "boundary": "Feature subset/provenance",
+        "source_lines": [
+          20,
+          451,
+          505,
+          775,
+          777,
+          838,
+          854
+        ],
+        "observed": "Header has8857 columns including seq; top_features has548 unique names including seq and label. Inference removes label, offering546 non-sequence columns before selecting each artifact feature_names_in_. Actual artifact feature list/order/types remain unreceived; no mapping to a paper variant is proved."
+      },
+      {
+        "id": "P07",
+        "boundary": "Conditional output",
+        "source_lines": [
+          831,
+          832,
+          841,
+          842,
+          850,
+          853,
+          857,
+          858,
+          867,
+          869
+        ],
+        "observed": "Both artifacts load before classification. Second probability column is used without class-order check; CPP label uses >=0.5 and efficiency High/Low uses >=0.5 only among predicted CPPs. CPP-negative output is not Low uptake. Native successful merged columns are seq,prob_cpp,Classification_cpp,prob_eff,Classification_eff; absent efficiency class uses hyphen."
+      },
+      {
+        "id": "P08",
+        "boundary": "Import/runtime/files",
+        "source_lines": [
+          878,
+          887,
+          907,
+          940,
+          963,
+          979,
+          982,
+          989
+        ],
+        "observed": "Module-level menu/path discovery runs on import with no main guard. Models and output/intermediate files use relative fixed names/current directory. README Python3.8+ claim is not established: evaluated PEP604 unions need newer Python. No environment lock/native engine compatibility is received."
+      },
+      {
+        "id": "P09",
+        "boundary": "Grouping convention",
+        "source_lines": [
+          518,
+          524,
+          530,
+          644
+        ],
+        "observed": "Four CKSAAGP groups cover17 of20 canonical symbols; G/P/Y are not assigned by this literal group table. This is an observed native convention, not authority to replace grouping or retrain."
+      },
+      {
+        "id": "P10",
+        "boundary": "Terms and inventories",
+        "source_lines": [],
+        "observed": "Untruncated40-entry source tree contains no visible LICENSE/COPYING/NOTICE file and repository metadata license is null. Code/model/data permissions remain unresolved. Empty queried issue/release responses are bounded endpoint observations, not fabricated inventory completeness."
+      }
+    ],
+    "qualification": "AST/literal/control-flow analysis only; not executed provider tests, scientific feature vectors or model evidence."
+  },
+  "interpretation": {
+    "native_tasks": [
+      "CPP/non-CPP classification",
+      "Conditional High/Low uptake among predicted CPPs"
+    ],
+    "native_labels": "CPP integer >=0.5; efficiency High/Low >=0.5; second probability columns assumed by native code, actual classes unknown.",
+    "common_contract_fit": "Existing scalar/categorical outputs, occurrence/view maps, version-2 inclusive comparisons and conditional field statuses suffice in principle; exact provider profile/public names remain proposed.",
+    "scientific_limits": [
+      "Native probability output is not independently calibrated uptake/cytosolic delivery/affinity or selection evidence.",
+      "Separate paper ESM variants are not the inspected classical path.",
+      "Dataset lineage/overlap limits independent evidence claims; no local benchmark or training independence established.",
+      "Native feature index/group/normalization conventions require exact artifact/training correspondence; no repair/retraining authorized.",
+      "Canonical views retain unknown full parent chemistry; use MolSysMT for general chemistry/views/FASTA."
+    ]
+  },
+  "terms": {
+    "tree_license_notice_files": "None visible in the complete inspected tree; metadata license null.",
+    "code_model_data_permissions": "Unresolved; paper CC BY notice not a verified repository/model scope grant.",
+    "public_access": "Not represented as a redistribution clearance.",
+    "contact_publication": "None."
+  },
+  "runtime_and_resources": {
+    "selected_direct_dependencies": [
+      "numpy",
+      "pandas",
+      "biopython",
+      "scikit-learn"
+    ],
+    "broader_requirements_not_imported_in_inspected_path": [
+      "matplotlib",
+      "torch",
+      "fair-esm"
+    ],
+    "source_Python_3_8_claim": "Not received; evaluated union annotations need newer interpreter, exact runtime/model compatibility remains unknown.",
+    "training_versions_lock": "Not recovered. Official scikit-learn persistence contract does not promise arbitrary cross-version loading.",
+    "CPU": "Plausible inference from classical path, not locally measured/qualified.",
+    "RAM_VRAM_time": "Unknown; file sizes are not memory requirements.",
+    "GPU": "No selected-path need established or authorized.",
+    "static_supervision": {
+      "started": true,
+      "returncode": 0,
+      "failure": null,
+      "wall_seconds": 0.2568556589540094,
+      "peak_sampled_process_tree_rss_bytes": 49397760,
+      "retained_output_bytes": 528998,
+      "retry": false,
+      "rss_scope": "supervisor_and_descendants"
+    }
+  },
+  "remote_inventory_scope": {
+    "issue_query": "All-state first page empty; metadata open_issues_count zero. No complete pagination/total assurance, so no exhaustive absence claim.",
+    "release_query": "Queried endpoint returned empty list; scope recorded locally.",
+    "tags": "Unavailable through connector, not asserted empty.",
+    "article_access": "Final full-text/SI not received: PMC/publisher/web-reader failures and bounded EuropePMC XML timeout. Published indexed primary sections read; preprint context labelled historical."
+  },
+  "F0_proposal": {
+    "status": "Unimplemented/uncommissioned; for review",
+    "scope": "Frozen noninteractive provider candidate, native feature bodies unchanged, artificial feature tables/estimator doubles and detached common receiving.",
+    "cases": [
+      "Duplicates/reordered unique views",
+      "No positive CPP/evaluated-empty efficiency",
+      "Mixed stage scope",
+      "Inclusive 0.5 native boundaries",
+      "Efficiency failure after completed CPP",
+      "All-filtered/unsupported/malformed input",
+      "Missing feature/class/artifact identity",
+      "Provider-free saved result replay"
+    ],
+    "maximum_invented_occurrences_per_control": 8,
+    "proposed_resources": "CPU0/one thread, 512 MiB aggregate RSS, 8 GiB host reserve/virtual ceiling, 120s wall/60s CPU, 8 MiB output.",
+    "real_artifact_loads_predictions_features": 0,
+    "budget_semantics": "Count native batch calls, evaluated rows, unique views and occurrences separately; no scalar LightCPPgen budget reuse."
+  },
+  "executed": {
+    "provider_source_imported": false,
+    "provider_code_executed": false,
+    "scientific_feature_vectors": 0,
+    "model_deserializations": 0,
+    "predictions": 0,
+    "model_or_dataset_files_acquired": false,
+    "GPU": false,
+    "production_test_source_changes": false,
+    "environment_changes": false,
+    "scientific_acceptance_changes": false,
+    "publication_fork_commits_push_release_contact": false,
+    "D59_remaining": 0,
+    "D63_remaining": 0
+  },
+  "preservation": {
+    "source_files": 32,
+    "test_files": 18,
+    "original_model_sha256": "496583aca6d0237179cfb58e7f78331785c8aa3538ce0c77c233e785f8fe7799",
+    "historical_T1a_sha256": "b9af350ef8a39febcb807c18c7d56d8a11391c2c6284ab689ac9d3293007cea6",
+    "original_resources_environments_receipts": "Hash verified and retained privately; D64 source candidate unchanged, D62 frozen worker and D63 cache archive/evidence preserved.",
+    "primary_clone_clean": true,
+    "historical_custody_and_concurrent_work_preserved": true
+  },
+  "sources": [
+    "https://github.com/goalmeida05/PERSEU/tree/e838b63fdb8125ac155048e75ef7df00b03e059b",
+    "https://doi.org/10.1093/bioadv/vbaf213",
+    "https://pubmed.ncbi.nlm.nih.gov/41018818/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC12462384/",
+    "https://www.biorxiv.org/content/10.1101/2025.04.07.647598v1.full",
+    "https://scikit-learn.org/stable/model_persistence.html"
+  ],
+  "private_receipt": "Exact source/AST/metadata, access failures, detailed host information, original before copies, hashes and local external-feedback draft remain ignored/private. No native model/data or raw transcript is published.",
+  "next_step": "Review faithful native feature identity and the noninteractive/occurrence/empty-stage F0 contract before commissioning implementation. Already requested GraphCPP documentary review can continue independently; all model receiving/load/inference remains separate.",
+  "report": "devguide/perseucpp_readiness_2026_11_14.md"
+}

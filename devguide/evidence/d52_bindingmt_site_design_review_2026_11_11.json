@@ -1,0 +1,63 @@
+{
+  "date_local": "2026-11-11",
+  "reviewed_at_utc": "2026-11-12 01:34:51 UTC",
+  "parent_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "owner_issue": "https://github.com/uibcdf/bindingmt/issues/111",
+  "authority": "Investigator requests critical feedback on the owner design and subsequently asks for rereading the updated issue/document reference. Standing English devguide upkeep applies; public reply is not requested.",
+  "status": "Documentary consumer review delivered; recommendation for discussion only.",
+  "source": {
+    "commit": "0ab5102e9221f42894a22dc27a0ee4570923d8d9",
+    "design_url": "https://github.com/uibcdf/bindingmt/blob/0ab5102e9221f42894a22dc27a0ee4570923d8d9/devguide/binding_site_design.md",
+    "design_sha256": "d3dd93673e682af95634d3d11b9fb101960df8e231e30f1fc4f9bdedef2e9cee",
+    "owner_record_url": "https://github.com/uibcdf/bindingmt/blob/0ab5102e9221f42894a22dc27a0ee4570923d8d9/devguide/pending_proposals/binding_site_public_contract.md",
+    "owner_record_sha256": "266f6cbd16e8bcac44d6074256a3d89622514563cde4f3385475c579fdf8ca4f",
+    "comment_url": "https://github.com/uibcdf/bindingmt/issues/111#issuecomment-6809934713",
+    "issue_updated_at": "2026-11-12T01:31:37Z",
+    "reference_refresh": {
+      "issue_updated": "2026-11-12T01:31:37Z",
+      "url": "https://github.com/uibcdf/bindingmt/blob/0ab5102e9221f42894a22dc27a0ee4570923d8d9/devguide/binding_site_design.md",
+      "characters": 43010,
+      "same_bytes_as_initial": true
+    },
+    "scope": "All fourteen design sections and owning record read; second retrieval after header update matches the first document bytes."
+  },
+  "recommendation": "Support architectural direction and bounded stages; clarify public scientific-authorship and application-relevant source handshake before freezing the first API. No acceptance is inferred.",
+  "review_items": [
+    {
+      "id": "R1",
+      "priority": "Before core API freeze",
+      "finding": "Definition/evidence exist conceptually and in the record, but the normal public factory sketches do not demonstrate attaching an existing criterion and attributed evidence.",
+      "request": "One complete public creation/revision/inspection/save-read example, without requiring manual construction of the entire record."
+    },
+    {
+      "id": "R2",
+      "priority": "Before each exercised molecular application is qualified",
+      "finding": "The author already identifies the source/context handshake as open; strict/scoped policy is appropriate.",
+      "request": "Concrete MolSysMT-supported profile with matching, missing and contradictory cases plus requested/resolved/used membership coverage. No whole #624 prerequisite."
+    },
+    {
+      "id": "R3",
+      "priority": "Concrete consumer receiving control",
+      "finding": "Information policy ownership and independent absent-site applications are already designed.",
+      "request": "Audit actual consumed views/payload with evaluation-only evidence present, without making BindingSite a general leakage/access-control system."
+    },
+    {
+      "id": "R4",
+      "priority": "Later provider #109/#110 receiving, not a core blocker",
+      "finding": "The initial box route is deliberately bounded and not a complete PeptideMT pose pipeline.",
+      "request": "Direct non-box application and explicit candidate/ambiguous/per-entry or pair-contact meaning, strength, quantifiers and enforcement."
+    }
+  ],
+  "not_required_now": [
+    "All rich numerical geometry and future providers",
+    "Universal score/cutoff or scientific evidence framework",
+    "Mandatory reverse dependency or root import rewrite",
+    "New molecular/model/GPU or accepted campaign execution"
+  ],
+  "remaining_case_decision": "Exact MDM2 P1-B site/source/granularity and subsequent information/provider contracts remain open.",
+  "qualification_limit": "Owner documentation checks and this source review do not implement or qualify the BindingSite runtime/API or PeptideMT consumer.",
+  "publications": [],
+  "scientific_execution": [],
+  "owner_source_changes": [],
+  "preservation": "Original evidence/receipts, immutable issue-publication baseline, historical custody and concurrent owner work retained."
+}

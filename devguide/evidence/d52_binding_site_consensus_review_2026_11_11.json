@@ -1,0 +1,150 @@
+{
+  "date": "2026-11-11",
+  "parent_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "status": "Documentary review delivered; binding-site catalogue/notation and ownership refinements proposed, not accepted suite policy or API.",
+  "authority": "Investigator requests community/component review and scientific proposals; subsequent steering explicitly requests a catalogue with clear site_by_* notation. Standing English devguide upkeep applies.",
+  "existing_accepted": [
+    "P1-A: site-informed K first, then N without a supplied site",
+    "Provider-native predictions toward a full-chemistry endpoint"
+  ],
+  "proposed": {
+    "representation_catalogue": [
+      "site_by_atoms",
+      "site_by_residues",
+      "site_by_groups",
+      "site_by_sphere",
+      "site_by_box",
+      "site_by_points",
+      "site_by_surface",
+      "site_by_volume"
+    ],
+    "separate_fields": [
+      "representation",
+      "scientific definition/origin and provenance",
+      "protocol application/strength"
+    ],
+    "initial_scope": "Reuse existing owner primitives and partial views; richer entries are not all implementation prerequisites.",
+    "python_names": "Hypothetical: site_by_*, site_from_* or binding_site.from_*. Exact namespace/schema/ownership and adoption need review.",
+    "common_contract": "MolSysSuite owns cross-component agreement; no new mandatory library or universal class is commissioned.",
+    "binding_layer": "BindingMT binding-domain hypothesis/application layer proposed; MolSysMT, TopoMT, PharmacophoreMT and PeptideMT retain their specialties."
+  },
+  "scientific_pending": [
+    "Exact definition, source and granularity of the site supplied in K",
+    "Exact receptor residue membership, atom expansion and correspondence",
+    "Provider translation, force/ambiguity and comparability",
+    "Remaining P1 information controls and later run contracts"
+  ],
+  "source_files": [
+    {
+      "key": "topo-public-output",
+      "url": "https://github.com/uibcdf/topomt/blob/26e48fb5d04891c519f1e44475e34c5794ed7b18/topomt/third_party/output.py",
+      "sha256": "66b121f58a5b843b4ae3ae2709ffe7581c9c022d35eb0d839a4dd1871f570d3f"
+    },
+    {
+      "key": "dock-public-domain",
+      "url": "https://github.com/uibcdf/dockingmt/blob/877ee687e07ec02e00ea610f563d3634eaf58811/dockingmt/core/search_domain.py",
+      "sha256": "a1c7e86cc1ab72c5db867f3a4dd4d0f5c8064fd4f90790119207a9c21f1e8ab1"
+    },
+    {
+      "key": "pharm-public-site",
+      "url": "https://github.com/uibcdf/pharmacophoremt/blob/9d83a50402078c55ecf9864fa563e5c683a2d052/pharmacophoremt/interaction_site/interaction_site.py",
+      "sha256": "7b46e00417487f037c43d167e7439c63630ceb6fa6bd675d51545f4c2bd713fa"
+    },
+    {
+      "key": "pharm-public-projection",
+      "url": "https://github.com/uibcdf/pharmacophoremt/blob/9d83a50402078c55ecf9864fa563e5c683a2d052/pharmacophoremt/modeler/receptor_projections.py",
+      "sha256": "b9cfd54f1610f20c79269dd28eac80879699f611a60075c82bf6a7a60dc6f895"
+    },
+    {
+      "key": "molsys-interactions",
+      "url": "https://github.com/uibcdf/molsysmt/blob/aee7aa65da56e896d1cb2d655bf73736f6453a43/devguide/interactions_api.md",
+      "sha256": "756421121000b0de67c30f528689b19f4d42e72ca6ea1e258dd53d0b390b7cfb"
+    },
+    {
+      "key": "topo-concept",
+      "url": "https://github.com/uibcdf/topomt/blob/26e48fb5d04891c519f1e44475e34c5794ed7b18/devguide/topography_conceptual_contract.md",
+      "sha256": "a1ce10280a7a80f052fa7415ed62690672951fdc035ca8176d6caef88bb494b4"
+    },
+    {
+      "key": "boltz-pocket",
+      "url": "https://github.com/jwohlwend/boltz/blob/b1ebfc46ecf57f5414e0d1a6f9027bbb122c53bc/docs/prediction.md",
+      "sha256": "b9cb2ff437389864bde02e7e9fd9fbcc7de189ca2e240a5f3fb6261ca595a795"
+    }
+  ],
+  "issues_observed": [
+    {
+      "url": "https://github.com/uibcdf/topomt/issues/62",
+      "state": "open",
+      "updated_at": "2026-09-30T21:33:08Z",
+      "comments": 1
+    },
+    {
+      "url": "https://github.com/uibcdf/topomt/issues/139",
+      "state": "closed",
+      "updated_at": "2026-11-08T05:50:31Z",
+      "comments": 0
+    },
+    {
+      "url": "https://github.com/uibcdf/dockingmt/issues/55",
+      "state": "closed",
+      "updated_at": "2026-10-29T02:11:11Z",
+      "comments": 3
+    },
+    {
+      "url": "https://github.com/uibcdf/pharmacophoremt/issues/87",
+      "state": "closed",
+      "updated_at": "2026-11-05T15:36:29Z",
+      "comments": 1
+    },
+    {
+      "url": "https://github.com/uibcdf/pharmacophoremt/issues/103",
+      "state": "open",
+      "updated_at": "2026-11-06T16:58:47Z",
+      "comments": 6
+    },
+    {
+      "url": "https://github.com/uibcdf/dockingmt/issues/108",
+      "state": "open",
+      "updated_at": "2026-11-11T20:55:48Z",
+      "comments": 1
+    },
+    {
+      "url": "https://github.com/uibcdf/topomt/issues/59",
+      "state": "closed",
+      "updated_at": "2026-09-30T18:09:01Z",
+      "comments": 2
+    },
+    {
+      "url": "https://github.com/uibcdf/dockingmt/issues/109",
+      "state": "open",
+      "updated_at": "2026-11-11T20:07:10Z",
+      "comments": 0
+    },
+    {
+      "url": "https://github.com/uibcdf/dockingmt/issues/110",
+      "state": "open",
+      "updated_at": "2026-11-11T20:07:26Z",
+      "comments": 0
+    }
+  ],
+  "owner_rename_update": {
+    "source": "https://github.com/uibcdf/dockingmt/issues/108#issuecomment-6806848616",
+    "status": "Maintainer explicitly accepts BindingMT rename/scope; owner transition in progress. Open issue is not a completed migration.",
+    "providers": "#109 and #110 remain open proposals, zero comments in the inspected snapshot."
+  },
+  "later_public_source_observations": {
+    "topomt": "https://github.com/uibcdf/topomt/commit/a26d0dfd5aa0bb5a5ddee1cff9a347be03e74120",
+    "pharmacophoremt": "https://github.com/uibcdf/pharmacophoremt/commit/f564d9768ab7414e30f90014757f1cfa4a97d241",
+    "scope": "Cited conceptual/provider-output and InteractionSite/projection files unchanged at these later heads. Local rename commit availability/adoption not verified; detailed local source inventory retained privately."
+  },
+  "publication_scope": "No new public post or source commit/push in this phase. Shared catalogue requires central/owner discussion.",
+  "scientific_execution": [],
+  "preservation": "Historical custody, molecular intermediates, accepted campaigns, original native receipts and concurrent owner edits retained unchanged.",
+  "limitations": [
+    "Read-only source/primary-document review, not installed consumer qualification",
+    "Bounded issue/API searches are not exhaustive proof of absence",
+    "Live documents/issues can change; exact fetched source snapshots retained locally",
+    "Some direct IUPAC fetches failed with HTTP 403; official indexed term text and plain/legacy surfaces supplied the definitions",
+    "No universal cutoff, frozen schema, MDM2 site list or new scientific decision accepted"
+  ]
+}

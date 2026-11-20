@@ -1,0 +1,36 @@
+{
+  "date_local": "2026-11-11",
+  "authority": "Investigator explicitly asks to review/improve and publish the draft contribution responding to TopoMT in BindingMT #112.",
+  "parent_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "status": "One reviewed consumer contribution published and read back exactly.",
+  "publication": {
+    "id": 6813153779,
+    "url": "https://github.com/uibcdf/bindingmt/issues/112#issuecomment-6813153779",
+    "issue_url": "https://api.github.com/repos/uibcdf/bindingmt/issues/112",
+    "created_at": "2026-11-12T03:05:28Z",
+    "body_matches": true,
+    "attribution_present": true
+  },
+  "body_sha256": "e8a7d2d88cf328ef61a70a8f44e0c9abd16f7556b24180a49ddcd3672b2dc984",
+  "attribution": {
+    "project": "PeptideMT",
+    "repository": "https://github.com/uibcdf/peptidemt"
+  },
+  "responds_to": "https://github.com/uibcdf/bindingmt/issues/112#issuecomment-6812846154",
+  "stance": "Favors a binding-domain characterization by composition, reusing TopoMT/MolSysMT; scientific value need not require another numerical kernel.",
+  "consumer_cases": [
+    "Supplied priors versus candidate-derived observations versus evaluation-only references",
+    "Provider-native to chemically completed/refined lineage and operation-specific applicability",
+    "Scientifically interpretable comparisons across poses or different candidate peptides"
+  ],
+  "refinements": [
+    "Describe full chemistry as an agreed scientific direction, not an already implemented/qualified workflow.",
+    "State dependency-specific reassessment, intentional participant differences and observable-specific comparison prerequisites.",
+    "Add small input/expected behavior/saved-result examples, faithful readback and original-producer attribution without repeated execution credit."
+  ],
+  "qualification_limit": "Cases and receiving examples remain proposals; complete chemistry is an agreed scientific direction, not a claim of an implemented/qualified consumer route. No class/schema or MDM2 site is selected.",
+  "scope": "One authorized public comment; no previous issue/comment body changed. Source-pinned implementation, owner review and actual consumer adoption remain separate.",
+  "preservation": "Earlier receipts, scientific artifacts and historical custody retained; no private inventory or native attachment published.",
+  "new_scientific_execution": [],
+  "new_owner_source_implementation": []
+}

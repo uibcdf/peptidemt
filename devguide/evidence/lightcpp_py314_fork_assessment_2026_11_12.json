@@ -1,0 +1,49 @@
+{
+  "recorded_at_utc": "2026-11-13T05:47:33.619538+00:00",
+  "date_local": "2026-11-12",
+  "owner_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "authority": "Investigator asks whether a fork and Python 3.14 feasibility effort is worthwhile. Evaluate and maintain the scientific proposal; this question does not commission a fork, code changes, environment creation, model acquisition/loading/execution or publication.",
+  "status": "Favorable bounded feasibility recommendation, not investigator-adopted route or new execution authority.",
+  "recommendation": "Try a source-only unchanged upstream scoring checkout with modern Python 3.14 dependencies first, then keep only diagnosed minimal compatibility changes in a controlled provider candidate/fork. Preserve 3.11 as an on-demand reference/fallback; not proof of core Python incompatibility.",
+  "verified_sources": {
+    "LightGBM_4_7_0": "Official release metadata explicitly lists Python 3.14 and a Linux x86-64 wheel; this is provider evidence, not installed LightCPPgen qualification.",
+    "upstream_pin": "4834b0744bb70126e165968bfd110d252eead66a",
+    "selected_Featurizer_numpy_pandas_attributes": [
+      "np.array",
+      "np.max",
+      "np.min",
+      "pd.DataFrame"
+    ],
+    "static_scope": "Bounded source AST/text review. No native import or complete transitive compatibility proof.",
+    "historical_recipe": "NumPy 1.25.2 supports 3.9-3.11; this establishes a recipe limitation, not a demonstration that LightCPPgen code cannot run on 3.14."
+  },
+  "benefits": [
+    "Align native scorer with current suite Python direction",
+    "Potentially reduce ongoing legacy-runtime maintenance",
+    "Source suggests a compact scoring path, without a neural-framework rewrite"
+  ],
+  "risks": [
+    "Ongoing fork/update maintenance",
+    "Actual pickle/model compatibility and changed dependency numerics remain unmeasured",
+    "Feature formulas/order/preprocessing/iteration policy must remain faithful",
+    "Licensing/asset terms not resolved by a fork or dependency bump"
+  ],
+  "proposed_progression": [
+    "Source-only pinned candidate and Python 3.14 imports/CLI help/native featurizer controls, no models",
+    "Minimal diagnosed packaging/import/thread/error changes in the provider candidate, not molecular/general tools copied into PeptideMT",
+    "Later separately reviewed exact artifact and feature/prediction receiving against a reproducible reference"
+  ],
+  "budget_boundary": "No existing allowance transfers. Cross-runtime native comparison and modern consumer parity are distinct work; define the actual call ledger before execution. Earlier six predictions remain unapproved.",
+  "preservation": "All original source, 3.11 proposal, D54/122-test receiving, native artifacts and historical evidence retained. No new decision number.",
+  "actual": {
+    "fork_or_checkout_created": false,
+    "source_implementation_changes": false,
+    "environment_changes": false,
+    "weights_acquired_or_loaded": false,
+    "model_evaluations": 0,
+    "GPU": false,
+    "publication_or_contact": false
+  },
+  "source_capsule_sha256": "8eb02f0c428e6a19d743ff10665197e68933a82ccfbcfad32f239c9985d7e592",
+  "report": "devguide/lightcpp_cpu_qualification_plan_2026_11_12.md#python-314-compatibility-candidate"
+}

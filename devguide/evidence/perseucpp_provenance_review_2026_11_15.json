@@ -1,0 +1,178 @@
+{
+  "date_local": "2026-11-15",
+  "recorded_at_utc": "2026-11-15T20:13:13.270909+00:00",
+  "owner_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "status": "First static provenance continuation delivered; partial source/publication/label map. D71 acceptance remains scoped as adopted.",
+  "authority": "Investigator acceptance and continue after the detailed report; static primary-text/source/table receiving without new models.",
+  "report": "devguide/perseucpp_provenance_review_2026_11_15.md",
+  "acceptance": "devguide/evidence/perseucpp_experimental_acceptance_2026_11_15.json",
+  "sources": {
+    "PERFORMANCE/Classification/all-features.csv": {
+      "url": "https://github.com/goalmeida05/PERSEU/blob/e838b63fdb8125ac155048e75ef7df00b03e059b/PERFORMANCE/Classification/all-features.csv",
+      "git_blob": "ea547bae4bb1838f202379efd153969d9375e60b",
+      "bytes": 15667,
+      "sha256": "1c7b65154f9d02e0b50109b8e554d7b24e53c7a9f586e48e9562358340531583"
+    },
+    "PERFORMANCE/Classification/performance-resultado_final-cpp924.csv": {
+      "url": "https://github.com/goalmeida05/PERSEU/blob/e838b63fdb8125ac155048e75ef7df00b03e059b/PERFORMANCE/Classification/performance-resultado_final-cpp924.csv",
+      "git_blob": "dcc6466e2463ca22d5fcc964f5fb68ef1dc94445",
+      "bytes": 191,
+      "sha256": "3144e683f9dd748a9f5c2d6716d930e265665fd93a106911168c511add33ff03"
+    },
+    "PERFORMANCE/Classification/performance-resultado_final-mlcpp.csv": {
+      "url": "https://github.com/goalmeida05/PERSEU/blob/e838b63fdb8125ac155048e75ef7df00b03e059b/PERFORMANCE/Classification/performance-resultado_final-mlcpp.csv",
+      "git_blob": "1b1cbc26ca404bfda6e05fd97ca21475a8f7f072",
+      "bytes": 191,
+      "sha256": "09874e1cee0336fb1f1da14edd9d394047ff8c5700dff1da66eacedd078d7fcd"
+    },
+    "PERFORMANCE/Efficiency/all-features.csv": {
+      "url": "https://github.com/goalmeida05/PERSEU/blob/e838b63fdb8125ac155048e75ef7df00b03e059b/PERFORMANCE/Efficiency/all-features.csv",
+      "git_blob": "d81c0067c2e81593e6888bd39a1a68ff47c74598",
+      "bytes": 152,
+      "sha256": "34c2ebeb1f4fd6af2e943962a0a5bcc1be6f9798855758bdb15bb7ad2b8d5b9a"
+    },
+    "PERFORMANCE/Efficiency/cross_validation_scores.txt": {
+      "url": "https://github.com/goalmeida05/PERSEU/blob/e838b63fdb8125ac155048e75ef7df00b03e059b/PERFORMANCE/Efficiency/cross_validation_scores.txt",
+      "git_blob": "b38b883865c944e9f9423df2cc4167cb2fab556d",
+      "bytes": 326,
+      "sha256": "ca3a92e90807431a78efdddc2fcad930f15ed5f43e00c523ed151b4c57210d95"
+    },
+    "PERFORMANCE/Efficiency/EFFICIENCY-performance-results.csv": {
+      "url": "https://github.com/goalmeida05/PERSEU/blob/e838b63fdb8125ac155048e75ef7df00b03e059b/PERFORMANCE/Efficiency/EFFICIENCY-performance-results.csv",
+      "git_blob": "e7b6120c5555fbbcbed5ad4716390cc377e1c565",
+      "bytes": 164,
+      "sha256": "f5c3e6ef6b3a536863f6edaeebb150ce07c9f3e254db76540ed529a601b423cc"
+    }
+  },
+  "static_correspondence": {
+    "status": "passed",
+    "scope": "Static document/source correspondence, no provider import, model/object load, feature calculation or benchmark recomputation.",
+    "native_source_sha256": "0ea42b510231edb27bd9f8373ca5aa50072e5ccb172cc6034a65a2f26f59fc6c",
+    "source_literal_counts": {
+      "cabecalho": 8857,
+      "top_features": 548
+    },
+    "classification_ranked_table_to_received_feature_list": {
+      "left_count": 546,
+      "right_count": 546,
+      "ordered_equal": true,
+      "same_set": true,
+      "left_only": [],
+      "right_only": []
+    },
+    "classification_source_top_features_to_received": {
+      "left_count": 546,
+      "right_count": 546,
+      "ordered_equal": true,
+      "same_set": true,
+      "left_only": [],
+      "right_only": []
+    },
+    "efficiency_ranked_table_to_received_feature_list": {
+      "left_count": 5,
+      "right_count": 5,
+      "ordered_equal": false,
+      "same_set": true,
+      "left_only": [],
+      "right_only": []
+    },
+    "efficiency_model_feature_order": [
+      "normnC",
+      "normnH",
+      "normnN",
+      "normnO",
+      "normnS"
+    ],
+    "training_source_observation": "generated_trained_model selects the supplied top_features, evaluates ExtraTrees with repeated 10x10 KFold, then fits all data and saves Your-New-Model.pkl. Source helper existence does not receive root artifact training provenance or efficiency-label/assay mapping.",
+    "root_efficiency_copy_git_identity": "Pinned PERFORMANCE/Efficiency/PERSEU-Efficiency.pkl and root copy have the same Git blob c0d38ba40272950f4d6913fc147ebb6049160ebd; metadata-only relationship, no new model acquisition.",
+    "limits": [
+      "Feature table/model agreement does not resolve published 522-feature variant identity or validate descriptor meanings.",
+      "Performance CSVs are public repository claims on unspecified exact executed inputs; no local scientific campaign or reproduction.",
+      "Only Datasets/Second-layer directory metadata read; its training.csv contents/assay records not acquired."
+    ],
+    "new_models_features_predictions": 0
+  },
+  "public_repository_metrics": {
+    "PERFORMANCE/Classification/performance-resultado_final-cpp924.csv": [
+      {
+        "MCC": "0.9289946799332323",
+        "Accuracy": "0.9644970414201184",
+        "Specificity": "0.989247311827957",
+        "Recall": "0.9342105263157895",
+        "Precision": "0.9861111111111112",
+        "F1 Score": "0.9594594594594595",
+        "AUC-ROC": "0.9944821731748726"
+      }
+    ],
+    "PERFORMANCE/Classification/performance-resultado_final-mlcpp.csv": [
+      {
+        "MCC": "0.8241256654136551",
+        "Accuracy": "0.9854175872735307",
+        "Specificity": "0.9903225806451613",
+        "Recall": "0.8709677419354839",
+        "Precision": "0.7941176470588235",
+        "F1 Score": "0.8307692307692308",
+        "AUC-ROC": "0.976463009761657"
+      }
+    ],
+    "PERFORMANCE/Efficiency/EFFICIENCY-performance-results.csv": [
+      {
+        "MCC": "0.3140721323960884",
+        "Accuracy": "0.6451612903225806",
+        "Specificity": "0.75",
+        "Recall": "0.6086956521739131",
+        "Precision": "0.875",
+        "F1 Score": "0.717948717948718",
+        "AUC-ROC": "0.6929347826086957"
+      }
+    ]
+  },
+  "public_efficiency_CV_summary": "               accuracy        precision           recall               f1          roc_auc              MCC\nTeste   0.6121 (0.0594)  0.6147 (0.0746)  0.6413 (0.1146)  0.6188 (0.0619)  0.6926 (0.0543)  0.2385 (0.1183)\nTreino  0.8441 (0.0179)  0.8401 (0.0303)  0.8523 (0.0424)   0.845 (0.0204)   0.933 (0.0085)  0.6895 (0.0358)",
+  "interpretation": "Owner-published source records, not local scientific reproduction. Metrics differ from final-paper tables; model/input/filter/split/run provenance not established. No metric inherited or discrepancy cause inferred.",
+  "supplementary_receiving": {
+    "official_endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12462384/supplementaryFiles",
+    "attempts": [
+      {
+        "status": "failed",
+        "type": "TimeoutError",
+        "wall_seconds": 20.763,
+        "socket_bound_seconds": 20,
+        "maximum_bytes": 8388608
+      },
+      {
+        "status": "failed",
+        "type": "TimeoutError",
+        "wall_seconds": 47.14,
+        "socket_bound_seconds": 45,
+        "maximum_bytes": 8388608
+      }
+    ],
+    "PDF_or_archive_received": false,
+    "alternative_web_PDF": "Unavailable through web tool; no claim of read content.",
+    "disposition": "Both failures retained; no automatic repeated download or model campaign. No parser/engine installation."
+  },
+  "label_status": "Directory metadata alone lists Datasets/Second-layer/training.csv (1048848 bytes). Contents/assays not received; native 1/0 training convention is not the artifact-specific High/Low assay map.",
+  "remaining_evidence": [
+    "Actual supplementary text and exact 522-feature variant/artifact/run link.",
+    "Record-level High/Low controls, thresholds, intermediate/aggregation rules, assay/cell/concentration/time/cargo chemistry.",
+    "Root artifact training/build and performance run manifest; normalization/header conventions and separate terms."
+  ],
+  "feedback": "Sanitized draft retained privately, extending existing D65 questions. No upstream publication/contact and no exhaustive issue-absence claim.",
+  "scientific_execution": {
+    "model_deserializations": 0,
+    "native_features_predictions_training_GPU": 0,
+    "scientific_cohort_dataset_acquisition": false
+  },
+  "canonical_guide_blob": "c3ba41977e5dcf880d6379ab500fed66d5df65fc",
+  "prior_receipts": {
+    "D70": {
+      "manifest_sha256": "afd8f816f1a5fd8aae738f865b3e6b6bdc13b3e0584b2c707439342c1d61795c",
+      "files": 444
+    },
+    "scientific_use_review": {
+      "manifest_sha256": "af7a793272255c1a5cf8d629e0cefd3ad47280b68a3796f620478ed7919050a1",
+      "files": 54
+    }
+  },
+  "next_step": "Use the accepted experimental scope to prepare a concrete first scientific question/panel with assay/chemistry/overlap conditions; retain provenance gaps. Further SI/owner questions are documentary, no automatic technical-control rerun or model budget."
+}

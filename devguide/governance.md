@@ -1,10 +1,16 @@
 # PeptideMT development governance
 
+**Current investigator pause — 2026-11-20:** Start with the [Forgejo restart checkpoint](restart_checkpoint_2026_11_20.md). Only the authorized checkpoint closure, source commit/push to private Forgejo and verification may finish before the pause; further development, scientific or catalogue work waits for explicit resumption. GitHub remains unavailable and must not be contacted. Scientific acceptances, exact workers and spent allowances remain unchanged.
+
 Read this map and root `AGENTS.md` before starting work. The root
 [MOLSYSSUITE_GUIDE.md](../MOLSYSSUITE_GUIDE.md) is the synchronized operational
 summary; its linked central policies and registered inventories are authoritative.
 This local map applies them to PeptideMT. It does not freeze another policy copy,
 replace the full guide or make every optional capability a dependency.
+
+## Historical investigator pause — 2026-11-15
+
+**Paused by the investigators — 2026-11-15.** The [restart checkpoint](restart_checkpoint_2026_11_15.md) is the first reading for any future session. Preserve the active detached development worktree and all uncommitted work. No origin/GitHub interaction, auth probe, publication, source commit/push or scientific/provider work proceeds during the pause. After explicit resumption and account recovery, reconcile the partial catalogue before completing it; database discussion and additional predictor implementation remain later phases. D49 continues to describe routine technical authority inside approved work; it does not override this subsequent explicit pause. Offline checkpoint conditioning and preserved-source documentary checks are the current task. Exact scientific acceptances, spent ledgers and source/environment custody remain unchanged.
 
 ## Local work and common owners
 
@@ -81,6 +87,64 @@ W0-only reporting restriction. D35/D36, M1–M8, scientific acceptance and publi
 authority remain unchanged. No source-only engineering check qualifies Macrel
 or another scientific model. This local map must be updated with the owning
 change when an applicable boundary or accepted working instruction changes.
+
+## Later experimental CPP admission
+
+D60 [accepts the exact received LightCPPgen classifier](lightcpp_experimental_acceptance_2026_11_13.md) within its explicit experimental sequence-view scope. The requested [broader CPP ML portfolio](cpp_ml_portfolio_review_2026_11_13.md) is discovery/planning; its new candidates and the public assessment API remain proposed. Resource acceptance does not supply another campaign budget, runtime change or scientific-performance claim. Prior acceptances, resource delegation and original receipts remain in force.
+
+## Current CPP data-resource investigation
+
+The [CPP dataset resource review](cpp_dataset_resources_2026_11_15.md) is delivered before further LightCPPgen/PerseuCPP tests. CPPsite3 supplies positive/context evidence; historical negative releases require assay/chemistry and exposure review. Passive source checks find 43 distinct negative strings from 93 rows, known training overlap and one unresolved LightCPP independent target/header conflict. No cohort, benchmark, new inference, calibration or training is adopted; completed C1 and its spent ledger remain unchanged. The investigator-directed long-term goal includes important literature datasets for training/evaluation and later calibration/retraining across peptide families. Concrete data APIs, integration, chemistry/assay label policy, fit procedures and new model cases return to discussion. Source issues in external projects stay in private drafts unless publication is explicitly authorized. Latest central guide blob `e2bbfb36e2cd29d8afa09b21ec9716632d48d664` and the [resource-aware execution policy](https://github.com/uibcdf/molsyssuite/blob/main/devguide/resource_aware_execution.md) are read. The trusted local bounded direct profile applies to lightweight text work; no reservation or whole-host protection is claimed. Guide/workflow adoption remains with PeptideMT #61 / MolSysSuite #201; no policy pin, accepted exception or qualification base changes.
+
+## Current accepted C1 case and outcome
+
+D72 [accepts and completes the finite C1 CPP-classification case](cpp_C1_2026_11_15.md): R9, penetratin and Tat49–57 standalone sequence hypotheses, distinct from modified experimental specimens. Native model-assigned CPP probabilities/scores may be displayed as percentages with raw values retained; biological calibration and quantitative physicochemical/uptake prediction are not established. Two original LightCPP observations are reused; one new LightCPP row plus three Perseu CPP and three conditional auxiliary efficiency rows complete with three artifact-file loads and seven spent sequence-stage evaluations. Fresh engine-free replay preserves values/provenance/attribution. Both methods give high CPP scores with different within-method orders; no winner, selector, independent benchmark or calibration follows. New matching LightCPP receiving and all diagnosed model-free attempts are recorded; original resources/receipts/prefixes remain intact. This accepts a concrete case, not calibrated biological probability or a new classifier benchmark. Original source/worker/result identities and complete-chemistry uncertainty remain binding; future cohorts/metrics/chemistry/selection retain investigator discussion under the scientific design agreement. Routine checks inside that scope remain delegated under D49.
+
+## Earlier scientific-case preparation
+
+The [first scientific CPP case proposal](cpp_first_scientific_case_proposal_2026_11_15.md) recommends three standalone sequence-core queries (R9, penetratin, Tat49–57) beside Wender et al. Table 1. Modified experimental specimens stay distinct and unassessed as complete molecules. Two existing LightCPPgen observations are eligible for faithful reuse; at most seven fresh sequence-stage evaluations are proposed, not commissioned. Separate native CPP outputs and descriptive contrasts would expose limits rather than establish uptake prediction, discrimination, independent performance or a winner. D60/D71 and spent ledgers stay unchanged. Next discuss the scientific question and core-query/specimen relation before execution. The [scientific design agreement](design_methodology.md) reserves material scientific contracts for investigator discussion; routine technical execution under D49 remains delegated once the case is commissioned. No new cohort, chemistry projection, selector or inference is adopted by this documentary preparation.
+
+Separately, current central inspection observes guide blob `a352716afeae49eaa5326188e10b6ffcbe736f6a` and latest `policy-v1.5.12`; this restored base calls `policy-v1.5.10`. Existing [PeptideMT #61](https://github.com/uibcdf/peptidemt/issues/61), under [MolSysSuite #201](https://github.com/uibcdf/molsyssuite/issues/201), owns adoption. Compatibility is not current adoption; no accepted exception, guide synchronization or completed upgrade is claimed. The rollout observes later published source `db043a4133da177c9ba560015356583466af2b87`; no pull/merge or qualification-base substitution occurs.
+
+## Current accepted experimental PerseuCPP scope
+
+[D71](perseucpp_experimental_acceptance_2026_11_15.md) adopts the investigator-approved exact native resource for experimental CPP supporting evidence; conditional efficiency is retained as an auxiliary unvalidated hypothesis. Native stages/thresholds, complete inputs/views/chemistry uncertainty, bounded stage/load ledgers and owner responsibilities remain unchanged. No primary efficiency gate/optimization, consensus selector, calibrated uptake, full chemistry or benchmark inheritance follows. The [static provenance continuation](perseucpp_provenance_review_2026_11_15.md) establishes exact 546-feature repository/source/artifact agreement while SI/522-variant/assay identity remains partial. No model run, code/environment change, new cohort or publication occurs; D49 governs routine execution inside future concrete commissioned cases.
+
+## Received built-in PerseuCPP CPU route
+
+[D70](perseucpp_cpu_adapter_2026_11_15.md) commissions and receives the exact modern native execution boundary through `assess`. Guarded bundle/source/model/runtime identities, complete occurrences, stage budgets/recovery and actual attribution are implemented. A diagnosed warning-capture source change has its own bounded technical qualification; both real cases and spent ledgers are preserved. This accepts technical work/receiving, not experimental scientific resource admission or biological claims. Prepare the exact-route scientific-use review without automatic model repetitions; original chemistry/ownership, accepted work and exhausted budgets remain unchanged.
+
+## Earlier common PerseuCPP receiving
+
+[D69](perseucpp_assessment_receiving_2026_11_14.md) delivers model-free native profile/CSV receiving and explicit-adapter method configuration within the existing common contracts. Native thresholds/field meanings and explicit occurrence fan-out are receiving declarations, not a scientific applicability ontology or admitted CPP predictor. Saved D68 evidence is reused with original provenance/spent calls; no new model/feature/prediction or attribution occurs. Built-in live adapter qualification, full chemistry and scientific admission remain distinct work.
+
+## Earlier modern CPP-provider feasibility
+
+[D68](perseucpp_py314_fork_2026_11_14.md) commissions the investigator-selected Python 3.14 fork and finite actual loading/features/inference now. Historical reconstruction is not a prerequisite; separate references need a concrete question. This accepts the technical work/route, not biological performance, scientific model admission or a public integration. Preserve warning/failure/spent-attempt evidence and unchanged original science/resources; native receiving/API, chemistry interpretation and additional runs retain their actual scope.
+
+## Earlier passive CPP-artifact receiving
+
+[D67](perseucpp_F1_2026_11_14.md) receives the two original PerseuCPP model files as passive bytes with static metadata only. Object/array reconstruction, scientific engines/features/predictions and scientific admission remain outside F1. Historical source, F0, accepted models, environments, receipts and spent ledgers are preserved. Discuss a separately received reference runtime/terms/trust and bounded older-interpreter exception before any installation or load; neither route nor exception is accepted here.
+
+## Earlier finite artificial CPP-provider pilot
+
+[D66](perseucpp_F0_2026_11_14.md) commissions and receives the F0 prototype with invented tables/doubles and unchanged original feature definitions. Its explicit receiving profile/gates are artificial controls, not a scientifically accepted native profile or public provider API. Production source and earlier scientific resources/ledgers stay unchanged. Real artifact/runtime/terms receiving and any future native load/inference retain their separate review; F1 is currently a passive-receiving proposal only.
+
+## Current conditional CPP-provider review
+
+The [PerseuCPP audit](perseucpp_readiness_2026_11_14.md) continues the investigator-requested documentary portfolio study. Static source/control-flow findings and F0/profile suggestions remain proposals, not named-provider admission, source repair, preprocessing/scientific acceptance or execution authority. Preserve exact native conventions until artifact/training correspondence and the actual implementation contract are reviewed. Original D64 source, frozen worker, spent ledgers and general MolSysMT/BindingMT ownership remain intact.
+
+## Current model-free process correction
+
+[D64](lightcpp_worker_hygiene_2026_11_14.md) corrects the observed child bytecode/diagnostic limitations with model-free source and temporary installed-layout controls. It preserves the exact D63 numerical bundle and every spent call ledger; revised source is not a new scientifically qualified runtime. Original environments/receipts stay intact. Routine engineering follows D49 while future native use needs actual matching-worker receiving and its own scientific question; documentary portfolio readiness remains within the existing request.
+
+## Later finite functional-assessment execution
+
+[D63](lightcpp_installed_adapter_qualification_2026_11_14.md) qualifies the exact LightCPPgen public installed-adapter route on three original D59 views with a fresh now-exhausted ledger, exact saved-native comparison and engine-free replay. This extends D61/D62 evidence; the dated statements below retain their phase meaning. D60 experimental acceptance and all original chemistry/scientific limits remain unchanged. The already requested portfolio study supports documentary readiness review, not new model admission or integration.
+
+## Current functional-assessment receiving
+
+[D61](assessment_execution_implementation_2026_11_14.md) delivers the initial configured assessment source API; [D62](lightcpp_installed_worker_receiving_2026_11_14.md) receives a matching private installed worker for model-free uses. The earlier D60 API-pending statement records its original phase. Real numerical adapter qualification and new scientific providers remain separate; standing bounded technical delegation and original scientific acceptances are preserved.
 
 ## Scientific attribution before live W3 acceptance
 

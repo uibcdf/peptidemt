@@ -1,0 +1,35 @@
+{
+  "decision": "D67",
+  "date_local": "2026-11-14",
+  "recorded_at_utc": "2026-11-15T00:09:10.500326+00:00",
+  "authority": "Investigator continua immediately after the concrete two-file 6,179,018-byte passive receiving/metadata proposal delivered with D66. This commissions F1 only, with no object/array reconstruction or inference. Routine bounded technical handling follows D49.",
+  "owner_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "scope": [
+    "Receive exactly the two pinned public binary files in new ignored read-only custody.",
+    "Verify byte size, Git blob identity and independent SHA-256.",
+    "Bounded standard-library opcode/string inspection only; mark unresolved metadata and runtime requirements.",
+    "Maintain English devguide/checkpoint and local receipt; preserve original sources, F0, environments and previous evidence."
+  ],
+  "exclusions": [
+    "pickle/joblib/object or numeric-array reconstruction, imports of scientific engines, real/native feature calculation or prediction",
+    "training/fitting/GPU, model rewrite/export/repair or source/environment changes",
+    "public provider or scientific admission, publication/fork/commit/push/release, author contact"
+  ],
+  "limits": {
+    "wall_seconds": 120,
+    "cpu_seconds": 60,
+    "address_space_bytes": 8589934592,
+    "rss_stop_bytes": 536870912,
+    "max_output_bytes": 16777216,
+    "cpu_ids": [
+      0
+    ],
+    "threads": 1,
+    "nice": 10,
+    "min_available_memory_bytes": 8589934592,
+    "min_free_disk_bytes": 8589934592
+  },
+  "scientific_model_budget": 0,
+  "D59_remaining": 0,
+  "D63_remaining": 0
+}

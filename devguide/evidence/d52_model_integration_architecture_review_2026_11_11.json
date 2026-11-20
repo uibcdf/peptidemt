@@ -1,0 +1,137 @@
+{
+  "status": "documentary clarification of existing central decisions; current discussion remains open",
+  "date": "2026-11-11",
+  "parent_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "authority": "Investigator requests issue review and architectural discussion; existing authority permits English devguide upkeep.",
+  "existing_decision": {
+    "date": "2026-11-05",
+    "source": "https://github.com/uibcdf/moli/issues/84",
+    "direction": "Distributed existing owners, common technical boundaries, typed scientific results; no new top-level component by default."
+  },
+  "issue_observations": [
+    {
+      "url": "https://github.com/uibcdf/moli/issues/84",
+      "title": "Study provider-neutral integration of scientific AI models for end-to-end discovery (RFD4 reference case)",
+      "state": "open",
+      "updated_at": "2026-11-06T01:33:18Z",
+      "comment_count": 0,
+      "body_sha256": "12a218abec7694fd8f46e97876b849a7c746738ab3cf438fbdf4143939483b65"
+    },
+    {
+      "url": "https://github.com/uibcdf/praxis/issues/18",
+      "title": "Study scientific-model Capabilities and provider-neutral Protocol bindings",
+      "state": "open",
+      "updated_at": "2026-11-06T01:33:24Z",
+      "comment_count": 0,
+      "body_sha256": "4adc890005e238c6926344484ebd72a4d3e66d8c5927977562cd42bfa96f909d"
+    },
+    {
+      "url": "https://github.com/uibcdf/molsyssuite/issues/62",
+      "title": "Coordinate a shared DepDigest/SMonitor recipe for optional scientific engines",
+      "state": "closed",
+      "updated_at": "2026-10-01T07:38:33Z",
+      "comment_count": 1,
+      "body_sha256": "97792fdef87d3fdedfe80161b8cd6b354f15cc1328b7a69c259e70a889f06697"
+    },
+    {
+      "url": "https://github.com/uibcdf/molsyssuite/issues/140",
+      "title": "Review member adoption of proposed MOLI shared artifact storage",
+      "state": "open",
+      "updated_at": "2026-10-25T01:00:19Z",
+      "comment_count": 9,
+      "body_sha256": "43ff97d47ad2d97859fc7b36514fd996c11d743b1d05c9a0921cd633faf22ca5"
+    },
+    {
+      "url": "https://github.com/uibcdf/molsyssuite/issues/36",
+      "title": "Admit DockingMT as an incubating scientific component",
+      "state": "closed",
+      "updated_at": "2026-09-22T06:52:03Z",
+      "comment_count": 1,
+      "body_sha256": "3bfffd731693d341b1a8798f9672565adcf4205777eb0db4d8a070bf807ae24f"
+    },
+    {
+      "url": "https://github.com/uibcdf/moli/issues/77",
+      "title": "Establish portable shared storage infrastructure for MOLI development and use",
+      "state": "open",
+      "updated_at": "2026-10-25T01:00:21Z",
+      "comment_count": 7,
+      "body_sha256": "d7abd72ce8a7599974e70cda6d1d9ca0305a30957f7ed4a41ff43004b49f4259"
+    }
+  ],
+  "source_heads": [
+    {
+      "repository": "uibcdf/moli",
+      "sha": "9fbedc85567a12b44fea2d509979055cccc3ff9d"
+    },
+    {
+      "repository": "uibcdf/molsyssuite",
+      "sha": "b9852d973e96613a68cab7278491ff647bfd0b7d"
+    },
+    {
+      "repository": "uibcdf/praxis",
+      "sha": "17e1856fa45a50b26097b19be28accb7ab88f689"
+    }
+  ],
+  "pinned_documents": [
+    {
+      "repository": "uibcdf/moli",
+      "sha": "9fbedc85567a12b44fea2d509979055cccc3ff9d",
+      "path": "architecture_1.0/PRAXIS.md",
+      "url": "https://github.com/uibcdf/moli/blob/9fbedc85567a12b44fea2d509979055cccc3ff9d/architecture_1.0/PRAXIS.md",
+      "content_sha256": "f12a06a5e76abb0bec8783c7c7d086849d14be68059364d0865d7d115ecf9bee"
+    },
+    {
+      "repository": "uibcdf/moli",
+      "sha": "9fbedc85567a12b44fea2d509979055cccc3ff9d",
+      "path": "architecture_1.0/MOLSYS_AI.md",
+      "url": "https://github.com/uibcdf/moli/blob/9fbedc85567a12b44fea2d509979055cccc3ff9d/architecture_1.0/MOLSYS_AI.md",
+      "content_sha256": "60e584de1d088860b0d710de87f8ede67037e75cdc3f5b19c78b074fb10db236"
+    },
+    {
+      "repository": "uibcdf/molsyssuite",
+      "sha": "b9852d973e96613a68cab7278491ff647bfd0b7d",
+      "path": "devguide/optional_engine_integration.md",
+      "url": "https://github.com/uibcdf/molsyssuite/blob/b9852d973e96613a68cab7278491ff647bfd0b7d/devguide/optional_engine_integration.md",
+      "content_sha256": "5edaee824d28d66e69344361be9eaba0fabcfd8c537c55c5f1ab88277c075c95"
+    },
+    {
+      "repository": "uibcdf/molsyssuite",
+      "sha": "b9852d973e96613a68cab7278491ff647bfd0b7d",
+      "path": "MOLSYSSUITE_GUIDE.md",
+      "url": "https://github.com/uibcdf/molsyssuite/blob/b9852d973e96613a68cab7278491ff647bfd0b7d/MOLSYSSUITE_GUIDE.md",
+      "content_sha256": "850a98f0757a18734b328332c88e4622f60bdef097148a1fd59b9f009846bfe4"
+    },
+    {
+      "repository": "microsoft/bioemu",
+      "sha": "28d6bac7bb102ee2948a816da2ca280aa2c6ce6b",
+      "path": "README.md",
+      "url": "https://github.com/microsoft/bioemu/blob/28d6bac7bb102ee2948a816da2ca280aa2c6ce6b/README.md",
+      "content_sha256": "ad62f9e4c14d066959bb5b6079ed49930e5dde2540ab4d3925de8f0854535cc6"
+    },
+    {
+      "repository": "microsoft/bioemu2",
+      "sha": "d8b61b889c25a163eae84846fb9a57144002de13",
+      "path": "README.md",
+      "url": "https://github.com/microsoft/bioemu2/blob/d8b61b889c25a163eae84846fb9a57144002de13/README.md",
+      "content_sha256": "3a12433968a44b7f770515d9f22782a318592551bf6bce558796cdb76e97df9a"
+    },
+    {
+      "repository": "martinpacesa/BindCraft",
+      "sha": "7713aa0d0d351e4117a8befeb8541f3a8ebd3368",
+      "path": "README.md",
+      "url": "https://github.com/martinpacesa/BindCraft/blob/7713aa0d0d351e4117a8befeb8541f3a8ebd3368/README.md",
+      "content_sha256": "fbd31d823a3fead3be2aa2f93901aeec723bc07cb600a5f89cd5408dd3158307"
+    }
+  ],
+  "open_placement_questions": [
+    "Single-chain folding adapter/exposing scientific owner",
+    "Conformational sampler adapter owner",
+    "Exact DockingMT cofolding result/provider contract",
+    "Generic protein-binder design ownership beyond peptide scope"
+  ],
+  "point1": "Waiting for MolSysMT owner delivery; accepted chemistry and intermediate preserved.",
+  "new_architectural_decision": false,
+  "implementations_or_model_runs": [],
+  "publications": [],
+  "host_inventory": "Retained only in existing ignored local records; not repeated here."
+}

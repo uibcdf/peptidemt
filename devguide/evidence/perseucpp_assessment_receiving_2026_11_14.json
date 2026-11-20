@@ -1,0 +1,205 @@
+{
+  "decision": "D69",
+  "date_local": "2026-11-14",
+  "recorded_at_utc": "2026-11-15T04:27:28.117405+00:00",
+  "owner_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "authority": "devguide/evidence/perseucpp_assessment_receiving_authorization_2026_11_14.json",
+  "status": "First native receiving/profile/explicit-adapter factory implemented, source and retained native-data receiving passed.",
+  "code_files_sha256": {
+    "src/peptidemt/_assessment_csv.py": "ee51f57364a0941e6fddc640a9a84e8d15273e585a27be06faef526618c81426",
+    "src/peptidemt/assessment_profiles.py": "d1b1dcb114576478350505361a3e99244a2edb4a05de0cf883bc013c6dec2547",
+    "src/peptidemt/lightcpp_receiving.py": "e3916c7ffb4b9abaf63d72e4360c7063baf75cf0435577d6dccfdf0de89059a0",
+    "src/peptidemt/perseucpp_receiving.py": "83aef670ca55c2a0b07ece867e657437ab000fc62c0a63ccecd1f482cab726b0",
+    "src/peptidemt/__init__.py": "5aa660850af9eae4614fe6c8b30106ff52379a718d46e3939128995a074b852a",
+    "tests/test_perseucpp_receiving.py": "3f8d72b6d56990978a7e26663d8f6f6606e764130792477550a8870151ec01d8"
+  },
+  "public_surfaces": [
+    "perseucpp_assessment_profile",
+    "import_perseucpp_assessments",
+    "perseucpp_method"
+  ],
+  "contract": {
+    "common_envelope": "peptidemt.assessments@1",
+    "profile_version": 2,
+    "profile_id": "perseucpp-e838b63:cpp-conditional-efficiency@2",
+    "source_commit": "e838b63fdb8125ac155048e75ef7df00b03e059b",
+    "fields": {
+      "cpp_score": "prob_cpp",
+      "cpp_label": "Classification_cpp",
+      "uptake_score": "prob_eff",
+      "uptake_label": "Classification_eff"
+    },
+    "native_thresholds": "Inclusive >=0.5, raw CSV labels distinct from typed integer/category views.",
+    "input_scope": "Technical canonical-uppercase/minimum-two view checks; explicit parent chemistry preserved as unassessed. No scientific applicability interval or global AMP gates.",
+    "correspondence": "Required explicit zero-based data record -> occurrence token collections; views independently supplied. No automatic join by returned sequence/header/position; fan-out is not additional evaluations.",
+    "raw_transport": "Exact text/header/cells/order/mappings/ambiguity/failure findings retained under reserved perseucpp_csv.",
+    "conditional": "Consistent CPP-negative absence condition_not_met; unexpected negative-branch efficiency retained failed. Positive missing efficiency stays unknown; explicit statuses win.",
+    "partial": "Common field-local output_status preserves independently completed CPP; global operation_failure invalidates all fields as declared.",
+    "method": "Actual existing assess extension with explicit trusted caller adapter; construction/inspection has no execution. No built-in live worker or engine acquisition."
+  },
+  "verification": {
+    "selected_passed": 117,
+    "new_PerseuCPP_controls": 31,
+    "LightCPP_receiving_controls": 32,
+    "common_receiving_controls": 35,
+    "configured_method_controls": 19,
+    "skips_failures": 0,
+    "published_receptor": "--receptor=llm with native exit/JUnit facts",
+    "engine_weight_network_unpickle_guards": true,
+    "final_lint": "All checks passed.",
+    "final_format": "285 files already formatted.",
+    "source_style": "Two unused imports fixed and four files formatted before selected tests; no test failure/retry.",
+    "scope": "Source/data-only integration, not installed provider/platform matrix or scientific performance."
+  },
+  "native_saved_receiving": {
+    "status": "passed",
+    "cases": {
+      "original-four": {
+        "status": "passed",
+        "input_occurrences": 4,
+        "native_CSV_records": 4,
+        "projected_rows": 4,
+        "native_order_preserved": true,
+        "complete_original_headers_preserved": true,
+        "typed_values": 16,
+        "passing_values": 12,
+        "conditional_unavailable_values": 4,
+        "exact_raw_CSV": true,
+        "saved_sha256": "80d1347d2faeb434e850fe2da980584ef7a1d7207b8e47a2d6dc1f6984959d8a",
+        "receiver_model_calls": 0,
+        "receiver_attribution_calls": 0
+      },
+      "six-occurrence-fanout": {
+        "status": "passed",
+        "input_occurrences": 6,
+        "native_CSV_records": 4,
+        "projected_rows": 6,
+        "native_order_preserved": true,
+        "complete_original_headers_preserved": true,
+        "typed_values": 24,
+        "passing_values": 18,
+        "conditional_unavailable_values": 6,
+        "exact_raw_CSV": true,
+        "saved_sha256": "3278dfa1de3387ce417b1797603282502f4cebf02c211b531a825257a0347d7e",
+        "receiver_model_calls": 0,
+        "receiver_attribution_calls": 0
+      }
+    },
+    "original_native_output_sha256": "01413c048a566862af7e7b24df8492afa42591c7659b6a515a8768ec33a19d0e",
+    "source_cpp_unique_rows": 4,
+    "source_efficiency_unique_rows": 2,
+    "new_deserializations_predictions_features": 0,
+    "new_credit": 0,
+    "correspondence": "Explicit map from independent D68 input/feature-order records; declared fan-out does not create native evaluations."
+  },
+  "fresh_replay": {
+    "status": "passed",
+    "cases": {
+      "original-four": {
+        "exact_JSON_CSV": true,
+        "occurrences": 4,
+        "source_ledger_retained": true,
+        "source_provenance_retained": true,
+        "saved_sha256": "80d1347d2faeb434e850fe2da980584ef7a1d7207b8e47a2d6dc1f6984959d8a",
+        "new_model_calls": 0,
+        "new_credit": 0
+      },
+      "six-occurrence-fanout": {
+        "exact_JSON_CSV": true,
+        "occurrences": 6,
+        "source_ledger_retained": true,
+        "source_provenance_retained": true,
+        "saved_sha256": "3278dfa1de3387ce417b1797603282502f4cebf02c211b531a825257a0347d7e",
+        "new_model_calls": 0,
+        "new_credit": 0
+      }
+    },
+    "scientific_imports": [],
+    "new_models_features_predictions_credit": 0
+  },
+  "resources": {
+    "format": {
+      "started": true,
+      "returncode": 0,
+      "failure": null,
+      "wall_seconds": 0.15893252904061228,
+      "peak_sampled_process_tree_rss_bytes": 37908480,
+      "retained_output_bytes": 177025,
+      "retry": false,
+      "rss_scope": "supervisor_and_descendants"
+    },
+    "receive": {
+      "started": true,
+      "returncode": 0,
+      "failure": null,
+      "wall_seconds": 0.20928986696526408,
+      "peak_sampled_process_tree_rss_bytes": 44568576,
+      "retained_output_bytes": 173310,
+      "retry": false,
+      "rss_scope": "supervisor_and_descendants"
+    },
+    "style": {
+      "started": true,
+      "returncode": 0,
+      "failure": null,
+      "wall_seconds": 0.2583591849543154,
+      "peak_sampled_process_tree_rss_bytes": 53997568,
+      "retained_output_bytes": 73800,
+      "retry": false,
+      "rss_scope": "supervisor_and_descendants"
+    },
+    "replay": {
+      "started": true,
+      "returncode": 0,
+      "failure": null,
+      "wall_seconds": 0.15826162893790752,
+      "peak_sampled_process_tree_rss_bytes": 44548096,
+      "retained_output_bytes": 174888,
+      "retry": false,
+      "rss_scope": "supervisor_and_descendants"
+    },
+    "lint": {
+      "started": true,
+      "returncode": 0,
+      "failure": null,
+      "wall_seconds": 0.15791927103418857,
+      "peak_sampled_process_tree_rss_bytes": 38416384,
+      "retained_output_bytes": 176273,
+      "retry": false,
+      "rss_scope": "supervisor_and_descendants"
+    },
+    "pytest-1": {
+      "started": true,
+      "returncode": 0,
+      "failure": null,
+      "wall_seconds": 1.4080742000369355,
+      "peak_sampled_process_tree_rss_bytes": 98000896,
+      "retained_output_bytes": 126830,
+      "retry": false,
+      "rss_scope": "supervisor_and_descendants"
+    }
+  },
+  "scientific_execution": {
+    "model_deserializations": 0,
+    "native_feature_vectors": 0,
+    "predictions": 0,
+    "GPU": false,
+    "training_fitting": false,
+    "new_scientific_credit": 0,
+    "D59_remaining": 0,
+    "D63_remaining": 0
+  },
+  "LightCPP_refactoring": "Private shared assessment CSV transport extracted; original public behavior/signature retained, all 32 selected reader controls pass. Frozen original worker unchanged and new source inherits no fresh native installed qualification.",
+  "preservation": "Three existing package files change, two package modules and one test module added. Remaining sources/tests, native fork/functions/models/F0/F1/D68 and older receipts, accepted resources and original environments unchanged; private hashes/relocations retained.",
+  "limits": [
+    "No built-in native CPU execution adapter/worker/installer yet.",
+    "Source/native-output receiving does not establish independent biological accuracy, calibration, full chemistry, historical equivalence, scientific admission or selection utility.",
+    "Original native no-positive/duplicate/ID/reader/descriptor issues remain separate; native source not modified.",
+    "Code/model/data terms unresolved, no public distribution follows.",
+    "Global-profile migration/OpenCASTp stay unrelated and pending."
+  ],
+  "next_front": "Built-in isolated modern CPU adapter with source/model/runtime identities, unique-view dispatch/accounting, conditional/empty/partial outcomes, diagnostics and actual attribution; reuse accepted saved/native evidence, no automatic campaign reruns.",
+  "publication_remote_fork_commit_push_release_contact": false,
+  "private_receipt": "Raw native CSV/inputs/metadata, exact source identity, detailed host/environment and relocation/hash records remain ignored/private. No native attachment or inventory posted.",
+  "report": "devguide/perseucpp_assessment_receiving_2026_11_14.md"
+}

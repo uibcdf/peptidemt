@@ -1,0 +1,430 @@
+{
+  "date": "2026-11-10",
+  "status": "published_and_native_readback_verified",
+  "repository": "uibcdf/peptidemt",
+  "authority": "Investigator asks to update our Discussions with the two named candidate lists, then explicitly reiterates reading/publishing there",
+  "before_count": 20,
+  "after_count": 41,
+  "new_resource_discussions": 21,
+  "old_discussions_preserved": 20,
+  "old_opening_posts_labels_categories_comments_unchanged": true,
+  "duplicate_resource_records": 0,
+  "new_categories": 0,
+  "new_label_vocabulary": 0,
+  "category_counts": {
+    "Models and Tools": 37,
+    "Datasets and Benchmarks": 3,
+    "Literature and Resources": 1
+  },
+  "role_counts": {
+    "role:prediction": 8,
+    "role:generation": 27,
+    "role:search": 7
+  },
+  "public_content": "Primary public sources and reviewed scientific summaries only; no private inventory/native receipt/attachments/host paths",
+  "source_documents_published": false,
+  "model_install_weights_or_execution": false,
+  "scientific_acceptance_added": false,
+  "other_repository_posts_or_author_contact": false,
+  "commits_pushes_releases": false,
+  "schema": "peptidemt.target_binder_discussion_intake.v1",
+  "recorded_at_utc": "2026-11-11T04:58:57.069879+00:00",
+  "resources": [
+    {
+      "key": "rfdiffusion",
+      "name": "RFdiffusion",
+      "action": "reconciled_created",
+      "number": 39,
+      "id": "D_kwDOVYipYs4ArBgK",
+      "url": "https://github.com/uibcdf/peptidemt/discussions/39",
+      "labels": [
+        "role:generation"
+      ],
+      "body_sha256": "86548eaf0964cd786f0c647a08bc4b92de0aeba952e84db18d8d7659e2e5900e",
+      "exact_native_readback": true
+    },
+    {
+      "key": "bindcraft",
+      "name": "BindCraft",
+      "action": "created",
+      "number": 40,
+      "id": "D_kwDOVYipYs4ArBgw",
+      "url": "https://github.com/uibcdf/peptidemt/discussions/40",
+      "labels": [
+        "role:generation",
+        "role:search"
+      ],
+      "body_sha256": "e0edbdbbe04e904348f4384b011cc58e27b5e2b1b2b5974d427c73d7a8c1c986",
+      "exact_native_readback": true
+    },
+    {
+      "key": "proteinmpnn",
+      "name": "ProteinMPNN",
+      "action": "created",
+      "number": 41,
+      "id": "D_kwDOVYipYs4ArBgx",
+      "url": "https://github.com/uibcdf/peptidemt/discussions/41",
+      "labels": [
+        "role:generation"
+      ],
+      "body_sha256": "c97da05ff86466515d1aaa580dce37398210104b0d9432089b69d13729da01b9",
+      "exact_native_readback": true
+    },
+    {
+      "key": "alphafold2_multimer",
+      "name": "AlphaFold2 / Multimer",
+      "action": "created",
+      "number": 42,
+      "id": "D_kwDOVYipYs4ArBgy",
+      "url": "https://github.com/uibcdf/peptidemt/discussions/42",
+      "labels": [
+        "role:prediction"
+      ],
+      "body_sha256": "d78a179b3294348d1560cf330b4e9bf293be797cc0572ebf77d6a8f77c5ff497",
+      "exact_native_readback": true
+    },
+    {
+      "key": "boltzgen",
+      "name": "BoltzGen",
+      "action": "created",
+      "number": 43,
+      "id": "D_kwDOVYipYs4ArBgz",
+      "url": "https://github.com/uibcdf/peptidemt/discussions/43",
+      "labels": [
+        "role:generation"
+      ],
+      "body_sha256": "62ce8a32dea3d9c3140619ed45903e08754aa68ea13c0d2e3676c53f0e0b4fe2",
+      "exact_native_readback": true
+    },
+    {
+      "key": "rfdiffusion2",
+      "name": "RFdiffusion2",
+      "action": "created",
+      "number": 44,
+      "id": "D_kwDOVYipYs4ArBg0",
+      "url": "https://github.com/uibcdf/peptidemt/discussions/44",
+      "labels": [
+        "role:generation"
+      ],
+      "body_sha256": "d4c6e65beffb3ea2f1f5d32bdb6b2539583aabc7f986e3de3249ccfe5978eeea",
+      "exact_native_readback": true
+    },
+    {
+      "key": "rfdiffusion3",
+      "name": "RFdiffusion3",
+      "action": "created",
+      "number": 45,
+      "id": "D_kwDOVYipYs4ArBg1",
+      "url": "https://github.com/uibcdf/peptidemt/discussions/45",
+      "labels": [
+        "role:generation"
+      ],
+      "body_sha256": "994b1ff7deb3896843941adc80f6698bcab0de2bbcdbe7b5af5d18bf170d7a88",
+      "exact_native_readback": true
+    },
+    {
+      "key": "alphaproteo",
+      "name": "AlphaProteo",
+      "action": "created",
+      "number": 46,
+      "id": "D_kwDOVYipYs4ArBg2",
+      "url": "https://github.com/uibcdf/peptidemt/discussions/46",
+      "labels": [
+        "role:generation"
+      ],
+      "body_sha256": "62ec6b528acd17937d8dcec96c8264f8efabd2247687756ceb388f25e68626be",
+      "exact_native_readback": true
+    },
+    {
+      "key": "boltzdesign1",
+      "name": "BoltzDesign1",
+      "action": "created",
+      "number": 47,
+      "id": "D_kwDOVYipYs4ArBg3",
+      "url": "https://github.com/uibcdf/peptidemt/discussions/47",
+      "labels": [
+        "role:generation",
+        "role:search"
+      ],
+      "body_sha256": "0ac5b8b25f26930e598c507d54a9010c04f3ab50bc0a1e5502241b95f9be792b",
+      "exact_native_readback": true
+    },
+    {
+      "key": "chroma",
+      "name": "Chroma",
+      "action": "created",
+      "number": 48,
+      "id": "D_kwDOVYipYs4ArBg5",
+      "url": "https://github.com/uibcdf/peptidemt/discussions/48",
+      "labels": [
+        "role:generation"
+      ],
+      "body_sha256": "808a6172fd521cddb7fdeed3fc74e33bd1573cbb8d11c9246769377741f249c4",
+      "exact_native_readback": true
+    },
+    {
+      "key": "rfantibody",
+      "name": "RFantibody",
+      "action": "created",
+      "number": 49,
+      "id": "D_kwDOVYipYs4ArBg6",
+      "url": "https://github.com/uibcdf/peptidemt/discussions/49",
+      "labels": [
+        "role:generation"
+      ],
+      "body_sha256": "c08dd0f7bfe32701274727dd56192464af7eaa40d04cbb68b97a5bc922df4115",
+      "exact_native_readback": true
+    },
+    {
+      "key": "diffab",
+      "name": "DiffAb",
+      "action": "created",
+      "number": 50,
+      "id": "D_kwDOVYipYs4ArBg7",
+      "url": "https://github.com/uibcdf/peptidemt/discussions/50",
+      "labels": [
+        "role:generation",
+        "role:prediction"
+      ],
+      "body_sha256": "c1eba80c227d5009023001cd9e5aef2c2b0066dfc6b9704b2940455bc47940ce",
+      "exact_native_readback": true
+    },
+    {
+      "key": "pepmlm",
+      "name": "PepMLM",
+      "action": "created",
+      "number": 51,
+      "id": "D_kwDOVYipYs4ArBg9",
+      "url": "https://github.com/uibcdf/peptidemt/discussions/51",
+      "labels": [
+        "role:generation"
+      ],
+      "body_sha256": "95ce27e6741a6c5c1bb9d034997aa306f8dcef8ac7e8e6a4100f80c5f72570e8",
+      "exact_native_readback": true
+    },
+    {
+      "key": "pepprclip",
+      "name": "PepPrCLIP",
+      "action": "created",
+      "number": 52,
+      "id": "D_kwDOVYipYs4ArBg-",
+      "url": "https://github.com/uibcdf/peptidemt/discussions/52",
+      "labels": [
+        "role:generation",
+        "role:search"
+      ],
+      "body_sha256": "ce5e81eb73fe311295ef5802093b7a28324a2715e357d1c108317402701f648d",
+      "exact_native_readback": true
+    },
+    {
+      "key": "evobind2",
+      "name": "EvoBind2",
+      "action": "created",
+      "number": 53,
+      "id": "D_kwDOVYipYs4ArBg_",
+      "url": "https://github.com/uibcdf/peptidemt/discussions/53",
+      "labels": [
+        "role:generation",
+        "role:search"
+      ],
+      "body_sha256": "4ede19fe72a22275bfdada97c1e7133850dfaa2e366343519637fd8ccf668609",
+      "exact_native_readback": true
+    },
+    {
+      "key": "diffpepbuilder",
+      "name": "DiffPepBuilder",
+      "action": "created",
+      "number": 54,
+      "id": "D_kwDOVYipYs4ArBhA",
+      "url": "https://github.com/uibcdf/peptidemt/discussions/54",
+      "labels": [
+        "role:generation"
+      ],
+      "body_sha256": "a320f7e8e95d88c35dbdd182565216ed929c9a46b8b9a20731cc6f04dec4e6a8",
+      "exact_native_readback": true
+    },
+    {
+      "key": "rfpeptides",
+      "name": "RFpeptides",
+      "action": "created",
+      "number": 55,
+      "id": "D_kwDOVYipYs4ArBhC",
+      "url": "https://github.com/uibcdf/peptidemt/discussions/55",
+      "labels": [
+        "role:generation"
+      ],
+      "body_sha256": "4abba66c63ba1bf9e0fd3474ae56f535864a7c050a092159a8ce2ad0c92593b1",
+      "exact_native_readback": true
+    },
+    {
+      "key": "pepglad",
+      "name": "PepGLAD",
+      "action": "created",
+      "number": 56,
+      "id": "D_kwDOVYipYs4ArBhE",
+      "url": "https://github.com/uibcdf/peptidemt/discussions/56",
+      "labels": [
+        "role:generation",
+        "role:prediction"
+      ],
+      "body_sha256": "1923af8860e290088321fd5fc2ff26ae9842c400a173e139e58e0d9023c3c7f1",
+      "exact_native_readback": true
+    },
+    {
+      "key": "pepflow_li2024",
+      "name": "PepFlow (Li et al., ICML 2024)",
+      "action": "created",
+      "number": 57,
+      "id": "D_kwDOVYipYs4ArBhF",
+      "url": "https://github.com/uibcdf/peptidemt/discussions/57",
+      "labels": [
+        "role:generation"
+      ],
+      "body_sha256": "b7629c68fbbcbb2001c5ea4a8998daaf5f33e206ab2f58eca8503c02e870f647",
+      "exact_native_readback": true
+    },
+    {
+      "key": "bond_pep",
+      "name": "BOND-PEP",
+      "action": "created",
+      "number": 58,
+      "id": "D_kwDOVYipYs4ArBhH",
+      "url": "https://github.com/uibcdf/peptidemt/discussions/58",
+      "labels": [
+        "role:generation"
+      ],
+      "body_sha256": "64fdee863f4f110bdd6361a076dcadd9c02cc56600fdb0a05c0a60dc356fcfad",
+      "exact_native_readback": true
+    },
+    {
+      "key": "peptune",
+      "name": "PepTune",
+      "action": "created",
+      "number": 59,
+      "id": "D_kwDOVYipYs4ArBhI",
+      "url": "https://github.com/uibcdf/peptidemt/discussions/59",
+      "labels": [
+        "role:generation",
+        "role:search"
+      ],
+      "body_sha256": "c8f2a2f30b25e2a5ce397e349b4d8af0d5b1763b9c5fea73c96bf49f21a75289",
+      "exact_native_readback": true
+    }
+  ],
+  "index_comment": {
+    "id": "DC_kwDOVYipYs4BKhRx",
+    "url": "https://github.com/uibcdf/peptidemt/discussions/9#discussioncomment-19534961",
+    "body_sha256": "5d768dfdd63c1d6e121c6c8606f214ca5f1db5e33b444fcd491457bc74322cb4",
+    "exact_native_readback": true
+  },
+  "search_observation": {
+    "status": "observed",
+    "returncode": 0,
+    "results": {
+      "generation": {
+        "count": 27,
+        "numbers": [
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          39,
+          40,
+          41,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59
+        ],
+        "complete_page": true
+      },
+      "prediction": {
+        "count": 8,
+        "numbers": [
+          14,
+          22,
+          23,
+          24,
+          25,
+          42,
+          50,
+          56
+        ],
+        "complete_page": true
+      },
+      "optimization": {
+        "count": 7,
+        "numbers": [
+          22,
+          26,
+          40,
+          47,
+          52,
+          53,
+          59
+        ],
+        "complete_page": true
+      },
+      "models": {
+        "count": 37,
+        "numbers": [
+          9,
+          10,
+          11,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59
+        ],
+        "complete_page": true
+      }
+    }
+  },
+  "local_record": "devguide/target_binder_resource_cards.md"
+}

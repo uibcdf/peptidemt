@@ -1,0 +1,45 @@
+{
+  "date": "2026-11-12",
+  "parent_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "authority": "Investigator explicitly requests review/improvement of the draft and publication of our reply in BindingMT #112.",
+  "status": "Revised favorable consumer response published and verified by exact native comment readback.",
+  "publication": {
+    "id": 6817091832,
+    "url": "https://github.com/uibcdf/bindingmt/issues/112#issuecomment-6817091832",
+    "issue_url": "https://api.github.com/repos/uibcdf/bindingmt/issues/112",
+    "created_at": "2026-11-12T07:02:17Z",
+    "body_matches": true,
+    "attribution_present": true,
+    "right_issue": true
+  },
+  "body_sha256": "a68337f5498a7b1f6361d7f0c83ffd08e74fe675dfe35085ae08d3add80e9815",
+  "original_draft_sha256": "320ac67da86265b53ccb2cc55b1fe99d237144542f45e4561e1092a30ec0eadd",
+  "body_words": 871,
+  "reviewed_design_commit": "204f8120e60be4ac7b6272b46afc940c5ab703a2",
+  "attribution": {
+    "project": "PeptideMT",
+    "repository": "https://github.com/uibcdf/peptidemt"
+  },
+  "latest_owner_inputs": [
+    "https://github.com/uibcdf/bindingmt/issues/112#issuecomment-6816948272",
+    "https://github.com/uibcdf/bindingmt/issues/112#issuecomment-6817022945"
+  ],
+  "refinements": [
+    "Explicitly account for the latest TopoMT and PharmacophoreMT follow-ups.",
+    "Reserve the reference peptide pose for evaluation in both K and N; distinguish permitted K localization from withheld N localization.",
+    "Recognize that TopoMT has supplied an exact saved PISA candidate, public reader and reported-contact footprint operation.",
+    "Add completed zero-interface analysis evidence and separate unknown/failure/mapping/contradiction controls.",
+    "Retain original-provider support definitions, saved replay attribution, source-review limits and independently qualified later consumers."
+  ],
+  "consumer_cases": [
+    "Distinct permitted K/N exports with the reference peptide pose evaluation-only in both",
+    "Native/derived chemistry with generated and moved-existing-member controls",
+    "Interpretable pose comparisons with explicit changed-criterion/coverage/partner policy"
+  ],
+  "first_route_recommendation": "Recognize TopoMT already supplies the frozen PISA record/source, reader and reported-contact footprint candidate; support bounded receiving with analysis-level completed-zero controls.",
+  "limits": "Favorable design feedback is not a frozen schema/class, executed integration, scientific acceptance or new run budget. Exact MDM2 site and later owner/provider/consumer receiving remain pending. BindingSite #111 retains independence.",
+  "scope": "One authorized new public comment. No existing issue/comment body, label or owner source/environment changed.",
+  "disclosure": "Public-source scientific/architectural contribution; no private inventory, host details, receipts or attachments published.",
+  "new_scientific_execution": [],
+  "preservation": "Historical custody, prior native/scientific receipts, accepted artifacts and concurrent work retained."
+}

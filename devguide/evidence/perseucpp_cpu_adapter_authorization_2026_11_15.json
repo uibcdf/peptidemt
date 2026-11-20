@@ -1,0 +1,47 @@
+{
+  "decision": "D70",
+  "date_local": "2026-11-15",
+  "recorded_at_utc": "2026-11-15T06:30:46.127210+00:00",
+  "owner_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "authority": "Investigator continua immediately after D69 identifies built-in isolated modern CPU adapter as the next concrete step. Commission the existing-source/native-contract adapter, model-free tests/worker receiving and one bounded real public-route qualification against retained D68 output. D49 delegates routine resource limits and diagnosed retries. Historical runtime is not a prerequisite.",
+  "scope": [
+    "Explicit exact-identity source/model/runtime bundle and built-in isolated CPU adapter through existing assess/AssessmentSet.",
+    "Preserve original source/features/prediction semantics, unique-view dispatch and complete occurrence fan-out, conditional/empty/partial outcomes, exact raw data and started/completed ledgers.",
+    "Reuse public execution/limits and existing supervision, availability/diagnostics/attribution infrastructure.",
+    "Model-free source/stand-in and actual installed-layout preflight before real artifact use.",
+    "Private frozen worker layout from current source with existing shared dependencies, no original environment modification.",
+    "One real case: original D68 four unique canonical views plus duplicate occurrences, two exact model loads, one CPP batch/four rows and one efficiency batch/up to four rows; compare retained native output, no new scientific campaign.",
+    "Fresh provider-free replay, English documentation/checkpoint and private receipt."
+  ],
+  "exclusions": [
+    "Descriptor/scientific chemistry/preprocessing repair, retraining/fitting/GPU, new provider family/target, historical equivalence/calibration/scientific resource admission or selection policy",
+    "Original fork/models/accepted sources/receipts/environments modification",
+    "Publications, external/remote fork/commit/push/release/contact"
+  ],
+  "limits": {
+    "wall_seconds": 180,
+    "cpu_seconds": 120,
+    "address_space_bytes": 8589934592,
+    "rss_stop_bytes": 2147483648,
+    "max_output_bytes": 201326592,
+    "cpu_ids": [
+      0
+    ],
+    "threads": 1,
+    "nice": 10,
+    "min_available_memory_bytes": 8589934592,
+    "min_free_disk_bytes": 8589934592
+  },
+  "real_case_initial_limits": {
+    "model_deserializations": 2,
+    "CPP_batches": 1,
+    "CPP_unique_rows": 4,
+    "efficiency_batches_max": 1,
+    "efficiency_unique_rows_max": 4,
+    "sequence_stage_evaluations_max": 8,
+    "source_reference": "Retained exact D68 native case; duplication is receiving projection, not new unique predictions."
+  },
+  "model_free_limits": "Same CPU/thread/host reserve/VA; tests use 512 MiB RSS stop and no real assets. Temporary worker-layout bytes bounded separately within 192 MiB; native calls retain explicit output bounds.",
+  "D59_remaining": 0,
+  "D63_remaining": 0
+}

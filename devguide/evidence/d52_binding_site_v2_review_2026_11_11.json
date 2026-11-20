@@ -1,0 +1,105 @@
+{
+  "date_local": "2026-11-11",
+  "reviewed_at_utc": "2026-11-12 03:54:54 UTC",
+  "authority": "Investigator steers attention to BindingMT #111 second proposal; continued D52 documentary consumer review and standing English devguide upkeep.",
+  "parent_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "owner_issue": "https://github.com/uibcdf/bindingmt/issues/111",
+  "status": "Audited revision-2 documentary review delivered; no shared API acceptance or executed consumer qualification.",
+  "reviewed_commit": "c299cd5cfacd737f785d65814da026f63bdbb777",
+  "baseline_revision_1": "0ab5102e9221f42894a22dc27a0ee4570923d8d9",
+  "initial_revision_2_not_used_as_current": "54cfab985fd79c9e10922d412b068048412f1d0a",
+  "delivery_comment": {
+    "url": "https://github.com/uibcdf/bindingmt/issues/111#issuecomment-6813017207",
+    "updated_at": "2026-11-12T03:46:54Z"
+  },
+  "source_files": [
+    {
+      "path": "devguide/binding_site_design.md",
+      "url": "https://github.com/uibcdf/bindingmt/blob/c299cd5cfacd737f785d65814da026f63bdbb777/devguide/binding_site_design.md",
+      "sha256": "42a234039bd72f13627843872858f8cf29894242802cec1be0dce433e92a3af3"
+    },
+    {
+      "path": "devguide/binding_site_review.md",
+      "url": "https://github.com/uibcdf/bindingmt/blob/c299cd5cfacd737f785d65814da026f63bdbb777/devguide/binding_site_review.md",
+      "sha256": "8544ba549676ecedaf6f9805b947b0dbb455775c1a5d782428233f9adf1ecb16"
+    },
+    {
+      "path": "devguide/examples/binding_site_review/manifest.json",
+      "url": "https://github.com/uibcdf/bindingmt/blob/c299cd5cfacd737f785d65814da026f63bdbb777/devguide/examples/binding_site_review/manifest.json",
+      "sha256": "3005888b4ca8ceb6c3a4f0dfbf9e6cf0f8e078d5352ffa9267500cb61f339c2a"
+    },
+    {
+      "path": "devguide/examples/binding_site_review/annotation.json",
+      "url": "https://github.com/uibcdf/bindingmt/blob/c299cd5cfacd737f785d65814da026f63bdbb777/devguide/examples/binding_site_review/annotation.json",
+      "sha256": "16e94ab82e75f5be964e7539a8d760ebb0407b12ad60eb6cff4444a160bf5875"
+    },
+    {
+      "path": "devguide/examples/binding_site_review/provider_center.json",
+      "url": "https://github.com/uibcdf/bindingmt/blob/c299cd5cfacd737f785d65814da026f63bdbb777/devguide/examples/binding_site_review/provider_center.json",
+      "sha256": "6bae3d3a99665aa24bf8ca40a5e8c2b3251d5a234c59994d7abdd9e1f58e7627"
+    },
+    {
+      "path": "devguide/examples/binding_site_review/resolved_region.json",
+      "url": "https://github.com/uibcdf/bindingmt/blob/c299cd5cfacd737f785d65814da026f63bdbb777/devguide/examples/binding_site_review/resolved_region.json",
+      "sha256": "b0195943624ef6b4efd81dd117c3dca2224d3f19a1506af490a88543b4b2562b"
+    }
+  ],
+  "review_scope": "Full fourteen-section design, seven-section audit, manifest and all three authored JSON specimens read.",
+  "peptidemt_requests": [
+    {
+      "id": "R1",
+      "status": "Addressed in design",
+      "coverage": "Normal definition/evidence factories and immutable operations, complete public example and exact old/new claim association."
+    },
+    {
+      "id": "R2",
+      "status": "Addressed in design; owner receiving pending",
+      "coverage": "Scoped descriptors/checks and worked requested/resolved/exported maps, gaps/insertion codes, extraction/permutation, generated members and honest caller guarantees."
+    },
+    {
+      "id": "R3",
+      "status": "Addressed in design; consumer control pending",
+      "coverage": "Final supplied/absent payload case with evaluation references; export/submission distinguished from internal execution/influence/enforcement."
+    },
+    {
+      "id": "R4",
+      "status": "Addressed in design; provider receiving later",
+      "coverage": "Direct non-box region exchange and explicit future restraint/placement profiles under #109/#110."
+    }
+  ],
+  "material_scope_refinement": "Definitions and structural scope are distinct from per-structure realizations/ensemble coverage. Ordinary coordinates stay in MolSysMT; no second trajectory serializer or implicit snapshot. This refinement remains design, not a new PeptideMT scientific operation.",
+  "remaining_decisions": [
+    "Minimal exercised MolSysMT source/state/map guarantees",
+    "PeptideMT permitted-input specification for case P and still-open exact MDM2 P1-B",
+    "Independent small source-pinned B/C receiving examples with TopoMT/PharmacophoreMT",
+    "Structural/ensemble reference semantics and shared acceptance/adoption without making all dynamic operations core prerequisites"
+  ],
+  "practical_limit": "PharmacophoreMT initial capture profile caps total source atoms at 256, not selected atoms; it must not be assumed received for the whole 1YCR-derived case.",
+  "selective_checks": {
+    "scope": "JSON syntax, exact public-file bytes and authored-evidence labels only. No BindingMT schema/API or quantity/molecular/model execution.",
+    "specimens": [
+      {
+        "path": "annotation.json",
+        "sha256_matches": true,
+        "declared_evidence_level": "proposed_example_not_runtime_output"
+      },
+      {
+        "path": "provider_center.json",
+        "sha256_matches": true,
+        "declared_evidence_level": "proposed_example_not_runtime_output"
+      },
+      {
+        "path": "resolved_region.json",
+        "sha256_matches": true,
+        "declared_evidence_level": "proposed_example_not_runtime_output"
+      }
+    ],
+    "manifest_declared_scientific_executions": 0
+  },
+  "verification_limit": "JSON parsing and exact manifest bytes do not validate a released BindingMT schema, execute the API/sketches/quantity codec or qualify molecular/provider behavior.",
+  "recommendation": "Acknowledge documentary coverage of all four requests and progress toward bounded agreed profiles. No broad redesign identified; actual owner/API receiving still required.",
+  "publications": [],
+  "molecular_model_or_scientific_execution": [],
+  "owner_source_or_environment_changes": [],
+  "preservation": "All historical native/source/publication receipts and accepted scientific artifacts retained; no acceptance identity rewritten."
+}

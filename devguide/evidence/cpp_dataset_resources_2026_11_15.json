@@ -1,0 +1,417 @@
+{
+  "date_local": "2026-11-15",
+  "owner_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "status": "Resource investigation delivered for discussion before further CPP predictor tests; no dataset, benchmark or training adoption.",
+  "authority": "Investigator requests accessible CPP positive/negative databases and predictor training/evaluation directories before further LightCPPgen/PerseuCPP tests. English design-source upkeep is authorized.",
+  "future_direction": "Important literature datasets for peptide-family training/evaluation and later calibration/retraining; no integration, fit procedure or execution commissioned.",
+  "recommendation": "CPPsite3 positive/context catalogue plus a source/assay/chemistry dossier for historical experimental-negative leads, prioritizing Sanders 2011b, before cohort discussion.",
+  "passive_receiving": {
+    "public_text_files": 21,
+    "total_bytes": 7965255,
+    "pinned_files_matching_Git_blob_and_size": 10,
+    "source_bytes_private": true
+  },
+  "resource_sources": [
+    {
+      "name": "CPPsite3",
+      "url": "https://webs.iiitd.edu.in/raghava/cppsite3/",
+      "doi": "10.1016/j.drudis.2025.104421",
+      "repository": "raghavagps/CPPsite3",
+      "commit": "f6cccf8b316720c43fbcbeee172c3db8fc512b35",
+      "file": "cppsite3_main1.csv",
+      "Git_blob": "dd1343a40d113ce214842258361e0b4fe4628af7",
+      "Zenodo_DOI": "10.5281/zenodo.20065423",
+      "license": "MIT declared by repository and received Zenodo metadata; archived ZIP not downloaded/verified."
+    },
+    {
+      "name": "CellPPD historical releases",
+      "url": "https://webs.iiitd.edu.in/raghava/cellppd/dataset.php",
+      "repository": "raghavagps/CellPPD",
+      "commit": "4708e09d5a28cc9d843b3bf70c7d1ec93e79d881",
+      "primary_DOIs": [
+        "10.1371/journal.pcbi.1002101",
+        "10.1007/s10989-005-9393-1",
+        "10.1016/j.addr.2007.09.003",
+        "10.2174/157340910791202478"
+      ],
+      "license": "Repository MIT declaration does not establish terms of every original web list or article; H\u00e4llbrink article CC BY-NC 2.0."
+    },
+    {
+      "name": "MLCPP2.0",
+      "url": "https://balalab-skku.org/mlcpp2/download/",
+      "doi": "10.1016/j.jmb.2022.167604",
+      "scope": "Actual Layer 1 text received; Layer 2 only observed links; explicit data licence unverified."
+    },
+    {
+      "name": "LightCPPgen",
+      "repository": "gabribg88/LightCPPgen",
+      "commit": "4834b0744bb70126e165968bfd110d252eead66a",
+      "scope": "Four exact data files plus passive workflow-source/issue inspection; one independent target conflict unresolved."
+    },
+    {
+      "name": "PerseuCPP",
+      "repository": "goalmeida05/PERSEU",
+      "commit": "e838b63fdb8125ac155048e75ef7df00b03e059b",
+      "scope": "Training matrix/four validation files received; original final paper reused read-only; exact fitted-artifact lineage remains partial."
+    },
+    {
+      "name": "CPP924",
+      "doi": "10.1186/s12864-017-4128-1",
+      "scope": "Primary Methods report random negatives; received provider subsets not full original benchmark."
+    },
+    {
+      "name": "CPP1708/GraphCPP",
+      "repository": "attilaimre99/CPP1708",
+      "commit": "76efa75349fab0f32991839c88b775dbfa1d4a4f",
+      "doi": "10.1111/bph.17388",
+      "scope": "SMILES file listings/README and primary indexed Methods; full split files and dataset terms unreceived."
+    },
+    {
+      "name": "CPP2Vec",
+      "repository": "SSvolou/CPP2Vec",
+      "commit": "49c8f058ca6d8b95b1fc005ad7d38fda281ed3df",
+      "doi": "10.1371/journal.pcbi.1014118",
+      "scope": "Primary Methods and directories read; file bytes not received; code Apache-2.0, source data terms separate."
+    },
+    {
+      "name": "CPP Knowledge Graph",
+      "repository": "bio-ontology-research-group/Cell-penetrating-peptides",
+      "commit": "c374261711551193afa3a35244734be94a22d200",
+      "doi": "10.1038/s41597-026-08110-5",
+      "url": "https://cppkg.bio2vec.net/dataset/",
+      "scope": "Primary descriptor/index, dashboard/source inspected; dataset CC BY 4.0; full graph, download integrity and live query unreceived."
+    },
+    {
+      "name": "CellPPD-Mod",
+      "repository": "raghavagps/CellPPD-Mod",
+      "commit": "bed0203f3ae71eb733d8021aac6b60caf6394566",
+      "doi": "10.3389/fmicb.2018.00725",
+      "scope": "Primary Methods versus README counts disagree; variant/terms unresolved; no structure archive downloaded."
+    },
+    {
+      "name": "TPDB",
+      "url": "https://www.tpdb.cc/benchmark/download/",
+      "scope": "Help/download portal read; task-specific negatives, lineage, full split bytes and dataset licence unreceived."
+    },
+    {
+      "name": "PeptiVerse/PepLand",
+      "doi": "10.1038/s41467-026-74167-w",
+      "url": "https://huggingface.co/datasets/ChatterjeeLab/PeptiVerse_data/tree/main",
+      "scope": "Indexed primary Methods and data portal read; full corpus/embeddings not downloaded; explicit dataset terms unverified; CPP negatives UniProt-derived."
+    }
+  ],
+  "static_findings": {
+    "status": "completed_static_source_audit_with_unresolved_source_conflicts",
+    "scope": "Counts/schema/raw labels/literal source overlap only; no input/model/chemical receiving, feature generation, predictions, training, calibration, homology campaign or accepted benchmark.",
+    "CPPsite3": {
+      "records": 6788,
+      "unique_ids": 6788,
+      "unique_literal_pepseq_strings": 4285,
+      "fields": [
+        "id",
+        "pid",
+        "pepseq",
+        "pepnam",
+        "chiral",
+        "linear",
+        "source",
+        "cat",
+        "subcellocal",
+        "ntermod",
+        "ctermod",
+        "chmod",
+        "upef",
+        "proupmech",
+        "ivv",
+        "cellline",
+        "ivmodel",
+        "cargo",
+        "pat",
+        "len"
+      ],
+      "raw_chirality_counts": {
+        "L": 5183,
+        "D": 168,
+        "Modified": 1272,
+        "Mix": 32,
+        "L and D": 105,
+        "L ": 11,
+        "S": 3,
+        "R": 2,
+        "Retro-inverso (D)": 7,
+        "Retro-inverso (L)": 5
+      },
+      "binary_CPP_nonCPP_field_present": false,
+      "literal_historical_negative_strings_also_present_in_database": 14,
+      "interpretation": "Annotations/sequence-string identity only, not independently sampled chemical entities or universally positive/negative truth. Canonical letters do not resolve chirality/caps/cargo."
+    },
+    "CellPPD_historical_releases": {
+      "sanders_2011b": {
+        "positive_rows": 111,
+        "negative_rows": 34,
+        "unique_positive_literal_strings": 111,
+        "unique_negative_literal_strings": 34,
+        "source_positive_and_negative_literal_overlap": 0
+      },
+      "dobchev": {
+        "positive_rows": 74,
+        "negative_rows": 24,
+        "unique_positive_literal_strings": 74,
+        "unique_negative_literal_strings": 24,
+        "source_positive_and_negative_literal_overlap": 3
+      },
+      "hansen": {
+        "positive_rows": 66,
+        "negative_rows": 19,
+        "unique_positive_literal_strings": 66,
+        "unique_negative_literal_strings": 19,
+        "source_positive_and_negative_literal_overlap": 0
+      },
+      "hallbrink": {
+        "positive_rows": 53,
+        "negative_rows": 16,
+        "unique_positive_literal_strings": 53,
+        "unique_negative_literal_strings": 16,
+        "source_positive_and_negative_literal_overlap": 0
+      }
+    },
+    "CellPPD_negative_literal_overlap_matrix": {
+      "sanders_2011b": {
+        "sanders_2011b": 34,
+        "dobchev": 15,
+        "hansen": 19,
+        "hallbrink": 16
+      },
+      "dobchev": {
+        "sanders_2011b": 15,
+        "dobchev": 24,
+        "hansen": 13,
+        "hallbrink": 9
+      },
+      "hansen": {
+        "sanders_2011b": 19,
+        "dobchev": 13,
+        "hansen": 19,
+        "hallbrink": 8
+      },
+      "hallbrink": {
+        "sanders_2011b": 16,
+        "dobchev": 9,
+        "hansen": 8,
+        "hallbrink": 16
+      }
+    },
+    "historical_source_positive_negative_literal_overlap_union": 3,
+    "MLCPP2_LightCPP_fasta": {
+      "MLCPP2_official_training.txt": {
+        "literal_records": 1146,
+        "header_label_counts": {
+          "Positive": 573,
+          "Negative": 573
+        },
+        "unique_literal_sequence_strings": 1146,
+        "sha256": "4540306db9193c3061b55f0d4438753ec45440899bd4722b24bec281c51b79f1",
+        "layout": "Observed exactly two lines per record; raw case/symbols retained, no biological admission."
+      },
+      "MLCPP2_official_independent.txt": {
+        "literal_records": 2341,
+        "header_label_counts": {
+          "Positive": 157,
+          "Negative": 2184
+        },
+        "unique_literal_sequence_strings": 2341,
+        "sha256": "98dba8d5fdcb46c6bceb3c2731ddb0a119971b9b7019bb57d222251764b13b99",
+        "layout": "Observed exactly two lines per record; raw case/symbols retained, no biological admission."
+      },
+      "LightCPP_MLCPP2_Training.fasta": {
+        "literal_records": 1146,
+        "header_label_counts": {
+          "Positive": 573,
+          "Negative": 573
+        },
+        "unique_literal_sequence_strings": 1146,
+        "sha256": "4540306db9193c3061b55f0d4438753ec45440899bd4722b24bec281c51b79f1",
+        "layout": "Observed exactly two lines per record; raw case/symbols retained, no biological admission."
+      },
+      "LightCPP_MLCPP2_Independent.fasta": {
+        "literal_records": 2341,
+        "header_label_counts": {
+          "Positive": 157,
+          "Negative": 2184
+        },
+        "unique_literal_sequence_strings": 2341,
+        "sha256": "98dba8d5fdcb46c6bceb3c2731ddb0a119971b9b7019bb57d222251764b13b99",
+        "layout": "Observed exactly two lines per record; raw case/symbols retained, no biological admission."
+      }
+    },
+    "LightCPP_label_file_counts": {
+      "Training": {
+        "1": 573,
+        "0": 573
+      },
+      "Independent": {
+        "1": 158,
+        "0": 2183
+      }
+    },
+    "LightCPP_FASTA_header_CSV_label_conflicts": {
+      "Training": {
+        "mismatch_count": 0,
+        "disagreements": [],
+        "source_resolution": "Unknown; preserve both original claims, no correction or accepted label/cohort."
+      },
+      "Independent": {
+        "mismatch_count": 1,
+        "disagreements": [
+          {
+            "source_row_0based": 1618,
+            "FASTA_header": ">Negative_1464",
+            "FASTA_header_class": "0",
+            "CSV_value": "1"
+          }
+        ],
+        "source_resolution": "Unknown; preserve both original claims, no correction or accepted label/cohort."
+      }
+    },
+    "Perseu_training": {
+      "records": 1934,
+      "columns": 837,
+      "label_counts": {
+        "0": 967,
+        "1": 967
+      },
+      "unique_literal_sequence_strings": 1934,
+      "source": "Pinned Datasets/First-layer/train.csv, no proof that exact root artifact was fit on every row."
+    },
+    "Perseu_validation_files": {
+      "CPP924_VAL_NEG": {
+        "records": 98,
+        "header_present": true,
+        "label_counts": {
+          "0": 98
+        },
+        "unique_literal_sequence_strings": 98
+      },
+      "CPP924_VAL_POS": {
+        "records": 85,
+        "header_present": true,
+        "label_counts": {
+          "1": 85
+        },
+        "unique_literal_sequence_strings": 85
+      },
+      "MLCPP20_VAL_NEG": {
+        "records": 2184,
+        "header_present": false,
+        "label_counts": {
+          "0": 2184
+        },
+        "unique_literal_sequence_strings": 2184
+      },
+      "MLCPP20_VAL_POS": {
+        "records": 157,
+        "header_present": true,
+        "label_counts": {
+          "1": 157
+        },
+        "unique_literal_sequence_strings": 157
+      }
+    },
+    "declared_training_file_literal_overlap": 738,
+    "training_sets_same_literal_strings": false,
+    "training_label_agreement_on_shared_strings": true,
+    "exact_negative_file_exposure": {
+      "sanders_2011b": {
+        "source_negative_literal_strings": 34,
+        "in_LightCPP_published_training": 8,
+        "in_LightCPP_published_independent": 1,
+        "in_Perseu_published_train_matrix": 11,
+        "not_in_either_inspected_training_file": 20,
+        "not_in_inspected_training_or_shared_test_files": 20
+      },
+      "dobchev": {
+        "source_negative_literal_strings": 24,
+        "in_LightCPP_published_training": 6,
+        "in_LightCPP_published_independent": 1,
+        "in_Perseu_published_train_matrix": 9,
+        "not_in_either_inspected_training_file": 13,
+        "not_in_inspected_training_or_shared_test_files": 13
+      },
+      "hansen": {
+        "source_negative_literal_strings": 19,
+        "in_LightCPP_published_training": 6,
+        "in_LightCPP_published_independent": 1,
+        "in_Perseu_published_train_matrix": 10,
+        "not_in_either_inspected_training_file": 7,
+        "not_in_inspected_training_or_shared_test_files": 7
+      },
+      "hallbrink": {
+        "source_negative_literal_strings": 16,
+        "in_LightCPP_published_training": 6,
+        "in_LightCPP_published_independent": 1,
+        "in_Perseu_published_train_matrix": 7,
+        "not_in_either_inspected_training_file": 7,
+        "not_in_inspected_training_or_shared_test_files": 7
+      },
+      "union_of_four_source_negative_string_sets": {
+        "source_negative_rows_total": 93,
+        "unique_literal_sequence_strings": 43,
+        "in_LightCPP_published_training": 8,
+        "in_LightCPP_published_independent": 1,
+        "in_Perseu_published_train_matrix": 11,
+        "not_in_either_inspected_training_file": 29,
+        "not_in_inspected_training_or_shared_test_files": 29
+      }
+    },
+    "official_MLCPP_LightCPP_training_bytes_identical": true,
+    "official_MLCPP_LightCPP_independent_bytes_identical": true,
+    "Perseu_independent_fasta_matches_LightCPP_Git_blob": "ee62d106c37616e9131ed977cf29a101e8845f4b",
+    "Perseu_independent_second_download_avoided": true,
+    "CPPsite3_Zenodo": {
+      "id": 20065423,
+      "doi": "10.5281/zenodo.20065423",
+      "license": {
+        "id": "mit-license"
+      },
+      "files_metadata": [
+        {
+          "key": "whodevrajverma/CPPsite3-v1.zip",
+          "size": 982247,
+          "checksum": "md5:abc4686a76a9773b810e7cf1034cbc93"
+        }
+      ],
+      "archive_downloaded_or_verified": false
+    },
+    "scientific_operations": {
+      "models_features_predictions_calibration_training_GPU": 0
+    },
+    "source_identity_limits": "Published training/evaluation files establish conservative potential exposure, not the complete fitted history of either accepted binary. Absence and exact-byte differences do not establish homology or context independence."
+  },
+  "limits": [
+    "Literal raw string intersections are not chemical equivalence, homology independence or proof of exact fitted model history.",
+    "An experimentally negative result is assay/cell/chemistry/condition-specific. Low uptake, other function, random background and absent annotation do not establish universal non-CPP.",
+    "No unexposed 29-string cohort is accepted. Source-positive/negative and target/header conflicts are retained without repair.",
+    "The old CellPPD CPPsite3 high/low-uptake set is distinct from the modern CPPsite3 database.",
+    "Code repository licences do not establish all originating data/model redistribution terms; report notes incomplete primary access and licence scope."
+  ],
+  "execution": {
+    "new_models_loaded": 0,
+    "feature_calculations": 0,
+    "predictions": 0,
+    "metrics_recomputed": 0,
+    "fitting_calibration_training": 0,
+    "GPU": 0,
+    "network_prediction_service_queries": 0
+  },
+  "receiving_failure": "First static audit stops on actual FASTA/target disagreement; diagnosed retry enumerates unresolved original source claims, without relabelling or changing accepted resources.",
+  "resource_policy": {
+    "canonical_guide_blob": "e2bbfb36e2cd29d8afa09b21ec9716632d48d664",
+    "source": "https://github.com/uibcdf/molsyssuite/blob/main/devguide/resource_aware_execution.md",
+    "central_issue": "https://github.com/uibcdf/molsyssuite/issues/197",
+    "route": "Trusted local bounded serial direct profile for lightweight passive text work; no reservation/scheduler or whole-host containment claimed.",
+    "policy_rollout": "PeptideMT #61 / MolSysSuite #201 remains separate; no guide/workflow synchronization, new admission or base substitution."
+  },
+  "preservation": "D60/D71/D72, completed C1 raw values/spent ledgers, historical custody, concurrent work, sources and original environments retained. No commit/push, public attachment, issue/comment, author contact or release.",
+  "environment": "Destination named Python 3.14 operator and isolated accepted workers unchanged. OpenCASTp remains pending globally and is unnecessary for this data-only work.",
+  "next_step": "Discuss the resource report and a data-only row-evidence dossier before selecting chemistry/context/exposure-qualified cases or commissioning new tests. Future integration, calibration and retraining require concrete design and separate scope."
+}

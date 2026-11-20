@@ -1,0 +1,138 @@
+{
+  "date_local": "2026-11-15",
+  "recorded_at_utc": "2026-11-15T16:22:00.007049+00:00",
+  "owner_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "status": "Documentary D70 scientific-use follow-up delivered; experimental acceptance proposed, not approved. No new D-number/decision assigned.",
+  "authority": "Investigator continua after D70 completion identifies exact-route scientific-use/uncertainty review without another model run. Existing English devguide maintenance authority applies.",
+  "report": "devguide/perseucpp_scientific_use_review_2026_11_15.md",
+  "canonical_guide": {
+    "blob_sha": "c3ba41977e5dcf880d6379ab500fed66d5df65fc",
+    "content_sha256": "0188fee9330856bb1d40bdd5739c275a73471b602df20ba3a3f0ac8476677678"
+  },
+  "sources": [
+    {
+      "title": "Final PerseuCPP paper",
+      "doi": "10.1093/bioadv/vbaf213",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12462384/fullTextXML",
+      "bytes": 119437,
+      "sha256": "d9927b6d401a4c27899e287c0bda06bb11f6c104a239da5993556304bd02fdfd",
+      "scope": "Complete final article XML read; supplementary PDF and sequence-level dataset/assay records not received. Prior web PMC/publisher/EuropePMC surfaces failed; bounded stdlib official XML retrieval passed."
+    },
+    {
+      "title": "Pinned native source",
+      "url": "https://github.com/goalmeida05/PERSEU/blob/e838b63fdb8125ac155048e75ef7df00b03e059b/PERSEUcpp.py",
+      "commit": "e838b63fdb8125ac155048e75ef7df00b03e059b",
+      "scope": "Previously qualified guarded snapshot, original scientific function definitions unchanged; passive source/formula review, no import/execution."
+    },
+    {
+      "title": "MLCPP2.0 original publication",
+      "url": "https://doi.org/10.1016/j.jmb.2022.167604",
+      "scope": "Primary publisher-indexed context for heterogeneous cell assays and relative-control uptake; not complete record-level label receiving."
+    },
+    {
+      "title": "Official sklearn persistence guidance",
+      "url": "https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations",
+      "scope": "Cross-version estimator persistence unsupported; finite modern route evidence is a distinct claim."
+    }
+  ],
+  "current_owner_issue_read": {
+    "url": "https://github.com/uibcdf/peptidemt/issues/33",
+    "state": "open",
+    "updated_at": "2026-11-10T20:55:22Z",
+    "comments_received": 19,
+    "scope": "Existing owning issue and comments read; no issue/comment creation or exhaustive upstream inventory/absence claim."
+  },
+  "published_vs_received": {
+    "main_classifier_feature_count": {
+      "published": 522,
+      "received": 546,
+      "meaning": "Unresolved variant/artifact provenance, not proof of wrong artifact or permission to repair."
+    },
+    "atomic_normalization": {
+      "paper_description": "By chain length",
+      "native_source": "By total atom count after linear-peptide water loss",
+      "meaning": "Retain exact native trained convention; provenance gap, not automatically a numerical defect."
+    },
+    "efficiency_training_low_high": [
+      140,
+      140
+    ],
+    "efficiency_independent_low_high": [
+      40,
+      40
+    ],
+    "published_efficiency_AUC": {
+      "PerseuCPP": 0.69,
+      "MLCPP2": 0.708,
+      "meaning": "Author-reported comparison, not our benchmark or measured performance of these exact artifacts."
+    },
+    "passage_count_discrepancies": {
+      "MLCPP_negative": [
+        2170,
+        2184
+      ],
+      "CPP1708_negative": [
+        98,
+        96
+      ]
+    },
+    "overlap": "Authors describe held-out sequence exclusion; independent sequence/homology/assay-label audit not performed. Generated-negative lineage and cross-tool dependence remain.",
+    "feature_selection": "Nested selection inside each fold not established; do not assert leakage as diagnosed."
+  },
+  "proposed_disposition": {
+    "recommended": "A: exact native resource for exploratory CPP supporting evidence, conditional efficiency retained as auxiliary unvalidated hypothesis.",
+    "accepted_now": false,
+    "CPP": "Method-specific raw score/label, no inherited 522-feature benchmark metrics or calibrated biological probability.",
+    "efficiency": "Conditional High/Low composition-based hypothesis; no primary gate, optimization target, quantitative uptake/delivery or full-chemistry claim.",
+    "native_operation": "Both model artifacts still load; efficiency executes on positive CPP subset. Scientific-use distinction does not disable/modify stages or thresholds.",
+    "future_case": "Concrete new question, inputs/context/interpretation and bounded load/unique-sequence-stage ledger before execution; D49 delegates routine execution within commissioned scope.",
+    "other_options": [
+      "B: coequal design objectives not recommended with current endpoint/representation evidence.",
+      "C: technical-only status remains reasonable if experimental use under listed uncertainty is declined."
+    ]
+  },
+  "composition_invariance": "Inference from pinned five elemental features/formulas: same canonical composition/length permutations that both reach efficiency share its input representation. CPP scores/gating may differ. No new permutation/feature/model experiment.",
+  "preserved_boundaries": [
+    "Unsupported explicit parent chemistry remains unassessed, no deletion to pass profile. MolSysMT retains molecular mapping/preparation.",
+    "BindingMT/provider team waits and MDM2 chemistry unchanged.",
+    "D60 LightCPP acceptance remains exact; frozen D62/D63 and changed consumer identities are not interchangeable.",
+    "Existing selectors, M1\u2013M8, accepted AMP/HydrAMP resources and conditional CPP portfolio unchanged.",
+    "Historical runtime optional for a concrete future question, no automatic veto.",
+    "Terms unresolved; no upstream issue/comment or model redistribution authorized."
+  ],
+  "future_validation": "New independently sourced question/panel with source/assay/chemistry and overlap policy, genuine negatives, prespecified interpretation/denominators/uncertainty. No panel/size/metric/threshold/model runs selected here.",
+  "feedback": "Existing D65 upstream questions refined for 522/546 variant, header/normalization, training/labels and terms; retained in the authorized local record under existing #33. External publication/contact requires explicit permission.",
+  "scientific_execution": {
+    "model_deserializations": 0,
+    "native_feature_vectors": 0,
+    "prediction_rows": 0,
+    "training_fitting_GPU": false,
+    "new_scientific_cohort_acquisition": false,
+    "D70_prior_spent_loads_CPP_efficiency": [
+      4,
+      8,
+      4
+    ],
+    "D59_remaining": 0,
+    "D63_remaining": 0
+  },
+  "source_test_sha256_unchanged": {
+    "src/peptidemt/_assessment_process.py": "587a8b5875b154b3b86366a21104bb2cb349de9b6f77893fe7c7f6c44f323cae",
+    "src/peptidemt/lightcpp.py": "457009d0d15e30cdf69f6f9a0061ad778c4a7e0ce91b03525d51d5fc9c23183c",
+    "src/peptidemt/perseucpp.py": "7afc5c3d486fed5e42c076744aa2487cad886f87e14f3626b8fb8c5d70bce5fb",
+    "src/peptidemt/_perseucpp_worker.py": "dc1b179c9d30e2600b9276091f97f9e06a78b64547e5eea133ef366e60b1a241",
+    "src/peptidemt/perseucpp_receiving.py": "b21634c6318cdffe4743f257b8f0693fa4a9acfc27c3be739c1b97952e799567",
+    "src/peptidemt/__init__.py": "d1f37b5c3bd66bae3ccab61c271574963c8c31d8c8fe3096399329ff8414b62d",
+    "tests/test_perseucpp_execution.py": "11d08593ce8a84ce7e049be417bc9322e60997867d0e3d120d0a74dc8dfa4046"
+  },
+  "prior_D70_manifest": {
+    "sha256": "afd8f816f1a5fd8aae738f865b3e6b6bdc13b3e0584b2c707439342c1d61795c",
+    "files": 444
+  },
+  "publications_commits_environment_changes": false,
+  "limitations": [
+    "Final article received but SI/raw datasets/assay records not acquired; provenance questions remain.",
+    "No independent biological benchmark, calibration or historical equivalence.",
+    "Sanitized scientific review only; native outputs, host inventory and private receipts remain local."
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-11",
+  "status": "investigator-accepted D52 scientific integration direction; specific implementation/execution pending",
+  "parent_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "authority": "Explicit investigator instruction in the current discussion; paraphrased without publishing raw conversation.",
+  "accepted_direction": [
+    "Do not exclude a provider solely because its native representation lacks complete target chemistry.",
+    "Use full chemical representation directly where the provider supports it.",
+    "Otherwise retain the native prediction and known limitations, then work toward the declared full target chemistry through completion, suitable refinement and/or complete-system evaluation.",
+    "The desired final scientific endpoint remains predictions on the chemically complete target system."
+  ],
+  "receiving_obligations_under_existing_contracts": [
+    "Preserve exact native inputs, outputs, identities, scores/confidence and representation limitations.",
+    "Use owner-supported operations and explicit mappings for removed/generated atoms and coordinate changes.",
+    "Distinguish completion from refinement and scientific validation; preserve intermediate failures.",
+    "Keep original confidence/score attribution; derivatives do not automatically inherit it."
+  ],
+  "unchanged": [
+    "Approved 1YCR chemical hypothesis and uncertainties",
+    "MolSysMT-team ownership/wait",
+    "MolI/Praxis distributed architecture",
+    "D35-D36/M1-M8 and previous scientific acceptances",
+    "Historical receipts and spent budgets"
+  ],
+  "not_commissioned": [
+    "Specific providers or refinement/force-field methods",
+    "New APIs/components or source implementation",
+    "Engine installation, weight acquisition, model/GPU execution",
+    "Publication or commits/pushes"
+  ],
+  "next_discussion": "Select the smallest initial provider pair and specify its native-to-complete-system route."
+}

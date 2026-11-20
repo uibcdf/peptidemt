@@ -1,0 +1,25 @@
+{
+  "date_local": "2026-11-14",
+  "recorded_at_utc": "2026-11-14T22:58:28.070218+00:00",
+  "authority": "Investigator continua after the concrete documentary PerseuCPP source/terms/artifact/preprocessing/output-contract readiness next step, within the requested heterogeneous CPP portfolio.",
+  "owner_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "new_scientific_decision": null,
+  "allowed": [
+    "Read-only primary paper/repository/issues/metadata review",
+    "Small exact text source/docs capture and stdlib AST/static analysis without import/execution",
+    "Explicit proposed contracts/readiness gaps/model-free pilot for discussion",
+    "Maintained English documentation/checkpoint and private preservation receipt"
+  ],
+  "excluded": [
+    "provider-source import or execution, feature calculation, test or model run",
+    "model/data-binary/large-weight acquisition or deserialization",
+    "installation/environment/production API or source change",
+    "new model admission, scientific preprocessing/chemistry/cutoff choice, independent accuracy claim",
+    "GPU/training/fitting/GA",
+    "publication/commits/push/release/fork/author contact"
+  ],
+  "resources": "Sequential standard-library documentary work on CPU0/one numerical thread; bounded 180s wall/120s CPU and 512 MiB aggregate-RSS intent, 8 GiB available-host reserve. No scientific imports or GPU. Source text under 128 KiB each; optional official article text acquisition under 1 MiB.",
+  "model_prediction_budget": 0,
+  "D59_remaining": 0,
+  "D63_remaining": 0
+}

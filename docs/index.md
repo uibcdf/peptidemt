@@ -13,7 +13,15 @@ and replays existing generation evidence without a model. The separate provision
 generation execution adapter has controlled installed tests and one accepted
 real-checkpoint case under D41. The provisional analogue receiving/isolated
 redesign boundary now has artificial R1/R2 qualification; its real consumer R3
-case remains pending. Target-conditioned capabilities remain future work.
+case is technically received; useful optimization remains unqualified.
+Target-conditioned capabilities remain future work.
+
+The [common assessment reader](content/user/common_assessments.md) now adds
+source-qualified synthetic and saved-native receiving for extensible functions,
+with separate AMP/CPP profiles. [PerseuCPP receiving](content/user/perseucpp_receiving.md)
+adds explicit occurrence mapping and conditional outputs. Its factory now offers
+an explicit trusted adapter or the built-in isolated CPU bundle route. Technical
+receiving does not supply scientific admission, calibration or a new selector.
 
 ::::{grid} 1 2 2 3
 :gutter: 3

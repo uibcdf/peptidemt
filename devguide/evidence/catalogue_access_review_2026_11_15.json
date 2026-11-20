@@ -1,0 +1,103 @@
+{
+  "date_local": "2026-11-15",
+  "owner_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "status": "Catalogue publication partial; access/visibility diagnosis limited; private reconstructable text backup verified.",
+  "investigator_priority": [
+    "Complete catalogue first.",
+    "Discuss searchable database later when investigators return to it.",
+    "Additional predictor implementation follows that discussion."
+  ],
+  "initial_native_inventory": {
+    "discussions": 41,
+    "comments": 2,
+    "replies": 0,
+    "pagination_complete": true
+  },
+  "successful_write_responses": {
+    "new_discussions": [
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70
+    ],
+    "CPPsite3_followup_count": 1,
+    "successful_label_operations": 8,
+    "failed_label_discussion": 70,
+    "independent_final_readback": false
+  },
+  "recorded_failure": {
+    "operation": "kelm-labels",
+    "HTTP_status": 403,
+    "message": "Sorry. Your account was suspended",
+    "CLI_account": "LMMV"
+  },
+  "investigator_test": {
+    "number": 71,
+    "reported_author": "dprada",
+    "native_full_record_received": false
+  },
+  "public_HTTP_observations": [
+    {
+      "url": "https://github.com/uibcdf/peptidemt/discussions/14",
+      "status": 404,
+      "title": null,
+      "metadata": null
+    },
+    {
+      "url": "https://github.com/uibcdf/peptidemt/discussions/71",
+      "status": 200,
+      "title": "Esto es una prueba \u00b7 uibcdf/peptidemt \u00b7 Discussion #71 \u00b7 GitHub",
+      "metadata": null
+    },
+    {
+      "url": "https://api.github.com/users/LMMV",
+      "status": 404,
+      "title": null,
+      "metadata": null
+    },
+    {
+      "url": "https://api.github.com/repos/uibcdf/peptidemt",
+      "status": 200,
+      "title": null,
+      "metadata": {
+        "name": "peptidemt",
+        "full_name": "uibcdf/peptidemt",
+        "private": false,
+        "visibility": "public",
+        "has_discussions": true
+      }
+    }
+  ],
+  "interpretation": "Consistent with an account-linked visibility/access restriction, not confirmed deletion or a diagnosed root cause. CLI and connected login lookup fail; successful dprada posting does not qualify LMMV.",
+  "journal_deletion_replacement_requests": 0,
+  "remote_writes_after_failure": 0,
+  "backup": {
+    "initial_discs": 41,
+    "reconstructable_discs": 50,
+    "comments": 3,
+    "attachment_bytes_received": 0,
+    "ZIP_CRC": "passed",
+    "ZIP_sha256": "993f45a2aa81c6cab3da935aa5cf033236e4025c76cff29cecc9f88847e7cc80",
+    "complete_current_server_backup_claimed": false,
+    "original_inventory_sha256": "ff76bf040a71137792e7f524614a76b9be0fc4ed9ba5cd142b1c648a81cf080f",
+    "private_paths_and_native_payloads_published": false
+  },
+  "planned_catalogue": {
+    "resources": 123,
+    "tools_workflows": 77,
+    "datasets_benchmarks": 46,
+    "existing_navigation_threads": 5,
+    "new_resource_threads_remaining": 78,
+    "existing_tool_followups_remaining": 34,
+    "reciprocal_links_navigation_final_readback": "pending"
+  },
+  "source_policy": "Current guide/discussion policy already reviewed; synchronized guide/workflow pins unchanged. Policy adoption #61/#201 remains separate.",
+  "new_scientific_or_installation_operations": 0,
+  "commits_pushes_releases_other_repository_publications_contacts": false,
+  "next_step": "Account owner/service review, then native inventory reconciliation before continuing the same authorized catalogue. No alternative-account bypass or blind recreation."
+}

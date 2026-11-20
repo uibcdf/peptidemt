@@ -1,0 +1,47 @@
+{
+  "date": "2026-11-19",
+  "owner_issue": "https://git.uibcdf.org/MolI/peptidemt/issues/6",
+  "authority": "Investigator resumes local work through Forgejo, requests old development/private-material receiving, and selects MolI_dev@3.14.",
+  "source_base": "359b778293a6dfcc9ef3f8f8e85a5ee038f63d0e",
+  "target_base": "6d633d9c83f72f9c7481b3b0e24f49048ac9fdf8",
+  "old_exclusive_commits": 0,
+  "target_later_commits": 5,
+  "received_source_overlay": {
+    "tracked_modified": 29,
+    "untracked": 171,
+    "conflict": "devguide/README.md; retain issue navigation and later history"
+  },
+  "operator_profile": "MolI_dev@3.14; editable from current checkout",
+  "private_receiving": "Checksum-compared copies; immutable archive shared by second hard link; historical volume/prefixes retained, not requalified.",
+  "verification": "Actual commands, results, environment inventory and source identities in ignored local closeout; no learned/model execution.",
+  "source_publication": "Recovered working changes remain uncommitted; no source commit/push or release.",
+  "GitHub_requests": 0,
+  "model_GPU_install_operations": 0,
+  "scientific_acceptances_or_budget_changes": [],
+  "next": "Reconcile sealed documentary catalogue locally; decide Forgejo presentation before publication. Database and more predictors remain later discussions.",
+  "limitations": [
+    "Historical GitHub issue/comment recovery pending",
+    "No automatic Discussion migration",
+    "Historical volume and exact qualified workers still required",
+    "OpenCASTp global profile pending; not needed here"
+  ],
+  "status": "Local receiving and selected new-profile engineering checks passed",
+  "engineering_checks": {
+    "python": "3.14.10",
+    "profile": "MolI_dev@3.14",
+    "editable_import": "current checkout",
+    "selected_model_free_pytest": {
+      "tests": 118,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "ruff_check": "passed",
+    "ruff_format": "passed, 303 files",
+    "reporting_indexes": "current",
+    "git_diff_check": "passed",
+    "original_evidence_JSON_bytes_retained": 89,
+    "original_received_python_source_bytes_retained": 25,
+    "scientific_validation": "No new execution or qualification; historical acceptances preserved"
+  }
+}

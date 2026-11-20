@@ -1,0 +1,58 @@
+{
+  "date_local": "2026-11-11",
+  "parent_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "authority": "Investigator explicitly directs reviewing/improving the draft and publishing it in BindingMT with PeptideMT origin stated.",
+  "status": "Reviewed discussion proposal published and read back exactly; no new object or implementation accepted.",
+  "issue": {
+    "url": "https://github.com/uibcdf/bindingmt/issues/112",
+    "number": 112,
+    "title": "Discuss a possible BindingInterface object and its relationship to BindingSite and TopoMT",
+    "state": "open",
+    "created_at": "2026-11-12T02:22:43Z",
+    "body_matches": true,
+    "title_matches": true,
+    "labels_match": true,
+    "attribution_present": true,
+    "labels": [
+      "component:molsysmt",
+      "component:peptidemt",
+      "component:pharmacophoremt",
+      "component:topomt",
+      "needs-triage",
+      "proposal"
+    ],
+    "assignees": 0,
+    "milestone": null
+  },
+  "body_sha256": "53a67c63a005b24d14e10b67fce74b33e36305328c2667671454fc1ee2c2cad5",
+  "attribution": {
+    "project": "PeptideMT",
+    "repository": "https://github.com/uibcdf/peptidemt"
+  },
+  "refinements": [
+    "Distinguish participant type/granularity and capability from interface evidence.",
+    "Clarify pairwise, grouped and genuinely joint interfaces; do not infer cooperative meaning from pairwise sums.",
+    "Allow an outcome reusing existing contracts, with no new class or duplicate relation authority.",
+    "Preserve partial representations, lifecycle/producer meaning and dependency direction; scope this as discussion only."
+  ],
+  "requested_outcome": [
+    "Scientific distinction and relationships between BindingSite and interfaces",
+    "Decide whether a BindingInterface domain result adds value beyond existing contracts",
+    "Preserve TopoMT accepted association/realization authority and molecular owner boundaries",
+    "Explicit participant profiles/granularity, grouping, partial information and portable references",
+    "Small representative records and shared MolSysSuite adoption route"
+  ],
+  "related_existing_work": [
+    "https://github.com/uibcdf/bindingmt/issues/111",
+    "https://github.com/uibcdf/topomt/issues/60",
+    "https://github.com/uibcdf/topomt/issues/61",
+    "https://github.com/uibcdf/topomt/issues/62",
+    "https://github.com/uibcdf/topomt/issues/194"
+  ],
+  "scope": "One new public discussion issue, with existing proposal/needs-triage and four canonical relationship labels. No assignees/milestone imposed. No existing issue/comment rewritten.",
+  "authority_boundary": "Publication does not introduce a class/schema, transfer ownership, qualify an API/provider, select MDM2 chemistry/site or commission implementation/scientific execution. Reuse without a new class is an explicitly valid discussion outcome.",
+  "disclosure": "Public source-based content only; no private inventory, native receipt, host details or attachments published.",
+  "new_scientific_execution": [],
+  "new_source_commits_or_pushes": [],
+  "preservation": "Historical custody, original receipts and accepted scientific artifacts preserved."
+}

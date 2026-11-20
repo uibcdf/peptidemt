@@ -1,0 +1,87 @@
+{
+  "repository": "uibcdf/dockingmt",
+  "date": "2026-11-11",
+  "authority": "Investigator asks for three owner proposals: name/scope, HADDOCK3 public API, Boltz-2 public API, communicating PeptideMT needs and reuse by general researchers.",
+  "readback": {
+    "all_titles_bodies_labels_match": true,
+    "parent33_body_preserved": true,
+    "parent33_comments_before": 84,
+    "parent33_comments_after": 84
+  },
+  "labels_created": [
+    "component:topomt",
+    "needs-triage"
+  ],
+  "label_tool": {
+    "source": "uibcdf/molsyssuite@b9852d973e96613a68cab7278491ff647bfd0b7d",
+    "tool": "devtools/scripts/component_issue_labels.py",
+    "scope": "dockingmt and requested registered related components only"
+  },
+  "source_basis": "uibcdf/dockingmt@e01391cc218fd32d4494817ab91f98eaa4f426b5",
+  "scope_limits": [
+    "Public sanitized owner-review proposals only",
+    "No private inventories, molecular payloads, native receipts or attachments disclosed",
+    "No repository/package rename, API freeze or provider implementation",
+    "No engine installation, weights or model/GPU execution",
+    "No new release gate, milestones or assignments",
+    "No original HADDOCK/Boltz author contact"
+  ],
+  "issues": [
+    {
+      "key": "rename",
+      "number": 108,
+      "url": "https://github.com/uibcdf/dockingmt/issues/108",
+      "title": "Consider renaming DockingMT to BindingMT and defining its molecular-binding scope",
+      "state": "open",
+      "labels": [
+        "component:molsysmt",
+        "proposal",
+        "component:molsysviewer",
+        "component:peptidemt",
+        "component:topomt",
+        "needs-triage"
+      ],
+      "created_at": "2026-11-11T20:06:47Z",
+      "updated_at": "2026-11-11T20:06:47Z",
+      "assignees": [],
+      "milestone": null,
+      "body_sha256": "fe3c62bb8a1e24ac37d650fc6a7c227846acf0439d2e3b2318d7d875b40de0d8"
+    },
+    {
+      "key": "haddock3",
+      "number": 109,
+      "url": "https://github.com/uibcdf/dockingmt/issues/109",
+      "title": "Propose an optional HADDOCK3 provider through a reusable public docking API",
+      "state": "open",
+      "labels": [
+        "component:molsysmt",
+        "proposal",
+        "component:peptidemt",
+        "needs-triage"
+      ],
+      "created_at": "2026-11-11T20:07:10Z",
+      "updated_at": "2026-11-11T20:07:10Z",
+      "assignees": [],
+      "milestone": null,
+      "body_sha256": "e53e2b4b191b813eeeb1fcf5d24b83768b9278b36b37d1c9ea4df73a3d2eb743"
+    },
+    {
+      "key": "boltz2",
+      "number": 110,
+      "url": "https://github.com/uibcdf/dockingmt/issues/110",
+      "title": "Propose an optional Boltz-2 provider through a public complex-prediction API",
+      "state": "open",
+      "labels": [
+        "component:molsysmt",
+        "proposal",
+        "component:peptidemt",
+        "needs-triage"
+      ],
+      "created_at": "2026-11-11T20:07:26Z",
+      "updated_at": "2026-11-11T20:07:26Z",
+      "assignees": [],
+      "milestone": null,
+      "body_sha256": "fefb1f0db1b6b2a4d1561cd839cc8bc4f46f6ab3a1616b3006cd46a3a17c7b44"
+    }
+  ]
+}

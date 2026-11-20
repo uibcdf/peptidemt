@@ -1,0 +1,73 @@
+{
+  "recorded_at_utc": "2026-11-13T22:12:33.743609+00:00",
+  "date_local": "2026-11-13",
+  "decision": "D59",
+  "owner_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "authority": "Investigator directs procede immediately after the concrete D58 recommendation for three native predictions and receiving/replay of that same output. Commission that smaller first-real-receiving question only; preserve the separate unapproved six-prediction independent-execution proposal.",
+  "reviewed_proposal": "devguide/lightcpp_saved_receiving_2026_11_13.md",
+  "reviewed_proposal_sha256": "3caa2cf2c364bee5e2ddeff59858e6d416ca329e05616c1c24939a230a133d1f",
+  "scope": "One native score --no-anomaly batch on the exact R8/R9/penetratin canonical views, at most three scalar model predictions, then native-output import and engine-free saved replay without a second prediction execution. Full original artifact, received Python 3.14 environment, native features and original refit plus explicit 547-iteration policy. Technical receiving only.",
+  "artifact_sha256": "496583aca6d0237179cfb58e7f78331785c8aa3538ce0c77c233e785f8fe7799",
+  "source_commit": "4834b0744bb70126e165968bfd110d252eead66a",
+  "inputs": [
+    {
+      "reference": "R8",
+      "sequence": "RRRRRRRR",
+      "token": "input-0",
+      "provider_id": "seq_1"
+    },
+    {
+      "reference": "R9",
+      "sequence": "RRRRRRRRR",
+      "token": "input-1",
+      "provider_id": "seq_2"
+    },
+    {
+      "reference": "Penetratin",
+      "sequence": "RQIKIWFQNRRMKWKK",
+      "token": "input-2",
+      "provider_id": "seq_3"
+    }
+  ],
+  "opportunity_ledger": {
+    "initial_artifact_loads": 1,
+    "expected_native_Booster_constructions": 11,
+    "maximum_scalar_predictions": 3,
+    "expected_native_feature_vectors": 3,
+    "additional_predictions_during_receiving_or_replay": 0,
+    "automatic_native_retries": 0
+  },
+  "limits": {
+    "threads": 1,
+    "wall_seconds": 120,
+    "rss_stop_bytes": 536870912,
+    "min_available_memory_bytes": 8589934592,
+    "min_free_disk_bytes": 4294967296,
+    "max_output_bytes": 16777216,
+    "cpu_ids": [
+      0
+    ],
+    "cpu_seconds": 60,
+    "address_space_bytes": 8589934592,
+    "OMP_THREAD_LIMIT": 1
+  },
+  "technical_acceptance": [
+    "Exact identities and original model selection/iteration preserved",
+    "Exactly three finite scalar outputs with original ID/sequence/length correspondence and deliberately absent anomaly values",
+    "Native float identities retained through CSV, common typed views and saved replay",
+    "Failure, warnings and incomplete execution retained without scientific success inference",
+    "Resource limits respected; no neural/scientific campaigns repeated"
+  ],
+  "scientific_interpretation": "Known previously exposed references and sequence-only views. No accuracy benchmark, negative/positive classification acceptance, R9/R8 ordering requirement, calibrated probability, uptake/cytosolic-delivery, affinity or design-utility inference. No complete chemistry admitted.",
+  "terms": "Unchanged private local execution/custody; retain original notices and unresolved model/data/peptides terms. No redistribution or external contact.",
+  "attribution": "Record host-owned source/software/model references for branches actually reached; optional real Ackredit post-operation capture in the host, with no provider-native hook or complete bibliography claim. Saved replay creates no new execution credit.",
+  "excluded": [
+    "Independent consumer model execution, cross-runtime or extra/warm-up predictions",
+    "Anomaly fitting, training, GA, generation, optimization, GPU or new scientific models/targets",
+    "New assets/dependencies/installations or production source/API changes",
+    "Model reset/rebuild/export, alternate model/truncation or CV averaging",
+    "Publication, remote fork/commit/push/release or author contact",
+    "Scientific model/resource acceptance or transfer of the earlier six-call allowance"
+  ],
+  "retry_rule": "No automatic second native attempt. Retain every started scalar call as spent; any diagnosed continuation needs a fresh retained declaration within remaining scope, never an implicit replenishment."
+}

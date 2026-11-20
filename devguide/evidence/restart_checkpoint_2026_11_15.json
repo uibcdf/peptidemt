@@ -1,0 +1,70 @@
+{
+  "date_local": "2026-11-15",
+  "owner_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "status": "Investigator-paused; local restart checkpoint prepared. No remote or scientific continuation.",
+  "authority": "Explicit pause until GitHub suspension resolution; offline local checkpoint conditioning only.",
+  "active_workspace": "peptidemt-development",
+  "qualification_base": "359b778293a6dfcc9ef3f8f8e85a5ee038f63d0e",
+  "Git_state": "Detached active worktree with intentional modified/untracked source/docs/tests; historical worktree and clean reception clone preserved. No commit/push.",
+  "priority_order": [
+    "Finish documentary Discussions catalogue after legitimate account recovery and explicit resume.",
+    "Investigators return to searchable multi-family peptide database discussion.",
+    "Then consider additional CPP predictor implementation under reviewed scope."
+  ],
+  "catalogue": {
+    "prepared_records": 123,
+    "tools_workflows": 77,
+    "data_benchmarks": 46,
+    "initial_native_discussions": 41,
+    "initial_comments": 2,
+    "initial_replies": 0,
+    "successful_new_create_responses": [
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70
+    ],
+    "CPPsite3_followup_count": 1,
+    "successful_label_operations": 8,
+    "KELM_final_labels": "pending reconciliation",
+    "independent_final_inventory": "unreceived",
+    "remaining_new_threads": 78,
+    "remaining_old_tool_followups": 34,
+    "remaining_reciprocal_groups": 37,
+    "remaining_navigation_replies": 4
+  },
+  "backup": {
+    "reconstructable_text_discussions": 50,
+    "comments": 3,
+    "later_test_71_complete_record_included": false,
+    "ZIP_sha256": "993f45a2aa81c6cab3da935aa5cf033236e4025c76cff29cecc9f88847e7cc80",
+    "CRC": "passed",
+    "scope": "Private text recovery; not complete current server/attachment archive."
+  },
+  "scientific_preservation": [
+    "D35/M1\u2013M8 and original qualification bases unchanged.",
+    "Exact D37 Macrel, D41/D44 HydrAMP and D60/D71 CPP acceptances unchanged.",
+    "D51 T0 and D53 data-only T1a remain received; D52 owner-dependent preparation is separate.",
+    "D72 C1 complete, three artifact loads and seven sequence-stage calls spent; no new allowance.",
+    "No accepted independent negative cohort, calibration, retraining, ensemble or new chemistry API."
+  ],
+  "environment": "Named Python 3.14 operator, frozen workers and copied historical evidence retained; global profile partial with OpenCASTp pending. No installs/model loads/GPU.",
+  "offline_policy_context": {
+    "last_reviewed_canonical_guide_blob": "69704d02047b9126505884e11e18756cd47d1525",
+    "fresh_remote_retrieval": false,
+    "synchronized_guide_or_workflow_changes": false,
+    "adoption_owners": [
+      "PeptideMT #61",
+      "MolSysSuite #201"
+    ]
+  },
+  "private_handoff": "Ignored local_data/RESTART_CHECKPOINT_2026_11_15.json locates sealed receipts, former temporary location/control copies, source overlay/patch snapshot, host and verification records. No detailed private paths or payloads published.",
+  "resume_boundary": "Explicit investigator resumption after suspension resolution; refresh/reconcile native IDs in a fresh receipt. No alternative-account bypass, automatic retry or blind recreation.",
+  "new_origin_GitHub_network_operations": 0,
+  "new_scientific_installation_commit_push_release_operations": 0
+}

@@ -7,6 +7,19 @@ from ._analogue_receiving import (
     analogue_input_issues,
 )
 from ._hydramp_receiving import HydrAMPReceipt
+from .assessment_profiles import (
+    import_macrel_assessments,
+    lightcpp_assessment_profile,
+    macrel_assessment_profile,
+    perseucpp_assessment_profile,
+)
+from .assessments import (
+    AssessmentProfile,
+    AssessmentRun,
+    AssessmentSet,
+    AssessmentValue,
+    OutputDefinition,
+)
 from .inputs import (
     InputRecord,
     SequenceRecord,
@@ -14,10 +27,34 @@ from .inputs import (
     prepare_sequences,
     read_fasta,
 )
+from .lightcpp_receiving import import_lightcpp_assessments
+from .perseucpp_receiving import import_perseucpp_assessments, perseucpp_method
 from .results import Outcome, Provenance, ProviderRow, ResultSet
 from .selection import Selection, select
 
 __all__ = [
+    "AssessmentAdapter",
+    "AssessmentExecution",
+    "AssessmentMethod",
+    "AssessmentRequest",
+    "assess",
+    "AssessmentLimits",
+    "PythonAssessmentExecution",
+    "PerseuCPPBundle",
+    "LightCPPBundle",
+    "lightcpp_method",
+    "AssessmentProfile",
+    "AssessmentRun",
+    "AssessmentSet",
+    "AssessmentValue",
+    "OutputDefinition",
+    "import_perseucpp_assessments",
+    "perseucpp_assessment_profile",
+    "perseucpp_method",
+    "import_lightcpp_assessments",
+    "import_macrel_assessments",
+    "lightcpp_assessment_profile",
+    "macrel_assessment_profile",
     "AnalogueLink",
     "AnalogueParentOutcome",
     "HydrAMPAnalogueReceipt",
@@ -45,6 +82,29 @@ __all__ = [
 
 
 def __getattr__(name):
+    if name in (
+        "AssessmentAdapter",
+        "AssessmentExecution",
+        "AssessmentMethod",
+        "AssessmentRequest",
+        "assess",
+    ):
+        from . import assessment_methods
+
+        return getattr(assessment_methods, name)
+    if name in (
+        "AssessmentLimits",
+        "PythonAssessmentExecution",
+        "LightCPPBundle",
+        "lightcpp_method",
+    ):
+        from . import lightcpp
+
+        return getattr(lightcpp, name)
+    if name == "PerseuCPPBundle":
+        from .perseucpp import PerseuCPPBundle
+
+        return PerseuCPPBundle
     # Core imports and saved replay do not even initialize the optional route.
     if name in ("MacrelLimits", "assess_macrel"):
         from .macrel import MacrelLimits, assess_macrel

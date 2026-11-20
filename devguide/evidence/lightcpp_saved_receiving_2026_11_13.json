@@ -1,0 +1,170 @@
+{
+  "recorded_at_utc": "2026-11-13T17:15:16.437047+00:00",
+  "date_local": "2026-11-13",
+  "decision": "D58",
+  "owner_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "authority": "devguide/evidence/lightcpp_receiving_authorization_2026_11_13.json",
+  "authority_sha256": "3fdc40cf9240c74a5d3a2cf61b42b1f2adfd8d3b4f6e493ff64937ac09919fd6",
+  "reviewed_proposal": "devguide/lightcpp_load_preflight_2026_11_13.md",
+  "reviewed_proposal_sha256": "42e43b427423e69b60177682a81befb591dcab54b46c8d395a6079fc2a2fe976",
+  "status": "Additive saved-CSV receiving implemented; 32 new and 122 existing selected source controls pass. No installed/live scientific qualification.",
+  "public_data_function": "import_lightcpp_assessments",
+  "shared_schema": "peptidemt.assessments@1 unchanged",
+  "profile_id": "lightcppgen-4834b074:score-no-anomaly@1 unchanged",
+  "source_files": {
+    "src/peptidemt/lightcpp_receiving.py": "a8f9e51673e6a245bdead7a30a3cee1d1cbf3aae8da320ab041752f6dd67b72f",
+    "src/peptidemt/__init__.py": "526ab251ca9fd250c5568bf1da0c5ba079dd59de9e6a72e016ceb24990645357"
+  },
+  "test_file": {
+    "path": "tests/test_lightcpp_receiving.py",
+    "sha256": "1857594518f302e8ef432825741b1eefaea36d503757c654c10e94d6485daebd"
+  },
+  "implemented": [
+    "CSV text only; no path/command/model execution",
+    "Exact source text, header, decoded records and row correspondence retained under reserved lightcpp_csv metadata",
+    "Explicit view provider-ID to input-occurrence mapping; no sequence/position join or token-impersonation fallback",
+    "Native cell strings retained; common profile provides typed views and scoped findings without new numerical bounds or labels",
+    "Unknown/reordered/duplicate/missing output and partial evidence retained",
+    "Ambiguous/unnamed column projections omitted without losing raw data or choosing a winning value",
+    "CSV parse/width errors and reported operation/token failures retained; unsupported zero remains failed",
+    "Source-engine-free receiving and exact saved replay"
+  ],
+  "tests": {
+    "passed": 154,
+    "new_decoder_controls": 32,
+    "existing_selected_compatibility_controls": 122,
+    "selection": [
+      "tests/test_lightcpp_receiving.py",
+      "tests/test_assessment_receiving.py",
+      "tests/test_w1_core.py",
+      "tests/test_hydramp_receiving.py",
+      "tests/test_import.py"
+    ],
+    "Pytest_Receptor": "Actual --receptor=llm, native exit code zero.",
+    "fresh_process_replay": "Engines/support dependencies, model assets and network blocked; new receiving and saved replay pass."
+  },
+  "quality": {
+    "ruff_check": "passed",
+    "ruff_format_check": "passed after diagnosed documentation correction",
+    "retained_initial_format_failure": "source-format-v1 found the pre-existing common-assessments fenced example unformatted. Only the planned documentation update/format fix followed; source/pytest success was preserved without repetition."
+  },
+  "supervision": {
+    "documentation-format-v2": {
+      "started": true,
+      "returncode": 0,
+      "failure": null,
+      "wall_seconds": 2.2000044509768486,
+      "peak_sampled_process_tree_rss_bytes": 43819008,
+      "retained_output_bytes": 4333,
+      "retry": false,
+      "rss_scope": "supervisor_and_descendants"
+    },
+    "documented-csv-example-v1": {
+      "started": true,
+      "returncode": 0,
+      "failure": null,
+      "wall_seconds": 1.9029555900488049,
+      "peak_sampled_process_tree_rss_bytes": 43962368,
+      "retained_output_bytes": 4740,
+      "retry": false,
+      "rss_scope": "supervisor_and_descendants"
+    },
+    "source-format-v1": {
+      "started": true,
+      "returncode": 1,
+      "failure": "worker_failure",
+      "wall_seconds": 0.2572154429508373,
+      "peak_sampled_process_tree_rss_bytes": 40599552,
+      "retained_output_bytes": 5367,
+      "retry": false,
+      "rss_scope": "supervisor_and_descendants"
+    },
+    "source-lint-v1": {
+      "started": true,
+      "returncode": 0,
+      "failure": null,
+      "wall_seconds": 0.20672208396717906,
+      "peak_sampled_process_tree_rss_bytes": 41197568,
+      "retained_output_bytes": 4308,
+      "retry": false,
+      "rss_scope": "supervisor_and_descendants"
+    },
+    "synthetic-receiving-v1": {
+      "started": true,
+      "returncode": 0,
+      "failure": null,
+      "wall_seconds": 2.35333759104833,
+      "peak_sampled_process_tree_rss_bytes": 164925440,
+      "retained_output_bytes": 22216,
+      "retry": false,
+      "rss_scope": "supervisor_and_descendants"
+    }
+  },
+  "executable_documentation": {
+    "status": "passed",
+    "scope": "New documented invented CSV import/replay example executed under engine/asset/network guards.",
+    "document_sha256": "96ce0078d27598996164dfe481dc1115992249b6dfcf7b48f3c32ed5332b6f2f",
+    "example_sha256": "9ddf4d95c2ecec8a9a77670ef9b17915642af76a29d3a9fb00fb386c202ee19f",
+    "snapshot_sha256": "a7963e7764f71014632babe580e8f728d6f8993a672422c9d566c58185cdd1ca",
+    "model_deserializations": 0,
+    "model_predictions": 0,
+    "stored_rows": 1,
+    "typed_values": 2
+  },
+  "boundaries": {
+    "ownership": "PeptideMT occurrence/assessment receiving and interpretation; native feature/model code remains provider behavior, general molecular operations remain MolSysMT. Use stdlib CSV, not a copied molecular/general-model engine.",
+    "public_arguments": "Existing common data constructors/helpers own simple public type/map/schema checks. No new nontrivial argument normalizer or unused dependency is introduced.",
+    "optional_engine": "Saved-data path only; no selected executable/library/service boundary implemented. Future live route requires actual DepDigest/SMonitor/attribution review.",
+    "quantities": "Original output text and existing declared typed views only; no physical quantity conversion or new scientific score meaning.",
+    "schema": "No shared assessment/result/profile schema change, scientific selector or live execution facade."
+  },
+  "preservation": {
+    "active_head": "359b778293a6dfcc9ef3f8f8e85a5ee038f63d0e",
+    "unchanged_existing_PeptideMT_source_files": 27,
+    "changed_existing_source_files": [
+      "src/peptidemt/__init__.py"
+    ],
+    "original_entry_source_preserved": true,
+    "existing_test_files_unchanged": 15,
+    "prior_evidence_json_unchanged": 320,
+    "shared_conda_metadata_records_unchanged": 502,
+    "D55_conda_metadata_records_unchanged": 41,
+    "D55_receipt_files_unchanged": 82,
+    "D56_receipt_files_unchanged": 35,
+    "D57_receipt_files_unchanged": 28,
+    "D57_selected_environment_files_unchanged": 9,
+    "D57_provider_sources_unchanged": 3,
+    "original_artifact_sha256": "496583aca6d0237179cfb58e7f78331785c8aa3538ce0c77c233e785f8fe7799",
+    "historical_T1a_sha256": "b9af350ef8a39febcb807c18c7d56d8a11391c2c6284ab689ac9d3293007cea6",
+    "primary_clone_clean": true,
+    "historical_custody": "Untouched"
+  },
+  "actual": {
+    "model_deserializations": 0,
+    "predictions": 0,
+    "neural_or_native_feature_evaluations": 0,
+    "training_or_anomaly_fit": 0,
+    "GPU": false,
+    "environment_or_dependency_changes": false,
+    "publication_or_contact": false,
+    "scientific_acceptance": false
+  },
+  "limitations": [
+    "Synthetic source checks and executable example only; no installed artifact/full CI/platform qualification",
+    "No real native CSV produced/received in this stage, live execution facade or scientific CPP resource admission",
+    "CSV cannot diagnose concealed execution failure or certify caller provenance/chemistry/applicability",
+    "Existing scientific acceptance, exact refit plus 547-iteration policy and model/data/license questions remain unchanged"
+  ],
+  "next_proposals": {
+    "status": "Unapproved; no model budget commissioned by D58",
+    "recommended_next_discussion": "First real receiving: three direct-native R8/R9/penetratin canonical-view scores, then import/replay the same saved output with zero extra predictions. Does not test independent execution parity.",
+    "earlier_six_prediction_proposal": "Retain as separate three-plus-three independent native/consumer execution question; actual consumer execution route must be specified before spending those calls.",
+    "cross_runtime": "Separate optional comparison and ledger; no implicit transfer or scientific equivalence claim."
+  },
+  "receipt_identity": {
+    "execution_closeout_sha256": "cc7680c8cfd917aaf2f3c4bff08d9886aad5fae3d82f9705f6e9b59c827d8b2b",
+    "preservation_sha256": "2d1bcab023f7c3295709e87bcc746859ac51dc3776c96ab7d07d5636cb95d332",
+    "source_identity_sha256": "29d9a96131df68b5c5b1a2f69ae0786f490cb908df7e4aef52289d33d5798ba3"
+  },
+  "report": "devguide/lightcpp_saved_receiving_2026_11_13.md"
+}

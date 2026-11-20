@@ -1,0 +1,236 @@
+{
+  "decision": "D68",
+  "date_local": "2026-11-14",
+  "recorded_at_utc": "2026-11-15T00:38:31.026417+00:00",
+  "owner_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "authority": "devguide/evidence/perseucpp_py314_fork_authorization_2026_11_14.json",
+  "status": "Modern local Git fork, real load-only receiving and finite native feature/inference pass.",
+  "route_disposition": "Investigator selects modern Python 3.14 testing now. Historical-runtime-first recommendation superseded as immediate next work; unsupported-cross-version status is recorded, not an automatic veto.",
+  "fork": {
+    "kind": "Local shallow filtered Git fork/sparse source checkout; no remote fork/publication.",
+    "upstream": "https://github.com/goalmeida05/PERSEU.git",
+    "base_commit": "e838b63fdb8125ac155048e75ef7df00b03e059b",
+    "branch": "peptidemt/python314",
+    "head": "e838b63fdb8125ac155048e75ef7df00b03e059b",
+    "source_before_sha256": "1303279015c2a2ffbc3b683dbe61a810491da08fd1eee4405ce0979312585324",
+    "source_after_sha256": "0ea42b510231edb27bd9f8373ca5aa50072e5ccb172cc6034a65a2f26f59fc6c",
+    "source_change": "Wrap only interactive tail in main() plus __main__ guard. Original inference/features/training function texts all unchanged.",
+    "preserved_functions_sha256": {
+      "group_amino_acid": "3f6fefde14d0a4dc1e60de42c0d52e56a843c8e3b454c69fe4045500eb227fe3",
+      "calculate_ksaagp": "be5988acbe9b3161481d4d17faae8e878df49c792aae638e9e29ee1526c9934f",
+      "calc_properties_test": "b48ece42612b92fa273bc240777ec20d2c40324fff67534cbac6104cd9d368c5",
+      "calc_properties_training": "7e8e12d0d0a96ac9653c8081d631c5ad6a0d1b3d14f2198d081a8cf38645c49e",
+      "training_matrix": "20426ed3a9f7b9c8bea5693abee8eee4dbdea814d3100f02e44e97dd3c50a7b0",
+      "test_matrix": "1a5b1ff3527181a8f8a2cd1944d4731ad71727ca08ffa92563e3a1d4e603c1dc",
+      "display_and_save_cv_scores": "c370dc6debd949a5e5903141232a466386d65170887d6ec5f8911a3abdd84e54",
+      "generated_trained_model": "09e70bbd064aed3639ea0044ed71012f1dd13dde3fea3a90bb2d641b185614d1",
+      "process_cpps": "7afc1d4d3f920c2853f45b6724df11174b9ac93b3e094c57a5169207eb8cec02",
+      "get_step": "4010780f42f1d3504cdaad482a6a2412f5f0c66ada056d7d685494fe88096b82",
+      "prompt_existing_path": "78b54fb2a37df167eb00a4731e89df1614c54aa23d7de189ece080a47efcf7c8",
+      "discover_files": "19812099697c66be53ea493f4bccaa143a140ca9b6176c9f01cb6521ad8490a4"
+    },
+    "final_worktree_status": " M PERSEUcpp.py\n",
+    "push": "Disabled; no commits/push."
+  },
+  "runtime": {
+    "python": "3.14.10",
+    "packages": {
+      "numpy": "2.5.4",
+      "pandas": "3.1.1",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "biopython": "1.88",
+      "joblib": "1.6.0",
+      "threadpoolctl": "3.7.0"
+    },
+    "execution": "Existing authorized named profile read-only; -I -B isolated sequential child, CPU0/one numerical thread. Exact origins are private.",
+    "installed_environment_changed": false
+  },
+  "load_receiving": {
+    "files": 2,
+    "models": {
+      "PERSEU-MODEL.pkl": {
+        "class": "sklearn.ensemble._forest.ExtraTreesClassifier",
+        "n_features_in": 546,
+        "classes": [
+          0,
+          1
+        ],
+        "n_estimators": 100,
+        "n_jobs": null,
+        "tree_node_count": 69912,
+        "prediction_calls": 0
+      },
+      "PERSEU-Efficiency.pkl": {
+        "class": "sklearn.ensemble._forest.ExtraTreesClassifier",
+        "n_features_in": 5,
+        "classes": [
+          0,
+          1
+        ],
+        "n_estimators": 100,
+        "n_jobs": null,
+        "tree_node_count": 6378,
+        "prediction_calls": 0
+      }
+    },
+    "features": "Loaded ordered names pass passive-source correspondence, 546/5; exact tokens retained privately.",
+    "classes_positive_column": "Both classes_ arrays [0,1]; original source positive column 1 received.",
+    "predictions": 0,
+    "warnings": {
+      "InconsistentVersionWarning": 204
+    }
+  },
+  "native_receiving": {
+    "source_sha256": "0ea42b510231edb27bd9f8373ca5aa50072e5ccb172cc6034a65a2f26f59fc6c",
+    "input_sha256": "190bd5c4cb7b59bfe73bf5cbe888696f1eee93ee5f60a76a9235c6222bdb903c",
+    "input_views": 4,
+    "native_matrix_columns_including_sequence": 547,
+    "output_rows": 4,
+    "CPP_positive_rows": 2,
+    "efficiency_rows": 2,
+    "native_matrix_sha256": "af0070a25642c6af97e03f91b7398813e83d2487efe06e90fbb17db063c6888c",
+    "output_csv_sha256": "01413c048a566862af7e7b24df8492afa42591c7659b6a515a8768ec33a19d0e",
+    "completed_prediction_operations": [
+      {
+        "stage": "cpp",
+        "rows": 4,
+        "columns": 546,
+        "completed": true,
+        "positive_column": 1,
+        "classes": [
+          0,
+          1
+        ],
+        "values_sha256": "1c112b8434d019defd0265e14ae167186410d46df243a7672331550f061312d9"
+      },
+      {
+        "stage": "eff",
+        "rows": 2,
+        "columns": 5,
+        "completed": true,
+        "positive_column": 1,
+        "classes": [
+          0,
+          1
+        ],
+        "values_sha256": "4c76e3175d4ab8fad6911585fbab6e61c8aa6d1ee6774c10d829aa6d4d639c13"
+      }
+    ],
+    "ledger": {
+      "deserializations_started": 2,
+      "deserializations_completed": 2,
+      "prediction_batches": {
+        "cpp": 1,
+        "eff": 1
+      },
+      "prediction_rows": {
+        "cpp": 4,
+        "eff": 2
+      },
+      "native_feature_rows": 4,
+      "training_fit_calls": 0,
+      "GPU": false
+    },
+    "warnings": {
+      "InconsistentVersionWarning": 204,
+      "ResourceWarning": 4
+    },
+    "receiving": "Native values/thresholds/conditional subset/row correspondence and finite two-column arrays checked. No truth labels, scientific benchmark or general occurrence/chemistry qualification."
+  },
+  "first_native_attempt": {
+    "status": "failed",
+    "type": "AssertionError",
+    "cause": "Python 3.14 multiprocessing rejects long TMPDIR for Unix sockets; task-only write guard refuses system /tmp probe during joblib context initialization before probabilities return.",
+    "ledger": {
+      "deserializations_started": 2,
+      "deserializations_completed": 2,
+      "prediction_batches": {
+        "cpp": 1,
+        "eff": 0
+      },
+      "prediction_rows": {
+        "cpp": 4,
+        "eff": 0
+      },
+      "native_feature_rows": 4,
+      "training_fit_calls": 0,
+      "GPU": false
+    },
+    "retry": "Fresh two-load/one-CPP-batch/four-row and conditional-efficiency limits under D49; short alias resolves within owned task. No estimator/model/source/descriptor patch."
+  },
+  "resources": {
+    "native": {
+      "started": true,
+      "returncode": 1,
+      "failure": "worker_failure",
+      "wall_seconds": 2.301953066023998,
+      "peak_sampled_process_tree_rss_bytes": 225632256,
+      "retained_output_bytes": 13170890,
+      "retry": false,
+      "rss_scope": "supervisor_and_descendants"
+    },
+    "native-retry": {
+      "started": true,
+      "returncode": 0,
+      "failure": null,
+      "wall_seconds": 2.3130912139313295,
+      "peak_sampled_process_tree_rss_bytes": 225898496,
+      "retained_output_bytes": 19491117,
+      "retry": false,
+      "rss_scope": "supervisor_and_descendants"
+    },
+    "fork": {
+      "started": true,
+      "returncode": 0,
+      "failure": null,
+      "wall_seconds": 1.6455319119850174,
+      "peak_sampled_process_tree_rss_bytes": 78753792,
+      "retained_output_bytes": 6632736,
+      "retry": false,
+      "rss_scope": "supervisor_and_descendants"
+    },
+    "load": {
+      "started": true,
+      "returncode": 0,
+      "failure": null,
+      "wall_seconds": 2.0741080819861963,
+      "peak_sampled_process_tree_rss_bytes": 205897728,
+      "retained_output_bytes": 6855477,
+      "retry": false,
+      "rss_scope": "supervisor_and_descendants"
+    }
+  },
+  "aggregate_attempt_accounting": {
+    "deserializations_started_completed": 6,
+    "CPP_batches_started": 2,
+    "CPP_rows_started": 8,
+    "CPP_batches_completed": 1,
+    "CPP_rows_completed": 4,
+    "efficiency_batches_completed": 1,
+    "efficiency_rows_completed": 2,
+    "native_feature_rows_across_attempts": 8,
+    "training_fitting": 0,
+    "GPU": false,
+    "D59_remaining": 0,
+    "D63_remaining": 0
+  },
+  "warnings_disposition": "204 sklearn version warnings in each model worker retained. Passing native run also has 3 native stream ResourceWarning records and 1 controller CSV-reader ResourceWarning. These are not suppressed; stream ownership is a follow-up.",
+  "guard_scope": "Exact hashes/path/class allowlist and sequential bounds, no network/subprocess/neural imports/fitting in model workers. Not a general untrusted-code sandbox or scientific trust certification.",
+  "preservation": "Production/test source, F0 development files, original native snapshots/models, F0/F1 receipts, all original prefixes, accepted evidence and historical custody unchanged; full local hashes/relocations retained.",
+  "remaining": [
+    "No independent accuracy, uptake/delivery calibration, full chemistry, historical numerical equivalence, new selector or scientific provider admission.",
+    "Original no-positive bug, duplicate/order/ID loss, descriptor and input-file conventions remain unchanged; F0 synthetic corrections are separate.",
+    "No full CLI/training/PLM/installed-provider/public artifact/platform matrix tested.",
+    "Code/model/data terms remain unresolved; local feasibility is not redistribution authority.",
+    "Legacy shared-profile migration and OpenCASTp retain their separate owner scope."
+  ],
+  "next_step": "Review a modern native receiving/adapter contract reusing assess/AssessmentSet, complete occurrences/chemistry views, empty/conditional/partial outcomes, original values and attribution. No accepted model runs repeated automatically. Historical comparison only for a concrete later question.",
+  "sources": [
+    "https://github.com/goalmeida05/PERSEU/tree/e838b63fdb8125ac155048e75ef7df00b03e059b",
+    "https://doi.org/10.1093/bioadv/vbaf213",
+    "https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations"
+  ],
+  "publication_remote_fork_commit_push_release_contact": false,
+  "report": "devguide/perseucpp_py314_fork_2026_11_14.md"
+}

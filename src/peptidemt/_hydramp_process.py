@@ -70,8 +70,20 @@ def output_bytes(directory):
     return total
 
 
-def supervise(command, directory, limits, *, include_supervisor_rss=False):
-    """Return operational facts; interruptions propagate after group cleanup."""
+def supervise(
+    command,
+    directory,
+    limits,
+    *,
+    include_supervisor_rss=False,
+    stdout=None,
+    stderr=None,
+):
+    """Return operational facts; interruptions propagate after group cleanup.
+
+    Optional streams are caller-owned file handles. Files inside directory count
+    toward the existing output guard. Defaults preserve discarded child output.
+    """
     directory = Path(directory)
     if (
         available_memory() < limits.min_available_memory_bytes
@@ -95,8 +107,8 @@ def supervise(command, directory, limits, *, include_supervisor_rss=False):
         cwd=directory,
         env=environment,
         stdin=subprocess.DEVNULL,
-        stdout=subprocess.DEVNULL,
-        stderr=subprocess.DEVNULL,
+        stdout=subprocess.DEVNULL if stdout is None else stdout,
+        stderr=subprocess.DEVNULL if stderr is None else stderr,
         start_new_session=True,
     )
     try:

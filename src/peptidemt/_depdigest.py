@@ -3,6 +3,13 @@
 from ._diagnostics import RequiredDependencyError
 
 LIBRARIES = {
+    "lightgbm": {"type": "soft", "pypi": None, "conda": None},
+    "numpy": {"type": "soft", "pypi": None, "conda": None},
+    "pandas": {"type": "soft", "pypi": None, "conda": None},
+    "scipy": {"type": "soft", "pypi": None, "conda": None},
+    "sklearn": {"type": "soft", "pypi": None, "conda": None},
+    "Bio": {"type": "soft", "pypi": None, "conda": None},
+    "peptides": {"type": "soft", "pypi": None, "conda": None},
     "hydramp_torch": {"type": "soft", "pypi": None, "conda": None},
     "ackredit": {
         "type": "soft",

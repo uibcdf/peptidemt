@@ -1,0 +1,91 @@
+{
+  "date_local": "2026-11-15",
+  "owner_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "status": "Investigator proposals assessed for discussion; no architecture, named-model admission, implementation or publication commissioned.",
+  "proposals": [
+    {
+      "subject": "Comprehensive documentary catalogue",
+      "recommendation": "High priority. Extend existing categories and per-resource identities, cover all reviewed discoveries, cross-link exact training/evaluation sources and preserve scientific/runtime status. No remote completeness audit or publication done here."
+    },
+    {
+      "subject": "Searchable multi-family peptide evidence resource",
+      "recommendation": "Useful product direction. Review an optional local versioned evidence index with source-aware receiving; distinguish sequence/chemistry/observations/source memberships/predictions/conflicts and data exposure. Storage/schema/API unchosen; no integration adopted."
+    },
+    {
+      "subject": "Four to six additional CPP predictors",
+      "recommendation": "Support a staged complementary portfolio; with two accepted providers this requests about six to eight total, rather than the older six-total basket. Investigate GraphCPP and CPP2Vec first, pLM4CPPs/CPPpred-En conditionally, MLCPP2/PractiCPP as reserves; all named additions remain proposals."
+    }
+  ],
+  "existing_catalogue_identities_from_dated_records": {
+    "LightCPPgen": 22,
+    "MLCPP2": 23,
+    "pLM4CPPs": 24,
+    "CPPpred_En": 25,
+    "CPPsite3": 27
+  },
+  "read_sources": [
+    {
+      "repository": "attilaimre99/GraphCPP",
+      "commit": "628c4fb9b9fc345f37bc2844ea2ed63efef6eea8",
+      "README_Git_blob": "b81f773c707054a7d0047dc00516b322bf24bc1d"
+    },
+    {
+      "repository": "SSvolou/CPP2Vec",
+      "commit": "49c8f058ca6d8b95b1fc005ad7d38fda281ed3df",
+      "README_Git_blob": "52e0ef0014138aa12cc93c7242ea7d099471bd69",
+      "doi": "10.1371/journal.pcbi.1014118",
+      "model_directory_metadata": [
+        "Proposed Models/ML Models",
+        "Proposed Models/Word2Vec Models"
+      ],
+      "model_bytes_acquired": 0
+    },
+    {
+      "repository": "drkumarnandan/pLM4CPPs",
+      "README_Git_blob": "23a7119d50d72e5cb1d9959e77b1c34f03af6f7e",
+      "existing_issues_checked": [
+        1,
+        2
+      ],
+      "state": "Both open; issue 1 comment is a request for a reply, not an observed resolution."
+    },
+    {
+      "repository": "YE-MJ/CPPpred-En",
+      "README_Git_blob": "5f6887f5d48def222f62cada602e7ec697c234c0"
+    },
+    {
+      "repository": "kexin21/PractiCPP",
+      "readme_Git_blob": "6714f2e4a063448607d4e7373e2a444deffc62b0",
+      "scope": "Root listing/README, training entry and ESM2/Morgan requirements; ready inference checkpoint not established."
+    },
+    {
+      "repository": "raghavagps/CellPPD",
+      "README_Git_blob": "6a3a94533a700f44ea45ba1357e3515f58e3c959"
+    },
+    {
+      "url": "https://balalab-skku.org/mlcpp2/help/",
+      "scope": "Official task/output documentation; no sequence submitted."
+    }
+  ],
+  "scientific_boundaries": [
+    "Existing D60/D71/D72 and completed C1 unchanged.",
+    "Multiple family annotations are nonexclusive; missing annotation is unknown.",
+    "A sequence match does not identify complete chemistry or erase conflicting context.",
+    "Database copies and correlated predictors do not create independent biological evidence.",
+    "Calibrated probability, quantitative uptake and delivery remain distinct; no ensemble policy adopted.",
+    "Negative-data dossier discussion precedes further comparison-cohort adoption."
+  ],
+  "owners": "PeptideMT peptide questions/evidence interpretation and orchestration; MolSysMT reusable molecular/chemical operations; existing scientific records, quantities and attribution stay with their owners. No new component or general data infrastructure approved.",
+  "next_recommended": "Discuss catalogue scope and a small cross-family search use case; prepare a finite GraphCPP/CPP2Vec readiness order before integration/execution.",
+  "canonical_guide_blob": "69704d02047b9126505884e11e18756cd47d1525",
+  "policy_adoption": "Current guide read; synchronized local guide/workflow pins unchanged; existing #61/#201 remains separate.",
+  "source_request_limits": "Case-sensitive path misses and connector parameter validation were corrected from actual listings/schema, not interpreted as provider defects. Metadata access is not artifact or runtime receiving.",
+  "execution": {
+    "new_model_artifact_bytes": 0,
+    "model_loads": 0,
+    "features_predictions_metrics": 0,
+    "calibration_training_GPU": 0,
+    "remote_writes_contacts": 0
+  },
+  "publication": "Assessment and English devguide only. No remote catalogue publication, raw/private attachment, issue/comment, commit/push or release."
+}

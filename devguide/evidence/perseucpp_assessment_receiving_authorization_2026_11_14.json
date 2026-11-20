@@ -1,0 +1,37 @@
+{
+  "decision": "D69",
+  "date_local": "2026-11-14",
+  "recorded_at_utc": "2026-11-15T04:12:06.380634+00:00",
+  "owner_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "authority": "Investigator vamos a continuar after D68 identifies integration with assess/AssessmentSet as the next front. Commission first model-free native receiving/profile and explicit-adapter method construction, fixture controls and receiving of retained native D68 output. Reuse existing public contracts; live worker and model runs are not necessary in this increment. Routine bounded technical handling follows D49.",
+  "scope": [
+    "Native-shaped data-only profile with original CPP and conditional efficiency fields, native thresholds/categories, known sequence-view/chemistry limits.",
+    "Public saved CSV receiving into AssessmentSet, explicit record-to-occurrence correspondence/fan-out, complete input/order/ID/raw/partial/failure preservation.",
+    "Configured PerseuCPP method factory using the existing trusted adapter extension, no provider discovery/installation or built-in live worker.",
+    "Meaningful engine-free unit/compatibility/replay checks and receive exact already retained D68 output without rerunning models.",
+    "English maintained docs/checkpoint and private identity/relocation receipt."
+  ],
+  "exclusions": [
+    "New model/artifact load, native feature vector or prediction, neural/GPU operations, fitting/training",
+    "Changing native provider/formulas, scientific chemistry/preprocessing/admission/calibration/selection policy or accepted resources",
+    "Changing shared/frozen environments, external/publication/remote fork/commit/push/release/contact"
+  ],
+  "receiving_contract": "Raw native field semantics and inclusive 0.5 checks already observed at D68. Technical canonical-view/minimum-length gates do not establish scientific applicability; explicit chemistry remains unassessed. All input and raw evidence remains retained.",
+  "limits": {
+    "wall_seconds": 180,
+    "cpu_seconds": 120,
+    "address_space_bytes": 8589934592,
+    "rss_stop_bytes": 536870912,
+    "max_output_bytes": 16777216,
+    "cpu_ids": [
+      0
+    ],
+    "threads": 1,
+    "nice": 10,
+    "min_available_memory_bytes": 8589934592,
+    "min_free_disk_bytes": 8589934592
+  },
+  "real_model_budget": 0,
+  "D59_remaining": 0,
+  "D63_remaining": 0
+}

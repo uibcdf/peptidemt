@@ -1,5 +1,18 @@
 # Target-directed design demonstrator: active preparation
 
+Current independent P4 priority, 2026-11-12: The investigator clarifies BindingMT is working on BindingSite/BindingInterface before providers and redirects PeptideMT to an independent front. The [first P4 experimental-eligibility review](mdm2_p4_experimental_eligibility_2026_11_12.md) starts the already planned source/assay gap ledger. Saved T1a fields distinguish the p53 17–28 competitor from the 15–29 immobilized tracer and the selected 17–29 structural analogue. No new molecular/assay cohort or independent benchmark is adopted. Provider work waits with BindingMT; existing C15/application and chemistry decisions are preserved. [Authority/source record](evidence/d52_p4_experimental_eligibility_2026_11_12.json). Full D52 remains incomplete.
+
+
+Current C15 adoption, 2026-11-12: The investigator directs proceeding with the recommended C15 annotation for K. [C15 and its explicit literature/1YCR ancestry](mdm2_k_site_proposal_2026_11_12.md) are now accepted on author chain A, including Gln72. C14 remains proposal history. This adopts a candidate receptor region, not fifteen mandatory contacts, a provider restraint or execution. [Provider-application options](mdm2_k_site_provider_translation_2026_11_12.md) identify stronger native semantics and the finite mapping/parameter decisions still open. P1-B application and the rest of P1 remain partial; N excludes C15/derived localization and both tests reserve reference peptide geometry for evaluation. [Authority record](evidence/d52_mdm2_k_C15_adoption_2026_11_12.json).
+
+Earlier P1-B proposal, 2026-11-12: The investigator directs preparation of the next P1-B discussion sheet. The [MDM2 K-site proposal](mdm2_k_site_proposal_2026_11_12.md) recommends provisional C15 (an explicitly published C14 receptor annotation plus a separately justified Gln72 extension), with source/ancestry, alternatives and N exclusions. All 15 names/author addresses match T0's saved owner map and the original source hash; this is static identity inspection, not new geometry or prepared/provider receiving. Literature localization is explicitly reference-informed. Regional membership is not automatic all-active/all-contact provider input. The site, translations and remaining P1 policies remain unaccepted; no model, molecular calculation or public post occurs. [Status record](evidence/d52_mdm2_k_site_proposal_2026_11_12.json).
+
+Current investigator-requested [D52 continuation plan P1–P10](d52_continuation_plan_2026_11_11.md), 2026-11-11: P1-A now accepts two distinct tests, K with the site supplied first and N without supplied site information afterwards. P1-B remains under discussion; the [binding-site catalogue/community review](binding_site_consensus_review_2026_11_11.md) proposes clear views, defining criteria/provenance and applications without selecting an exact MDM2 region or API. Owner teams retain their implementations. Experimental source/admissibility review remains an independent documentary track; later receiving, execution and selection utility remain conditional. The full D52 objective remains incomplete.
+
+Previously accepted D52 representation direction, 2026-11-11: the investigator accepts [provider-native predictions with a full-chemistry endpoint](mdm2_pose_provider_discussion_2026_11_11.md#accepted-provider-inclusive-chemistry-direction--2026-11-11). Use native full chemistry where supported; otherwise preserve the approximation and receive traceable completion and suitable refinement/evaluation. Partial native chemistry alone does not exclude a provider. Exact methods and execution remain uncommissioned; the fixed 1YCR chemistry and owner-team wait remain in force.
+
+Earlier D52 point-1/report instruction, 2026-11-11: the [1YCR state/stereo hypothesis and explicit OXT/new-N analogue are fixed](mdm2_1ycr_state_stereo_preparation_2026_11_11.md). A source-preserving receptor-capped intermediate is received. Complete peptide caps/chemistry/H and case stereo qualification remain pending owner composition. The investigator now requests a separate [point-2 pose/provider discussion report](mdm2_pose_provider_discussion_2026_11_11.md); implementation/execution stays held. Point 1 remains with the MolSysMT team; no predictive model has run.
+
 Current handoff: [migration checkpoint](migration_checkpoint_2026_11_10.md),
 2026-11-10. The investigator corrects the intended host to a different machine.
 Earlier resource measurements describe the source machine, not the destination;
@@ -181,3 +194,28 @@ CPU HADDOCK3 receiving from later single-GPU Boltz-2 qualification. The
 [input-profile preparation](mdm2_input_profile_preparation.md) records the exact
 remaining chemical/provider choices rather than inventing defaults. No docking,
 new chemistry or neural/GPU execution occurred; D52 remains incomplete.
+
+## Destination receiving and expanded alternatives — 2026-11-10
+
+The investigator commissions continuation from `peptidemt-development`, separate
+historical custody, complete missing-link classification, actual destination/
+cluster inventory and a broader **documentary** complex-prediction comparison.
+[Receiving](destination_receiving_2026_11_10.md) finds no affected examined active
+or critical path among the 837 historical links; old native environments and
+the OpenCASTp/global-profile gap remain explicit. No historical receipt changes.
+
+The [new method/resource review](complex_prediction_infrastructure_review_2026_11_10.md)
+includes physical/template routes, present-hardware AF2-Multimer, modern
+cofolding alternatives, DiffPepDock, hybrids and separately scoped future binder
+design. It distinguishes published requirements, local measurements, inferences
+and unknowns. Three separate 11 GiB Turing cards do not qualify BF16 profiles
+or provide one 33 GiB allocation; planned 5070 cards and configured cluster
+resources are not received hardware. No model/GPU execution occurred.
+
+The [concrete 1YCR proposal](mdm2_1ycr_preparation_proposal_2026_11_10.md) reuses
+MolSysMT's existing template/assessment/application/termini/H pieces and current
+issues; it leaves fragment chemistry, maps, receptor priors and provider
+composition reviewable. Conditional pilot limits are proposals, not authority.
+The next authorized work is documentary resolution for scientific review.
+No independently qualified predictive/affinity or useful-design result has
+been added; D52 remains incomplete and existing acceptances remain intact.

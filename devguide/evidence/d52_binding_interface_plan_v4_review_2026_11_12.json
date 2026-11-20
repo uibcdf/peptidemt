@@ -1,0 +1,90 @@
+{
+  "date": "2026-11-12",
+  "authority": "Investigator requests final fourth-version assessment and possible feedback from PeptideMT interests; standing English devguide upkeep applies.",
+  "parent_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "owner_issue": "https://github.com/uibcdf/bindingmt/issues/112",
+  "status": "Favorable final-round consumer assessment; propose concrete P receiving contribution without another general design iteration.",
+  "work_plan_commit": "a3d84764672849cb9517802eb9640fa5860b7a02",
+  "owner_post": "https://github.com/uibcdf/bindingmt/issues/112#issuecomment-6838157823",
+  "scientific_model_baseline": "Design revision 2 remains; work-plan revision 4 explicitly extends the ordinary native numerical roadmap.",
+  "sources": [
+    {
+      "key": "issue",
+      "url": "https://api.github.com/repos/uibcdf/bindingmt/issues/112",
+      "fetched_content_sha256": "df33fe18a1c07a8b4b1e35a9d260cf63da1182996a0751403b318d44f7d61c9f"
+    },
+    {
+      "key": "comments",
+      "url": "https://api.github.com/repos/uibcdf/bindingmt/issues/112/comments?per_page=100",
+      "fetched_content_sha256": "c4032cf50d61ba5c8a0bb4aa9657c6d9426cfc4b1feb2d27665516743d6e204d"
+    },
+    {
+      "key": "plan",
+      "url": "https://github.com/uibcdf/bindingmt/blob/a3d84764672849cb9517802eb9640fa5860b7a02/devguide/binding_interface_implementation_plan.md",
+      "fetched_content_sha256": "4f620512727c80172d35655c27cdae228cc412a4606a6e7918cf63ad404fc2a6"
+    },
+    {
+      "key": "audit",
+      "url": "https://github.com/uibcdf/bindingmt/blob/a3d84764672849cb9517802eb9640fa5860b7a02/devguide/binding_interface_plan_review.md",
+      "fetched_content_sha256": "df5ef610c110694641a71c8d29cefc9eb31ab36533de4ff908b3a72acd627223"
+    },
+    {
+      "key": "record",
+      "url": "https://github.com/uibcdf/bindingmt/blob/a3d84764672849cb9517802eb9640fa5860b7a02/devguide/pending_proposals/binding_interface_public_contract.md",
+      "fetched_content_sha256": "99c31ae81991a54d0b0e05d193eefec41b43450c424198a9761ee16a9a571dfb"
+    },
+    {
+      "key": "topo-catalogue",
+      "url": "https://github.com/uibcdf/topomt/blob/04008217e6a568213c05d037ebeb6d543ca24803/devguide/binding_interface_native_catalogue_plan.md",
+      "fetched_content_sha256": "6d779e5b63309358e452fe9e88ad802beb11591839bf44cb0354f6f4d63b07e1"
+    },
+    {
+      "key": "central195",
+      "url": "https://api.github.com/repos/uibcdf/molsyssuite/issues/195",
+      "fetched_content_sha256": "96c248102d442dc2a4f6a7e1e34c23ac6aa7a2e63c0c391fb8baa5d79cf45c3b"
+    },
+    {
+      "key": "central-comments",
+      "url": "https://api.github.com/repos/uibcdf/molsyssuite/issues/195/comments?per_page=100",
+      "fetched_content_sha256": "405c5f8e699069c38704975f3ffc31ed458588a54f04e087dee2a0a1bf4c1c3d"
+    },
+    {
+      "key": "central-review",
+      "url": "https://github.com/uibcdf/molsyssuite/blob/af6bf75a2337d8a8bb7bf7137bb6f461098b1763/devguide/native_interface_characterization.md",
+      "fetched_content_sha256": "d661aa246614eb919d9b8c88aa2295d867d8895b756e7d5debec4de5123fea8d"
+    },
+    {
+      "key": "molsys734",
+      "url": "https://api.github.com/repos/uibcdf/molsysmt/issues/734",
+      "fetched_content_sha256": "40d12643b443320ac2b32bbe97a85bacc3754818f5e03cc058fda44aab5d25a0"
+    },
+    {
+      "key": "molsys-comments",
+      "url": "https://api.github.com/repos/uibcdf/molsysmt/issues/734/comments?per_page=100",
+      "fetched_content_sha256": "b286e8d78a7981737c3241ebd900fd22c874bb182f8e73161e87edbfb444d893"
+    }
+  ],
+  "reviewed_scope": "Complete 1205-line work plan, 175-line audit, 275-line owning record, 551-line TopoMT catalogue edition 2 and 202-line central review, plus current owner issue/comment snapshots.",
+  "assessment": {
+    "new_conceptual_blocker_identified": false,
+    "recommendation": "Support final planning direction; close finite local/owner contracts and receive actual implementations.",
+    "priority": "Data/context -> native contacts/footprints -> native SASA/burial; optional independent TopoMT/PISA enrichment.",
+    "earlier_requests": "Preservation-only applicability, exact outcome distinctions, complete contributors, aligned maps, independent footprint persistence and K/N/native-derived/comparison obligations retained."
+  },
+  "proposed_peptidemt_p_cases": [
+    "Operation-specific eligibility and native-to-complete chemistry lineage, without provider-wide veto or inherited new-atom confidence.",
+    "Distinct peptide sequence/source-residue/local-group identities after extraction/capping, with generated cap lineage.",
+    "Whole-system and prespecified core/cap/origin contribution views that preserve complete chemistry and occluders."
+  ],
+  "contribution_limits": "Small consumer input/expected-outcome specifications within existing P, not new mandatory N1/N2 gates, molecular kernels, universal ranking, accepted API spellings or scientific execution.",
+  "coordination": {
+    "central": "https://github.com/uibcdf/molsyssuite/issues/195",
+    "molecular": "https://github.com/uibcdf/molsysmt/issues/734",
+    "scope": "Published central paper review and finite handoff observed; owner agreements and executed receiving remain separate."
+  },
+  "scientific_pending": "Exact K site and remaining P1 information, owner 1YCR chemistry, provider receiving and later model/run contracts retain prior status.",
+  "public_reply": "No new post in this assessment.",
+  "new_scientific_execution": [],
+  "new_owner_or_environment_changes": [],
+  "preservation": "Prior acceptances, source/artifact/publication/native scientific receipts, historical custody and concurrent work retained."
+}

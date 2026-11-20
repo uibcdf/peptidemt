@@ -1,0 +1,158 @@
+{
+  "recorded_at_utc": "2026-11-13T02:10:52.942504+00:00",
+  "date_local": "2026-11-12",
+  "authority": "Investigator says continua after C15 adoption and the provider-application proposal; standing D52 documentary preparation and devguide upkeep.",
+  "parent_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "status": "Native application alternatives reviewed; all new application choices remain proposals.",
+  "inherited_adoption": {
+    "path": "devguide/evidence/d52_mdm2_k_C15_adoption_2026_11_12.json",
+    "sha256": "3e9e87561c00726eb91c70bfaecb5c6d59cd63285f255bb8dc1915bf4bc9311d",
+    "scope": "C15 region only, not provider constraints or execution."
+  },
+  "scientific_profiles_adopted": [],
+  "implementation_or_execution": [],
+  "source_inspected": {
+    "haddock3": "29a37103bb4648f3e4c3245cefa8c7ffadc1c431",
+    "boltz": "b1ebfc46ecf57f5414e0d1a6f9027bbb122c53bc",
+    "bindingmt": "630f6d6f5595723135fb934d0afdefeea5dce8b2"
+  },
+  "observations": [
+    "HADDOCK native generator emits an assignment for each active residue; the public command refuses both active lists empty.",
+    "HADDOCK accepts external tables; random exclusion and scales are actual configuration choices, not automatically approved defaults.",
+    "Boltz builds binder/pocket conditioning labels and numerical thresholds independently of the force flag.",
+    "Boltz force-enabled potential features group binder atom-pairs separately for each selected receptor token; disabled force skips these additional potential features.",
+    "Static source inspection is not a measured behavioral guarantee or installed provider receiving."
+  ],
+  "discussion_options": [
+    "H-regional: owner-reviewed collective regional guidance, compiler/semantics not qualified",
+    "H-active: conventional per-active receptor list with disclosed additional assumptions",
+    "B-conditioned: native pocket conditioning without additional forced-pocket potential features",
+    "B-steered: native pocket with additional steering, not currently selected"
+  ],
+  "recommendation": "Review collective regional HADDOCK guidance and native Boltz conditioning with explicit information differences; keep the conventional HADDOCK active-list option available for an explicit stronger-information decision. No numerical settings or application adopted.",
+  "next_decision": "Application meaning before distances, weights, restraint exclusions and execution plans.",
+  "issues_observed": [
+    {
+      "html_url": "https://github.com/uibcdf/bindingmt/issues/109",
+      "number": 109,
+      "state": "open",
+      "updated_at": "2026-11-11T20:07:10Z",
+      "comments": 0
+    },
+    {
+      "html_url": "https://github.com/uibcdf/bindingmt/issues/110",
+      "number": 110,
+      "state": "open",
+      "updated_at": "2026-11-11T20:07:26Z",
+      "comments": 0
+    },
+    {
+      "html_url": "https://github.com/uibcdf/bindingmt/issues/111",
+      "number": 111,
+      "state": "open",
+      "updated_at": "2026-11-12T05:43:01Z",
+      "comments": 9
+    }
+  ],
+  "sources": [
+    {
+      "key": "boltz_head",
+      "url": "https://api.github.com/repos/jwohlwend/boltz/commits/main",
+      "sha256": "6d1648c5543599270f673cc15975177d53971d723b9535447295883806ce0c3e"
+    },
+    {
+      "key": "haddock_tools_head",
+      "url": "https://api.github.com/repos/haddocking/haddock-tools/commits/master",
+      "sha256": "2b7a24a9352774a04c5becec136f183657de056bb74e0de76e516fabe6958538"
+    },
+    {
+      "key": "binding_head",
+      "url": "https://api.github.com/repos/uibcdf/bindingmt/commits/main",
+      "sha256": "73328d08a4fc5dcc0b3112d3f268f8a39ac89f1cfd363b139788ec2d5cabc9a7"
+    },
+    {
+      "key": "haddock3_head",
+      "url": "https://api.github.com/repos/haddocking/haddock3/commits/main",
+      "sha256": "760edb7a335e8503ca26977e3964c057c6f31414f069d52c39dadddceff3e339"
+    },
+    {
+      "key": "canonical",
+      "url": "https://github.com/uibcdf/molsyssuite/blob/main/MOLSYSSUITE_GUIDE.md",
+      "sha256": "0188fee9330856bb1d40bdd5739c275a73471b602df20ba3a3f0ac8476677678"
+    },
+    {
+      "key": "boltz_docs",
+      "url": "https://github.com/jwohlwend/boltz/blob/b1ebfc46ecf57f5414e0d1a6f9027bbb122c53bc/docs/prediction.md",
+      "sha256": "b9cb2ff437389864bde02e7e9fd9fbcc7de189ca2e240a5f3fb6261ca595a795"
+    },
+    {
+      "key": "boltz_parser",
+      "url": "https://github.com/jwohlwend/boltz/blob/b1ebfc46ecf57f5414e0d1a6f9027bbb122c53bc/src/boltz/data/parse/schema.py",
+      "sha256": "c0dae4c89c4c4a22175a433b5a0c68860329d2a292c76224328bdde19b73b743"
+    },
+    {
+      "key": "boltz_feature",
+      "url": "https://github.com/jwohlwend/boltz/blob/b1ebfc46ecf57f5414e0d1a6f9027bbb122c53bc/src/boltz/data/feature/featurizerv2.py",
+      "sha256": "af1f9e6ec0c3d7289eb1f7503c3c1c3ee0d9f03436778dd4a7d412b8f7bd9f94"
+    },
+    {
+      "key": "boltz_potential",
+      "url": "https://github.com/jwohlwend/boltz/blob/b1ebfc46ecf57f5414e0d1a6f9027bbb122c53bc/src/boltz/model/potentials/potentials.py",
+      "sha256": "1e4a79f1454e5a71ca5a3eb82fca5451a7dc2bed8a45df9f0a814f62a6219f38"
+    },
+    {
+      "key": "boltz_trunk",
+      "url": "https://github.com/jwohlwend/boltz/blob/b1ebfc46ecf57f5414e0d1a6f9027bbb122c53bc/src/boltz/model/modules/trunkv2.py",
+      "sha256": "6efdf74176e06237e7a0e601b534a0eb74addc60f42de56609930a2ec8d5dad9"
+    },
+    {
+      "key": "haddock_librestraints",
+      "url": "https://github.com/haddocking/haddock3/blob/29a37103bb4648f3e4c3245cefa8c7ffadc1c431/src/haddock/libs/librestraints.py",
+      "sha256": "3817a6b9948b1657eeb9b328c75941433d09bbc5a4a9602633e136f5bf8bbaa5"
+    },
+    {
+      "key": "haddock_cli_air",
+      "url": "https://github.com/haddocking/haddock3/blob/29a37103bb4648f3e4c3245cefa8c7ffadc1c431/src/haddock/clis/restraints/active_passive_to_ambig.py",
+      "sha256": "1231b47ccd56e54b961186506a68ac734c7716290b48bcfcbe89dbba0d57b9e0"
+    },
+    {
+      "key": "haddock_rigidbody_defaults",
+      "url": "https://github.com/haddocking/haddock3/blob/29a37103bb4648f3e4c3245cefa8c7ffadc1c431/src/haddock/modules/sampling/rigidbody/defaults.yaml",
+      "sha256": "3f751bfd0cf1f74ddd0dc92b097c206b7cd75b07a3df763d84874d533e4d2698"
+    },
+    {
+      "key": "binding_site_plan",
+      "url": "https://github.com/uibcdf/bindingmt/blob/630f6d6f5595723135fb934d0afdefeea5dce8b2/devguide/binding_site_implementation_plan.md",
+      "sha256": "af44e14475bd12d78299228c6453d1b559923fd74f6da7159427397871889d67"
+    },
+    {
+      "key": "binding_design",
+      "url": "https://github.com/uibcdf/bindingmt/blob/630f6d6f5595723135fb934d0afdefeea5dce8b2/devguide/binding_site_design.md",
+      "sha256": "38b08a962ae3d5aad68a2aec67e1a128c233f517db4e6fc8f5c4334dcb6c1083"
+    },
+    {
+      "key": "haddock_peptide_guide",
+      "url": "https://www.bonvinlab.org/haddock3-user-manual/bpg/peptides.html",
+      "sha256": "d3dd3a8a9f7ce4795ecfd0609c459720f13663c2e1a2b25693420c6905b855d3"
+    },
+    {
+      "key": "haddock_peptide_tutorial",
+      "url": "https://www.bonvinlab.org/haddock3-user-manual/docking_scenarios/prot-peptide.html",
+      "sha256": "9406001e745a29775ed10ef239a9a50c265159d3b1e470a930f94a3cfd22dc65"
+    },
+    {
+      "key": "haddock_restraints_bpg",
+      "url": "https://www.bonvinlab.org/software/bpg/restraints/",
+      "sha256": "3bea277a6005e86d15278a999340117cfc952b02937b6830c2e14b749549d72d"
+    }
+  ],
+  "report": "devguide/mdm2_k_site_provider_translation_2026_11_12.md",
+  "preservation": "Original C15 adoption/proposal records and all prior scientific/native evidence remain unchanged. Owner implementations and historical custody remain untouched.",
+  "limitations": [
+    "Bounded source/schema inspection, no engine imports or models",
+    "No native restraint, features or molecular geometry generated",
+    "No software acquisition, GPU use, scientific run or new public issue/comment",
+    "Owner collective-region compiler and exact prepared/provider maps remain unreceived",
+    "Original chemistry and MolSysMT team wait remain in force"
+  ]
+}

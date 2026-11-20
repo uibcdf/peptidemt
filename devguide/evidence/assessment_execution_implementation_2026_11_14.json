@@ -1,0 +1,98 @@
+{
+  "date_local": "2026-11-14",
+  "recorded_at_utc": "2026-11-14T16:47:30.166942+00:00",
+  "decision": "D61",
+  "owner_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "status": "Source/model-free implementation delivered; live numerical worker qualification pending.",
+  "authority": "devguide/evidence/assessment_execution_authorization_2026_11_14.json",
+  "proposal_sha256": "5455104917a820ba6b57366b1e7c5321641d315e519794a46a1bbe01c409992d",
+  "public_api": [
+    "AssessmentMethod",
+    "AssessmentExecution",
+    "AssessmentAdapter",
+    "AssessmentRequest",
+    "assess",
+    "AssessmentLimits",
+    "PythonAssessmentExecution",
+    "LightCPPBundle",
+    "lightcpp_method"
+  ],
+  "schemas": {
+    "common_envelope": "peptidemt.assessments@1",
+    "existing_profiles": "Version 1 behavior preserved.",
+    "new_profiles": "Opt-in version 2 supports explicit comparison and output-status declarations; new extended label checks require the updated reader.",
+    "worker": "peptidemt.lightcpp_request@1"
+  },
+  "checks": {
+    "selected_tests_passed": 166,
+    "by_module": {
+      "tests.test_assessment_methods": 19,
+      "tests.test_lightcpp_execution": 12,
+      "tests.test_assessment_receiving": 35,
+      "tests.test_lightcpp_receiving": 32,
+      "tests.test_w1_core": 51,
+      "tests.test_import": 1,
+      "tests.test_fasta_provider": 14,
+      "tests.test_reporting_protocol": 1,
+      "devtools.tests.test_process_supervision": 1
+    },
+    "junit_sha256": "a5012e0fef7bd51df6e86d8fca319886923a98dfe006ca2a3143c82fb74d29d0",
+    "pytest_supervision": {
+      "started": true,
+      "returncode": 0,
+      "failure": null,
+      "wall_seconds": 7.504344464978203,
+      "peak_sampled_process_tree_rss_bytes": 381177856,
+      "retained_output_bytes": 145191239,
+      "retry": false,
+      "rss_scope": "supervisor_and_descendants"
+    },
+    "lint": {
+      "started": true,
+      "returncode": 0,
+      "failure": null,
+      "wall_seconds": 0.2559515340253711,
+      "peak_sampled_process_tree_rss_bytes": 34951168,
+      "retained_output_bytes": 444,
+      "retry": false,
+      "rss_scope": "supervisor_and_descendants"
+    },
+    "format": {
+      "started": true,
+      "returncode": 0,
+      "failure": null,
+      "wall_seconds": 1.5883740610443056,
+      "peak_sampled_process_tree_rss_bytes": 39071744,
+      "retained_output_bytes": 453,
+      "retry": false,
+      "rss_scope": "supervisor_and_descendants"
+    },
+    "expected_warning": "Artificial installed-layout worker rejects the invented Python identity, emitting the catalogued native_failure diagnostic."
+  },
+  "diagnosed_history": [
+    "Initial lint/import ordering failures retained and corrected.",
+    "First tests: three failures, including eager SMonitor import into saved replay. Corrected lazy exports; diagnostic checks use structured events rather than assume global warning routing.",
+    "Temporary Python 3.14 venv creates four 36188856-byte interpreter aliases; first 16 MiB and subsequent 128 MiB output guards stopped those attempts. Both stops retained; fresh model-free fixture cap 192 MiB with unchanged CPU0/thread1/RSS512MiB/host8GiB/VA8GiB/wall180s/CPU120s.",
+    "One subsequent warning-routing assertion corrected; SDK signature inspected from installed DepDigest and single-key guards verified by a control that stops before imports."
+  ],
+  "scientific_execution": {
+    "model_loads": 0,
+    "predictions": 0,
+    "scientific_feature_vectors": 0,
+    "GPU": false,
+    "training": false,
+    "environment_or_dependency_installation": false,
+    "temporary_fixture": "Only a model-free installed-layout test fixture, distinct from maintained/historical runtime prefixes.",
+    "scientific_campaigns_repeated": false,
+    "publication_commit_push_release_contact": false
+  },
+  "limits": [
+    "No real LightCPPgen inference/installed-adapter parity is claimed; existing D55 prefix not modified or promoted.",
+    "Only scalar/categorical receiving is interpreted; physical quantities, distributions/censoring and residue arrays remain unimplemented owner extensions.",
+    "Explicit user adapter code is trusted, not sandboxed or reconstructed from saved data; method fingerprints certify no scientific claim.",
+    "No automatic provider selection, global family enum, consensus, cache, scheduler, model installation or retry.",
+    "No new scientific provider admission or D59 budget replenishment."
+  ],
+  "preservation": "Original proposal/source before copies, old evidence JSON, qualified source/assets/runtime inventories and historical receipts retain hashes; authorized implementation paths are separately recorded.",
+  "report": "devguide/assessment_execution_implementation_2026_11_14.md"
+}

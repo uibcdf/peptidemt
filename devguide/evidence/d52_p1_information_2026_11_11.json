@@ -1,0 +1,52 @@
+{
+  "date": "2026-11-11",
+  "status": "P1 partial; P1-A accepted; P1-B and remaining information fields pending",
+  "parent_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "authority": "Investigator directs starting P1 step by step and explicitly chooses two distinct tests, site-informed first and no supplied site afterwards.",
+  "decision": {
+    "date": "2026-11-11",
+    "decision_id": "P1-A",
+    "status": "investigator accepted",
+    "authority": "Investigator reply to the first P1 information-profile question.",
+    "accepted": [
+      "Treat site-informed and site-uninformed modelling as two distinct scientific tests.",
+      "Perform the site-informed test first and the test without supplied site information afterwards."
+    ],
+    "scope": "Scientific problem separation and order only; full P1 profiles and actual execution remain pending.",
+    "inherited_case": "Fixed MDM2-p53/1YCR molecular hypothesis and receptor-holo context of the question; no alternative molecular source selected.",
+    "unresolved": [
+      "Exact receptor-site definition/source and information granularity",
+      "Template use/forcing and receptor flexibility for each test",
+      "Whether and how other priors are held equal between tests",
+      "Starting conformers and MSA acquisition/configuration",
+      "Exact scientific sampling/evaluation/resource orders"
+    ],
+    "interpretation": "Without supplied site information is an input-policy label, not proof that receptor geometry, pretraining or prior human inspection contains no binding-site information."
+  },
+  "source_review": {
+    "boltz": {
+      "repository": "jwohlwend/boltz",
+      "commit": "b1ebfc46ecf57f5414e0d1a6f9027bbb122c53bc",
+      "path": "docs/prediction.md",
+      "content_sha256": "b9cb2ff437389864bde02e7e9fd9fbcc7de189ca2e240a5f3fb6261ca595a795"
+    },
+    "official_live_pages": [
+      "https://www.bonvinlab.org/haddock3-user-manual/docking_scenarios/prot-peptide.html",
+      "https://www.bonvinlab.org/haddock-restraints/active_passive.html",
+      "https://www.rcsb.org/structure/1YCR"
+    ],
+    "scope": "Documentation only. RCSB exposes the primary-citation abstract; no original full-text or molecular geometry is claimed read/computed."
+  },
+  "next_decision": "P1-B: site information granularity/source, then exact receptor region and provider translation",
+  "proposed_not_accepted": [
+    "Coarse receptor patch without answer-specific residue pairs/distances",
+    "Exact site list/source",
+    "Template forcing/receptor flexibility",
+    "Peptide starts and MSAs",
+    "How other information is held constant across K/N"
+  ],
+  "scientific_runs": [],
+  "new_publications": [],
+  "owner_work": "MolSysMT and DockingMT implementations remain with their teams.",
+  "historical_evidence": "Native source, original intermediate, T0/T1a and previous receipts unchanged."
+}

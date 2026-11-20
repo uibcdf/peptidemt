@@ -1,0 +1,39 @@
+{
+  "date": "2026-11-10",
+  "parent_decision": "D52",
+  "issue": "uibcdf/peptidemt#33",
+  "investigator_instruction": "Continue point 1 as proposed; preserve point-2 discussion hold",
+  "selected_hypothesis": {
+    "source": "1YCR revision 1.5; observed A25\u2013109/B17\u201329",
+    "receptor_caps": [
+      "ACE",
+      "NME"
+    ],
+    "peptide_caps": [
+      "N-acetyl",
+      "C-primary-carboxamide"
+    ],
+    "nominal_pH": 8.0,
+    "pH_provenance": "later experimental binding-assay analogue, not original crystal pH; receptor construct differs"
+  },
+  "commission": "Owner-led point-1 preparation and reasonable bounded model-free receiving",
+  "pending": [
+    "complete owner-supported capped chemical reference and map-aware composition",
+    "residue microstates including His73/His96",
+    "explicit stereo receiving"
+  ],
+  "not_accepted": [
+    "complete real molecular preparation",
+    "predictive method or affinity result",
+    "GPU/model/weight work",
+    "point-2 provider work"
+  ],
+  "feedback": "Initial publication rejection retained; subsequent explicit investigator authorization permits the reviewed comment, now published with exact-body readback.",
+  "historical_acceptances_and_receipts": "unchanged",
+  "feedback_publication": {
+    "url": "https://github.com/uibcdf/molsysmt/issues/685#issuecomment-6788187086",
+    "comment_id": 6788187086,
+    "exact_body_readback": true,
+    "scope": "This reviewed technical comment only; no new scientific/model/point-2 execution authority"
+  }
+}

@@ -6,6 +6,10 @@ This document is not an approved roadmap, API specification, implementation comm
 
 Navigation: [index](README.md) · [vision](vision_scope.md) · [roadmap](roadmap.md) · [open questions](open_questions.md) · [decisions](decisions.md) · [working methodology](design_methodology.md).
 
+## Investigator-directed literature-data goal — 2026-11-15
+
+The investigators identify future incorporation of important/common literature databases for peptide-family training and evaluation, followed by carefully assessed calibration/retraining to improve accuracy. The [CPP resource review](cpp_dataset_resources_2026_11_15.md) is the first documentary source investigation, before further predictor tests. This specific long-term direction does not adopt the whole horizon inventory, a data API/schema, dataset redistribution, a calibration/retraining procedure or a new scientific execution. Immutable sources/terms, complete chemistry and assay context, conflicting observations and model/data exposure must inform the later design. Calibration, retraining and independent evaluation need separate data roles and scientific review; small reference panels do not qualify any of them.
+
 ## 1. Purpose and scope
 
 PeptideMT aims to generate, redesign, evaluate and optimize peptides under molecular-target, functional-family, chemical and contextual objectives. The accepted problem/plan/execution separation (D09), peptide-proposal and chemical-realization semantics (D15–D16), functional-concept/resource separation (D17–D20), and domain-aware composition (D21–D24) provide a promising foundation.

@@ -1,0 +1,36 @@
+{
+  "decision": "D61",
+  "date_local": "2026-11-14",
+  "recorded_at_utc": "2026-11-14T16:21:48.301560+00:00",
+  "authority": "Investigator explicitly directs implementing the revised cross-family assessment API proposal. Initial common configured-method/execution contract, LightCPPgen adapter and model-free controls, preserving existing accepted routes.",
+  "proposal_sha256": "5455104917a820ba6b57366b1e7c5321641d315e519794a46a1bbe01c409992d",
+  "scope": [
+    "common functional assessment and explicit user adapter extension",
+    "separate configured method and execution",
+    "faithful LightCPPgen refit/547/no-anomaly route implementation",
+    "additive supported profile/check evolution and model-free multi-output/other-function controls",
+    "source/docs/compatibility verification"
+  ],
+  "exclusions": [
+    "real model or weight loading/prediction",
+    "additional scientific providers",
+    "GPU/training/GA/new scientific campaigns",
+    "environment or dependency installation",
+    "commit/push/release/external publication"
+  ],
+  "execution_envelope": {
+    "cpu_ids": [
+      0
+    ],
+    "numerical_threads": 1,
+    "min_available_memory_bytes": 8589934592,
+    "aggregate_rss_stop_bytes": 536870912,
+    "address_space_bytes": 8589934592,
+    "wall_seconds": 180,
+    "cpu_seconds": 120,
+    "max_output_bytes": 16777216
+  },
+  "D59_calls_remaining": 0,
+  "historical_custody": "untouched",
+  "original_reviewed_proposal": "assessment_api_versatility_review_2026_11_13.md; original bytes preserved privately."
+}

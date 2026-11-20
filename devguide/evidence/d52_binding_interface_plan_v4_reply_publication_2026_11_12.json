@@ -1,0 +1,44 @@
+{
+  "date": "2026-11-12",
+  "parent_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "authority": "Investigator explicitly requests review/improvement and publication of the final work-plan response draft in BindingMT #112.",
+  "status": "Improved final-round consumer response published and verified through exact native readback.",
+  "publication": {
+    "id": 6838743888,
+    "url": "https://github.com/uibcdf/bindingmt/issues/112#issuecomment-6838743888",
+    "issue_url": "https://api.github.com/repos/uibcdf/bindingmt/issues/112",
+    "created_at": "2026-11-12T23:18:18Z",
+    "body_matches": true,
+    "right_issue": true,
+    "attribution_present": true
+  },
+  "body_sha256": "9118404c18dd1a203af1ab5cf095cc5a36aff7f0749b7f395644ca4fd7c3102a",
+  "draft_copy_sha256": "29295b55bcc14fbcf9e2746936a6e496bed8ef707a79fbbf6ce0623a29e54f7e",
+  "draft_copy_note": "Local text copy of the chat draft; punctuation normalized to ASCII.",
+  "body_words": 680,
+  "work_plan_commit": "a3d84764672849cb9517802eb9640fa5860b7a02",
+  "central_review_commit": "af6bf75a2337d8a8bb7bf7137bb6f461098b1763",
+  "attribution": {
+    "project": "PeptideMT",
+    "repository": "https://github.com/uibcdf/peptidemt"
+  },
+  "refinements": [
+    "Link the exact published central review and recognize its latest handoff without claiming accepted compatibility.",
+    "Turn the three P cases into inspectable expected receiving outcomes, including derivative context and unavailable reevaluation.",
+    "Separate generated-atom provenance from chemical core/cap role and preserve sequence/source/local correspondence.",
+    "Record contribution subset selection, coverage, denominator and additive-partition policy while preserving all admitted occluders.",
+    "Require actual public saved readback and preserve operation-specific eligibility, K/N and existing owner/receiving boundaries."
+  ],
+  "position": "Support closing the planning round and the finite admission/implementation/receiving roadmap; no new PeptideMT conceptual blocker identified.",
+  "consumer_proposals": [
+    "Native and complete-chemistry derivative with operation-specific outcomes and honest lineage/confidence",
+    "Peptide sequence/source-residue/local-group correspondence after extraction/capping",
+    "Complete-system and prespecified contribution views with unchanged participants/occluders, selection/coverage/denominator and area partition policy"
+  ],
+  "proposed_receiving": "Small owner-supported inputs and independently stated expectations; actual public emitted/read records required when implemented. No concrete molecular fixture or runtime qualification is delivered by the comment.",
+  "limits": "No new initial-native gate, molecular kernel, ranking engine, scientific site/cutoff/provider selection or execution authority. Shared agreement, implementation, owner receiving and consumer adoption stay separate. Existing optional/provider/native-consumer obligations and BindingSite work remain tracked.",
+  "scope": "One new authorized public comment; no existing issue/comment/label edit, source/environment change or scientific execution.",
+  "disclosure": "Public-source scientific/architectural contribution; no private host inventory, native receipt, attachment or secret published.",
+  "new_scientific_execution": [],
+  "preservation": "Previous acceptances, source/native/publication receipts, historical custody and concurrent work retained."
+}

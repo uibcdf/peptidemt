@@ -1,0 +1,102 @@
+{
+  "recorded_at_utc": "2026-11-13T03:59:38.346812+00:00",
+  "date_local": "2026-11-12",
+  "owner_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "authority": "Investigator directs continuing after the family-extensible scope clarification. Prepare the concrete minimum common assessment contract and contrast existing AMP versus proposed CPP; standing English devguide maintenance applies.",
+  "accepted_basis": [
+    "Any peptide functional family is in the intended product scope; AMP and CPP are first trial cases",
+    "D10-D13 and D17-D20 family/model independence",
+    "D27-D32 evaluation, applicability, action-specific decisions and qualified uncertainty",
+    "D35/M1-M8 and exact accepted AMP resources remain unchanged"
+  ],
+  "status": "Concrete semantic contract proposed for investigator review; public API/schema, compatibility implementation and scientific/provider profile acceptance not selected or executed.",
+  "proposed_common_semantics": [
+    "Occurrences and actually evaluated subjects/views/correspondence",
+    "Operation/source identity and raw output provenance",
+    "Reusable explicit output definitions, native mappings, scales/types and units where applicable",
+    "Native values and unmapped data with precision and missing-value distinctions",
+    "Scoped receiving findings, empirical applicability and resource qualification kept separate",
+    "Qualified many-to-many function/requirement associations, independent of model availability"
+  ],
+  "proposed_responsibilities": [
+    "Common detached receiving, identity integrity and saved replay",
+    "Thin provider-specific import/validation/preprocessing profiles",
+    "Function/context mapping and action-specific plan policies"
+  ],
+  "compatibility_recommendation": "Additive common route; keep existing peptidemt.results@1 reader, ResultSet validation/outcomes and both accepted selectors unchanged. Any explicit legacy-to-common view retains original source and does not rewrite receipts or scientific acceptance.",
+  "important_non_equivalences": [
+    "One successful process is not proof of valid scientific fields",
+    "Partial AMP evidence can remain available while old two-score selection still refuses the row",
+    "Zero score differs from unsupported execution returning zero",
+    "Blank anomaly differs from zero; no forced AMP/hemolysis fields for CPP",
+    "Shared peptide or many labels from one model do not establish independent or joint biological evidence",
+    "AMP_family native category is not the universal family catalogue",
+    "Future arbitrary outputs do not inherit a global zero-to-one range or canonical alphabet"
+  ],
+  "proposed_controls": [
+    "Invented AMP both-head receiving",
+    "Invented CPP with absent anomaly",
+    "Same occurrence, different providers/outputs",
+    "Partial AMP versus legacy selector refusal",
+    "Genuine zero versus unsupported execution",
+    "Repeated/reordered/duplicate/unknown occurrence IDs",
+    "Malformed/nonfinite output and unknown definitions",
+    "Invented new function with negative-valued non-biological test index",
+    "Unsupported or explicitly transformed view",
+    "Saved replay without engines/network"
+  ],
+  "control_execution": "Not executed; proposed acceptance observations only, no scientific values generated.",
+  "owner_boundaries": "MolSysMT molecular parsing/chemistry/views/general descriptors; owner quantity interchange for later physical values; DepDigest/SMonitor selected execution; Recorda/Ackredit/workflow/claim ownership preserved. No new cross-component API imposed.",
+  "source_commit": "359b778293a6dfcc9ef3f8f8e85a5ee038f63d0e",
+  "consumer_source_file_sha256": {
+    "src/peptidemt/_hydramp_cli.py": "5fb5ee24580075fa9b9bc494e86eb24a06f0a3604079033d76f07c5c3707097a",
+    "src/peptidemt/_macrel_worker.py": "a68618f31051a572ddb8db14d84f0cef47f8a17a8ed1517c8cb76922dfae59fe",
+    "src/peptidemt/_attribution.py": "59f4c36927cdeb826509f3e8fb49c7d4c0ac9f39251efba5e0146fb90360c947",
+    "src/peptidemt/hydramp.py": "8fd61d440d92c05f4ec6c7ab4c302d4ff4f69bab3ab706af0267bfc6c0eebd58",
+    "src/peptidemt/analogue.py": "9b9cb9db9017f4ebf48435e4d6c2ecd8fbd9e251661844405c9c2afbcacff7e4",
+    "src/peptidemt/macrel.py": "712276ea427fc364af6cd301e5eebe4df1be50dfb73d2b6ff78a2b841a9b8b41",
+    "src/peptidemt/selection.py": "cccef6e4c1b212453fcaf2aa3793e0799ec38eb290d39047781769edee5b11c9",
+    "src/peptidemt/_diagnostics.py": "2b543e6cf674133eae91af3fe6a57dcb47c2bab316b5a6c406635fb9d03fb9a6",
+    "src/peptidemt/_smonitor.py": "16b7a911dfe16f9e1378a3a0dfb600784bb186fc4faa5248df3a13f32f591055",
+    "src/peptidemt/inputs.py": "0d56b4089d95fadeda2b1f9152a0e8520ee8d2d4c6ee8efbae49bf2344e07b4e",
+    "src/peptidemt/_hydramp_worker.py": "b39b0fbb778fffe1bb29ee78381bcd29e57f03f20ad617096ebab9b0c591ac01",
+    "src/peptidemt/results.py": "a5302c4ece2199a854aa3c8a924511f59b22cf6f836e1ccb78107555a6bafb84",
+    "src/peptidemt/_hydramp_process.py": "5d03f493f54bbef4397561dfd80a773cea696c295da0b899fc2b57e6bbf706a6",
+    "src/peptidemt/_analogue_worker.py": "20b03c1b42cb42503af1f31475fd0f85a1af297899ff8704d29c7e41bfe8e6e3",
+    "src/peptidemt/_molsysmt.py": "55f471fba95a3b3f5c005b6b7c6e7505e4a42241adca24566876eaab3ae16aa1",
+    "src/peptidemt/_analogue_receiving.py": "1ffc5d64c16003b16cec9612df837ee54edd2fd42d221890d9b26649b8490d8f",
+    "src/peptidemt/__init__.py": "b901a953c98fa3ab65f462953e8d0ad3c7e292f195d88754dd42c3cb149e89ae",
+    "src/peptidemt/_hydramp_receiving.py": "3a8efc281cc0a3cc114f481d5ab51429a5587c851781a82c3d3cf284463951a8",
+    "src/peptidemt/_hydramp_analogue_cli.py": "f145e4c296adc13eede900e861ddc16d11731e830e780e35118817aa095f1e3b",
+    "src/peptidemt/_depdigest.py": "714c699978ccabfaee43db53d7f59162f720224bfe2423ef6f9dd2d6967012ad",
+    "src/peptidemt/_macrel_cli.py": "ca004126f5d01331846b591f93e0fee5e529f2004f618f19d28834984e61a566",
+    "src/peptidemt/_data.py": "47de27e65ccacef39926cac46a41a1ed58b41a6a5ae6d6bd24f3e958fb19627b",
+    "src/peptidemt/_private/__init__.py": "af7e51046a1234f1c18a29e38315fc590bc9d5f1b97b04c117583bda36764634",
+    "src/peptidemt/_private/smonitor/meta.py": "e056bb2ed425e482d7db1db7a06c17eb5e112bf4d1261a26cf8e243172cc0c0c",
+    "src/peptidemt/_private/smonitor/catalog.py": "e6b864a1689052efb16ff669de1ef4454094c1c26b5b0dcdb46103fe76824cd9",
+    "src/peptidemt/_private/smonitor/__init__.py": "8e00d3c40168c3bb1fc81170f2bd31177a042cace19a5f6ade6a1d8616244ade"
+  },
+  "reviewed_document_sha256_before_revision": {
+    "devguide/functional_families.md": "aacf56bb76bce9396998e773b46ff57b9b9b1a060e81dad0bc0bf99a1b5dc5cf",
+    "devguide/evaluation_and_selection.md": "f9955f1e08b09f539d8505b3f23a8b3a16c83e68ce9875b5e7d55eb5caeec76c",
+    "devguide/uncertainty_diversity_budget.md": "7dbb8c68a71c0657e976dcfb48f398a39ebcaea30a66c4e0180f8c2219381735",
+    "devguide/design_methodology.md": "2a6e7fa4f9b38df0be54d9aeb9f1e700efddbec5a86e2eb1e0d70e9cc95765d1",
+    "devguide/v0_1_increment_1.md": "814ae6ed0361eca9109b4aba25cbe8fa37d1190d954b74d5f17fe9d59dd572cd",
+    "devguide/cpp_lightcpp_readiness_2026_11_12.md": "3d255905ee9644452a785b594803d018b820f5710d7a23a24d2eb2bc1d1bb252",
+    "devguide/evidence/cpp_lightcpp_readiness_2026_11_12.json": "3a5ef144b7cab3bbfd4f3936f7a66986a191e91735415ff3bcd696ba1285716a",
+    "devguide/evidence/family_extensible_receiving_clarification_2026_11_12.json": "cc15ed72f3d0227ad0976b0270e170e7b443c967f3b62024c8c167ff343127e0"
+  },
+  "native_provider_source": "gabribg88/LightCPPgen@4834b0744bb70126e165968bfd110d252eead66a; retained prior review reused, no repeated native acquisition or qualification.",
+  "actual": {
+    "model_evaluations": 0,
+    "weights_or_PCA_loaded": false,
+    "GPU_used": false,
+    "code_changed": false,
+    "environment_or_package_changes": false,
+    "scientific_campaign_repeated": false,
+    "publication_or_author_contact": false
+  },
+  "next_review": "Agree the minimum shared obligations and additive compatibility before selecting/commissioning a data-only implementation. The proposed later six CPP scalar predictions remain unapproved.",
+  "report": "devguide/common_assessment_receiving_proposal_2026_11_12.md",
+  "preservation": "No new D-number; exact accepted AMP/MDM2 cases, all prior evidence and scientific budgets, historical custody and concurrent work preserved."
+}

@@ -1,0 +1,101 @@
+{
+  "decision": "D72",
+  "case": "C1",
+  "date_local": "2026-11-15",
+  "owner_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "status": "Bounded accepted C1 execution, faithful receiving and fresh saved replay completed; independent biological performance/calibration not established.",
+  "report": "devguide/cpp_C1_2026_11_15.md",
+  "authority_record": "devguide/evidence/cpp_C1_authorization_2026_11_15.json",
+  "queries": [
+    {
+      "id": "C1-R9",
+      "sequence": "RRRRRRRRR"
+    },
+    {
+      "id": "C1-Penetratin",
+      "sequence": "RQIKIWFQNRRMKWKK"
+    },
+    {
+      "id": "C1-Tat49-57",
+      "sequence": "RKKRRQRRR"
+    }
+  ],
+  "scientific_question": "Model-assigned sequence CPP-class evidence; no quantitative physicochemical property or uptake prediction.",
+  "experimental_entity_relation": "Modified Fl-Ahx-core-CONH2 specimens remain distinct and unassessed as complete molecules; documented source-core relation only, no validated projection. D-r9 unscored.",
+  "source_context": {
+    "doi": "10.1073/pnas.97.24.13003",
+    "use": "Retrospective known Table 1 references, context rather than target predicted by classifiers.",
+    "retained_uncertainties": [
+      "Methods 4 C versus Results 3 C",
+      "Table/synthesis Tat49-57 versus Results Tat47-59 wording",
+      "Modified chemistry and unknown exact dye details",
+      "Vmax units/per-fit uncertainty unavailable",
+      "Training independence and sequence/homology overlap unestablished",
+      "No independent negative class"
+    ]
+  },
+  "accepted_resources": [
+    "D60 exact LightCPPgen refit/547, twenty features, no-anomaly",
+    "D71 exact PerseuCPP 546/5 features, native conditional efficiency auxiliary"
+  ],
+  "native_source_model_runtime_conditions_unchanged": true,
+  "consumer_source_files": 37,
+  "consumer_source_manifest_sha256": "d57cca773ff4fb7bd545e4f2c6d98ef7990e892d1870f234c434355357120a8a",
+  "matching_LightCPP_receiving": {
+    "source_files": 37,
+    "existing_scientific_versions": {
+      "lightgbm": "4.7.0",
+      "numpy": "2.5.4",
+      "pandas": "3.1.1",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "biopython": "1.88",
+      "peptides": "0.5.0"
+    },
+    "model_free_sentinel_loads_features_predictions": 0,
+    "D64_no_bytecode_flags": true,
+    "new_engines_installed": 0,
+    "new_regular_runtime_bytes_below_4_MiB": true,
+    "original_D62_D70_preserved": true
+  },
+  "executed": {
+    "CPP_observations": 6,
+    "saved_LightCPP_rows_reused": 2,
+    "new_LightCPP_CPP_rows": 1,
+    "new_Perseu_CPP_rows": 3,
+    "new_Perseu_conditional_efficiency_rows": 3,
+    "new_artifact_file_loads": 3,
+    "new_sequence_stage_evaluations": 7,
+    "scientific_retries": 0,
+    "remaining_open_case_allowance": 0,
+    "new_training_GPU_model_conversion": 0
+  },
+  "receiving": {
+    "all_occurrences_views_native_fields_and_complete_ledgers": true,
+    "actual_branch_attribution_captured": true,
+    "fresh_engine_free_exact_owner_roundtrip_sets": 3,
+    "new_models_features_predictions_credit_in_replay": 0,
+    "original_LightCPP_model_context_identity_AST_unchanged": true,
+    "saved_original_method_bundle_source_and_attribution_references_retained": true,
+    "model_assigned_percentage_display": "100 * finite native CPP score in [0,1], rounded only for display; no new API output/threshold/calibrator.",
+    "native_values_host_paths_and_inventory": "Private receipt only; not reproduced in maintained record."
+  },
+  "outcome": "Both methods assign high CPP scores; native Perseu labels are positive for all three. Different within-method orders are descriptive, not uptake predictions or classifier-performance evidence. No LightCPP binary cutoff is invented.",
+  "diagnosed_model_free_attempts": [
+    "First receiving stops at output_limit because four aliases target one pre-existing interpreter; incomplete new prefix preserved/relocated, actual new regular bytes 15,734. Separate runtime custody retry passes with unchanged case-output/CPU/RAM/time limits.",
+    "Private admission declaration uses unsupported typed input metadata; corrected primitive declaration passes with zero scientific execution.",
+    "Replay checker initially expects newer attribution location; corrected fresh process verifies original D59 provenance location without moving attribution or repeating models.",
+    "Derived report provenance audit fills actual original bundle identifiers/available fingerprints, with prior derived bytes retained; no native file/cell change."
+  ],
+  "old_ledgers_and_qualifications_unchanged": true,
+  "not_established": [
+    "Calibrated probability of real-world CPP behavior, CPP discrimination/accuracy/AUC or independent benchmark",
+    "Quantitative uptake/cytosolic delivery, physicochemical properties, affinity/safety or full chemistry",
+    "Model winner, consensus, selector, optimization utility or new resource admission",
+    "Historical/vendor-general cross-version compatibility or new public platform release"
+  ],
+  "next_step": "Discuss a data-only independent CPP/non-CPP evidence/domain/chemistry/negative-label and source/sequence/homology-overlap design before any new benchmark or scoring. Recommendation, not commissioned cohort/metric.",
+  "preservation": "Original sources/tests/models/environments/receipts/custody and concurrent work retained, local hash checks required at closeout. OpenCASTp and #61/#201 policy adoption remain separate.",
+  "source_API_shared_environment_changes": false,
+  "publication_commit_push_release_contact": false
+}

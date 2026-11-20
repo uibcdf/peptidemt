@@ -1,0 +1,124 @@
+{
+  "date_local": "2026-11-15",
+  "owner_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "status": "Documentary C1 proposal delivered for discussion; scientific case, experimental-entity/query relation, readout and fresh execution limits are not adopted or executed.",
+  "authority": "Investigator continuation after D71 acceptance and static provenance, with the registered next step of preparing a concrete scientific-use question, evidence and interpretation. Standing English devguide upkeep applies.",
+  "existing_accepted": [
+    "D60 exact LightCPPgen experimental canonical-view classifier",
+    "D71 exact PerseuCPP CPP supporting evidence and auxiliary unvalidated conditional efficiency",
+    "D49 routine technical execution within a commissioned scientific contract"
+  ],
+  "proposed_question": "Three known canonical sequence-core queries beside one reported experimental uptake-kinetic contrast; descriptive provider evidence and limitations, not classifier discrimination, quantitative uptake or independent benchmark.",
+  "proposed_queries": [
+    {
+      "id": "C1-R9",
+      "sequence": "RRRRRRRRR",
+      "source_reference": "L-R9",
+      "saved_LightCPP_eligible": true
+    },
+    {
+      "id": "C1-Penetratin",
+      "sequence": "RQIKIWFQNRRMKWKK",
+      "source_reference": "Antennapedia43-58",
+      "saved_LightCPP_eligible": true
+    },
+    {
+      "id": "C1-Tat49-57",
+      "sequence": "RKKRRQRRR",
+      "source_reference": "Tat49-57",
+      "saved_LightCPP_eligible": false
+    }
+  ],
+  "chemistry": "Experimental Fl-Ahx-core-CONH2 specimens remain distinct and unassessed as complete molecules. Standalone sequence queries are hypotheses linked by an explicit source-core relation, not validated molecular projection or equivalence. D-r9 is literature-only, no L surrogate. Relation requires scientific discussion.",
+  "primary_sources": [
+    {
+      "doi": "10.1073/pnas.97.24.13003",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC27168/",
+      "coverage": "Indexed primary Methods/Results/Table 1/footnote inspected; direct article access challenged; official XML HTTP 500, no full XML/PDF received.",
+      "source_discrepancies": [
+        "Kinetics Methods 4 C versus Results 3 C",
+        "Results Tat47-59 wording versus synthesis/Table 1 Tat49-57",
+        "Table Vmax units unspecified; per-fit uncertainty unavailable"
+      ],
+      "use": "Table 1 apparent uptake-kinetic contrast only, no Figure 4 pooling or binding-Kd interpretation"
+    },
+    {
+      "doi": "10.1021/bi035933x",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2819928/",
+      "coverage": "Primary web methods/results inspected; XML receiving HTTP 500, no exact full XML received.",
+      "use": "Literature-only context boundary; not pooled with Table 1 or new model queries"
+    }
+  ],
+  "proposed_readout": {
+    "contrasts": [
+      "R9-Tat49-57",
+      "R9-Penetratin",
+      "Penetratin-Tat49-57"
+    ],
+    "primary": "Separate native CPP outputs, exact score direction/tie/unavailable per method beside lower-Km source order; no cross-method numerical comparison.",
+    "auxiliary": "Native conditional PerseuCPP efficiency only; condition_not_met preserved, no primary gate/optimization.",
+    "optional_untrained_comparator": "Declared Arg fractions R9 9/9, Tat 6/9, Penetratin 3/16; not silently adopted or implemented.",
+    "excluded": [
+      "ROC-AUC/accuracy/calibration",
+      "significance/CI/correlations",
+      "universal CPP-negative labels",
+      "consensus/winner/selector",
+      "quantitative uptake/delivery/affinity/full chemistry"
+    ]
+  },
+  "saved_reuse": {
+    "LightCPP_rows": 2,
+    "native_csv_sha256_D59_D63": "4d0642b7c907d711b974edc49d72eee2c61bd41af58d25892e90ad6627384c5c",
+    "correspondence": "Original independently declared D59 input/token/provider-ID map, then exact native-row identity; no inferred output sequence join.",
+    "original_provenance": "Original dates, source/model/runtime/method/tokens/native values and spent calls retained. Known before proposal; no new observation or credit."
+  },
+  "proposed_fresh_limits": {
+    "artifact_file_deserializations": 3,
+    "LightCPP_queries": 1,
+    "Perseu_CPP_queries": 3,
+    "Perseu_conditional_efficiency_max": 3,
+    "total_unique_sequence_stage_evaluations_max": 7,
+    "scientific_status": "Uncommissioned proposal, no replenishment of old ledgers.",
+    "runtime": "Matching frozen D62 LightCPP controller/worker or separately received current matching candidate; exact matching D70 Perseu candidate. No active37/old32 compatibility assumption.",
+    "cpu": 0,
+    "threads": 1,
+    "GPU": false,
+    "available_host_RAM_reserve_GiB": 8,
+    "sampled_aggregate_RSS_stop_GiB": 2,
+    "virtual_address_space_GiB": 8,
+    "per_child_wall_seconds": 120,
+    "per_child_CPU_seconds": 60,
+    "per_run_output_MiB": 16,
+    "total_outputs_MiB": 32
+  },
+  "training_overlap": "Independence not established; known historical CPPs, related/fusion exposure and two prior predictions make this retrospective/reference-informed. No new training-data cohort or homology audit received.",
+  "alternatives": [
+    "Recommended small retrospective C1",
+    "Context-only R9 literature case",
+    "Separate future independent experimentally anchored CPP/non-CPP cohort"
+  ],
+  "new_scientific_execution": {
+    "model_loads": 0,
+    "native_features": 0,
+    "predictions": 0,
+    "training": 0,
+    "GPU": 0,
+    "saved_score_values_republished": false
+  },
+  "current_policy_observation": {
+    "canonical_guide_git_blob": "a352716afeae49eaa5326188e10b6ffcbe736f6a",
+    "canonical_guide_url": "https://github.com/uibcdf/molsyssuite/blob/main/MOLSYSSUITE_GUIDE.md",
+    "declared_latest": "policy-v1.5.12",
+    "local_caller": "policy-v1.5.10",
+    "owner": "https://github.com/uibcdf/peptidemt/issues/61",
+    "central": "https://github.com/uibcdf/molsyssuite/issues/201",
+    "accepted_exception_or_adoption_claimed": false,
+    "workflow_sync_pin_changes": false,
+    "newer_published_source_observed": "db043a4133da177c9ba560015356583466af2b87",
+    "checkpoint_base_preserved": "359b778293a6dfcc9ef3f8f8e85a5ee038f63d0e"
+  },
+  "environment": "Received destination Python 3.14 operator and frozen isolated provider workers preserved; only bounded serial model-free checks. OpenCASTp remains global-profile pending and unnecessary for C1.",
+  "decision_boundary": "Discuss question, relation to modified specimens, descriptive readout/optional heuristic and finite execution before case adoption. No new D-number, selector, scientific resource, benchmark, chemistry contract or provider API is accepted.",
+  "publication": "No new remote issue/comment, attachment, external contact, source commit/push or release. Detailed native/host/relocation inventory remains private.",
+  "preservation": "Original receipts, raw scores, artifacts, accepted contracts, historical custody, environments and concurrent work are retained; hash checks recorded privately."
+}

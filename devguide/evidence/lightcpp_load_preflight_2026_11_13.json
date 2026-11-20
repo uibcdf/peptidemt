@@ -1,0 +1,817 @@
+{
+  "recorded_at_utc": "2026-11-13T06:58:32.836878+00:00",
+  "date_local": "2026-11-13",
+  "decision": "D57",
+  "owner_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "authority": "devguide/evidence/lightcpp_load_authorization_2026_11_13.json",
+  "authority_sha256": "aaf54f4b7a2eb6165e7c7216cf30d65e764b39184138ef5851fdb9cac3c35778",
+  "reviewed_proposal": "devguide/lightcpp_artifact_receiving_2026_11_13.md",
+  "reviewed_proposal_sha256": "2b8c6dd3df37f7483a61ae8cdf6d5d8cfdf0570f7a0c574305b24e974891f75a",
+  "reviewed_original": "Original bytes retained before maintained status changes in the new ignored receipt.",
+  "status": "One exact-artifact restricted load passes under Python 3.14.10; actual refit selection/feature/iteration metadata received, with zero predictions and no scientific CPP acceptance.",
+  "artifact_sha256": "496583aca6d0237179cfb58e7f78331785c8aa3538ce0c77c233e785f8fe7799",
+  "source_commit": "4834b0744bb70126e165968bfd110d252eead66a",
+  "native_cli_script_sha256": "dc3d1672b524742b54844c1e5b8939a6f989a5a2a2d9e56eba2cccc66d9e2081",
+  "runtime": {
+    "python": "3.14.10",
+    "versions": {
+      "numpy": "2.5.4",
+      "lightgbm": "4.7.0",
+      "pandas": "3.1.1",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1"
+    },
+    "environment_changes": false,
+    "source_changes": false
+  },
+  "actual_top_level": {
+    "type": "builtins.dict",
+    "keys": [
+      "cv_models",
+      "refit_model",
+      "best_iteration"
+    ],
+    "items": {
+      "cv_models": {
+        "type": "lightgbm.engine.CVBooster"
+      },
+      "refit_model": {
+        "type": "lightgbm.basic.Booster"
+      },
+      "best_iteration": {
+        "type": "builtins.int",
+        "value": 547
+      }
+    }
+  },
+  "selected": {
+    "type": "lightgbm.basic.Booster",
+    "selection": "Unchanged native CLI original[refit_model]",
+    "top_level_best_iteration": {
+      "type": "builtins.int",
+      "value": 547
+    },
+    "native_num_iteration_argument": {
+      "type": "builtins.int",
+      "value": 547
+    },
+    "own_best_iteration": {
+      "type": "builtins.int",
+      "value": 0
+    },
+    "current_iteration": 601,
+    "num_trees": 601,
+    "feature_names": [
+      "CTDC_charge.G1",
+      "CTDD_hydrophobicity_ARGP820101.1.residue50",
+      "CKSAAP_IR.gap2",
+      "CTDD_normwaalsvolume.2.residue100",
+      "DDE_LA",
+      "ASDC_AS",
+      "PAAC_Xc1.V",
+      "APAAC_Pc2.Hydrophobicity.1",
+      "DDE_LP",
+      "CKSAAP_LL.gap4",
+      "APAAC_Pc1.A",
+      "CTDD_hydrophobicity_FASG890101.2.residue50",
+      "CKSAAGP_postivecharger.uncharger.gap1",
+      "KSCTriad_g5.g5.g5.gap1",
+      "ZScale_p1.z5",
+      "QSOrder_Grantham.Xr.T",
+      "ASDC_DM",
+      "CKSAAP_TR.gap4",
+      "PAAC_Xc1.G",
+      "CKSAAGP_uncharger.aromatic.gap9"
+    ]
+  },
+  "load_counts": {
+    "initial_deserialization_attempts": 1,
+    "completed_deserializations": 1,
+    "native_Booster_objects_constructed": 11,
+    "native_model_handles_constructed": 11,
+    "CVBooster_containers": 1,
+    "model_predictions": 0,
+    "native_feature_calculations": 0
+  },
+  "CVBooster_metadata": [
+    {
+      "type": "lightgbm.engine.CVBooster",
+      "boosters": 10,
+      "best_iteration": {
+        "type": "builtins.int",
+        "value": 547
+      },
+      "all_boosters_in_observed_load": true
+    }
+  ],
+  "Booster_metadata": [
+    {
+      "ordinal": 1,
+      "selected_refit": false,
+      "type": "lightgbm.basic.Booster",
+      "num_feature": 20,
+      "feature_names": [
+        "CTDC_charge.G1",
+        "CTDD_hydrophobicity_ARGP820101.1.residue50",
+        "CKSAAP_IR.gap2",
+        "CTDD_normwaalsvolume.2.residue100",
+        "DDE_LA",
+        "ASDC_AS",
+        "PAAC_Xc1.V",
+        "APAAC_Pc2.Hydrophobicity.1",
+        "DDE_LP",
+        "CKSAAP_LL.gap4",
+        "APAAC_Pc1.A",
+        "CTDD_hydrophobicity_FASG890101.2.residue50",
+        "CKSAAGP_postivecharger.uncharger.gap1",
+        "KSCTriad_g5.g5.g5.gap1",
+        "ZScale_p1.z5",
+        "QSOrder_Grantham.Xr.T",
+        "ASDC_DM",
+        "CKSAAP_TR.gap4",
+        "PAAC_Xc1.G",
+        "CKSAAGP_uncharger.aromatic.gap9"
+      ],
+      "current_iteration": 567,
+      "num_trees": 567,
+      "num_model_per_iteration": 1,
+      "saved_best_iteration": {
+        "type": "builtins.int",
+        "value": 547
+      },
+      "recorded_parameters": {
+        "num_threads": {
+          "type": "builtins.int",
+          "value": 16
+        },
+        "num_iterations": {
+          "type": "builtins.int",
+          "value": 100000
+        },
+        "objective": {
+          "type": "builtins.str",
+          "value": "binary"
+        }
+      }
+    },
+    {
+      "ordinal": 2,
+      "selected_refit": false,
+      "type": "lightgbm.basic.Booster",
+      "num_feature": 20,
+      "feature_names": [
+        "CTDC_charge.G1",
+        "CTDD_hydrophobicity_ARGP820101.1.residue50",
+        "CKSAAP_IR.gap2",
+        "CTDD_normwaalsvolume.2.residue100",
+        "DDE_LA",
+        "ASDC_AS",
+        "PAAC_Xc1.V",
+        "APAAC_Pc2.Hydrophobicity.1",
+        "DDE_LP",
+        "CKSAAP_LL.gap4",
+        "APAAC_Pc1.A",
+        "CTDD_hydrophobicity_FASG890101.2.residue50",
+        "CKSAAGP_postivecharger.uncharger.gap1",
+        "KSCTriad_g5.g5.g5.gap1",
+        "ZScale_p1.z5",
+        "QSOrder_Grantham.Xr.T",
+        "ASDC_DM",
+        "CKSAAP_TR.gap4",
+        "PAAC_Xc1.G",
+        "CKSAAGP_uncharger.aromatic.gap9"
+      ],
+      "current_iteration": 567,
+      "num_trees": 567,
+      "num_model_per_iteration": 1,
+      "saved_best_iteration": {
+        "type": "builtins.int",
+        "value": 547
+      },
+      "recorded_parameters": {
+        "num_threads": {
+          "type": "builtins.int",
+          "value": 16
+        },
+        "num_iterations": {
+          "type": "builtins.int",
+          "value": 100000
+        },
+        "objective": {
+          "type": "builtins.str",
+          "value": "binary"
+        }
+      }
+    },
+    {
+      "ordinal": 3,
+      "selected_refit": false,
+      "type": "lightgbm.basic.Booster",
+      "num_feature": 20,
+      "feature_names": [
+        "CTDC_charge.G1",
+        "CTDD_hydrophobicity_ARGP820101.1.residue50",
+        "CKSAAP_IR.gap2",
+        "CTDD_normwaalsvolume.2.residue100",
+        "DDE_LA",
+        "ASDC_AS",
+        "PAAC_Xc1.V",
+        "APAAC_Pc2.Hydrophobicity.1",
+        "DDE_LP",
+        "CKSAAP_LL.gap4",
+        "APAAC_Pc1.A",
+        "CTDD_hydrophobicity_FASG890101.2.residue50",
+        "CKSAAGP_postivecharger.uncharger.gap1",
+        "KSCTriad_g5.g5.g5.gap1",
+        "ZScale_p1.z5",
+        "QSOrder_Grantham.Xr.T",
+        "ASDC_DM",
+        "CKSAAP_TR.gap4",
+        "PAAC_Xc1.G",
+        "CKSAAGP_uncharger.aromatic.gap9"
+      ],
+      "current_iteration": 567,
+      "num_trees": 567,
+      "num_model_per_iteration": 1,
+      "saved_best_iteration": {
+        "type": "builtins.int",
+        "value": 547
+      },
+      "recorded_parameters": {
+        "num_threads": {
+          "type": "builtins.int",
+          "value": 16
+        },
+        "num_iterations": {
+          "type": "builtins.int",
+          "value": 100000
+        },
+        "objective": {
+          "type": "builtins.str",
+          "value": "binary"
+        }
+      }
+    },
+    {
+      "ordinal": 4,
+      "selected_refit": false,
+      "type": "lightgbm.basic.Booster",
+      "num_feature": 20,
+      "feature_names": [
+        "CTDC_charge.G1",
+        "CTDD_hydrophobicity_ARGP820101.1.residue50",
+        "CKSAAP_IR.gap2",
+        "CTDD_normwaalsvolume.2.residue100",
+        "DDE_LA",
+        "ASDC_AS",
+        "PAAC_Xc1.V",
+        "APAAC_Pc2.Hydrophobicity.1",
+        "DDE_LP",
+        "CKSAAP_LL.gap4",
+        "APAAC_Pc1.A",
+        "CTDD_hydrophobicity_FASG890101.2.residue50",
+        "CKSAAGP_postivecharger.uncharger.gap1",
+        "KSCTriad_g5.g5.g5.gap1",
+        "ZScale_p1.z5",
+        "QSOrder_Grantham.Xr.T",
+        "ASDC_DM",
+        "CKSAAP_TR.gap4",
+        "PAAC_Xc1.G",
+        "CKSAAGP_uncharger.aromatic.gap9"
+      ],
+      "current_iteration": 567,
+      "num_trees": 567,
+      "num_model_per_iteration": 1,
+      "saved_best_iteration": {
+        "type": "builtins.int",
+        "value": 547
+      },
+      "recorded_parameters": {
+        "num_threads": {
+          "type": "builtins.int",
+          "value": 16
+        },
+        "num_iterations": {
+          "type": "builtins.int",
+          "value": 100000
+        },
+        "objective": {
+          "type": "builtins.str",
+          "value": "binary"
+        }
+      }
+    },
+    {
+      "ordinal": 5,
+      "selected_refit": false,
+      "type": "lightgbm.basic.Booster",
+      "num_feature": 20,
+      "feature_names": [
+        "CTDC_charge.G1",
+        "CTDD_hydrophobicity_ARGP820101.1.residue50",
+        "CKSAAP_IR.gap2",
+        "CTDD_normwaalsvolume.2.residue100",
+        "DDE_LA",
+        "ASDC_AS",
+        "PAAC_Xc1.V",
+        "APAAC_Pc2.Hydrophobicity.1",
+        "DDE_LP",
+        "CKSAAP_LL.gap4",
+        "APAAC_Pc1.A",
+        "CTDD_hydrophobicity_FASG890101.2.residue50",
+        "CKSAAGP_postivecharger.uncharger.gap1",
+        "KSCTriad_g5.g5.g5.gap1",
+        "ZScale_p1.z5",
+        "QSOrder_Grantham.Xr.T",
+        "ASDC_DM",
+        "CKSAAP_TR.gap4",
+        "PAAC_Xc1.G",
+        "CKSAAGP_uncharger.aromatic.gap9"
+      ],
+      "current_iteration": 567,
+      "num_trees": 567,
+      "num_model_per_iteration": 1,
+      "saved_best_iteration": {
+        "type": "builtins.int",
+        "value": 547
+      },
+      "recorded_parameters": {
+        "num_threads": {
+          "type": "builtins.int",
+          "value": 16
+        },
+        "num_iterations": {
+          "type": "builtins.int",
+          "value": 100000
+        },
+        "objective": {
+          "type": "builtins.str",
+          "value": "binary"
+        }
+      }
+    },
+    {
+      "ordinal": 6,
+      "selected_refit": false,
+      "type": "lightgbm.basic.Booster",
+      "num_feature": 20,
+      "feature_names": [
+        "CTDC_charge.G1",
+        "CTDD_hydrophobicity_ARGP820101.1.residue50",
+        "CKSAAP_IR.gap2",
+        "CTDD_normwaalsvolume.2.residue100",
+        "DDE_LA",
+        "ASDC_AS",
+        "PAAC_Xc1.V",
+        "APAAC_Pc2.Hydrophobicity.1",
+        "DDE_LP",
+        "CKSAAP_LL.gap4",
+        "APAAC_Pc1.A",
+        "CTDD_hydrophobicity_FASG890101.2.residue50",
+        "CKSAAGP_postivecharger.uncharger.gap1",
+        "KSCTriad_g5.g5.g5.gap1",
+        "ZScale_p1.z5",
+        "QSOrder_Grantham.Xr.T",
+        "ASDC_DM",
+        "CKSAAP_TR.gap4",
+        "PAAC_Xc1.G",
+        "CKSAAGP_uncharger.aromatic.gap9"
+      ],
+      "current_iteration": 567,
+      "num_trees": 567,
+      "num_model_per_iteration": 1,
+      "saved_best_iteration": {
+        "type": "builtins.int",
+        "value": 547
+      },
+      "recorded_parameters": {
+        "num_threads": {
+          "type": "builtins.int",
+          "value": 16
+        },
+        "num_iterations": {
+          "type": "builtins.int",
+          "value": 100000
+        },
+        "objective": {
+          "type": "builtins.str",
+          "value": "binary"
+        }
+      }
+    },
+    {
+      "ordinal": 7,
+      "selected_refit": false,
+      "type": "lightgbm.basic.Booster",
+      "num_feature": 20,
+      "feature_names": [
+        "CTDC_charge.G1",
+        "CTDD_hydrophobicity_ARGP820101.1.residue50",
+        "CKSAAP_IR.gap2",
+        "CTDD_normwaalsvolume.2.residue100",
+        "DDE_LA",
+        "ASDC_AS",
+        "PAAC_Xc1.V",
+        "APAAC_Pc2.Hydrophobicity.1",
+        "DDE_LP",
+        "CKSAAP_LL.gap4",
+        "APAAC_Pc1.A",
+        "CTDD_hydrophobicity_FASG890101.2.residue50",
+        "CKSAAGP_postivecharger.uncharger.gap1",
+        "KSCTriad_g5.g5.g5.gap1",
+        "ZScale_p1.z5",
+        "QSOrder_Grantham.Xr.T",
+        "ASDC_DM",
+        "CKSAAP_TR.gap4",
+        "PAAC_Xc1.G",
+        "CKSAAGP_uncharger.aromatic.gap9"
+      ],
+      "current_iteration": 567,
+      "num_trees": 567,
+      "num_model_per_iteration": 1,
+      "saved_best_iteration": {
+        "type": "builtins.int",
+        "value": 547
+      },
+      "recorded_parameters": {
+        "num_threads": {
+          "type": "builtins.int",
+          "value": 16
+        },
+        "num_iterations": {
+          "type": "builtins.int",
+          "value": 100000
+        },
+        "objective": {
+          "type": "builtins.str",
+          "value": "binary"
+        }
+      }
+    },
+    {
+      "ordinal": 8,
+      "selected_refit": false,
+      "type": "lightgbm.basic.Booster",
+      "num_feature": 20,
+      "feature_names": [
+        "CTDC_charge.G1",
+        "CTDD_hydrophobicity_ARGP820101.1.residue50",
+        "CKSAAP_IR.gap2",
+        "CTDD_normwaalsvolume.2.residue100",
+        "DDE_LA",
+        "ASDC_AS",
+        "PAAC_Xc1.V",
+        "APAAC_Pc2.Hydrophobicity.1",
+        "DDE_LP",
+        "CKSAAP_LL.gap4",
+        "APAAC_Pc1.A",
+        "CTDD_hydrophobicity_FASG890101.2.residue50",
+        "CKSAAGP_postivecharger.uncharger.gap1",
+        "KSCTriad_g5.g5.g5.gap1",
+        "ZScale_p1.z5",
+        "QSOrder_Grantham.Xr.T",
+        "ASDC_DM",
+        "CKSAAP_TR.gap4",
+        "PAAC_Xc1.G",
+        "CKSAAGP_uncharger.aromatic.gap9"
+      ],
+      "current_iteration": 567,
+      "num_trees": 567,
+      "num_model_per_iteration": 1,
+      "saved_best_iteration": {
+        "type": "builtins.int",
+        "value": 547
+      },
+      "recorded_parameters": {
+        "num_threads": {
+          "type": "builtins.int",
+          "value": 16
+        },
+        "num_iterations": {
+          "type": "builtins.int",
+          "value": 100000
+        },
+        "objective": {
+          "type": "builtins.str",
+          "value": "binary"
+        }
+      }
+    },
+    {
+      "ordinal": 9,
+      "selected_refit": false,
+      "type": "lightgbm.basic.Booster",
+      "num_feature": 20,
+      "feature_names": [
+        "CTDC_charge.G1",
+        "CTDD_hydrophobicity_ARGP820101.1.residue50",
+        "CKSAAP_IR.gap2",
+        "CTDD_normwaalsvolume.2.residue100",
+        "DDE_LA",
+        "ASDC_AS",
+        "PAAC_Xc1.V",
+        "APAAC_Pc2.Hydrophobicity.1",
+        "DDE_LP",
+        "CKSAAP_LL.gap4",
+        "APAAC_Pc1.A",
+        "CTDD_hydrophobicity_FASG890101.2.residue50",
+        "CKSAAGP_postivecharger.uncharger.gap1",
+        "KSCTriad_g5.g5.g5.gap1",
+        "ZScale_p1.z5",
+        "QSOrder_Grantham.Xr.T",
+        "ASDC_DM",
+        "CKSAAP_TR.gap4",
+        "PAAC_Xc1.G",
+        "CKSAAGP_uncharger.aromatic.gap9"
+      ],
+      "current_iteration": 567,
+      "num_trees": 567,
+      "num_model_per_iteration": 1,
+      "saved_best_iteration": {
+        "type": "builtins.int",
+        "value": 547
+      },
+      "recorded_parameters": {
+        "num_threads": {
+          "type": "builtins.int",
+          "value": 16
+        },
+        "num_iterations": {
+          "type": "builtins.int",
+          "value": 100000
+        },
+        "objective": {
+          "type": "builtins.str",
+          "value": "binary"
+        }
+      }
+    },
+    {
+      "ordinal": 10,
+      "selected_refit": false,
+      "type": "lightgbm.basic.Booster",
+      "num_feature": 20,
+      "feature_names": [
+        "CTDC_charge.G1",
+        "CTDD_hydrophobicity_ARGP820101.1.residue50",
+        "CKSAAP_IR.gap2",
+        "CTDD_normwaalsvolume.2.residue100",
+        "DDE_LA",
+        "ASDC_AS",
+        "PAAC_Xc1.V",
+        "APAAC_Pc2.Hydrophobicity.1",
+        "DDE_LP",
+        "CKSAAP_LL.gap4",
+        "APAAC_Pc1.A",
+        "CTDD_hydrophobicity_FASG890101.2.residue50",
+        "CKSAAGP_postivecharger.uncharger.gap1",
+        "KSCTriad_g5.g5.g5.gap1",
+        "ZScale_p1.z5",
+        "QSOrder_Grantham.Xr.T",
+        "ASDC_DM",
+        "CKSAAP_TR.gap4",
+        "PAAC_Xc1.G",
+        "CKSAAGP_uncharger.aromatic.gap9"
+      ],
+      "current_iteration": 567,
+      "num_trees": 567,
+      "num_model_per_iteration": 1,
+      "saved_best_iteration": {
+        "type": "builtins.int",
+        "value": 547
+      },
+      "recorded_parameters": {
+        "num_threads": {
+          "type": "builtins.int",
+          "value": 16
+        },
+        "num_iterations": {
+          "type": "builtins.int",
+          "value": 100000
+        },
+        "objective": {
+          "type": "builtins.str",
+          "value": "binary"
+        }
+      }
+    },
+    {
+      "ordinal": 11,
+      "selected_refit": true,
+      "type": "lightgbm.basic.Booster",
+      "num_feature": 20,
+      "feature_names": [
+        "CTDC_charge.G1",
+        "CTDD_hydrophobicity_ARGP820101.1.residue50",
+        "CKSAAP_IR.gap2",
+        "CTDD_normwaalsvolume.2.residue100",
+        "DDE_LA",
+        "ASDC_AS",
+        "PAAC_Xc1.V",
+        "APAAC_Pc2.Hydrophobicity.1",
+        "DDE_LP",
+        "CKSAAP_LL.gap4",
+        "APAAC_Pc1.A",
+        "CTDD_hydrophobicity_FASG890101.2.residue50",
+        "CKSAAGP_postivecharger.uncharger.gap1",
+        "KSCTriad_g5.g5.g5.gap1",
+        "ZScale_p1.z5",
+        "QSOrder_Grantham.Xr.T",
+        "ASDC_DM",
+        "CKSAAP_TR.gap4",
+        "PAAC_Xc1.G",
+        "CKSAAGP_uncharger.aromatic.gap9"
+      ],
+      "current_iteration": 601,
+      "num_trees": 601,
+      "num_model_per_iteration": 1,
+      "saved_best_iteration": {
+        "type": "builtins.int",
+        "value": 0
+      },
+      "recorded_parameters": {
+        "num_threads": {
+          "type": "builtins.int",
+          "value": 16
+        },
+        "num_iterations": {
+          "type": "builtins.int",
+          "value": 601
+        },
+        "objective": {
+          "type": "builtins.str",
+          "value": "binary"
+        }
+      }
+    }
+  ],
+  "class_resolutions": [
+    {
+      "module": "lightgbm.engine",
+      "name": "CVBooster",
+      "allowed": true
+    },
+    {
+      "module": "lightgbm.basic",
+      "name": "Booster",
+      "allowed": true
+    },
+    {
+      "module": "collections",
+      "name": "defaultdict",
+      "allowed": true
+    },
+    {
+      "module": "collections",
+      "name": "OrderedDict",
+      "allowed": true
+    },
+    {
+      "module": "numpy.core.multiarray",
+      "name": "scalar",
+      "allowed": true
+    },
+    {
+      "module": "numpy",
+      "name": "dtype",
+      "allowed": true
+    }
+  ],
+  "controls": {
+    "named_assertions": 44,
+    "checks": [
+      "Python 3.14.10 isolated prefix",
+      "Exact received artifact identity",
+      "Exact source: upstream-source/README.md",
+      "Exact source: candidate-source/README.md",
+      "Exact source: upstream-source/requirements.txt",
+      "Exact source: candidate-source/requirements.txt",
+      "Exact source: upstream-source/docs/PRETRAINED_OPTIMIZER.md",
+      "Exact source: candidate-source/docs/PRETRAINED_OPTIMIZER.md",
+      "Exact source: upstream-source/scripts/lightcppgen_optimizer.py",
+      "Exact source: candidate-source/scripts/lightcppgen_optimizer.py",
+      "Exact source: upstream-source/src/optimization.py",
+      "Exact source: candidate-source/src/optimization.py",
+      "Exact source: upstream-source/data/PAAC.txt",
+      "Exact source: candidate-source/data/PAAC.txt",
+      "Exact source: upstream-source/data/Grantham.txt",
+      "Exact source: candidate-source/data/Grantham.txt",
+      "Conda metadata unchanged: molsyssuite@uibcdf_3.14",
+      "Conda metadata unchanged: environment",
+      "Exact selected environment file: __init__.py",
+      "Exact selected environment file: __init__.py",
+      "Exact selected environment file: __init__.py",
+      "Exact selected environment file: __init__.py",
+      "Exact selected environment file: __init__.py",
+      "Exact selected environment file: __init__.py",
+      "Exact selected environment file: __init__.py",
+      "Exact selected environment file: __init__.py",
+      "Exact selected environment file: python3.14",
+      "CPU0 / OpenMP cap / GPU hidden before import",
+      "Import origin inside received prefix: numpy",
+      "Import origin inside received prefix: lightgbm",
+      "Import origin inside received prefix: lightgbm.basic",
+      "Import origin inside received prefix: lightgbm.engine",
+      "One initial deserialization completed",
+      "Actual top-level mapping",
+      "Native CLI selects the original refit_model object",
+      "Selected actual native Booster type",
+      "Preserved top-level best_iteration value",
+      "Positive integral iteration metadata",
+      "Actual selected feature names/order match native 20 fields",
+      "Unchanged native CLI feature validation passes",
+      "Selected iteration is within actual model iterations",
+      "Native handles are non-null and unique",
+      "No forbidden operation attempted",
+      "Original artifact unchanged after load"
+    ],
+    "warnings": [],
+    "forbidden_attempts": []
+  },
+  "receiving_instrumentation": "Unchanged upstream load_model/feature validation with pickle.load redirected to one restricted Unpickler and native state observers; prediction/training/reset/export/network blocked. No provider source or learned-state change; not an unmodified native CLI command or a complete sandbox claim.",
+  "scientific_route": "Preserve original refit_model plus explicit top-level best_iteration=547; do not substitute own best_iteration=0, all 601 trees or CV averaging.",
+  "resource_supervision": {
+    "started": true,
+    "returncode": 0,
+    "failure": null,
+    "wall_seconds": 2.3085725720156915,
+    "peak_sampled_process_tree_rss_bytes": 201539584,
+    "retained_output_bytes": 189513,
+    "retry": false,
+    "rss_scope": "supervisor_and_descendants",
+    "sampled_owned_processes": 2,
+    "sampled_peak_OS_threads_per_process": 1
+  },
+  "numerical_pools": [
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 1,
+      "prefix": "libgomp",
+      "version": null
+    },
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libopenblas",
+      "version": "0.3.34",
+      "threading_layer": "pthreads",
+      "architecture": "Haswell"
+    }
+  ],
+  "threads": {
+    "cpu_affinity": [
+      0
+    ],
+    "OMP_THREAD_LIMIT": "1",
+    "OS_threads_after_load": 1,
+    "stored_num_threads": 16,
+    "stored_setting_changed": false
+  },
+  "preservation": {
+    "active_head": "359b778293a6dfcc9ef3f8f8e85a5ee038f63d0e",
+    "PeptideMT_source_files_unchanged": 28,
+    "prior_evidence_json_unchanged": 318,
+    "shared_conda_metadata_records_unchanged": 502,
+    "D55_conda_metadata_records_unchanged": 41,
+    "D55_receipt_files_unchanged": 82,
+    "D56_receipt_files_unchanged": 35,
+    "selected_environment_files_unchanged": 9,
+    "provider_source_files_unchanged": 3,
+    "historical_T1a_sha256": "b9af350ef8a39febcb807c18c7d56d8a11391c2c6284ab689ac9d3293007cea6",
+    "artifact_original_bytes_unchanged": true,
+    "primary_clone_clean": true,
+    "historical_custody": "Untouched",
+    "accepted_scientific_checks_repeated": false
+  },
+  "limitations": [
+    "No prediction/numerical native-consumer parity or cross-runtime comparison",
+    "No biological CPP, uptake/cytosolic-delivery, affinity or optimization evidence",
+    "No installed PeptideMT live adapter, scientific resource admission or full upstream qualification",
+    "No license/redistribution terms closure",
+    "Load-only resource measurements do not qualify inference resource use"
+  ],
+  "actual_exclusions": {
+    "model_predictions": 0,
+    "native_feature_calculations": 0,
+    "training_or_anomaly_fit": 0,
+    "GPU": false,
+    "new_installations_or_source_changes": false,
+    "model_reset_export_or_rebuild": false,
+    "publication_or_contact": false
+  },
+  "next_recommendation": {
+    "status": "Concrete proposal, unapproved/unexecuted",
+    "first": "Prepare thin native transport/decoder using existing family-extensible D54 contracts, invented data only and no model calls. Preserve five native fields, raw/typed values, IDs/order/failures and saved replay; exact public execution API remains to discuss.",
+    "later_parity": "Recommend same-runtime native/consumer parity for R8/R9/penetratin. Three direct-native plus three consumer scores, two full artifact loads, explicit original refit and 547-iteration policy, no anomaly fit or extra calls. The six predictions remain unapproved.",
+    "cross_runtime": "Optional separately reviewed question; no Python 3.11 equivalence or transferred call budget is claimed."
+  },
+  "receipt_identity": {
+    "load_result_sha256": "bc7ca5e90531031360d83b57817b08dac854d7d3c3f7e9af1740b2a5e12213dc",
+    "execution_closeout_sha256": "bd05c1f38d9828516e3ccd976ac99b9902ae852f2d2d7e94521aef8f57a3371b",
+    "preservation_sha256": "6b9420f5e5aba1b37d9a710f95261937e8200a1b06c6fbda202c9fa70c5360ab",
+    "worker_sha256": "ec7c2be22d3afe0577d19e369d47288a625bc699ba91c8be676125e6e2daba77"
+  },
+  "report": "devguide/lightcpp_load_preflight_2026_11_13.md"
+}

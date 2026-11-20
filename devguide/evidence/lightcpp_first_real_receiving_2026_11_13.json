@@ -1,0 +1,213 @@
+{
+  "recorded_at_utc": "2026-11-13T22:25:23.772520+00:00",
+  "date_local": "2026-11-13",
+  "decision": "D59",
+  "owner_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "authority": "devguide/evidence/lightcpp_first_real_authorization_2026_11_13.json",
+  "authority_sha256": "bae3f5d377c54dfc612ecb7a0046ad69b30b1f9fcfb3fb07aacfbdf80a9a25e0",
+  "reviewed_proposal": "devguide/lightcpp_saved_receiving_2026_11_13.md",
+  "reviewed_proposal_sha256": "3caa2cf2c364bee5e2ddeff59858e6d416ca329e05616c1c24939a230a133d1f",
+  "reviewed_original": "Original bytes retained before status update in ignored local custody.",
+  "status": "First finite real native-output receiving passes: one native batch, three scalar predictions, exact common receiving and engine/provider-free replay. Not independent execution parity or scientific resource acceptance.",
+  "source_commit": "4834b0744bb70126e165968bfd110d252eead66a",
+  "artifact_sha256": "496583aca6d0237179cfb58e7f78331785c8aa3538ce0c77c233e785f8fe7799",
+  "native_csv_sha256": "4d0642b7c907d711b974edc49d72eee2c61bd41af58d25892e90ad6627384c5c",
+  "snapshot_sha256": "a9d89fcda833c17880ac9fc9f1db0ff694e6dbb06301be9b55476b77071322de",
+  "input_views": [
+    {
+      "reference": "R8",
+      "sequence": "RRRRRRRR",
+      "input_token": "input-0",
+      "provider_id": "seq_1"
+    },
+    {
+      "reference": "R9",
+      "sequence": "RRRRRRRRR",
+      "input_token": "input-1",
+      "provider_id": "seq_2"
+    },
+    {
+      "reference": "Penetratin",
+      "sequence": "RQIKIWFQNRRMKWKK",
+      "input_token": "input-2",
+      "provider_id": "seq_3"
+    }
+  ],
+  "scientific_contract": "Known previously exposed references and sequence-only views. No accuracy benchmark, negative/positive classification acceptance, R9/R8 ordering requirement, calibrated probability, uptake/cytosolic-delivery, affinity or design-utility inference. No complete chemistry admitted.",
+  "native_route": {
+    "command": "score --no-anomaly",
+    "selection": "Original refit_model",
+    "num_iteration": 547,
+    "selected_total_trees": 601,
+    "versions": {
+      "lightgbm": "4.7.0",
+      "numpy": "2.5.4",
+      "pandas": "3.1.1",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "biopython": "1.88",
+      "peptides": "0.5.0"
+    },
+    "instrumentation": "Native source unchanged; restricted pickle resolver, observation/budget guards around native feature/predict functions. Original prediction kwargs unchanged; no injected model parameter/reset/export or alternate model.",
+    "native_exit_code": 0,
+    "warnings": [],
+    "forbidden_attempts": []
+  },
+  "opportunity_ledger": {
+    "artifact_loads": 1,
+    "native_Booster_constructions": 11,
+    "native_feature_vectors": 3,
+    "scalar_predictions_started": 3,
+    "scalar_predictions_completed": 3,
+    "extra_predictions_on_receiving_or_replay": 0,
+    "remaining_predictions_in_D59": 0,
+    "independent_consumer_execution": false,
+    "earlier_six_prediction_budget_used_or_authorized": false
+  },
+  "receiving": {
+    "cpp_fields_pass_checks": 3,
+    "anomaly_fields_deliberately_unavailable": 3,
+    "original_text_and_ID_correspondence": "exact",
+    "exact_native_float_matches": 3,
+    "tolerance": "None; exact native binary64 identity across CSV/typed/saved values.",
+    "additional_model_predictions": 0,
+    "model_deserializations": 0,
+    "qualification": "Technical real-output receiving only; not independent consumer execution or scientific admission."
+  },
+  "replay": {
+    "recorded_at_utc": "2026-11-13T22:18:05.857492+00:00",
+    "status": "passed",
+    "snapshot_sha256": "a9d89fcda833c17880ac9fc9f1db0ff694e6dbb06301be9b55476b77071322de",
+    "exact_replay": true,
+    "exact_native_float_matches": 3,
+    "native_text_preserved": true,
+    "engine_provider_asset_and_network_guards": true,
+    "model_deserializations": 0,
+    "predictions": 0,
+    "new_scientific_credit": false,
+    "attribution_preserved": true
+  },
+  "attribution": {
+    "status": "captured",
+    "provider_version": "0.12.2+2.g0bb26ec",
+    "portable_schema": "ackredit.attribution@1",
+    "host_bibliography_records": 3,
+    "scope": "Host observation of completed native score/feature branches only; no provider-native hook or complete dependency bibliography claim. Reading saved results creates no new credit.",
+    "provider_identity_sha256": "a5e2acc34aded9058f8be40643251932ff5007ef3d53f346bb214b3c410bfcc3",
+    "observed_source_commit": "0bb26ecb42edcfc0984469ff20c9ff93f8fd7f56",
+    "observed_source_clean": true,
+    "release_claim": "Observed local source provider, not a published 0.12.2 release or new public compatibility matrix."
+  },
+  "resource_supervision": {
+    "native-v1": {
+      "started": true,
+      "returncode": 0,
+      "failure": null,
+      "wall_seconds": 3.080988589092158,
+      "peak_sampled_process_tree_rss_bytes": 206409728,
+      "retained_output_bytes": 169244,
+      "retry": false,
+      "rss_scope": "supervisor_and_descendants",
+      "sampled_owned_processes": 2,
+      "sampled_peak_OS_threads_per_process": 1
+    },
+    "receive-v1": {
+      "started": true,
+      "returncode": 0,
+      "failure": null,
+      "wall_seconds": 0.3619217040250078,
+      "peak_sampled_process_tree_rss_bytes": 52981760,
+      "retained_output_bytes": 215145,
+      "retry": false,
+      "rss_scope": "supervisor_and_descendants",
+      "sampled_owned_processes": 2,
+      "sampled_peak_OS_threads_per_process": 1
+    },
+    "replay-v1": {
+      "started": true,
+      "returncode": 0,
+      "failure": null,
+      "wall_seconds": 0.2610758290393278,
+      "peak_sampled_process_tree_rss_bytes": 48029696,
+      "retained_output_bytes": 218215,
+      "retry": false,
+      "rss_scope": "supervisor_and_descendants",
+      "sampled_owned_processes": 2,
+      "sampled_peak_OS_threads_per_process": 1
+    }
+  },
+  "threads": {
+    "cpu_affinity": [
+      0
+    ],
+    "OMP_THREAD_LIMIT": "1",
+    "stored_num_threads": 16,
+    "stored_setting_changed": false,
+    "OS_threads_after": 1,
+    "numerical_pools_after": [
+      {
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "num_threads": 1,
+        "prefix": "libgomp",
+        "version": null
+      },
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libopenblas",
+        "version": "0.3.34",
+        "threading_layer": "pthreads"
+      }
+    ]
+  },
+  "preservation": {
+    "active_head": "359b778293a6dfcc9ef3f8f8e85a5ee038f63d0e",
+    "PeptideMT_source_files_unchanged": 29,
+    "existing_test_files_unchanged": 16,
+    "prior_evidence_json_unchanged": 322,
+    "shared_conda_metadata_records_unchanged": 502,
+    "D55_conda_metadata_records_unchanged": 41,
+    "D55_receipt_files_unchanged": 82,
+    "D56_receipt_files_unchanged": 35,
+    "D57_receipt_files_unchanged": 28,
+    "D58_receipt_files_unchanged": 60,
+    "D57_selected_environment_files_unchanged": 9,
+    "native_source_files_identical_in_both_snapshots": 7,
+    "historical_T1a_sha256": "b9af350ef8a39febcb807c18c7d56d8a11391c2c6284ab689ac9d3293007cea6",
+    "primary_clone_clean": true,
+    "historical_custody": "Untouched",
+    "accepted_synthetic_or_scientific_campaigns_repeated": false
+  },
+  "boundaries": {
+    "public_optional_engine_API": "No new public execution facade, dependency/installer/automatic fallback or availability route. This is a private frozen native case using existing process supervision; a public route retains its future DepDigest/SMonitor/owner obligations.",
+    "data_result": "Existing D58 receiver and D54 shared contracts unchanged; common score checks are receiving facts, not biological validation.",
+    "attribution": "Actual optional public Ackredit capture of observed completed native branches, not provider-native instrumentation or full bibliography coverage; saved replay creates no credit.",
+    "molecular_ownership": "Canonical in-memory sequence views only. No molecular conversion or general descriptor implementation; native trained features remain with provider."
+  },
+  "limitations": [
+    "Three familiar/exposed canonical views do not establish accuracy, independent validation or calibrated probability.",
+    "No full specimen chemistry, assay uptake/cytosolic delivery, affinity, design/optimization utility or negative-control evidence.",
+    "No independent consumer execution, cross-runtime comparison or general repeatability measurement.",
+    "No scientific model/resource acceptance, public execution API, package/platform qualification or terms closure.",
+    "Host Ackredit capture describes observed completed branches; no provider-native instrumentation or full bibliography coverage claim."
+  ],
+  "actual_exclusions": {
+    "production_source_or_environment_changes": false,
+    "GPU": false,
+    "training_anomaly_fit_or_GA": false,
+    "publication_or_contact": false,
+    "scientific_acceptance": false
+  },
+  "raw_data_disposition": "Native CSV, feature/score values, native logs and full snapshots remain in ignored local custody; maintained documents contain sanitized technical summaries only.",
+  "next_review": "Review any restricted experimental admission of the exact classifier separately from this technical receiving. Then define the family-extensible public assessment-execution contract. Independent consumer parity, cross-runtime comparisons and additional calls remain uncommissioned; D59 has zero remaining predictions.",
+  "receipt_identity": {
+    "execution_closeout_sha256": "8b5fc602a5c7e62f50680225e4ba70f26a095b8a7bc4fd2676aab5d16956ab61",
+    "native_result_sha256": "2cb281c599cceea4ab54a2fdf56529fbd502fa3812863dd593e93883da280535",
+    "receiving_result_sha256": "ba2d1c487904f41706f4d615add4f712cec040e45152554e5c8ef7d9b6c15982",
+    "replay_result_sha256": "b8420990ba88458d4080db3e98f70a9a251d94c24fe42c751df12d55623a2915",
+    "preservation_sha256": "91de71492adb26536a28e551218e7ac671d97c49ab796ff5c5a740005c87ef8d"
+  },
+  "report": "devguide/lightcpp_first_real_receiving_2026_11_13.md"
+}

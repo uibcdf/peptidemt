@@ -4,6 +4,50 @@ Date: **2026-10-27**. Status: **literature-anchored reference cases and a propos
 
 Navigation: [index](README.md) · [worked cases](design_examples.md) · [original scientific goal and trajectory](scientific_trajectory.md) · [functional semantics](functional_families.md) · [future horizons](future_horizons.md) · [V0.1 scope](v0_1_scope.md). · [four supplementary CPP guide cases](cpp_case_portfolio.md)
 
+## Current data-resource review before further cases — 2026-11-15
+
+The [CPP dataset resource review](cpp_dataset_resources_2026_11_15.md) is delivered before further LightCPPgen/PerseuCPP tests. CPPsite3 supplies positive/context evidence; historical negative releases require assay/chemistry and exposure review. Passive source checks find 43 distinct negative strings from 93 rows, known training overlap and one unresolved LightCPP independent target/header conflict. No cohort, benchmark, new inference, calibration or training is adopted; completed C1 and its spent ledger remain unchanged. Prioritize reconstructing measured negative outcomes and preserving assay/chemistry context over simply increasing the number of scored sequences. Twenty-nine historical strings absent from inspected training/test files are not an admitted independent cohort. The wider scientific ladder remains separate.
+
+## Current accepted first scientific case — 2026-11-15
+
+D72 [accepts and completes the finite C1 CPP-classification case](cpp_C1_2026_11_15.md): R9, penetratin and Tat49–57 standalone sequence hypotheses, distinct from modified experimental specimens. Native model-assigned CPP probabilities/scores may be displayed as percentages with raw values retained; biological calibration and quantitative physicochemical/uptake prediction are not established. Two original LightCPP observations are reused; one new LightCPP row plus three Perseu CPP and three conditional auxiliary efficiency rows complete with three artifact-file loads and seven spent sequence-stage evaluations. Fresh engine-free replay preserves values/provenance/attribution. Both methods give high CPP scores with different within-method orders; no winner, selector, independent benchmark or calibration follows. New matching LightCPP receiving and all diagnosed model-free attempts are recorded; original resources/receipts/prefixes remain intact. The following case ladder remains separate; C1 does not qualify the wider portfolio, targeted CPP design or general full-chemistry assessment.
+
+## Earlier first scientific-case proposal — 2026-11-15
+
+The [first scientific CPP case proposal](cpp_first_scientific_case_proposal_2026_11_15.md) recommends three standalone sequence-core queries (R9, penetratin, Tat49–57) beside Wender et al. Table 1. Modified experimental specimens stay distinct and unassessed as complete molecules. Two existing LightCPPgen observations are eligible for faithful reuse; at most seven fresh sequence-stage evaluations are proposed, not commissioned. Separate native CPP outputs and descriptive contrasts would expose limits rather than establish uptake prediction, discrimination, independent performance or a winner. D60/D71 and spent ledgers stay unchanged. Next discuss the scientific question and core-query/specimen relation before execution. Public assessment execution is now implemented under D61, the LightCPP route is received under D62/D63, and the Perseu route under D70. These are technical boundaries, distinct from the C1 scientific proposal. The independent CPP/non-CPP benchmark and later targeted design ladder below remain separate.
+
+## Earlier first-CPP preparation — 2026-11-12
+
+The investigator starts first-CPP preparation. The [bounded pilot proposal](cpp_first_pilot_proposal_2026_11_12.md) proposes native classification-score receiving on R8/R9/penetratin sequence views, preserving chemical/assay context and unsupported outcomes. LightCPPgen is the first readiness-review candidate; terms, actual assets, runtime and scientific/profile admission remain pending. This commissions no model installation/execution, new fitting/generation, molecular recipe or benchmark claim. The proposed six-prediction later comparison and resource ceilings are unapproved. Accepted AMP and MDM2 work remains intact. [Authority/source record](evidence/cpp_first_pilot_preparation_2026_11_12.json).
+This supersedes the previous timing-only recommendation for documentary preparation.
+The exact scientific profile/model and actual execution still require review.
+
+## Earlier sequencing question — 2026-11-12
+
+The investigator asks when CPP work will begin while the finite MDM2 documentary
+proposal is prepared. Recommend CPP as the next independent preparation discussion;
+there is no need to finish all MDM2 studies or await BindingMT docking providers
+for a sequence-level family assessment. The maintained received checkpoint has
+no scientifically qualified CPP operation. Macrel/HydrAMP AMP evidence does not
+provide that qualification.
+
+The existing entry recommendation remains CPP-01 R8/R9 with CPP-02 penetratin
+for counterexamples. First specify the endpoint, cell/assay/chemical view and
+what a classifier can establish; then review an actual source/data/model and
+a bounded receiving proposal. Uptake and productive cytosolic access remain
+separate. Generation and joint target/CPP work follow their own reviewed scope.
+
+[PeptideMT #37](https://github.com/uibcdf/peptidemt/issues/37) already requests a
+written target-directed anticancer CPP campaign design and explicitly does not
+commission execution. Its broader scope does not replace the simpler entry
+cases or make a particular generator a prerequisite. Reuse
+[CPP Discussion #11](https://github.com/uibcdf/peptidemt/discussions/11) and the
+[resource survey](cpp_resource_survey.md); no new issue/post is created here.
+
+This is a sequencing recommendation responding to the investigator's question,
+not approval of a CPP case, model, installation, new data receiver or inference.
+[Current preparation/status record](evidence/d52_p4_pmi_question_cpp_sequence_2026_11_12.json).
+
 ## 1. How to use this pool
 
 These are **projects that can guide future scientific capability increments**. They are not executable PeptideMT benchmarks yet. Before commissioning one, select a scientifically permitted concrete molecule, cell/assay context, target/cargo (where relevant), resource/checkpoint and actual chemistry. Specify what constitutes a computational result versus literature reproduction and what remains unassessed. A candidate can retain a favorable score, contradictory models or missing CPP evidence without being assigned experimental uptake.

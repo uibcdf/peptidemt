@@ -1,0 +1,145 @@
+{
+  "recorded_at_utc": "2026-11-13T06:40:42.090135+00:00",
+  "date_local": "2026-11-13",
+  "decision": "D56",
+  "owner_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "authority": "devguide/evidence/lightcpp_artifact_authorization_2026_11_13.json",
+  "authority_sha256": "a9d2ca0ab18a56ea3323a82783fad9fb775ba0c54faa93dc49a31aded03167e1",
+  "status": "Exact artifact bytes received and statically inspected; actual model-loading compatibility and scientific acceptance remain pending.",
+  "artifact_identity": {
+    "source_commit": "4834b0744bb70126e165968bfd110d252eead66a",
+    "source_url": "https://raw.githubusercontent.com/gabribg88/LightCPPgen/4834b0744bb70126e165968bfd110d252eead66a/models/LightCPP_20.pickle",
+    "received_bytes": 2263608,
+    "expected_bytes": 2263608,
+    "git_blob_sha1": "ceadadec06f641a3fddcb0e03276e108fcca4705",
+    "expected_git_blob_sha1": "ceadadec06f641a3fddcb0e03276e108fcca4705",
+    "git_blob_identity_matches": true,
+    "sha256": "496583aca6d0237179cfb58e7f78331785c8aa3538ce0c77c233e785f8fe7799",
+    "sha256_status": "First locally measured fingerprint; externally expected identity is the pinned Git blob plus size."
+  },
+  "custody": "One read-only unchanged-byte artifact in a new ignored receipt, separate from D55 pristine/candidate source snapshots. Detailed paths, raw receipts and original binary are private.",
+  "static_inspection": {
+    "protocol": 5,
+    "opcode_count": 1808,
+    "final_STOP_at_end": true,
+    "serialized_tree_texts": 11,
+    "all_text_feature_names_match_native_order": true,
+    "saved_num_threads_values": [
+      "16"
+    ],
+    "saved_device_values": [
+      "cpu"
+    ],
+    "saved_num_iterations_by_text": [
+      "100000",
+      "100000",
+      "100000",
+      "100000",
+      "100000",
+      "100000",
+      "100000",
+      "100000",
+      "100000",
+      "100000",
+      "601"
+    ],
+    "model_format_versions": [
+      "v4"
+    ],
+    "scope": "Stdlib opcode/text metadata inspection, no object reconstruction, callable/global resolution or scientific imports; not a safety or actual object-type/selection verdict."
+  },
+  "primary_sources": {
+    "upstream_commit": "https://github.com/gabribg88/LightCPPgen/commit/4834b0744bb70126e165968bfd110d252eead66a",
+    "model_introduction": "https://github.com/gabribg88/LightCPPgen/commit/3db2bc70b0a8276c8e6d52e6a5f9f91411dfd7cf",
+    "model_access_issue": "https://github.com/gabribg88/LightCPPgen/issues/1",
+    "repository_default_branch": "master",
+    "refreshed_master_sha": "4834b0744bb70126e165968bfd110d252eead66a",
+    "canonical_guide": "https://github.com/uibcdf/molsyssuite/blob/main/MOLSYSSUITE_GUIDE.md",
+    "canonical_guide_content_sha256": "0188fee9330856bb1d40bdd5739c275a73471b602df20ba3a3f0ac8476677678"
+  },
+  "lookup_limitations": [
+    "GitHub text connector rejected the binary-file surface; pinned Git tree and bounded raw-URL reception supply artifact identity.",
+    "Initial commits/main lookup failed; repository metadata identifies master and its successful lookup matches the pin."
+  ],
+  "terms": "Pinned README MIT declaration and optimizer documentation retained. No standalone/model-specific notice received, training/data terms unresolved; peptides 0.5.0 GPLv3-text/MIT-classifier discrepancy retained. Private receiving is not redistribution terms closure or third-party-contact authority.",
+  "provider_source_observations": [
+    "Installed LightGBM 4.7.0 __setstate__ invokes the native model loader; future unpickling is actual loading and may construct multiple models.",
+    "Installed NumPy 2.5.4 historical compatibility module exports scalar; source observation is not executed pickle compatibility."
+  ],
+  "supervision": {
+    "receive-v1": {
+      "started": true,
+      "returncode": 0,
+      "failure": null,
+      "wall_seconds": 1.5918900780379772,
+      "peak_sampled_process_tree_rss_bytes": 49627136,
+      "retained_output_bytes": 2918502,
+      "retry": false,
+      "rss_scope": "supervisor_and_descendants"
+    },
+    "static-v1": {
+      "started": true,
+      "returncode": 0,
+      "failure": null,
+      "wall_seconds": 0.31168374698609114,
+      "peak_sampled_process_tree_rss_bytes": 44142592,
+      "retained_output_bytes": 2944767,
+      "retry": false,
+      "rss_scope": "supervisor_and_descendants"
+    }
+  },
+  "preservation": {
+    "active_head": "359b778293a6dfcc9ef3f8f8e85a5ee038f63d0e",
+    "PeptideMT_source_files_unchanged": 28,
+    "prior_evidence_json_unchanged": 316,
+    "shared_conda_metadata_records_unchanged": 502,
+    "D55_conda_metadata_records_unchanged": 41,
+    "D55_receipt_files_unchanged": 82,
+    "D55_selected_executable_import_files_unchanged": 9,
+    "historical_T1a_sha256": "b9af350ef8a39febcb807c18c7d56d8a11391c2c6284ab689ac9d3293007cea6",
+    "primary_clone_clean": true,
+    "scientific_checks_repeated": false,
+    "original_receipts": "Unchanged"
+  },
+  "actual": {
+    "model_deserializations": 0,
+    "scientific_engine_imports": 0,
+    "predictions": 0,
+    "GPU": false,
+    "source_or_environment_changes": false,
+    "publication_or_contact": false
+  },
+  "preflight_proposal": {
+    "status": "Concrete for review, unapproved and unexecuted",
+    "initial_deserialization_attempts": 1,
+    "predictions": 0,
+    "inputs": "Exact received artifact and D55 environment/source; no peptide/training input.",
+    "checks": "Actual mapping/types/model handles, selected refit object, twenty feature names/order, iteration policy, resolution attempts, warnings and resources; no reset/rebuild or fit for the initial load.",
+    "limits": {
+      "cpu_ids": [
+        0
+      ],
+      "numerical_threads": 1,
+      "OMP_THREAD_LIMIT": 1,
+      "rss_stop_bytes": 536870912,
+      "available_host_memory_reserve_bytes": 8589934592,
+      "address_space_bytes": 8589934592,
+      "wall_seconds": 120,
+      "cpu_seconds": 60,
+      "output_bytes": 16777216
+    },
+    "reference_strategy": "Same-runtime native/consumer parity and a historical cross-runtime comparison are distinct opportunities. No call budget is transferred from the unapproved later six predictions."
+  },
+  "limitations": [
+    "No actual object/mapping/selected-model/iteration qualification",
+    "No model inference, real native consumer or numerical cross-runtime comparison",
+    "No scientific acceptance, CPP calibration, uptake/cytosolic delivery or affinity evidence",
+    "No full host/global-environment migration or replacement; OpenCASTp stays pending and unrelated"
+  ],
+  "receipt_identity": {
+    "execution_closeout_sha256": "975578171b20ac2c8fc858f37939eb16cbdd557205f357cf2323c28eb3f759d8",
+    "static_inspection_sha256": "338ed125bc9f1e4bf14d44eca72bd5019c4e03c5cabc9dcd6b19cdcc93b4bc77",
+    "analysis_sha256": "3c5f34d7d75369bed80bbf23d185ed684a72b4cf68ae566aa87a0458d19ecdfd"
+  },
+  "report": "devguide/lightcpp_artifact_receiving_2026_11_13.md"
+}

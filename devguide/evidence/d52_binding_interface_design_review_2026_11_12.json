@@ -1,0 +1,86 @@
+{
+  "date": "2026-11-12",
+  "parent_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "owner_issue": "https://github.com/uibcdf/bindingmt/issues/112",
+  "authority": "Investigator requests assessment of BindingMT new proposal from PeptideMT perspective; standing English devguide upkeep applies.",
+  "status": "Favorable documentary review; three earlier consumer requests incorporated at design level, finite first-profile and receiving decisions remain open.",
+  "design_commit": "204f8120e60be4ac7b6272b46afc940c5ab703a2",
+  "owner_post": "https://github.com/uibcdf/bindingmt/issues/112#issuecomment-6816657863",
+  "reviewed_scope": "Complete 627-line first design, owning record, four issue contributions, exact commit, TopoMT conceptual boundary and original PISA/consumer issue status.",
+  "source_records": [
+    {
+      "key": "design",
+      "url": "https://github.com/uibcdf/bindingmt/blob/204f8120e60be4ac7b6272b46afc940c5ab703a2/devguide/binding_interface_design.md",
+      "fetched_content_sha256": "fdb2e23460157d4d86b7c91528bbe478066e266ca756fd361742037e1d178e62"
+    },
+    {
+      "key": "record",
+      "url": "https://github.com/uibcdf/bindingmt/blob/204f8120e60be4ac7b6272b46afc940c5ab703a2/devguide/pending_proposals/binding_interface_public_contract.md",
+      "fetched_content_sha256": "2259d6c723928e49c12d9a59162ca010086a5bf6edd5f3fe07f27872c945f0ee"
+    },
+    {
+      "key": "commit",
+      "url": "https://api.github.com/repos/uibcdf/bindingmt/commits/204f8120e60be4ac7b6272b46afc940c5ab703a2",
+      "fetched_content_sha256": "e649e0dcd0081753ad2186a816ecba849e7ad3330ff3eeddd4b80fcc1d32bc7f"
+    },
+    {
+      "key": "issue",
+      "url": "https://api.github.com/repos/uibcdf/bindingmt/issues/112",
+      "fetched_content_sha256": "48e480686a402068291fd8d08cabfc1953b9f5764c0b26248af62631a63a1523"
+    },
+    {
+      "key": "comments",
+      "url": "https://api.github.com/repos/uibcdf/bindingmt/issues/112/comments?per_page=50",
+      "fetched_content_sha256": "8e2294fb910628a174ed2f5b4cd99783c3de12cd6bce750364eee5d0142456c3"
+    },
+    {
+      "key": "topo194",
+      "url": "https://api.github.com/repos/uibcdf/topomt/issues/194",
+      "fetched_content_sha256": "6d7de2e1d9faef733c22fc157f913c1793a3cc71cda11161d73f0d885fdb2dfd"
+    },
+    {
+      "key": "topo-contract",
+      "url": "https://github.com/uibcdf/topomt/blob/3a8ee979db8de6f6345de74558a878bb96ba3234/devguide/topography_conceptual_contract.md",
+      "fetched_content_sha256": "a1ce10280a7a80f052fa7415ed62690672951fdc035ca8176d6caef88bb494b4"
+    },
+    {
+      "key": "peptide33",
+      "url": "https://api.github.com/repos/uibcdf/peptidemt/issues/33",
+      "fetched_content_sha256": "0b39fb792bb1ca1aa2cbcf8eee8c67db645e948df40084d01cb097a8d1f61c7d"
+    }
+  ],
+  "assessment": {
+    "good_for_peptidemt": true,
+    "conceptual_owner_conflict_identified": false,
+    "first_design_completeness": "Substantially complete for owner review, deliberately not an executable frozen contract.",
+    "covered_consumer_cases": [
+      "Per-application supplied/candidate/evaluation information roles",
+      "Native-to-complete chemistry lineage and selective applicability",
+      "Observable-specific comparisons and intentional participant differences"
+    ],
+    "refinements": [
+      "Close the minimal first public profile and requested guarantees",
+      "Finite fact-to-public-owner-check table with caller assumptions and lifetime",
+      "Actual public emitted/saved/recovered case and explicit refusal outcomes",
+      "Bounded P-info, P-chem and P-compare consumer specifications"
+    ],
+    "pisa_route": "Sensible candidate for saved receiving; TopoMT original-provider delivery does not qualify BindingMT integration or native Topography promotion.",
+    "separate_work": "BindingSite #111 core, model-provider receiving, MolSysMT chemistry delivery and later ensemble profiles retain independent scope."
+  },
+  "consumer_proposals": [
+    "P-info: distinct K/N requests and effective-input controls",
+    "P-chem: original and derived contexts with generated and moved existing members",
+    "P-compare: same-pair pose observable and explicitly incompatible/different-partner variants"
+  ],
+  "scientific_pending": "Exact K site under P1-B and remaining permitted-information policies remain unselected; no comparison threshold or scientific run is accepted.",
+  "public_posting": "No new post; current task requests review only.",
+  "runtime_or_scientific_checks": [],
+  "owner_or_environment_modifications": [],
+  "limits": [
+    "Source/document review, not runtime consumer qualification",
+    "Authored examples are symbolic, not emitted records",
+    "Issue state is a dated observation",
+    "First PISA result cannot qualify all providers or 1YCR chemistry"
+  ],
+  "preservation": "Historical custody, accepted science, prior native/evidence receipts, molecular artifacts and concurrent owner work remain unchanged."
+}

@@ -1,0 +1,341 @@
+{
+  "decision": "D70",
+  "date_local": "2026-11-15",
+  "recorded_at_utc": "2026-11-15T07:13:59.015777+00:00",
+  "owner_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "authority": "devguide/evidence/perseucpp_cpu_adapter_authorization_2026_11_15.json",
+  "status": "Built-in CPU adapter implemented and finite corrected-source public route qualified; scientific admission remains separate.",
+  "report": "devguide/perseucpp_cpu_adapter_2026_11_15.md",
+  "code_files_sha256": {
+    "src/peptidemt/_assessment_process.py": "587a8b5875b154b3b86366a21104bb2cb349de9b6f77893fe7c7f6c44f323cae",
+    "src/peptidemt/lightcpp.py": "457009d0d15e30cdf69f6f9a0061ad778c4a7e0ce91b03525d51d5fc9c23183c",
+    "src/peptidemt/perseucpp.py": "7afc5c3d486fed5e42c076744aa2487cad886f87e14f3626b8fb8c5d70bce5fb",
+    "src/peptidemt/_perseucpp_worker.py": "dc1b179c9d30e2600b9276091f97f9e06a78b64547e5eea133ef366e60b1a241",
+    "src/peptidemt/perseucpp_receiving.py": "b21634c6318cdffe4743f257b8f0693fa4a9acfc27c3be739c1b97952e799567",
+    "src/peptidemt/__init__.py": "d1f37b5c3bd66bae3ccab61c271574963c8c31d8c8fe3096399329ff8414b62d",
+    "tests/test_perseucpp_execution.py": "11d08593ce8a84ce7e049be417bc9322e60997867d0e3d120d0a74dc8dfa4046"
+  },
+  "public_surfaces": [
+    "PerseuCPPBundle",
+    "perseucpp_method(bundle=...)",
+    "existing assess/PythonAssessmentExecution/AssessmentLimits/AssessmentSet",
+    "retained perseucpp_method(explicit_adapter,...) and native CSV reader"
+  ],
+  "source_commit": "e838b63fdb8125ac155048e75ef7df00b03e059b",
+  "consumer_package_source_files": 37,
+  "worker_layout": "New task-owned private venv with copied exact consumer source and inherited shared dependencies. Reused model-free installed-layout fixture; one guarded diagnosed source refresh. Not an independently solved/frozen full closure or wheel/release qualification.",
+  "runtime": {
+    "python": "3.14.10",
+    "packages": {
+      "numpy": "2.5.4",
+      "pandas": "3.1.1",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "biopython": "1.88",
+      "joblib": "1.6.0",
+      "threadpoolctl": "3.7.0",
+      "depdigest": "0.15.2+3.g5e93eaf",
+      "smonitor": "0.23.0+3.g4a4cd1e",
+      "ackredit": "0.12.2+2.g0bb26ec"
+    }
+  },
+  "contract": {
+    "envelope": "peptidemt.assessments@1",
+    "profile": "perseucpp-e838b63:cpp-conditional-efficiency@2",
+    "source_artifact_runtime_preflight": "Before scientific imports/deserialization; seven-global model unpickler is restricted, not a general sandbox.",
+    "dispatch": "One CPP batch over unique canonical views; efficiency only on native CPP-positive subset, original inclusive 0.5. Exact occurrence fan-out adds no evaluations.",
+    "evaluation_unit": "One unique sequence in one model stage, CPP plus efficiency; artifact loads separate.",
+    "partial": "Separate durable CPP/eff checkpoints retain completed values across later failure; field-local status, independent row mapping, missing/zero/condition_not_met retained.",
+    "empty": "Known original no-positive df_result failure handled only with completed CPP and proved empty positive subset; artificial branch receiving only, no real empty campaign.",
+    "diagnostics": "Bounded exact stream prefixes and truncation/termination flags; corrected private warning capture reinstated after dependency setup. Import diagnostics remain in bounded streams.",
+    "attribution": "Actual optional Ackredit capture for completed feature/CPP/eff branches, software and article refs; no new credit during replay.",
+    "temporary_path": "Short Linux temporary alias resolves within owned worker output; removed after child, preserving native bytes/source."
+  },
+  "verification": {
+    "selected_passed": 155,
+    "new_adapter_controls": 23,
+    "post_correction_affected_passed": 23,
+    "failures_skips_in_pytest": 0,
+    "published_receptor": "--receptor=llm; native JUnit and exit facts retained",
+    "negative_installed_preflights": 2,
+    "negative_model_loads_predictions": 0,
+    "model_free_tests_guard": "Scientific engines, real serialized assets/unpickling and network blocked; actual Ackredit uses method doubles only.",
+    "LightCPP": "Shared private stream helper, existing execution/receiving controls pass; earlier frozen installed source unchanged."
+  },
+  "initial_real_case": {
+    "status": "passed",
+    "scope": "Finite public-route technical receiving, not scientific accuracy or admission",
+    "occurrences": 6,
+    "native_unique_views": 4,
+    "received_values": 24,
+    "result_rows": 6,
+    "loads_started": 2,
+    "loads_completed": 2,
+    "native_feature_rows": 4,
+    "CPP_batches": 1,
+    "CPP_rows_started": 4,
+    "CPP_rows_completed": 4,
+    "efficiency_batches": 1,
+    "efficiency_rows_started": 2,
+    "efficiency_rows_completed": 2,
+    "new_sequence_stage_evaluations": 6,
+    "extra_duplicate_evaluations": 0,
+    "D68_probability_float_hex_labels_and_missing_values_exact_by_view": true,
+    "D68_feature_float_hex_exact_by_view": true,
+    "raw_CSV_byte_identity_claimed": false,
+    "warning_total": 0,
+    "attribution_status": "captured",
+    "attribution_references": 2,
+    "attribution_operations": [
+      "native_features",
+      "native_cpp_prediction",
+      "native_eff_prediction"
+    ],
+    "supervision": {
+      "started": true,
+      "returncode": 0,
+      "failure": null,
+      "wall_seconds": 29.294286006013863,
+      "peak_sampled_process_tree_rss_bytes": 235491328,
+      "retained_output_bytes": 6303947,
+      "retry": false,
+      "rss_scope": "supervisor_and_descendants"
+    },
+    "no_GPU_training_conversion_historical_environment": true,
+    "retries": 0
+  },
+  "corrected_real_case": {
+    "status": "passed",
+    "scope": "Finite public-route technical receiving, not scientific accuracy or admission",
+    "occurrences": 6,
+    "native_unique_views": 4,
+    "received_values": 24,
+    "result_rows": 6,
+    "loads_started": 2,
+    "loads_completed": 2,
+    "native_feature_rows": 4,
+    "CPP_batches": 1,
+    "CPP_rows_started": 4,
+    "CPP_rows_completed": 4,
+    "efficiency_batches": 1,
+    "efficiency_rows_started": 2,
+    "efficiency_rows_completed": 2,
+    "new_sequence_stage_evaluations": 6,
+    "extra_duplicate_evaluations": 0,
+    "D68_probability_float_hex_labels_and_missing_values_exact_by_view": true,
+    "D68_feature_float_hex_exact_by_view": true,
+    "raw_CSV_byte_identity_claimed": false,
+    "warning_total": 204,
+    "attribution_status": "captured",
+    "attribution_references": 2,
+    "attribution_operations": [
+      "native_features",
+      "native_cpp_prediction",
+      "native_eff_prediction"
+    ],
+    "supervision": {
+      "started": true,
+      "returncode": 0,
+      "failure": null,
+      "wall_seconds": 29.89020924596116,
+      "peak_sampled_process_tree_rss_bytes": 235388928,
+      "retained_output_bytes": 6212282,
+      "retry": false,
+      "rss_scope": "supervisor_and_descendants"
+    },
+    "no_GPU_training_conversion_historical_environment": true,
+    "retries": 0
+  },
+  "corrected_warnings": {
+    "total": 204,
+    "unique_records": 2,
+    "categories": [
+      "InconsistentVersionWarning"
+    ],
+    "recorded_artifact_sklearn": "1.4.2",
+    "actual_sklearn": "1.9.1",
+    "meaning": "Finite success does not establish vendor cross-version support or historical equivalence."
+  },
+  "total_spent_D70": {
+    "deserializations": 4,
+    "CPP_rows": 8,
+    "efficiency_rows": 4,
+    "sequence_stage_evaluations": 12,
+    "native_feature_rows": 8,
+    "new_unique_sequences_beyond_D68": 0,
+    "extra_duplicate_evaluations": 0,
+    "GPU_training_fitting_model_conversion": false,
+    "D59_remaining": 0,
+    "D63_remaining": 0,
+    "open_ended_allowance": false
+  },
+  "replays": [
+    {
+      "status": "passed",
+      "fresh_process": true,
+      "exact_JSON_CSV_features_provenance_ledger_attribution": true,
+      "occurrences": 6,
+      "values": 24,
+      "saved_sha256": "80caac89df7df55fc03d71c623f8f70037dfd51dc23b332ca0fe2c379dc1ab48",
+      "new_loads_features_predictions_credit": 0,
+      "blocked": "Scientific engines, weight access/deserialization, live adapter/worker/Ackredit, network and child process creation"
+    },
+    {
+      "status": "passed",
+      "fresh_process": true,
+      "exact_JSON_CSV_features_provenance_ledger_attribution": true,
+      "occurrences": 6,
+      "values": 24,
+      "saved_sha256": "f9a35683fc53dc64060db238c547b67778a2cef768ed0b89535fa80485214e23",
+      "new_loads_features_predictions_credit": 0,
+      "blocked": "Scientific engines, weight access/deserialization, live adapter/worker/Ackredit, network and child process creation"
+    }
+  ],
+  "diagnosed_corrections": [
+    "Dependency setup replaces warning hook: initial successful native case retained exact bounded stderr prefix with truncation, but empty structured list; corrected after model-free regression and fresh bounded source-change receiving. Initial warning_total=0 counts structured records only.",
+    "Task-only fresh-reader harness lacks /tmp helper import path: failed before data/engines, preserved; corrected replay passes with zero calls/credit.",
+    "Repository format check catches earlier D69 fenced example: previous bytes backed up; maintained guide formatting corrected without rewriting historical receipts."
+  ],
+  "resources": {
+    "native": {
+      "started": true,
+      "returncode": 0,
+      "failure": null,
+      "wall_seconds": 33.00849165592808,
+      "peak_sampled_process_tree_rss_bytes": 256307200,
+      "retained_output_bytes": 145795148,
+      "retry": false,
+      "rss_scope": "supervisor_and_descendants"
+    },
+    "replay-correct": {
+      "started": true,
+      "returncode": 0,
+      "failure": null,
+      "wall_seconds": 0.8962808699579909,
+      "peak_sampled_process_tree_rss_bytes": 45928448,
+      "retained_output_bytes": 146073250,
+      "retry": false,
+      "rss_scope": "supervisor_and_descendants"
+    },
+    "format": {
+      "started": true,
+      "returncode": 1,
+      "failure": "worker_failure",
+      "wall_seconds": 0.18215148895978928,
+      "peak_sampled_process_tree_rss_bytes": 40026112,
+      "retained_output_bytes": 145302249,
+      "retry": false,
+      "rss_scope": "supervisor_and_descendants"
+    },
+    "style": {
+      "started": true,
+      "returncode": 0,
+      "failure": null,
+      "wall_seconds": 0.25765335897449404,
+      "peak_sampled_process_tree_rss_bytes": 53817344,
+      "retained_output_bytes": 190653,
+      "retry": false,
+      "rss_scope": "supervisor_and_descendants"
+    },
+    "replay": {
+      "started": true,
+      "returncode": 1,
+      "failure": "worker_failure",
+      "wall_seconds": 0.6881150780245662,
+      "peak_sampled_process_tree_rss_bytes": 44449792,
+      "retained_output_bytes": 145796375,
+      "retry": false,
+      "rss_scope": "supervisor_and_descendants"
+    },
+    "pytest-correction": {
+      "started": true,
+      "returncode": 0,
+      "failure": null,
+      "wall_seconds": 0.972257019020617,
+      "peak_sampled_process_tree_rss_bytes": 75821056,
+      "retained_output_bytes": 145864403,
+      "retry": false,
+      "rss_scope": "supervisor_and_descendants"
+    },
+    "format-correction": {
+      "started": true,
+      "returncode": 0,
+      "failure": null,
+      "wall_seconds": 0.19866354996338487,
+      "peak_sampled_process_tree_rss_bytes": 40521728,
+      "retained_output_bytes": 145865164,
+      "retry": false,
+      "rss_scope": "supervisor_and_descendants"
+    },
+    "refresh_worker": {
+      "started": true,
+      "returncode": 0,
+      "failure": null,
+      "wall_seconds": 11.262233669986017,
+      "peak_sampled_process_tree_rss_bytes": 76660736,
+      "retained_output_bytes": 145950194,
+      "retry": false,
+      "rss_scope": "supervisor_and_descendants"
+    },
+    "worker": {
+      "started": true,
+      "returncode": 0,
+      "failure": null,
+      "wall_seconds": 2.315910639008507,
+      "peak_sampled_process_tree_rss_bytes": 74530816,
+      "retained_output_bytes": 145372664,
+      "retry": false,
+      "rss_scope": "supervisor_and_descendants"
+    },
+    "native2": {
+      "started": true,
+      "returncode": 0,
+      "failure": null,
+      "wall_seconds": 33.51924770709593,
+      "peak_sampled_process_tree_rss_bytes": 256446464,
+      "retained_output_bytes": 146071955,
+      "retry": false,
+      "rss_scope": "supervisor_and_descendants"
+    },
+    "replay-2": {
+      "started": true,
+      "returncode": 0,
+      "failure": null,
+      "wall_seconds": 0.9472653169650584,
+      "peak_sampled_process_tree_rss_bytes": 46456832,
+      "retained_output_bytes": 145797676,
+      "retry": false,
+      "rss_scope": "supervisor_and_descendants"
+    },
+    "lint": {
+      "started": true,
+      "returncode": 0,
+      "failure": null,
+      "wall_seconds": 0.18314384401310235,
+      "peak_sampled_process_tree_rss_bytes": 40017920,
+      "retained_output_bytes": 145300784,
+      "retry": false,
+      "rss_scope": "supervisor_and_descendants"
+    },
+    "pytest-1": {
+      "started": true,
+      "returncode": 0,
+      "failure": null,
+      "wall_seconds": 2.457693601027131,
+      "peak_sampled_process_tree_rss_bytes": 104570880,
+      "retained_output_bytes": 145300044,
+      "retry": false,
+      "rss_scope": "supervisor_and_descendants"
+    }
+  },
+  "preservation": "Prior source/test/evidence outside declared plans, original fork/functions/model bytes and shared/frozen environments/receipts/accepted resources unchanged. Task-owned prefix source refresh has before/after identities; no historical receipt rewritten. Detailed host inventory, native data and paths remain private.",
+  "limits": [
+    "No scientific model admission, independent accuracy, calibrated uptake/delivery, full-chemistry projection, historical equivalence or selection policy.",
+    "Native descriptor/normalization questions and five-elemental-fraction efficiency restriction retained.",
+    "Code/model/data and redistribution terms unresolved; restricted local receiving is not redistribution permission.",
+    "No newly solved/frozen complete worker closure, general installed platform matrix or release.",
+    "OpenCASTp/global-profile migration and owner-team molecular/provider work remain separate."
+  ],
+  "next_front": "Prepare exact-route experimental-use/uncertainty review with retained evidence; no new model run. Portfolio memberships and independent scientific tests need their own scope.",
+  "remote_fork_commit_push_release_external_publication_contact": false
+}

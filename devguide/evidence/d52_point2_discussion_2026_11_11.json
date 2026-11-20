@@ -1,0 +1,55 @@
+{
+  "date": "2026-11-11",
+  "parent_decision": "D52",
+  "owner_issue": "uibcdf/peptidemt#33",
+  "authority": "Investigator requests a report about point 2 for discussion",
+  "delivered_report": "devguide/mdm2_pose_provider_discussion_2026_11_11.md",
+  "status": "documentary_report_delivered; no method adoption",
+  "point1": "Await MolSysMT team delivery; no new point-1 operation",
+  "source_bindings": {
+    "dockingmt": "7b1139178ebad827e7b433cadbb34fc0f5467dad",
+    "upstreams": [
+      {
+        "repository": "jwohlwend/boltz",
+        "commit": "b1ebfc46ecf57f5414e0d1a6f9027bbb122c53bc"
+      },
+      {
+        "repository": "haddocking/haddock3",
+        "commit": "29a37103bb4648f3e4c3245cefa8c7ffadc1c431"
+      },
+      {
+        "repository": "sokrypton/ColabFold",
+        "commit": "eb061aa6706959fdffe15e86d27ca08083d6ed8d"
+      }
+    ]
+  },
+  "proposed_candidates": [
+    "HADDOCK3 CPU",
+    "Boltz-2 bounded present-RTX-2080-Ti admission",
+    "AF2-Multimer/ColabFold alternative learned arm"
+  ],
+  "pending_decisions": [
+    "exact chemical representation or explicitly separate sequence stratum",
+    "permitted templates/site/MSA information",
+    "method and fallback selection",
+    "native ranking and geometric evaluation",
+    "full sampling and resource profiles"
+  ],
+  "saved_owner_map_observation": {
+    "peptide_backbone_atoms": 52,
+    "receptor_CA_fit_atoms": 85,
+    "new_geometry_computed": false
+  },
+  "technical_admission_limits": "Proposals in report; no new allowance authorized",
+  "activity": {
+    "scientific_runs": 0,
+    "model_imports": 0,
+    "weights_downloaded": 0,
+    "gpu_compute": 0,
+    "passive_driver_query": true,
+    "new_publications": 0,
+    "provider_source_changes": 0
+  },
+  "preserved": "Existing scientific acceptances, custody, source changes and receipts",
+  "detailed_host_environment_inventory": "Retained only in ignored local records"
+}

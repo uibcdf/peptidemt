@@ -1,0 +1,34 @@
+{
+  "date": "2026-11-11",
+  "parent_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "status": "Follow-up leadership analysis delivered; recommendation pending investigator/owner agreement.",
+  "authority": "Investigator requests analysis of who should establish initial binding-site catalogue criteria and tentatively favors BindingMT. Standing English devguide upkeep applies.",
+  "recommendation": {
+    "scientific_draft_lead": "BindingMT",
+    "topographic_definitions_and_review": "TopoMT retains its accepted support/classification/evaluation ownership.",
+    "molecular_identity_primitives_and_generic_annotation": "MolSysMT",
+    "pharmacophore_feature_semantics": "PharmacophoreMT",
+    "consumer_question_and_case_criteria": "PeptideMT/investigators",
+    "cross_component_agreement_and_adoption": "MolSysSuite",
+    "scope": "Binding-site definitions/representations, not all meanings of site in molecular software."
+  },
+  "rationale": [
+    "Binding is the direct scientific domain and can include non-cavity regions, sequence annotations and partner-dependent hypotheses.",
+    "TopoMT supplies topographic semantics/support without becoming the sole owner of functional binding claims.",
+    "BindingMT must remain provider-neutral and preserve partial views; current Vina/box behavior is not the universal definition.",
+    "Authorship, authority over a method and suite-wide adoption are separate responsibilities."
+  ],
+  "public_sources": [
+    "https://github.com/uibcdf/dockingmt/issues/108#issuecomment-6806848616",
+    "https://github.com/uibcdf/topomt/blob/a26d0dfd5aa0bb5a5ddee1cff9a347be03e74120/devguide/topography_conceptual_contract.md",
+    "https://github.com/uibcdf/molsyssuite/blob/main/MOLSYSSUITE_GUIDE.md#reporting-ownership-and-records"
+  ],
+  "source_limit": "Committed local BindingMT scope was also inspected; public availability of that commit remains unverified. This analysis does not qualify its installed API or the rename delivery.",
+  "not_accepted_or_executed": [
+    "Binding-site schema/API or ownership transfer",
+    "Universal/site-specific cutoff or MDM2 receptor site",
+    "Owner implementation or molecular/model/GPU execution",
+    "New issue/comment, commit/push or publication"
+  ],
+  "preservation": "Existing owner changes, historical custody and original evidence/receipts retained."
+}

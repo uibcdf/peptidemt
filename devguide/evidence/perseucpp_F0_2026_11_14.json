@@ -1,0 +1,418 @@
+{
+  "decision": "D66",
+  "date_local": "2026-11-14",
+  "recorded_at_utc": "2026-11-14T23:53:07.301407+00:00",
+  "owner_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "authority": "devguide/evidence/perseucpp_F0_authorization_2026_11_14.json",
+  "status": "Development-only F0 pilot implemented and finite artificial receiving passed; no scientific resource admission.",
+  "scope": {
+    "development_files": {
+      "devtools/perseucpp_f0.py": "b4016bee0e12e82dd84ebeab451009fddc5169cf663741b7263c72d98f2f614a",
+      "devtools/tests/test_perseucpp_f0.py": "707c21c9f98220ce96a9452795fea1ba8c376dff4108bdc28e03ca18b5b9f741"
+    },
+    "production_package_API_changed": false,
+    "provider_candidate": "Private ignored source copy, not a published fork/engine.",
+    "native_source_commit": "e838b63fdb8125ac155048e75ef7df00b03e059b",
+    "original_source_sha256": "1303279015c2a2ffbc3b683dbe61a810491da08fd1eee4405ce0979312585324",
+    "candidate_sha256": "ff7417346169ab0116c7f0581f1210742974483c34dc417f07b977a29e647017",
+    "preserved_native_function_hashes": {
+      "group_amino_acid": "3f6fefde14d0a4dc1e60de42c0d52e56a843c8e3b454c69fe4045500eb227fe3",
+      "calculate_ksaagp": "be5988acbe9b3161481d4d17faae8e878df49c792aae638e9e29ee1526c9934f",
+      "calc_properties_test": "b48ece42612b92fa273bc240777ec20d2c40324fff67534cbac6104cd9d368c5",
+      "calc_properties_training": "7e8e12d0d0a96ac9653c8081d631c5ad6a0d1b3d14f2198d081a8cf38645c49e",
+      "training_matrix": "20426ed3a9f7b9c8bea5693abee8eee4dbdea814d3100f02e44e97dd3c50a7b0",
+      "test_matrix": "1a5b1ff3527181a8f8a2cd1944d4731ad71727ca08ffa92563e3a1d4e603c1dc",
+      "generated_trained_model": "09e70bbd064aed3639ea0044ed71012f1dd13dde3fea3a90bb2d641b185614d1"
+    },
+    "compiled_scope": [
+      "_f0_validate",
+      "_f0_predict",
+      "process_cpps"
+    ],
+    "original_reference_scope": "Only unchanged inference function compiled; fake table/supplier/doubles, no original module imports/menu/features/training."
+  },
+  "receiving": {
+    "selected_cases": 38,
+    "F0_controls": 19,
+    "retained_common_method_controls": 19,
+    "exact_source_gate": "Required in designated run; zero skips. Routine invented-source tests remain independent of private text.",
+    "source_bug_characterization": "Original no-positive UnboundLocalError reproduced using estimator doubles, not learned models.",
+    "success_parity": "Original and candidate successful synthetic CSV bytes equal.",
+    "six_saved_cases": [
+      {
+        "name": "mixed_duplicates",
+        "original_occurrences": 4,
+        "rows": 4,
+        "candidate_entered": true,
+        "state": {
+          "real_artifact_loads": 0,
+          "stage": "complete",
+          "failure": null,
+          "cause_type": null,
+          "efficiency_subset_evaluated": true,
+          "cpp_batches_started": 1,
+          "cpp_batches_returned": 1,
+          "cpp_batches_completed": 1,
+          "cpp_rows_started": 3,
+          "cpp_rows_completed": 3,
+          "eff_batches_started": 1,
+          "eff_batches_returned": 1,
+          "eff_batches_completed": 1,
+          "eff_rows_started": 2,
+          "eff_rows_completed": 2
+        },
+        "operation_failure": null,
+        "operation_outcome": "complete",
+        "fake_cpp_calls": 1,
+        "fake_eff_calls": 1,
+        "real_model_loads": 0,
+        "real_predictions": 0
+      },
+      {
+        "name": "no_positive",
+        "original_occurrences": 4,
+        "rows": 4,
+        "candidate_entered": true,
+        "state": {
+          "real_artifact_loads": 0,
+          "stage": "complete",
+          "failure": null,
+          "cause_type": null,
+          "efficiency_subset_evaluated": true,
+          "cpp_batches_started": 1,
+          "cpp_batches_returned": 1,
+          "cpp_batches_completed": 1,
+          "cpp_rows_started": 3,
+          "cpp_rows_completed": 3,
+          "eff_batches_started": 0,
+          "eff_batches_returned": 0,
+          "eff_batches_completed": 0,
+          "eff_rows_started": 0,
+          "eff_rows_completed": 0
+        },
+        "operation_failure": null,
+        "operation_outcome": "complete",
+        "fake_cpp_calls": 1,
+        "fake_eff_calls": 0,
+        "real_model_loads": 0,
+        "real_predictions": 0
+      },
+      {
+        "name": "efficiency_failure",
+        "original_occurrences": 4,
+        "rows": 4,
+        "candidate_entered": true,
+        "state": {
+          "real_artifact_loads": 0,
+          "stage": "eff",
+          "failure": "eff_failed",
+          "cause_type": "RuntimeError",
+          "efficiency_subset_evaluated": true,
+          "cpp_batches_started": 1,
+          "cpp_batches_returned": 1,
+          "cpp_batches_completed": 1,
+          "cpp_rows_started": 3,
+          "cpp_rows_completed": 3,
+          "eff_batches_started": 1,
+          "eff_batches_returned": 0,
+          "eff_batches_completed": 0,
+          "eff_rows_started": 2,
+          "eff_rows_completed": 0
+        },
+        "operation_failure": null,
+        "operation_outcome": "partial",
+        "fake_cpp_calls": 1,
+        "fake_eff_calls": 1,
+        "real_model_loads": 0,
+        "real_predictions": 0
+      },
+      {
+        "name": "cpp_failure",
+        "original_occurrences": 4,
+        "rows": 0,
+        "candidate_entered": true,
+        "state": {
+          "real_artifact_loads": 0,
+          "stage": "cpp",
+          "failure": "cpp_failed",
+          "cause_type": "RuntimeError",
+          "efficiency_subset_evaluated": false,
+          "cpp_batches_started": 1,
+          "cpp_batches_returned": 0,
+          "cpp_batches_completed": 0,
+          "cpp_rows_started": 3,
+          "cpp_rows_completed": 0,
+          "eff_batches_started": 0,
+          "eff_batches_returned": 0,
+          "eff_batches_completed": 0,
+          "eff_rows_started": 0,
+          "eff_rows_completed": 0
+        },
+        "operation_failure": "cpp_failed",
+        "operation_outcome": "failed",
+        "fake_cpp_calls": 1,
+        "fake_eff_calls": 0,
+        "real_model_loads": 0,
+        "real_predictions": 0
+      },
+      {
+        "name": "missing_eff_identity",
+        "original_occurrences": 4,
+        "rows": 0,
+        "candidate_entered": true,
+        "state": {
+          "real_artifact_loads": 0,
+          "stage": "identity",
+          "failure": "identity_failed",
+          "cause_type": "ValueError",
+          "efficiency_subset_evaluated": false,
+          "cpp_batches_started": 0,
+          "cpp_batches_returned": 0,
+          "cpp_batches_completed": 0,
+          "cpp_rows_started": 0,
+          "cpp_rows_completed": 0,
+          "eff_batches_started": 0,
+          "eff_batches_returned": 0,
+          "eff_batches_completed": 0,
+          "eff_rows_started": 0,
+          "eff_rows_completed": 0
+        },
+        "operation_failure": "identity_failed",
+        "operation_outcome": "failed",
+        "fake_cpp_calls": 0,
+        "fake_eff_calls": 0,
+        "real_model_loads": 0,
+        "real_predictions": 0
+      },
+      {
+        "name": "all_filtered",
+        "original_occurrences": 3,
+        "rows": 0,
+        "candidate_entered": false,
+        "state": {},
+        "operation_failure": null,
+        "operation_outcome": "not-dispatched",
+        "fake_cpp_calls": 0,
+        "fake_eff_calls": 0,
+        "real_model_loads": 0,
+        "real_predictions": 0
+      }
+    ],
+    "fresh_provider_free_replay": {
+      "status": "passed",
+      "cases": {
+        "all_filtered": {
+          "exact_JSON": true,
+          "original_occurrences": 3,
+          "original_rows": 0,
+          "new_model_calls": 0,
+          "new_scientific_credit": 0
+        },
+        "cpp_failure": {
+          "exact_JSON": true,
+          "original_occurrences": 4,
+          "original_rows": 0,
+          "new_model_calls": 0,
+          "new_scientific_credit": 0
+        },
+        "efficiency_failure": {
+          "exact_JSON": true,
+          "original_occurrences": 4,
+          "original_rows": 4,
+          "new_model_calls": 0,
+          "new_scientific_credit": 0
+        },
+        "missing_eff_identity": {
+          "exact_JSON": true,
+          "original_occurrences": 4,
+          "original_rows": 0,
+          "new_model_calls": 0,
+          "new_scientific_credit": 0
+        },
+        "mixed_duplicates": {
+          "exact_JSON": true,
+          "original_occurrences": 4,
+          "original_rows": 4,
+          "new_model_calls": 0,
+          "new_scientific_credit": 0
+        },
+        "no_positive": {
+          "exact_JSON": true,
+          "original_occurrences": 4,
+          "original_rows": 4,
+          "new_model_calls": 0,
+          "new_scientific_credit": 0
+        }
+      },
+      "count": 6,
+      "new_real_predictions": 0,
+      "new_model_deserializations": 0,
+      "new_scientific_credit": 0,
+      "engines_imported": []
+    },
+    "representation": "Exact raw CSV strings and typed views are distinct; native-shaped CPP label checks use raw string tokens. Conditional outputs can be present or absent, with field-local reasons.",
+    "accounting": "Occurrences, unique views, batches started/returned/validly completed and rows are separate; no scalar-call budget reuse."
+  },
+  "attempts": {
+    "initial_selected_run": "5 F0 receiving failures and 33 successes; all retained.",
+    "profile_diagnosis": {
+      "first_run": "5 F0 receiving checks failed, 33 selected checks passed.",
+      "cause": [
+        "CSV CPP labels are raw string tokens; the initial F0 label check incorrectly declared integer raw labels, while numeric_text separately controls typed interpretation.",
+        "The initial F0 conditional fields incorrectly used expected_missing=True, which means any present value is unexpected; conditional fields may be present and therefore use explicit missing values/status declarations instead."
+      ],
+      "correction": "Only the new artificial profile changes: raw label tokens 1/0 declared as strings and unconditional expected_missing removed. No common package/provider feature/scientific scoring change.",
+      "retry": "Rerun new F0 module affected by profile changes; retain 19 previously passing common method controls.",
+      "real_models_features_predictions": 0
+    },
+    "scope_of_fix": "Only new artificial profile; production common package and native scientific definitions unchanged.",
+    "initial_style": "Initial style/import findings retained; format/import correction then full final lint/format pass.",
+    "final_lint": "All checks passed.",
+    "final_format": "279 files already formatted."
+  },
+  "resources": {
+    "lint-final": {
+      "started": true,
+      "returncode": 0,
+      "failure": null,
+      "wall_seconds": 0.6653283349005505,
+      "peak_sampled_process_tree_rss_bytes": 40099840,
+      "retained_output_bytes": 488,
+      "retry": false,
+      "rss_scope": "supervisor_and_descendants"
+    },
+    "replay": {
+      "started": true,
+      "returncode": 0,
+      "failure": null,
+      "wall_seconds": 1.123944477061741,
+      "peak_sampled_process_tree_rss_bytes": 42049536,
+      "retained_output_bytes": 556,
+      "retry": false,
+      "rss_scope": "supervisor_and_descendants"
+    },
+    "format-write": {
+      "started": true,
+      "returncode": 0,
+      "failure": null,
+      "wall_seconds": 0.6651366360019892,
+      "peak_sampled_process_tree_rss_bytes": 37347328,
+      "retained_output_bytes": 491,
+      "retry": false,
+      "rss_scope": "supervisor_and_descendants"
+    },
+    "format-check-final": {
+      "started": true,
+      "returncode": 0,
+      "failure": null,
+      "wall_seconds": 0.6657605050131679,
+      "peak_sampled_process_tree_rss_bytes": 38883328,
+      "retained_output_bytes": 505,
+      "retry": false,
+      "rss_scope": "supervisor_and_descendants"
+    },
+    "pytest-F0-fixed": {
+      "started": true,
+      "returncode": 0,
+      "failure": null,
+      "wall_seconds": 19.48327009892091,
+      "peak_sampled_process_tree_rss_bytes": 160903168,
+      "retained_output_bytes": 387606,
+      "retry": false,
+      "rss_scope": "supervisor_and_descendants"
+    },
+    "operator": {
+      "started": true,
+      "returncode": 0,
+      "failure": null,
+      "wall_seconds": 7.8255714940605685,
+      "peak_sampled_process_tree_rss_bytes": 121880576,
+      "retained_output_bytes": 865,
+      "retry": false,
+      "rss_scope": "supervisor_and_descendants"
+    },
+    "lint-fix-initial": {
+      "started": true,
+      "returncode": 1,
+      "failure": "worker_failure",
+      "wall_seconds": 0.6669744300888851,
+      "peak_sampled_process_tree_rss_bytes": 41275392,
+      "retained_output_bytes": 11220,
+      "retry": false,
+      "rss_scope": "supervisor_and_descendants"
+    },
+    "lint-final-2": {
+      "started": true,
+      "returncode": 0,
+      "failure": null,
+      "wall_seconds": 0.6653569330228493,
+      "peak_sampled_process_tree_rss_bytes": 40038400,
+      "retained_output_bytes": 490,
+      "retry": false,
+      "rss_scope": "supervisor_and_descendants"
+    },
+    "pytest-1": {
+      "started": true,
+      "returncode": 1,
+      "failure": "worker_failure",
+      "wall_seconds": 20.31208777904976,
+      "peak_sampled_process_tree_rss_bytes": 161505280,
+      "retained_output_bytes": 415098,
+      "retry": false,
+      "rss_scope": "supervisor_and_descendants"
+    }
+  },
+  "output_scope": {
+    "all_task_regular_file_bytes_at_receiving": 1398861,
+    "declared_output_ceiling_bytes": 8388608,
+    "within_ceiling": true,
+    "initial_operator_watch": "Supervisor watched its run log directory; case artifacts outside that directory are independently counted here. No case/input/output expansion or limit breach occurred.",
+    "next_supervision": "Future operator/replay/final integrity checks watch the complete task directory. Original run facts remain unchanged.",
+    "additional_real_or_double_predictions_for_this_check": 0
+  },
+  "scientific_execution": {
+    "pretrained_objects": 0,
+    "real_model_deserializations": 0,
+    "real_predictions": 0,
+    "native_feature_vectors": 0,
+    "GPU": false,
+    "training_fitting": false,
+    "scientific_credit": 0,
+    "D59_remaining": 0,
+    "D63_remaining": 0
+  },
+  "F0_only_gates": "Invented canonical/minimum-length/identity declarations are technical controls, not native scientific applicability, artifact admission or a public profile.",
+  "preservation": "All 32 package sources/18 pre-existing tests and D64 changes, original snapshots/models, historical T1a and D55-D64/PerseuCPP review receipts retained unchanged; exact hashes retained privately.",
+  "limits": [
+    "No complete module/CLI/transport/native feature/runtime/model receiving.",
+    "Original input-file readers are not fixed by this table-only prototype; general chemistry/FASTA belongs to MolSysMT.",
+    "Model classes/features/training versions/terms and descriptor fidelity remain unreceived.",
+    "Artificial CSV parity is not calibrated uptake/delivery/affinity/biological accuracy or engine admission.",
+    "F0 fixtures are trusted development code, not a general untrusted-code sandbox.",
+    "OpenCASTp global-profile item remains pending and unrelated."
+  ],
+  "F1_proposal": {
+    "status": "Proposed only; unexecuted and not authorized by F0",
+    "source_commit": "e838b63fdb8125ac155048e75ef7df00b03e059b",
+    "files": [
+      {
+        "path": "PERSEU-MODEL.pkl",
+        "bytes": 5636198,
+        "git_blob_sha1": "5a2c6e40648dee9697068a430f340c8371097b48"
+      },
+      {
+        "path": "PERSEU-Efficiency.pkl",
+        "bytes": 542820,
+        "git_blob_sha1": "c0d38ba40272950f4d6913fc147ebb6049160ebd"
+      }
+    ],
+    "total_bytes": 6179018,
+    "question": "Exact passive bytes and bounded standard-library opcode/string metadata receiving; no object/array reconstruction, model export/repair or prediction.",
+    "proposed_resources": "CPU0/one thread, 512 MiB aggregate RSS, 8 GiB host reserve/virtual ceiling, 120s wall/60s CPU, exact two-file size bounds and 16 MiB retained artifacts/report cap.",
+    "model_loads_predictions_GPU": 0,
+    "terms": "Permissions/distribution remain unresolved; passive private receipt is not a redistribution grant; no contact."
+  },
+  "publication_fork_commit_push_release_contact": false,
+  "private_receipt": "Detailed host/source/candidate/attempt/raw synthetic results/metadata and hash records stay ignored/private; original receipts/path strings are not rewritten.",
+  "report": "devguide/perseucpp_F0_2026_11_14.md"
+}

@@ -12,6 +12,13 @@ The [owner-issue outcome](https://github.com/uibcdf/peptidemt/issues/33#issuecom
 is published and read back exactly; [closeout checks](evidence/mdm2_t1a_closeout.json)
 retain the documentation checks and publication receipt. The parent issue remains open.
 
+## Later documentary source clarification — 2026-11-12
+
+The [P4 terminal-source addendum](mdm2_t1a_terminal_source_addendum_2026_11_12.md) corrects the earlier documentary assessment: Li 2010 P29 explicitly reports absent N-acetylation and C-amidation in its study peptides. Original T1a unassessed fields/receipts remain unchanged. These source observations do not qualify complete chemistry or change the accepted capped 1YCR analogue. P4 continues; no new receiver, predictor or molecular case is commissioned. [Source/authority record](evidence/d52_p4_t1a_terminal_declaration_2026_11_12.json).
+This addendum updates the subsequent source assessment. D53 receiving retains
+its original producer, unassessed chemical fields, quantities and acceptance.
+The dated scientific limits below preserve the qualification-stage knowledge.
+
 ## Delivered behavior and source reconciliation
 
 The private [case receiver](../devtools/mdm2_t1a.py) receives the previously

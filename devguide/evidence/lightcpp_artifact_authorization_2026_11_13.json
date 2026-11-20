@@ -1,0 +1,35 @@
+{
+  "recorded_at_utc": "2026-11-13T06:31:12.045116+00:00",
+  "date_local": "2026-11-13",
+  "decision": "D56",
+  "owner_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "authority": "Investigator directs continua immediately after D55 outcome and the concrete recommendation to receive the exact historical artifact passively, without deserialization. This commissions that next receiving stage only; it does not commission model loading or the later six predictions.",
+  "scope": "Acquire one exact upstream LightCPP_20.pickle into new ignored local custody, verify Git blob/size/SHA-256, retain original bytes and notices/source provenance. Bounded stdlib-only static pickle opcode/metadata inspection may inform the next preflight proposal, without reconstructing objects or invoking any referenced operation.",
+  "source_commit": "4834b0744bb70126e165968bfd110d252eead66a",
+  "expected_git_blob_sha1": "ceadadec06f641a3fddcb0e03276e108fcca4705",
+  "expected_bytes": 2263608,
+  "limits": {
+    "threads": 1,
+    "wall_seconds": 120,
+    "rss_stop_bytes": 536870912,
+    "min_available_memory_bytes": 8589934592,
+    "min_free_disk_bytes": 4294967296,
+    "max_output_bytes": 16777216,
+    "cpu_ids": [
+      0
+    ],
+    "cpu_seconds": 60,
+    "address_space_bytes": 8589934592,
+    "max_download_bytes": 4194304
+  },
+  "model_evaluations": 0,
+  "excluded": [
+    "pickle.load/loads or object deserialization",
+    "Model/learned-parameter construction or scientific-runtime loading",
+    "Prediction, anomaly fitting, training, GA or model numerical validation",
+    "GPU, new dependencies, environment changes or source patches",
+    "Remote fork, commit/push/release/publication or author contact",
+    "Scientific model acceptance or renewal of any prior model-call budget"
+  ],
+  "terms_disposition": "Private unchanged-byte technical custody only. README MIT declaration and absent separate model notice remain recorded uncertainties; no redistribution-license closure or external publication is claimed."
+}

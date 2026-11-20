@@ -1,0 +1,110 @@
+{
+  "date_local": "2026-11-12",
+  "recorded_at_utc": "2026-11-13T01:30:07.259029+00:00",
+  "parent_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "authority": "Investigator says to proceed with preparing the proposed P1-B site discussion sheet after the stepwise continuation recommendation.",
+  "status": "Documentary proposal delivered; no site/residue list, restraint translation or scientific execution adopted.",
+  "scientific_choice_approved": false,
+  "source_entry": {
+    "entry": "1YCR",
+    "revision": "1.5",
+    "coordinate_model": "1",
+    "auth_asym_id": "A",
+    "coordinate_sha256": "03f62994ea1ff55d98c0d9d835b706319e523367fce56d9deb51b850c83e47a8"
+  },
+  "information_level": "Coarse receptor-residue regional hypothesis; no compulsory every-member contact or atom-pair/orientation constraint.",
+  "candidates": {
+    "C14_published_annotation": [
+      50,
+      54,
+      57,
+      58,
+      61,
+      62,
+      67,
+      73,
+      75,
+      91,
+      93,
+      96,
+      99,
+      100
+    ],
+    "C15_recommended_provisional": [
+      50,
+      54,
+      57,
+      58,
+      61,
+      62,
+      67,
+      72,
+      73,
+      75,
+      91,
+      93,
+      96,
+      99,
+      100
+    ],
+    "C15_extension": {
+      "auth_seq_id": 72,
+      "residue_name": "GLN",
+      "basis": "Explicit curated addition supported by Chen and Luo 2007 structural analysis; not a verbatim single-source list."
+    }
+  },
+  "exposure": "Literature-supplied localization with known crystallographic/1YCR ancestry; not de novo receptor-only discovery or independent experimental benchmark.",
+  "sources": [
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8875929/",
+      "doi": "10.1126/science.274.5289.948",
+      "scope": "Original abstract/official entry; publisher full text 403; no exact receptor list attributed to unread text."
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9267131/",
+      "doi": "10.1021/acs.jpcb.2c02268",
+      "scope": "Explicit C14 annotation; primary computational paper citing Kussie and using 1YCR."
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17302414/",
+      "doi": "10.1021/ja0678774",
+      "full_text": "https://life.sjtu.edu.cn/teacher/assets/userfiles/files/Net/20190902184930610/Files/20200523/6372586409177119081249941.pdf",
+      "scope": "Text/caption pp2934-2935 supports explicit Q72 extension; no simulation score/restraint adopted."
+    },
+    {
+      "url": "https://www.nature.com/articles/srep37532",
+      "doi": "10.1038/srep37532",
+      "scope": "Ciemny et al. 2016 says fourteen but lists twelve; retained as annotation uncertainty, not silently repaired or used for a new pose."
+    },
+    {
+      "url": "https://www.bonvinlab.org/haddock-restraints/active_passive.html",
+      "scope": "Active/passive semantics differ from regional membership."
+    },
+    {
+      "url": "https://github.com/jwohlwend/boltz/blob/b1ebfc46ecf57f5414e0d1a6f9027bbb122c53bc/docs/prediction.md",
+      "scope": "Each-listed-contact distance semantics and sequence-relative numbering; exact actual translation remains to admit."
+    }
+  ],
+  "technical_check": {
+    "scope": "Stored owner JSON/source-byte inspection only; no new parsing or geometric observation.",
+    "candidate_names_addresses_match": true,
+    "candidate_count": 15,
+    "source_hash_matches": true,
+    "prepared_provider_correspondence_qualified": false
+  },
+  "K_N_boundary": "Region and all derived localization only considered for K; N excludes them and K-derived cues. Both reserve reference peptide geometry for evaluation. Holo/training/template/human exposure remains explicit.",
+  "next_decision": "Review regional C15 versus literal C14 and their provenance; provider semantics and remaining P1 policies follow separately.",
+  "not_selected": [
+    "Contact cutoff",
+    "Box/sphere/centroid",
+    "Mandatory all-residue contacts",
+    "HADDOCK active/passive list",
+    "Boltz distance/force/default",
+    "Atom expansion",
+    "New chemistry or execution budget"
+  ],
+  "new_geometry_operations": 0,
+  "new_models_GPU_or_installations": 0,
+  "new_publications": [],
+  "preservation": "Historical custody, accepted T0/T1a/M1-M8, prior evidence and original molecular/source artifacts retained."
+}

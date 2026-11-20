@@ -1,0 +1,37 @@
+{
+  "date_local": "2026-11-11",
+  "reviewed_at_utc": "2026-11-12 02:51:49 UTC",
+  "authority": "Investigator asks for a critical assessment of the TopoMT post in BindingMT #112, agreements, corrections and possible further consumer contributions. Standing devguide upkeep applies; no public reply is requested.",
+  "parent_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "owner_discussion": "https://github.com/uibcdf/bindingmt/issues/112",
+  "source": {
+    "comment_url": "https://github.com/uibcdf/bindingmt/issues/112#issuecomment-6812846154",
+    "comment_id": 6812846154,
+    "updated_at": "2026-11-12T02:45:13Z",
+    "body_sha256": "70af7ad9342f3eb75c1f1268d588af3f8efc8a80a9c105bf247d0bf4f15fbe45",
+    "scope": "Full contribution read; no runtime or scientific execution implied."
+  },
+  "status": "Documentary assessment delivered; no conceptual correction identified, no class or common agreement accepted.",
+  "assessment": "TopoMT materially aligns with the proposed separation and composition. Reusing TopoMT contracts and returning a binding-domain result can be complementary.",
+  "refinement_of_our_framing": "A new numerical kernel is not required to justify BindingInterface; contextual coherence, explicit applicability, interpretation and faithful inspection can provide scientific value.",
+  "proposed_consumer_contributions": [
+    {
+      "case": "A",
+      "scope": "Distinguish supplied-site priors, candidate-derived interface observations and evaluation-only references; record actual consumed information for separate K/N requests."
+    },
+    {
+      "case": "B",
+      "scope": "Trace provider-native, chemically completed and refined contexts with owner maps, omissions and operation-specific applicability, preserving useful partial observations and original confidence."
+    },
+    {
+      "case": "C",
+      "scope": "Make comparability across candidate poses explicit by participants/state/criterion/context/coverage; do not automatically merge descriptors or infer affinity from geometry/confidence."
+    }
+  ],
+  "recommended_response": "Acknowledge substantive agreement, clarify the positive domain-value criterion and offer concrete small consumer cases. No repeated abstract class debate or new mandatory framework is needed.",
+  "limitations": "Consumer cases are specifications/recommendations only, not implemented fixtures, tests or scientific results. Exact MDM2 P1-B choices and later provider/scientific contracts remain open.",
+  "publications": [],
+  "scientific_execution": [],
+  "source_changes_in_owners": [],
+  "preservation": "Earlier issue/comment receipts, accepted campaigns and historical artifacts remain unchanged."
+}

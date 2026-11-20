@@ -1,5 +1,19 @@
 # peptidemt contributor instructions
 
+## Investigator pause — 2026-11-20
+
+Read `devguide/restart_checkpoint_2026_11_20.md` first. The investigator requests a pause after closing the checkpoint, verifying local receiving and committing/pushing authorized PeptideMT source changes to private Forgejo. Complete that bounded closure; then stop development, scientific, provider and catalogue work until explicit resumption. GitHub remains unavailable and prohibited. Retain exact scientific contracts, original workers/receipts, private custody and spent allowances. Current local locators are `local_data/PAUSE_CHECKPOINT_2026_11_20.json` and `local_data/DEVELOPMENT_CONTEXT.json`; private material is not uploaded. This
+single source-backup checkpoint uses `[skip ci]` to avoid the inherited
+GitHub-dependent/publication workflows under the restriction, as recorded in
+Forgejo issue #6 and the new checkpoint. The exception does not waive CI gates
+or authorize routine skipped pushes; reassess on explicit resumption.
+
+## Current Forgejo development context
+
+The investigators resume development in this Forgejo checkout. Read `devguide/forgejo_continuity_2026_11_19.md`, `devguide/ISSUE_TRACKING.md` and the sibling `../MolI-git/AGENTS.md` and `../MolI-git/MOLI_GIT_GUIDE.md` before internal operations. Use full Forgejo URLs for new records; historical GitHub numbers keep their original meaning. GitHub remains unavailable: no GitHub requests, fetch/pull/push, authentication probes or account switching to bypass the restriction.
+
+Routine development uses **`MolI_dev@3.14`** with PeptideMT installed editable from this checkout. Verify the interpreter and import origin; tool shells may inherit an older profile. Select the new interpreter explicitly when needed. `local_data/DEVELOPMENT_CONTEXT.json` locates the current checkout/profile and private receiving receipt. Keep detailed host inventory and native data outside Git. Exact historical workers, environments, scientific bases and receipts retain their original identities; copied environments are evidence, not relocated qualification. The old dated restart locator and pause remain historical. No models, GPU, training, new scientific case or provider admission follows from this operational receiving. Preserve accepted campaigns and spent ledgers.
+
 ## Mandatory MolSysSuite instructions
 
 Read and follow `MOLSYSSUITE_GUIDE.md` before working in this repository.
@@ -215,6 +229,224 @@ chemistry/unquantified outcomes. The scoped serial envelope is 512 MiB aggregate
 task RSS and a 4 GiB available-host-RAM reserve, with the order's other bounds.
 This authorizes no molecular preparation, predictive method, generation or public
 API/release. Routine technical checks remain delegated under D49.
+
+D54 approves the common family-extensible assessment receiving contract and
+commissions its additive data-only implementation with invented AMP/CPP-shaped
+profiles and extensibility/refusal/replay controls. Read
+`devguide/common_assessment_receiving_implementation_2026_11_12.md` before
+continuing. Preserve the legacy AMP schema/readers/selectors and original
+scientific evidence. Source/artificial receiving does not qualify a CPP model,
+actual native transport, new selector, physical-quantity route or installed
+artifact. No weights/PCA, model evaluations, GPU, engine/environment changes,
+publication or author contact are authorized; the later six CPP predictions
+remain unapproved. D49 governs bounded ordinary technical checks.
+
+D55 commissions the first source-only LightCPPgen Python 3.14 compatibility
+phase. Read `devguide/lightcpp_py314_compatibility_2026_11_13.md` before
+continuing. Its isolated modern worker passes native imports/CLI and synthetic
+20-feature checks without source patches; this is not pretrained-model or CPP
+scientific qualification. Preserve both provider snapshots and the shared profile.
+No model/pickle/PCA acquisition/loading, predictions, anomaly fitting, training/GA,
+GPU, scientific feature/preprocessing changes, remote fork/commit/push/publication
+or author contact is authorized. Actual artifact receiving and model preflight
+remain separately reviewed work; the earlier six predictions are unapproved.
+D49 governs bounded diagnostics within this unchanged scope.
+
+D56 commissions passive reception of the exact historical LightCPPgen artifact
+and bounded static inspection. Read
+`devguide/lightcpp_artifact_receiving_2026_11_13.md` before continuing. Its original
+bytes are now received in separate ignored custody; preserve D55 sources, receipt
+and environment. This later scope authorizes byte acquisition only, with no
+pickle/object deserialization, scientific-engine loading, predictions, training,
+GA, GPU, source/environment changes, publication or author contact. The concrete
+load-only preflight and later six predictions remain unapproved. Keep technical
+artifact identity separate from CPP scientific acceptance.
+
+D57 commissions the single exact-artifact LightCPPgen load-only preflight. Read
+`devguide/lightcpp_load_preflight_2026_11_13.md` before continuing. The actual
+Python 3.14 load passes with eleven native Boosters and the original refit model
+selected. Preserve explicit top-level best_iteration=547; do not substitute all
+601 refit trees, its own zero/default field or CV averaging. The initial load
+attempt is spent; retain its result and do not repeat without a new question or
+diagnosed failure. This receives loading only: predictions, features, training,
+GA/GPU, source/environment changes, model reset/export, publication and author
+contact remain outside this scope. The live consumer and six predictions are
+still unapproved. Preserve all original D55/D56 evidence and model bytes.
+
+D58 commissions additive saved-LightCPPgen-CSV receiving and invented-data
+checks. Read `devguide/lightcpp_saved_receiving_2026_11_13.md` before continuing.
+Preserve explicit occurrence/view correspondence, original CSV/values/failures
+and unchanged common/legacy schemas; do not infer biological labels or concealed
+execution success from imported values. The data receiver does not run a command
+or model. First real-output receiving and independent execution parity remain
+distinct unapproved proposals, with no model/prediction budget supplied here.
+Preserve D55-D57 evidence, original model and explicit 547-iteration policy; no
+weights/model/PCA loading, training/GPU, environment changes or publication
+authority follows. D49 governs bounded ordinary source checks.
+
+D59 commissions the finite first-real-LightCPPgen receiving case. Read
+`devguide/lightcpp_first_real_receiving_2026_11_13.md` before continuing. The one
+native batch, three predictions and same-output receiving/replay are complete;
+all three calls are spent. Preserve original data and exact refit/547 policy.
+Saved reading must not rerun a model or claim another scientific observation or
+credit. Do not infer scientific CPP acceptance, an independent consumer run, a
+public execution API, calibrated uptake/affinity or further prediction authority.
+The older six-call comparison remains unapproved; a new scientific question or
+execution route requires its own review/ledger. Preserve source, environments,
+original receipts and raw private artifacts; publish no native data or inventory.
+
+D60 accepts the exact received LightCPPgen resource for experimental CPP
+classification of explicit compatible canonical sequence views. Read
+`devguide/lightcpp_experimental_acceptance_2026_11_13.md` before continuing.
+Preserve the exact source/artifact/runtime and original refit/547, twenty-feature,
+no-anomaly policy, chemistry unknowns and receiving contract. This is not
+independent accuracy, calibrated uptake/delivery or optimization acceptance.
+D59 remains exhausted; no new inference allowance, API implementation, selector,
+training/GA/GPU, runtime change or publication follows. The investigator-requested
+five-or-six-tool CPP portfolio is documentary discovery/planning; read
+`devguide/cpp_ml_portfolio_review_2026_11_13.md`. Other named resources remain
+candidates, and the public assessment API remains under discussion. Preserve
+existing families/contracts, owner responsibilities, environments and receipts.
+
+D61 accepts the revised configured functional-assessment direction and commissions
+the initial common API, explicit adapter extension, LightCPPgen source adapter and
+model-free verification. Read `devguide/assessment_execution_implementation_2026_11_14.md`
+before continuing. Preserve original profile-version-1/legacy AMP behavior and
+receipts; profile version 2 is opt-in. Source/artificial and installed-layout
+preflight evidence do not qualify real numerical inference. D60 resource scope
+and exhausted D59 calls remain unchanged. Real worker receiving/inference, other
+providers, typed quantity/residue outputs, scientific selectors/training/GPU and
+publication remain separate reviewed work; ordinary bounded checks follow D49.
+
+D62 commissions and completes separate installed-worker receiving for the D61
+LightCPPgen adapter, using exact existing artifacts and private frozen source
+wheels. Read `devguide/lightcpp_installed_worker_receiving_2026_11_14.md`. The
+worker is received for the examined model-free package/import/API/preflight and
+saved-data uses only. Preserve original prefixes, source, model and native
+receipts; new paths belong in the new local relocation record. No pickle/model
+load, scientific feature vector or prediction was executed. The concrete next
+one-load/three-score adapter qualification remains proposed, with no model-call
+authority or reused D59/six-call budget. Scientific/GPU/publication boundaries
+and other candidate reviews remain unchanged; routine bounded checks follow D49.
+
+D63 commissions and completes the finite installed LightCPPgen public-adapter
+qualification against retained D59 output. Read
+`devguide/lightcpp_installed_adapter_qualification_2026_11_14.md`. One original
+artifact load and three scalar predictions complete with exact CSV/binary64
+agreement, actual bounded host attribution and fresh engine-free saved replay.
+Its new three-call ledger is exhausted; preserve D59/six-call histories, exact
+D60 resource, D61 source and D62 runtime without repeated accepted campaigns.
+No independent biological validation, calibration, chemistry/selector/provider
+admission, GPU/training/GA, source/environment change or publication follows.
+Address the documented child source-cache/diagnostic hygiene follow-up with
+model-free checks before further native use; preserve the archived cache bytes.
+Then continue the requested portfolio through documentary readiness review.
+Installation, new adapters/providers and model execution remain reviewed work.
+Routine bounded technical handling stays delegated under D49.
+
+D64 commissions and delivers the model-free child cache/diagnostic correction.
+Read `devguide/lightcpp_worker_hygiene_2026_11_14.md`. Use explicit no-bytecode
+flags for the isolated LightCPPgen child; inherited Python variables are ignored.
+Retain bounded diagnostic bytes/text with truncation/termination facts and preserve
+raw/private log confidentiality. The revised source has artificial/temporary
+installed-layout evidence only; frozen D62 and exact D63 numerical identities
+remain unchanged. Receive a matching worker model-free before future native use;
+do not inherit numerical qualification or repeat accepted scores automatically.
+All spent model ledgers remain spent. Documentary portfolio readiness continues
+within its request; new provider integration/inference remains reviewed work.
+
+A later documentary PerseuCPP audit is recorded in
+`devguide/perseucpp_readiness_2026_11_14.md`. Read it before further PerseuCPP
+work; its source findings/F0 contract are review proposals, not model admission
+or implementation/execution authority. Preserve original native conventions
+and all occurrence/chemistry uncertainty; external reporting/contact remains
+subject to the existing explicit-authorization boundary.
+
+D66 commissions and delivers the finite PerseuCPP F0 development pilot. Read
+`devguide/perseucpp_F0_2026_11_14.md`. Development-only artificial tables/doubles
+and exact-source controls do not qualify real artifacts, native descriptors,
+scientific input admission or a public provider method. Preserve original feature
+functions and all earlier scientific/environment/receipt identities. F1 passive
+two-file model-byte/metadata receiving remains proposed; F0 authorizes no real
+model/array/PCA load, prediction, training/GPU, publication or author contact.
+
+D67 commissions and delivers passive two-file PerseuCPP F1 receiving. Read
+`devguide/perseucpp_F1_2026_11_14.md`. Keep exact original bytes read-only and
+separate from F0/source/results. Static class/version/feature tokens do not
+receive live attributes, runtime compatibility, descriptor validity or scientific
+admission. No object/array reconstruction, native features, inference, fitting/
+training/GPU, environment/source change, conversion or publication follows.
+Discuss the isolated reference/runtime/terms/trust and older-interpreter exception
+before installation or loading; the exception and both runtime routes remain
+proposals. Preserve original models/environments/receipts and exhausted ledgers.
+
+D68 commissions and delivers the investigator-preferred modern PerseuCPP local
+fork and bounded real load/feature/inference feasibility. Read
+`devguide/perseucpp_py314_fork_2026_11_14.md`. A historical runtime is not a
+prerequisite or automatic provider veto. Preserve the exact original descriptors,
+models, warnings, failed temporary-path attempt, diagnosed retry and spent new
+ledger. Native source functions are unchanged; only interactive tail is guarded.
+Do not infer scientific admission, historical numerical equivalence, calibrated
+uptake or a public adapter. Preserve original prefixes/F0/F1/custody and all spent
+D59/D63 budgets. New integration/source/runtime questions need their actual
+receiving; no automatic reruns, GPU/training, publication, commit/push or contact.
+
+D69 commissions and delivers the first common native PerseuCPP receiving
+integration. Read `devguide/perseucpp_assessment_receiving_2026_11_14.md`. Use the
+explicit native-record/occurrence mapping and retain complete inputs/raw values,
+conditional and field-local partial outcomes; fan-out creates no evaluations.
+The configured method requires an explicit trusted adapter and adds no built-in
+live worker. Reuse retained native evidence with original provenance/ledgers;
+receiving/replay must not run models or create new scientific credit. Preserve
+native sources/fork/models, original prefixes and scientific limits. Built-in
+CPU adapter receiving and scientific admission remain separate; no automatic
+model reruns, GPU/training, environment change or publication follows.
+
+D70 commissions and technically receives the built-in modern PerseuCPP CPU
+adapter through `assess`. Read `devguide/perseucpp_cpu_adapter_2026_11_15.md`.
+Require exact bundle/consumer/runtime identities, independent native-view maps
+and separate load/unique-sequence-stage ledgers. Preserve conditional, empty and
+partial outcomes and completed stage checkpoints. Original native scientific
+functions/model bytes remain unchanged. The task-owned worker has a diagnosed
+warning-capture refresh and finite real receiving; older prefixes and both spent
+cases stay intact. Reading saved results must not run models or create credit.
+Technical receiving does not accept biological accuracy, calibration, full
+chemistry, a new selector or scientific resource admission. Historical runtime
+reconstruction remains optional for a concrete question. Prepare the next
+scientific-use review without automatic model repetition; no open inference
+allowance, GPU/training, external publication or release follows.
+
+D71 accepts the exact received native PerseuCPP resource for experimental CPP
+supporting evidence, with conditional efficiency retained as an auxiliary
+unvalidated hypothesis. Read `devguide/perseucpp_experimental_acceptance_2026_11_15.md`
+and `devguide/perseucpp_provenance_review_2026_11_15.md`. Preserve native source/
+model/runtime/feature identities, original thresholds, complete occurrence/views,
+chemistry unknowns and conditional/partial results. Efficiency is not a primary
+eligibility gate or optimization objective. No paper-metric inheritance,
+calibrated uptake/delivery/full chemistry, new selector/consensus or historical
+runtime prerequisite follows. Future concrete cases retain scientific questions,
+inputs/interpretation and fresh bounded stage/load ledgers under D49; no old
+allowance is reused or unspecified model campaign commissioned by acceptance.
+The static continuation has zero model/feature/prediction calls and preserves
+partial SI/assay provenance and both failed supplementary-download receipts.
+No source/environment change, GPU/training, external publication or release
+follows. Original acceptances, models, custody and receipts stay intact.
+
+D72 accepts and completes the bounded C1 CPP-classification case. Read
+`devguide/cpp_C1_2026_11_15.md` before further C1 work. Preserve three canonical
+queries, distinct unassessed modified specimens, original source/method/runtime
+identities and two saved LightCPP observations. Model-assigned CPP scores may
+be displayed as percentages with original values retained; biological calibration
+and quantitative physicochemical/uptake prediction remain unestablished. No new
+LightCPP cutoff, selector, consensus/winner or efficiency objective follows. Three
+artifact-file loads and seven sequence-stage evaluations are spent; fresh saved
+replay adds no model/feature/prediction/credit operation. Keep the separate current
+LightCPP receiving fixture, exact D70 Perseu worker, original prefixes and all
+failed model-free attempts/relocations intact. The optional Arg-fraction heuristic
+is not adopted. C1 grants no new open allowance or independent benchmark; new
+cohort/metric/chemistry/selector scope returns to scientific discussion, while D49
+continues to delegate routine technical checks inside approved work. No GPU,
+training, source commit/push, release or external publication/contact follows.
 
 Preserve demonstrated modern numerical improvements. Explain legacy/modern
 differences with independent reference and functional evidence; do not modify the

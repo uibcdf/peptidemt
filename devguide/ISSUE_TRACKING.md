@@ -1,8 +1,8 @@
 # Issue tracking
 
 Use the [private Forgejo tracker](https://git.uibcdf.org/MolI/peptidemt/issues) for internal work.
-GitHub continues to receive [public reports](https://github.com/uibcdf/peptidemt/issues) and holds
-historical references. Cite internal work as `MolI/peptidemt#number` or use the
+GitHub holds [historical public reports](https://github.com/uibcdf/peptidemt/issues);
+its account restriction persists and no GitHub interaction is currently authorized. Cite internal work as `MolI/peptidemt#number` or use the
 full Forgejo URL. Retain `uibcdf/peptidemt#number` in existing source records.
 Numbers cited in the imported source text retain their GitHub meaning.
 
@@ -47,9 +47,21 @@ Verify authorship and availability when the source becomes accessible.
 | [#60](https://github.com/uibcdf/peptidemt/issues/60) | Issue | [bindingmt, MACHINE_HANDOFF.md:585](https://git.uibcdf.org/MolI/bindingmt/src/commit/0dd6ff61b6ec99619e92d3044f4bd7ad74ff1315/devguide/MACHINE_HANDOFF.md#L585) |
 | #190 | Unclassified | [peptidemt@b115860](https://git.uibcdf.org/MolI/peptidemt/commit/b11586022a24c97edf71ae8254a02ecfa59b6d73) |
 
-Numbering gaps without a documented reference (41)
+### Discussion identities recovered from local custody
 
-#9–#27, #31, #39–#59.
+The 41 numbers #9–#27, #31 and #39–#59 are **Discussions**, not
+unclassified missing issues or pull requests. The retained native
+Discussion inventory/text backup documents those identities. Nine
+later successful create responses cover #62–#70; the private backup
+contains 50 discussion texts and three comments. Final live readback
+was interrupted; investigator test #71 is outside that captured
+native inventory. This is local evidence, not a fresh GitHub check.
+
+Keep these records distinct from issue recovery and do not recreate
+them as issues automatically. See the [catalogue access review](catalogue_access_review_2026_11_15.md)
+and [Forgejo continuity receiving](forgejo_continuity_2026_11_19.md).
+New [Forgejo #6](https://git.uibcdf.org/MolI/peptidemt/issues/6) tracks
+this receiving; it is unrelated to historical GitHub #6 above.
 
 5 comments remain pending across 1 imported threads.
 Append recovered comments to the mapped thread using their original IDs and

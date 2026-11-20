@@ -1,0 +1,185 @@
+{
+  "date_local": "2026-11-13",
+  "recorded_at_utc": "2026-11-14T03:35:20.985389+00:00",
+  "owner_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "new_execution": {
+    "model_loads": 0,
+    "predictions": 0,
+    "scientific_feature_computations": 0,
+    "GPU_use": false,
+    "installations": false,
+    "production_source_changes": false,
+    "environment_changes": false,
+    "training_or_generation": false,
+    "publication_or_author_contact": false
+  },
+  "preservation": {
+    "baseline_head": "359b778293a6dfcc9ef3f8f8e85a5ee038f63d0e",
+    "source_files": 29,
+    "test_files": 16,
+    "prior_evidence_files": 323,
+    "original_artifact_sha256": "496583aca6d0237179cfb58e7f78331785c8aa3538ce0c77c233e785f8fe7799",
+    "historical_T1a_sha256": "b9af350ef8a39febcb807c18c7d56d8a11391c2c6284ab689ac9d3293007cea6",
+    "historical_custody": "Untouched",
+    "original_receipts": "Retained and hash-verified; no path rewrites."
+  },
+  "status": "Requested portfolio goal; candidate membership, integrations and executions proposed only.",
+  "authority": "Investigator requests considering additional LightCPPgen-like tools for CPPs and a portfolio of five or six ML tools; interpreted as documentary discovery/planning in this step, not a simultaneous installation/model-run commission.",
+  "planning_target": {
+    "total_including_LightCPPgen": 6,
+    "membership": [
+      "LightCPPgen",
+      "PerseuCPP",
+      "GraphCPP",
+      "MLCPP 2.0",
+      "pLM4CPPs",
+      "CPPpred-En"
+    ],
+    "candidate_status": "LightCPPgen D60 accepted; all other memberships conditional proposals.",
+    "alternatives": [
+      "StackCPPred",
+      "PractiCPP"
+    ],
+    "not_counted_as_equivalent_predictors": [
+      "CPP_Design generation workflow",
+      "ELP-EEP formulation-specific screening workflow",
+      "CPPsite3 dataset"
+    ]
+  },
+  "priorities_proposed": [
+    "PerseuCPP source-only readiness, terms and occurrence/empty handling audit",
+    "GraphCPP exact checkpoint/output/CPU-contract review",
+    "MLCPP 2.0 reproducible local distribution/terms inquiry without contact or service submission",
+    "pLM4CPPs and CPPpred-En conditional on preprocessing, artifacts, licensing and resource clarification"
+  ],
+  "source_observations": {
+    "PerseuCPP": [
+      "Two named pretrained models; conventional selected inference imports despite broader torch/fair-esm requirements.",
+      "Sequence-key joins can multiply duplicate occurrences; df_result is assigned only within the nonempty CPP-positive branch before unconditional write; import-time interactive prompts.",
+      "Source-level findings only; not executed model failures; no root license observed."
+    ],
+    "GraphCPP": [
+      "Explicit CPU recipes, SMILES/sequence paths and checkpoint metadata.",
+      "Dashboard names a checkpoint absent from the inspected tree; raw-output threshold and displayed sigmoid semantics require review.",
+      "No root code license observed; paper notice is not automatically code/weights licensing."
+    ],
+    "MLCPP 2.0": [
+      "Official service/help/layer datasets inspected; no verified standalone runtime or stable API.",
+      "CPPpred-En MLCPP2.0 label describes a dataset variant, not the original predictor distribution."
+    ],
+    "pLM4CPPs": [
+      "Existing scaler-on-query-batch concern and open issues #1/#2 retained.",
+      "Some artifact entries pointer-sized; exact embedding/scaler/CNN path unresolved."
+    ],
+    "CPPpred-En": [
+      "Conventional/PLM ensemble, benchmark scripts/selected weights and old pinned requirements.",
+      "Arbitrary-sequence end-to-end inference, terms, complete resources and local compatibility unreceived."
+    ],
+    "StackCPPred": [
+      "Mixed MATLAB/Python, no ready pretrained artifact or root project license in inspected tree."
+    ],
+    "PractiCPP": [
+      "Apache-2.0 code, ESM2-650M/fingerprint/training route; no ready checkpoint in inspected tree.",
+      "Paper-linked Figshare archive not received; training remains separate."
+    ]
+  },
+  "scientific_controls": [
+    "No six-tool consensus or independent-evidence claim from correlated data/models.",
+    "Preserve native endpoints, missingness, cutoffs, occurrence mapping and chemistry limitations.",
+    "Only LightCPPgen has local resource measurements; other CPU/VRAM/RAM/time compatibility remains unqualified.",
+    "General molecular operations stay in MolSysMT; trained featurization stays native; PeptideMT owns orchestration/interpretation."
+  ],
+  "observed_repositories": [
+    {
+      "repository": "goalmeida05/PERSEU",
+      "source_commit": "e838b63fdb8125ac155048e75ef7df00b03e059b",
+      "source_ref_object_type": "commit",
+      "observed_pushed_at": "2025-10-05T15:44:41Z",
+      "archived": false,
+      "declared_license_metadata": null,
+      "tree_entries": 40,
+      "tree_truncated": false
+    },
+    {
+      "repository": "attilaimre99/GraphCPP",
+      "source_commit": "628c4fb9b9fc345f37bc2844ea2ed63efef6eea8",
+      "source_ref_object_type": "commit",
+      "observed_pushed_at": "2025-03-25T15:40:40Z",
+      "archived": false,
+      "declared_license_metadata": null,
+      "tree_entries": 47,
+      "tree_truncated": false
+    },
+    {
+      "repository": "drkumarnandan/pLM4CPPs",
+      "source_commit": "2d648806c241f1dc64d9e4ff9d9f4baeb28a5d1f",
+      "source_ref_object_type": "commit",
+      "observed_pushed_at": "2025-12-19T02:22:40Z",
+      "archived": false,
+      "declared_license_metadata": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      },
+      "tree_entries": 98,
+      "tree_truncated": false
+    },
+    {
+      "repository": "YE-MJ/CPPpred-En",
+      "source_commit": "339eed196edd2e62a97c8bc0b1f0458f86e5f34d",
+      "source_ref_object_type": "commit",
+      "observed_pushed_at": "2025-05-30T07:53:30Z",
+      "archived": false,
+      "declared_license_metadata": null,
+      "tree_entries": 420,
+      "tree_truncated": false
+    },
+    {
+      "repository": "Excelsior511/StackCPPred",
+      "source_commit": "d41005634033b3c7c7865884b49190bae8f86907",
+      "source_ref_object_type": "commit",
+      "observed_pushed_at": "2019-11-04T03:25:04Z",
+      "archived": false,
+      "declared_license_metadata": null,
+      "tree_entries": 34,
+      "tree_truncated": false
+    },
+    {
+      "repository": "kexin21/PractiCPP",
+      "source_commit": "05ba8ca4e420764e6969cf750effd5ae9e1a4ad8",
+      "source_ref_object_type": "commit",
+      "observed_pushed_at": "2024-01-24T11:21:10Z",
+      "archived": false,
+      "declared_license_metadata": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0",
+        "node_id": "MDc6TGljZW5zZTI="
+      },
+      "tree_entries": 8,
+      "tree_truncated": false
+    }
+  ],
+  "existing_discussions": {
+    "LightCPPgen": 22,
+    "MLCPP 2.0": 23,
+    "pLM4CPPs": 24,
+    "CPPpred-En": 25
+  },
+  "source_capture_sha256": {
+    "peptidemt_cpp_portfolio_sources_20261113.json": "4ae83981af2c5a02df4573576af783571222310d3026adbb1f1cddd584400823",
+    "peptidemt_cpp_portfolio_primary_final_20261113.json": "a09e93b6c855e7f0a1887c2c85b68c2d7d9a1d2214cb08d50fd4c09e76a3ac6f",
+    "peptidemt_cpp_portfolio_perseu_access_20261113.json": "b795a71e02987bdbe3ca7408de093be6b176c4f770ce4d4551e414491d4025d5",
+    "peptidemt_cpp_portfolio_canonical_20261113.md": "0188fee9330856bb1d40bdd5739c275a73471b602df20ba3a3f0ac8476677678"
+  },
+  "access_limits": [
+    "PERSEU preprint full-page 403 and PMC browser challenge; published study identity/available indexed primary content and native source used, not full-text reproduction.",
+    "Initial combined capture shell argument exceeded OS size and did not start; smaller capture chunks succeeded.",
+    "No models/assets downloaded, deserialized or executed; metadata sizes do not establish completeness or RAM/VRAM.",
+    "Read-only current issue/repository/source observations and bounded searches do not prove exhaustive availability or maintenance."
+  ],
+  "report": "devguide/cpp_ml_portfolio_review_2026_11_13.md"
+}

@@ -1,5 +1,11 @@
 # MDM2 fixed-peptide pose pilot: proposal for scientific review
 
+**Current discussion, 2026-11-11:** the [point-2 report](mdm2_pose_provider_discussion_2026_11_11.md)
+uses the selected point-1 chemistry and actual destination/source context.
+It separates technical admissions, chemistry/information strata and a later
+scientific comparison. This earlier three-seed/0.2-nm proposal remains
+unapproved; no new implementation/execution follows from either document.
+
 Status: **prepared proposal; no implementation or execution commission**,
 2026-11-10. Owner: [PeptideMT #33](https://github.com/uibcdf/peptidemt/issues/33).
 The investigator authorizes preparing this protocol after the

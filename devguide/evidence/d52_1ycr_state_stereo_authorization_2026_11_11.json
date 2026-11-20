@@ -1,0 +1,60 @@
+{
+  "date": "2026-11-11",
+  "parent_decision": "D52",
+  "owner_issue": "uibcdf/peptidemt#33",
+  "scientific_status": "Investigator-selected modelling hypothesis for technical preparation; uncertainties retained; not an experimental determination",
+  "source": {
+    "entry": "1YCR",
+    "revision": "1.5",
+    "model_id": "1",
+    "structure_index": 0,
+    "sha256": "03f62994ea1ff55d98c0d9d835b706319e523367fce56d9deb51b850c83e47a8",
+    "observed_receptor": "A25–109",
+    "observed_peptide": "B17–29"
+  },
+  "caps": {
+    "receptor_N": "acetyl",
+    "receptor_C": "N-methylamide",
+    "peptide_N": "acetyl",
+    "peptide_C": "primary_carboxamide"
+  },
+  "nominal_pH": 8.0,
+  "pH_scope": "Later binding-assay analogue; original crystallization pH and construct equivalence not established",
+  "explicit_OXT_choice": {
+    "source_atom_index": 817,
+    "source_atom_id": "818",
+    "source_label": "B:Asn29:OXT",
+    "derivative_disposition": "remove O only from derivative; new terminal N is generated with inverse origin -1; preserve original reference"
+  },
+  "selected_sidechains": {
+    "ASP": "anionic",
+    "GLU": "anionic",
+    "LYS": "cationic",
+    "ARG": "cationic",
+    "CYS77": "neutral_thiol",
+    "TYR": "neutral_phenol",
+    "HIS73": "HIE_neutral_NE2_H",
+    "HIS96": "HID_neutral_ND1_H",
+    "other_standard_sidechains": "neutral"
+  },
+  "stereo_policy": "Canonical L component configurations, including Ile/Thr additional centres; preserve observed coordinates; owner CIP assessment on complete polymer; no inversion/all-S normalization",
+  "conditional_final_charge_e": {
+    "receptor": 5,
+    "peptide": -2,
+    "total": 3
+  },
+  "conditional_final_heavy_atoms": {
+    "receptor": 710,
+    "peptide": 116,
+    "total": 826
+  },
+  "authorized_execution": "Bounded owner-led model-free preparation of this exact hypothesis; selected projection/receptor geometry received, full chemistry still unqualified",
+  "not_authorized": [
+    "Alternative-state campaigns",
+    "New predictive engine/model/weights/GPU work",
+    "Pose-provider point 2",
+    "Scientific affinity/pose acceptance",
+    "PeptideMT-local generic molecular capabilities"
+  ],
+  "publication": "No further public comment authorized or made by this continuation; existing exact-comment authority preserved"
+}

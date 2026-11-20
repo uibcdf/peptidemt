@@ -1,0 +1,208 @@
+{
+  "decision": "D67",
+  "date_local": "2026-11-14",
+  "recorded_at_utc": "2026-11-15T00:18:08.953847+00:00",
+  "owner_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "authority": "devguide/evidence/perseucpp_F1_authorization_2026_11_14.json",
+  "status": "Passive exact-artifact and bounded static metadata receiving passed; no model or scientific admission.",
+  "source_commit": "e838b63fdb8125ac155048e75ef7df00b03e059b",
+  "source_tree": "b4b76b90cec1a33a9deff3400d3b14d0c6c833b5",
+  "artifacts": {
+    "status": "passed",
+    "source_commit": "e838b63fdb8125ac155048e75ef7df00b03e059b",
+    "files": {
+      "PERSEU-MODEL.pkl": {
+        "source_url": "https://raw.githubusercontent.com/goalmeida05/PERSEU/e838b63fdb8125ac155048e75ef7df00b03e059b/PERSEU-MODEL.pkl",
+        "final_url": "https://raw.githubusercontent.com/goalmeida05/PERSEU/e838b63fdb8125ac155048e75ef7df00b03e059b/PERSEU-MODEL.pkl",
+        "HTTP_status": 200,
+        "content_length_header": "5636198",
+        "content_type_header": "application/octet-stream",
+        "received_bytes": 5636198,
+        "git_blob_sha1": "5a2c6e40648dee9697068a430f340c8371097b48",
+        "sha256": "66a5b3623c23bcb7fe09f023994b33853d29959e4f7aab27c1a9d35871c3e1f6",
+        "received_at_utc": "2026-11-15T00:09:52.930313+00:00",
+        "mode": "0o444"
+      },
+      "PERSEU-Efficiency.pkl": {
+        "source_url": "https://raw.githubusercontent.com/goalmeida05/PERSEU/e838b63fdb8125ac155048e75ef7df00b03e059b/PERSEU-Efficiency.pkl",
+        "final_url": "https://raw.githubusercontent.com/goalmeida05/PERSEU/e838b63fdb8125ac155048e75ef7df00b03e059b/PERSEU-Efficiency.pkl",
+        "HTTP_status": 200,
+        "content_length_header": "542820",
+        "content_type_header": "application/octet-stream",
+        "received_bytes": 542820,
+        "git_blob_sha1": "c0d38ba40272950f4d6913fc147ebb6049160ebd",
+        "sha256": "3aa99f8cb7ca7ad377882268559475f309e91b2fe0937b18307d65629a716135",
+        "received_at_utc": "2026-11-15T00:09:53.397369+00:00",
+        "mode": "0o444"
+      }
+    },
+    "real_model_deserializations": 0,
+    "scientific_imports": [],
+    "predictions": 0,
+    "GPU": false,
+    "total_bytes": 6179018,
+    "wall_seconds": 1.0639251410029829
+  },
+  "static_summary": {
+    "PERSEU-Efficiency.pkl": {
+      "root_class_reference": "sklearn.ensemble._forest.ExtraTreesClassifier",
+      "recorded_sklearn_version": "1.4.2",
+      "declared_n_estimators": 100,
+      "declared_n_features_in": 5,
+      "feature_string_token_SHA256": "7ebda08d60d738f20ca5535eae3c4805ab265a9de6d67541a8c92498145249cd",
+      "classification_order_equals_source": false,
+      "all_names_present_in_source_header": true,
+      "protocol": [
+        4
+      ],
+      "trailing_bytes": 0,
+      "classes_positive_column": "Unknown; numeric payloads remain opaque.",
+      "opcode_count": 16646,
+      "resolved_global_reference_sites": 7,
+      "global_references": [
+        "numpy.core.multiarray._reconstruct",
+        "numpy.core.multiarray.scalar",
+        "numpy.dtype",
+        "numpy.ndarray",
+        "sklearn.ensemble._forest.ExtraTreesClassifier",
+        "sklearn.tree._classes.ExtraTreeClassifier",
+        "sklearn.tree._tree.Tree"
+      ]
+    },
+    "PERSEU-MODEL.pkl": {
+      "root_class_reference": "sklearn.ensemble._forest.ExtraTreesClassifier",
+      "recorded_sklearn_version": "1.4.2",
+      "declared_n_estimators": 100,
+      "declared_n_features_in": 546,
+      "feature_string_token_SHA256": "e6a691d7bf3f3e1d2dbba984991099fc5e10675edf69eea173ab6644ba3dacf7",
+      "classification_order_equals_source": true,
+      "all_names_present_in_source_header": true,
+      "protocol": [
+        4
+      ],
+      "trailing_bytes": 0,
+      "classes_positive_column": "Unknown; numeric payloads remain opaque.",
+      "opcode_count": 17783,
+      "resolved_global_reference_sites": 7,
+      "global_references": [
+        "numpy.core.multiarray._reconstruct",
+        "numpy.core.multiarray.scalar",
+        "numpy.dtype",
+        "numpy.ndarray",
+        "sklearn.ensemble._forest.ExtraTreesClassifier",
+        "sklearn.tree._classes.ExtraTreeClassifier",
+        "sklearn.tree._tree.Tree"
+      ]
+    }
+  },
+  "efficiency_feature_names": [
+    "normnC",
+    "normnH",
+    "normnN",
+    "normnO",
+    "normnS"
+  ],
+  "efficiency_inference": "For the inspected native formulas at source lines 620-637, these five columns are C/H/N/O/S atom-count fractions after length-dependent water removal. At fixed canonical composition, residue permutation alone leaves this view unchanged. If both pass CPP gating, the efficiency estimator cannot distinguish them through additional sequence order features; this is an inference from the selected view/formulas, not an executed prediction or experimental conclusion. Explicit terminal/other chemistry remains unsupported/unresolved.",
+  "runtime_implications": {
+    "legacy_shared_sklearn_version": "1.9.1",
+    "method": "Installed distribution metadata only; no scientific import.",
+    "source_recorded_sklearn": "1.4.2",
+    "compatibility": "Cross-version persistence unsupported; official support history puts sklearn 1.4 on Python 3.9-3.12. Original complete training runtime remains unknown.",
+    "environment_installations_or_modifications": false
+  },
+  "resources": {
+    "receive": {
+      "started": true,
+      "returncode": 0,
+      "failure": null,
+      "wall_seconds": 1.2885494539514184,
+      "peak_sampled_process_tree_rss_bytes": 47693824,
+      "retained_output_bytes": 6341780,
+      "retry": false,
+      "rss_scope": "supervisor_and_descendants"
+    },
+    "inspect": {
+      "started": true,
+      "returncode": 0,
+      "failure": null,
+      "wall_seconds": 0.36214856908190995,
+      "peak_sampled_process_tree_rss_bytes": 45387776,
+      "retained_output_bytes": 6552751,
+      "retry": false,
+      "rss_scope": "supervisor_and_descendants"
+    }
+  },
+  "guards": [
+    "Exact pinned two-file sizes/Git hashes and independently computed SHA-256, sequential bounded downloads.",
+    "Model files read-only 0444; original source/F0 custody separate.",
+    "Static worker disables pickle entry points and blocks scientific imports, network and subprocesses.",
+    "Literal opcode/string/memo inspection only; no original object VM or numeric-array reconstruction."
+  ],
+  "scientific_execution": {
+    "deserializations": 0,
+    "numeric_array_reconstructions": 0,
+    "native_features": 0,
+    "predictions": 0,
+    "GPU": false,
+    "training_fitting": false,
+    "scientific_credit": 0,
+    "D59_remaining": 0,
+    "D63_remaining": 0
+  },
+  "preservation": "Production/test source, F0 development/candidate/results, original models/sources/environments and historical receipts unchanged; private identity/relocation records hold exact hashes.",
+  "sources": {
+    "recorded_date_local": "2026-11-14",
+    "canonical_guide": {
+      "url": "https://github.com/uibcdf/molsyssuite/blob/main/MOLSYSSUITE_GUIDE.md",
+      "git_blob_sha1": "c3ba41977e5dcf880d6379ab500fed66d5df65fc",
+      "observation": "Current guide read. Preserve legacy named prefix and its scope while central development-profile migration remains owned work. No environment installed or changed by F1."
+    },
+    "pinned_provider_commit": {
+      "url": "https://github.com/goalmeida05/PERSEU/commit/e838b63fdb8125ac155048e75ef7df00b03e059b",
+      "commit": "e838b63fdb8125ac155048e75ef7df00b03e059b",
+      "tree": "b4b76b90cec1a33a9deff3400d3b14d0c6c833b5"
+    },
+    "references": [
+      {
+        "url": "https://docs.python.org/3.14/library/pickletools.html",
+        "observation": "pickletools analyzes/disassembles pickle opcodes without executing pickle bytecode; genops yields opcode/argument/position triples. No object unpickler is used by F1."
+      },
+      {
+        "url": "https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations",
+        "observation": "Cross-version loading is unsupported and can fail or behave differently; identical serialization-library versions do not alone establish the entire training environment."
+      },
+      {
+        "url": "https://scikit-learn.org/stable/install.html",
+        "observation": "Official support history records scikit-learn 1.4/1.5 with Python 3.9-3.12; this is not Python 3.14 qualification or a local installation."
+      },
+      {
+        "url": "https://scikit-learn.org/1.4/install.html",
+        "observation": "Archived release dependency documentation reviewed; minimum versions are not the actual PerseuCPP training lock."
+      }
+    ],
+    "limits": [
+      "Live documentation can change; observations are dated, not immutable snapshots of every linked policy.",
+      "No new external issue inventory, publication, contact or license grant received.",
+      "Provider binary identity is pinned by exact commit, size/Git blob and independently recorded SHA-256."
+    ],
+    "source_extra_review": {
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/1.4.2/pyproject.toml",
+      "git_blob_sha1": "815402cc4f7838f5dc61f401babcd3fb72ed798e",
+      "scope": "Build/tool metadata read only; not used as a training-environment lock or runtime guarantee."
+    }
+  },
+  "limits": [
+    "Feature-name/order agreement does not validate column meanings, descriptor values or the recorded offset/grouping/normalization conventions.",
+    "Visible class references and well-formed STOP do not prove trusted code or load compatibility.",
+    "Recorded sklearn 1.4.2 is not the complete original training runtime; installed newer versions do not receive older models automatically.",
+    "Native binary class values and positive-column mapping require separately reviewed actual metadata receiving before prediction.",
+    "No independent accuracy, calibrated uptake/delivery, affinity, safety or optimization validation follows.",
+    "Full original environment/terms remain unreceived.",
+    "No model/engine/CLI/feature/numerical/scientific qualification follows from F1.",
+    "Global-profile OpenCASTp remains unrelated and pending."
+  ],
+  "next_proposal": "Discuss a documented isolated native-reference recipe, permission/trust disposition and a bounded older-Python exception; no installation or load commissioned here. Separate Python 3.14 modern candidate would require explicit cross-version qualification.",
+  "publication_fork_commit_push_release_contact": false,
+  "report": "devguide/perseucpp_F1_2026_11_14.md",
+  "private_receipt": "Original bytes, native metadata windows/strings, detailed host/environment inventory and relocation/hash records remain local/ignored; no raw scientific artifact attachment published."
+}

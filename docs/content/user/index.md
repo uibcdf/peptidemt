@@ -9,6 +9,9 @@ assessment. The {ref}`public-api` documents the actual development API.
 :maxdepth: 2
 
 quickstart
+common_assessments
+assessment_execution
+perseucpp_receiving
 generation_results
 hydramp_execution
 hydramp_workflow

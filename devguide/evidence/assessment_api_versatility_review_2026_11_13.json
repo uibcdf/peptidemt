@@ -1,0 +1,126 @@
+{
+  "date_local": "2026-11-13",
+  "recorded_at_utc": "2026-11-14T03:55:51.774289+00:00",
+  "owner_issue": "https://github.com/uibcdf/peptidemt/issues/33",
+  "authority": "Investigator asks critically whether the proposed assessment API is versatile and durable for multiple sequence-based peptide classification/prediction algorithms beyond AMP and CPP; explicitly asks to pause and study before deciding. Documentary review only.",
+  "status": "Revised API recommendation delivered for discussion, not accepted or implemented.",
+  "new_scientific_decision": null,
+  "earlier_proposal": {
+    "path": "devguide/lightcpp_admission_api_proposal_2026_11_13.md",
+    "sha256_before_later_review_pointer": "25bc1ff61b731558d35d7d1bb4bd9b48bd8f231b815f682bdaa25665861414d7",
+    "preservation": "Original bytes retained before documentary pointer/status update; no original evidence JSON rewritten."
+  },
+  "accepted_foundation": [
+    "D09 problem/plan/execution separation",
+    "D10-D13 and D17-D20 function/model independence and many-to-many scope",
+    "D27-D32 evaluation/feasibility/selection/claim distinction",
+    "D54 common detached receiving",
+    "D60 exact experimental LightCPPgen classifier"
+  ],
+  "recommendation": {
+    "keep": [
+      "Common functional-assessment entry",
+      "Thin optional provider adapters",
+      "Existing AssessmentSet receiving foundation and compatible legacy AMP APIs"
+    ],
+    "revise": [
+      "Inspectable configured-method data separate from supported execution-route settings",
+      "Provider output/task/context/chemistry contracts and qualified source-to-function mappings",
+      "Explicit conditional and field-local availability/failure semantics",
+      "User ergonomics plus reproducible resolution; do not mandate a Python worker/model bundle/manual mapping for every assessor",
+      "Stable batching/occurrence/native ensemble semantics and inspectable capabilities",
+      "Documented bounded adapter extension/composition using existing suite owners"
+    ],
+    "public_shape": "Hypothetical assess(inputs, method=<configured method>, execution=<route/settings>); exact constructors/types/parameters/registry unaccepted.",
+    "not_required_initially": [
+      "All future quantity/vector/residue output implementations",
+      "New central AI model manager or workflow scheduler",
+      "Full scientific ontology",
+      "Mandatory Praxis/Nextia/Moli dependency",
+      "Automatic caching/parallelism or model downloads"
+    ]
+  },
+  "documentary_scenarios": [
+    "Binary score without native label",
+    "Multifunctional twenty/twenty-one output prediction",
+    "Multiclass versus multilabel",
+    "Inclusive native threshold equality",
+    "Conditional uptake absence",
+    "Hypothetical IC50/stability regression with units",
+    "Multiple organisms/cell contexts",
+    "Method-specific sequence limits",
+    "Chemically distinct parents sharing one sequence view",
+    "Duplicates/reordered/partial output",
+    "Native ensemble aggregation/batch-dependent preprocessing",
+    "Hypothetical residue-level/embedding payload",
+    "Provider-free replay and separate reranking",
+    "Rules-only/CLI/service access routes"
+  ],
+  "scenario_status": "Expected contracts reviewed by source/documentation, not implemented or executed tests, new scientific models or live pilots.",
+  "source_observations": [
+    "AssessmentSet supports multiple runs/profiles with complete input occurrences and scalar/categorical original/typed values.",
+    "Typed _interpret kinds are number/integer/boolean/category/text; rich raw metadata is not quantity/tensor interpretation.",
+    "_label_issues uses a hardcoded strict greater-than comparison matching existing Macrel; inclusive future native rules require explicit reviewed extension.",
+    "Field presence/availability exists; a full conditional-output reason/execution contract is not implemented.",
+    "Legacy InputRecord.issues/provider_sequence carry AMP-specific leading-M/length/chemistry gates; common receiving deliberately does not apply them globally.",
+    "Duplicate provider rows for one token within one run are findings; repeated contexts/replicates need explicit subject/run correspondence.",
+    "Generic live assess facade, configured-method public constructor/registry and method-composition API are absent."
+  ],
+  "source_observation_sha256": "37d27c2f69c4dbef8788455b528537f170fa8ef0f84836a8ee4ff06c33fd39d6",
+  "immutable_predictor_examples": [
+    {
+      "repository": "scheelelab/MultiPep",
+      "commit": "57bf69e4f5ec4d72a4fd8f94e791ba07452a326d",
+      "scope": "README and selected inference script; no weights/model/runtime qualification."
+    },
+    {
+      "repository": "xialab-ahu/PrMFTP",
+      "commit": "42488d2e1a2cc2855375717fa926d21c8887783e",
+      "scope": "README/source metadata and original paper; no weights/model/runtime qualification."
+    }
+  ],
+  "primary_sources": [
+    "https://doi.org/10.1093/biomethods/bpab021",
+    "https://doi.org/10.1371/journal.pcbi.1010511",
+    "https://scikit-learn.org/stable/modules/multiclass.html",
+    "https://scikit-learn.org/stable/developers/develop.html",
+    "https://github.com/uibcdf/moli/issues/84",
+    "https://github.com/uibcdf/praxis/issues/18",
+    "https://github.com/uibcdf/peptidemt/issues/33"
+  ],
+  "source_capture_sha256": {
+    "peptidemt_assessment_versatility_sources_20261113.json": "2fe69da019b31a439328ebb0e76fc9cc878eb03b16ac499c0a34a4e12599c2dc",
+    "peptidemt_assessment_versatility_canonical_20261113.md": "0188fee9330856bb1d40bdd5739c275a73471b602df20ba3a3f0ac8476677678"
+  },
+  "access_limits": [
+    "MultiPep PMC direct full-page access challenged; primary indexed text and pinned native source inspected.",
+    "Initial PrMFTP master ref failed and compact response handling raised TypeError; repository metadata identified main, whose actual commit and README were then fetched. Original attempts retained.",
+    "No generic adapter or new scientific representation is qualified by this documentary comparison."
+  ],
+  "execution": {
+    "model_loads": 0,
+    "predictions": 0,
+    "scientific_feature_vectors": 0,
+    "GPU_use": false,
+    "training": false,
+    "production_source_changes": false,
+    "environment_changes": false,
+    "new_model_assets": false,
+    "scientific_campaigns_repeated": false,
+    "public_posts_or_contact": false
+  },
+  "preservation": {
+    "active_head": "359b778293a6dfcc9ef3f8f8e85a5ee038f63d0e",
+    "source_files": 29,
+    "test_files": 16,
+    "prior_evidence_files": 325,
+    "D60_private_receipt": {
+      "manifest_sha256": "2d2577a44576852ed276adecf0064a82ce18ca4a7ce07abfafc86f1c36eba8e7",
+      "verified_files": 23
+    },
+    "historical_custody": "Untouched",
+    "D59_calls": "Three spent/zero remaining; no new ledger introduced."
+  },
+  "next_step": "Discuss the revised semantic direction and minimal initial output/adapter contract before commissioning model-free implementation; no public API or additional method admitted here.",
+  "report": "devguide/assessment_api_versatility_review_2026_11_13.md"
+}

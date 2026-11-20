@@ -1,0 +1,144 @@
+{
+  "schema": "peptidemt.documentary_preparation.v1",
+  "date": "2026-11-10",
+  "status": "delivered_for_review",
+  "authority": "Investigator destination receiving and expanded D52 inspection/documentary review; D49 bounded diagnostics only",
+  "published_PeptideMT_base": "359b778293a6dfcc9ef3f8f8e85a5ee038f63d0e",
+  "active_worktree": "peptidemt-development",
+  "historical_custody_separate": true,
+  "link_classification": {
+    "baseline_links": 837,
+    "still_unresolved": 837,
+    "by_role": {
+      "historical_source_checkout_alias": 16,
+      "historical_test_run_alias": 269,
+      "historical_adversarial_test_fixture": 3,
+      "historical_package_cache_index": 126,
+      "historical_environment_dependency": 367,
+      "historical_environment_interpreter": 53,
+      "historical_Conda_package_cache_link": 3
+    },
+    "by_target": {
+      "old_workspace_absolute": 787,
+      "relative": 41,
+      "old_shared_Conda_prefix": 9
+    },
+    "virtual_relocation_available": 795,
+    "virtual_relocation_missing": 42,
+    "active_selected_import_origins_available": true,
+    "active_or_critical_affected_links": 0,
+    "unclassified": 0,
+    "scientific_assets_needing_review": 0,
+    "original_links_modified": 0,
+    "critical_files_available": 12,
+    "protected_receipts_unchanged": 4,
+    "scope": "All 837 original missing links, active selected origins and previously hash-qualified critical artifacts. No environment/model/geometry executed."
+  },
+  "development_environment": {
+    "name": "molsyssuite@uibcdf_3.14",
+    "python": "3.14.10",
+    "previous_destination_receiving": "pip check, selected real imports/native extension, 102 engine-free tests and T1a/H4 saved replays; not repeated here",
+    "global_profile": "partial; OpenCASTp pending",
+    "historical_environments": "evidence only, not assumed relocatable"
+  },
+  "destination_capability_summary": {
+    "logical_cpus": 20,
+    "RAM_total_approx_GiB": 60.5,
+    "gpu_devices": "3 separate RTX 2080 Ti, 11 GiB each; framework/model fit unreceived",
+    "remote_nodes": "configured/reachable; scheduler and authenticated hardware receiving incomplete",
+    "upgrades": "reported planned 2x5070 Ti and 3x5070; not observed as installed here"
+  },
+  "owner_issues": [
+    {
+      "repository_issue": "uibcdf/peptidemt#33",
+      "state": "open",
+      "comments_received": 19
+    },
+    {
+      "repository_issue": "uibcdf/dockingmt#33",
+      "state": "open",
+      "comments_received": 84
+    },
+    {
+      "repository_issue": "uibcdf/molsysmt#558",
+      "state": "open",
+      "comments_received": 3
+    },
+    {
+      "repository_issue": "uibcdf/molsysmt#685",
+      "state": "open",
+      "comments_received": 1
+    },
+    {
+      "repository_issue": "uibcdf/molsysmt#686",
+      "state": "closed",
+      "comments_received": 1
+    },
+    {
+      "repository_issue": "uibcdf/molsysmt#447",
+      "state": "open",
+      "comments_received": 4
+    }
+  ],
+  "inspected_remote_refs": {
+    "jwohlwend/boltz": "b1ebfc46ecf57f5414e0d1a6f9027bbb122c53bc",
+    "chaidiscovery/chai-lab": "c691da74d6f348b19bc9f931abe95d66d0b88e78",
+    "google-deepmind/alphafold3": "54a34137824b74525f5d4baed916109814044562",
+    "sokrypton/ColabFold": "eb061aa6706959fdffe15e86d27ca08083d6ed8d",
+    "bytedance/Protenix": "85767b811c40ed46e73a9b39519cf6bfca8701ba",
+    "aqlaboratory/openfold-3": "260797e6121d99f55aace88bbb828865c3f94acb",
+    "RosettaCommons/foundry": "0d0b0ba44fab7ca76aa4b625c014ce5964c7d284",
+    "haddocking/haddock3": "29a37103bb4648f3e4c3245cefa8c7ffadc1c431",
+    "RosettaCommons/rosetta": "eddc15bbac60cf91302d3faf76895bd6d215cc50",
+    "google-deepmind/alphafold": "c77e5d2a8961d1a353632c462914ff0a32a950f6",
+    "uibcdf/molsysmt": "5d8dae0da5893c037bb2541f6a2cfa48c2bdfdc1",
+    "uibcdf/dockingmt": "00415b15e16093dfa57d8eb1b492b980cf5f38a7",
+    "YuzheWangPKU/DiffPepBuilder": "c19eb4f0cd2419d3bcc116184c0868243b6c4169",
+    "PacesaLab/BindCraft2": "8c1a858fdc1bfc94c60846ff11a0d01c9aa44136",
+    "HannesStark/boltzgen": "6472b44e8072187e6eaa51271ae6838245206013",
+    "martinpacesa/BindCraft": "7713aa0d0d351e4117a8befeb8541f3a8ebd3368"
+  },
+  "protected_original_receipts": [
+    {
+      "name": "mdm2_node_feasibility_2026_11_10.json",
+      "sha256": "e5794875bf3169bfb0fb29c12d5764f7e4595057f0d7a3735688669c6f7e4177",
+      "unchanged": true
+    },
+    {
+      "name": "mdm2_t0_execution.json",
+      "sha256": "bd12b0bd4eb1a12885e151d25e07d855a0ff62c0b42d3156e3dd2afa188b0593",
+      "unchanged": true
+    },
+    {
+      "name": "mdm2_t1a_qualification.json",
+      "sha256": "156652a053840efe34fec2c0a0ce026654e5e936130381c523c180afd263775f",
+      "unchanged": true
+    },
+    {
+      "name": "hydramp_result_invariants.json",
+      "sha256": "15c5814cfec53531e51f5424d46ea54f028e0e345fd9b30f2bd0537cf77c81d3",
+      "unchanged": true
+    }
+  ],
+  "new_operations": {
+    "models": 0,
+    "learned_weights_or_PCA_loaded": 0,
+    "new_engines_installed": 0,
+    "large_weight_downloads": 0,
+    "GPU_compute": 0,
+    "molecular_preparations": 0,
+    "scientific_campaign_repeats": 0,
+    "external_posts_or_contacts": 0,
+    "commits_or_pushes": 0
+  },
+  "decisions_pending": [
+    "fragment/terminal/pH/residue/stereo recipe and mapping composition",
+    "receptor-only information and MSA/template acquisition",
+    "DockingMT peptide/cofold provider contract",
+    "exact executable/weights/data/dependency terms and identities",
+    "pilot scientific and resource/GPU admission"
+  ],
+  "science": "Existing acceptances preserved; no new structural prediction, affinity validation or useful-design result",
+  "next_authorized_step": "Documentary resolution of the 1YCR owner recipe and provider/pilot requirements for investigator review",
+  "detailed_inventory": "Local ignored records only; historical receipt bytes preserved"
+}

@@ -1,0 +1,24 @@
+{
+  "decision": "D62",
+  "date_local": "2026-11-14",
+  "recorded_at_utc": "2026-11-14T17:04:02.573644+00:00",
+  "authority": "Investigator continua after completed D61 source/model-free implementation and the concrete next worker-receiving step. Commission bounded model-free installed-worker receiving and a reviewable live-qualification proposal only.",
+  "reference": "devguide/assessment_execution_implementation_2026_11_14.md",
+  "reference_sha256": "de0f988e0148c712d4b16f27c4f2a21396ab9639cb51015685b87756f746be46",
+  "allowed": [
+    "new private task-owned scientific worker from exact previously received Conda/PyPI artifacts",
+    "private frozen source wheels for current PeptideMT and its two hard runtime support providers",
+    "installed package/source/import/metadata receiving and synthetic saved-data controls",
+    "concrete later real-adapter proposal"
+  ],
+  "excluded": [
+    "model deserialization or prediction",
+    "scientific feature calculation",
+    "GPU/training/anomaly fit/optimization",
+    "new algorithms or scientific input chemistry",
+    "changes to existing prefixes/source/models/receipts",
+    "publication/release/commits/push/contact"
+  ],
+  "resources": "Serial CPU0/one numerical thread; 8 GiB available-host reserve and 8 GiB virtual ceiling. Manager max 2 GiB aggregate RSS, 600s wall/300s CPU, 4 GiB supervised artifacts, 16 GiB task disk. Build/install/probes max 512 MiB RSS, 180s wall/120s CPU; all stops/failures retained.",
+  "D59_calls_remaining": 0
+}
