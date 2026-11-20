@@ -1,5 +1,16 @@
 # Forgejo development continuity receiving — 2026-11-19
 
+**Later old-clone retirement — 2026-11-20:** The investigator subsequently
+authorizes retirement of the redundant old reception clone and disposable
+historical test scratch. Removal is complete after verifying the received
+copies; the archive has one surviving link in the current checkout. Exact
+scientific worktrees, workers and native receipts remain intact. The earlier
+preservation and alias statements below are dated history; read the updated
+[restart checkpoint](restart_checkpoint_2026_11_20.md) and current ignored
+relocation/context record for the retirement disposition. Development remains
+paused; `MolI_dev@3.14` remains the operator profile.
+
+
 **Later closure — 2026-11-20:** The [new pause checkpoint](restart_checkpoint_2026_11_20.md) is the current entry point. The investigator now authorizes source commit/push to private Forgejo. The mutable receiving alias has been relocated to the received local metadata copy; original aliases and receipts remain unchanged. Statements below about uncommitted work and the old working alias describe the earlier receiving/review stages. Preserve their dated evidence.
 
 Status: **local receiving and selected new-profile engineering checks passed**. Owner:

@@ -1,5 +1,34 @@
 # Restart checkpoint — Forgejo pause, 2026-11-20
 
+**Later investigator-authorized custody maintenance — 2026-11-20:** The redundant
+old reception clone has now been removed after clean-tree/ref checks and fresh
+verification of its 126 private files against the received copies. This explicit
+instruction supersedes the old-clone preservation/retirement hold below; those
+paragraphs describe the initial checkpoint state. The current checkout and
+separate historical scientific worktrees/qualified workers remain intact. The
+legacy `molsyssuite@uibcdf_3.14` profile is no longer used for development; its
+prefix itself is not removed. `MolI_dev@3.14` still imports this checkout and
+passes `pip check` after retirement.
+[Sanitized retirement record](evidence/old_reception_retirement_2026_11_20.json).
+
+The migration archive survives at its received location with **one remaining
+hard link**. Its bytes, checksum, manifests, bundles, native logs/receipts and
+required data are retained. Five disposable historical pytest input files,
+four fixture aliases and their scratch directories were also removed from the
+received metadata copy. The old previous-development receiving alias is left
+unchanged and is now a retired/dangling historical reference; consult the new
+private relocation record and the current checkout's receiving alias instead.
+No native receipt or exact other worker prefix is rewritten. The deletion saves
+approximately 132 MiB, not the shared archive's apparent 9.6 GB.
+
+This is custody maintenance during the pause, not a scientific/development
+resumption. The documentation-only follow-up re-evaluates and defers inherited
+GitHub-dependent/publication CI for this operation, under Forgejo issue #6;
+it does not extend a routine skip or waive gates. The original `13ef2f7` source
+checkpoint and its test evidence remain unchanged. The updated source identity
+and local retirement receipt are in the current ignored pause/context locators.
+
+
 Status: **paused at investigator request after checkpoint closure**. This is the
 first reading for the next session. The investigator requests a reviewable
 checkpoint, received private material, safe old-cache cleanup and a clean local

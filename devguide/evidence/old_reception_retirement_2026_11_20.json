@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-20",
+  "owner_issue": "https://git.uibcdf.org/MolI/peptidemt/issues/6",
+  "status": "Authorized old reception clone retirement completed during development pause",
+  "authority": "Investigator explicitly authorizes removing the redundant old reception clone and dispensable historical temporary files, accepts possible legacy development-profile impact.",
+  "initial_source_checkpoint": "13ef2f7c6b9da0c50e84d1a81d47fba5f9cf5500",
+  "pre_deletion": "Old clone clean; all refs ancestors of current source; no other registered worktrees, unreachable Git objects, new files or observed same-user open-path use. 126 private regular files verified by hashes or shared archive inode/size.",
+  "disposition": "Old reception clone removed without following symlinks. Received synthetic pytest scratch also removed: five input files and four aliases. Native logs/receipts and required data retained.",
+  "archive": "Original bytes retained in received location; one surviving hard link. No repeated full archive hash or independent physical-backup claim.",
+  "estimated_allocation_reclaimed_MiB": 131.9,
+  "operator_profile": "MolI_dev@3.14; import from current checkout and pip check pass after deletion",
+  "legacy_profile": "molsyssuite@uibcdf_3.14 no longer used for development; environment itself not deleted",
+  "preservation": "Current checkout, exact separate historical worktrees/qualified prefixes, source bundles, native receipts/logs, metadata and accepted scientific evidence retained.",
+  "relocation": "Active current receiving alias already local. Original previous-development alias remains unchanged as a retired/dangling historical reference; replacement recorded privately. No historical receipt rewriting.",
+  "publication": "Sanitized custody documentation only; private inventory and deletion receipt remain ignored/local.",
+  "CI_disposition": "Documentation-only custody follow-up explicitly reassesses deferral of inherited GitHub-dependent/publication workflows while the restriction persists; owner #6, expiry on resumption/before applicable gate use. No routine skip or waiver.",
+  "pause": "Still active; no scientific/provider/catalogue resumption",
+  "GitHub_requests": 0,
+  "scientific_model_or_GPU_operations": 0,
+  "environment_installs_or_deletions": 0
+}
