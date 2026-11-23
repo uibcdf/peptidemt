@@ -58,7 +58,8 @@ was interrupted; investigator test #71 is outside that captured
 native inventory. This is local evidence, not a fresh GitHub check.
 
 Keep these records distinct from issue recovery and do not recreate
-them as issues automatically. See the [catalogue access review](catalogue_access_review_2026_11_15.md)
+them as issues automatically. The [local catalogue provenance map](scientific_resources/provenance.md)
+records the destination of every backed-up Discussion. See the [catalogue access review](catalogue_access_review_2026_11_15.md)
 and [Forgejo continuity receiving](forgejo_continuity_2026_11_19.md).
 New [Forgejo #6](https://git.uibcdf.org/MolI/peptidemt/issues/6) tracks
 this receiving; it is unrelated to historical GitHub #6 above.

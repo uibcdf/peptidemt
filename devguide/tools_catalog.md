@@ -1,6 +1,11 @@
 # Scientific resources: catalogue and Discussions
 
-**Current investigator pause — 2026-11-20:** Start with the [Forgejo restart checkpoint](restart_checkpoint_2026_11_20.md). Only the authorized checkpoint closure, source commit/push to private Forgejo and verification may finish before the pause; further development, scientific or catalogue work waits for explicit resumption. GitHub remains unavailable and must not be contacted. Scientific acceptances, exact workers and spent allowances remain unchanged.
+**Local catalogue adopted on 2026-11-23.** The maintained resource cards,
+indexes and curation instructions now live under `scientific_resources/`.
+This page preserves the original Discussions structure and publication history.
+[Scientific catalogue](scientific_resources/README.md) ·
+[Provenance map](scientific_resources/provenance.md) ·
+[CPP pilot](cpp_catalogue_pilot_2026_11_23.md).
 
 Historical state, **2026-11-15**: **Paused by the investigators — 2026-11-15.** The [restart checkpoint](restart_checkpoint_2026_11_15.md) is the first reading for any future session. Preserve the active detached development worktree and all uncommitted work. No origin/GitHub interaction, auth probe, publication, source commit/push or scientific/provider work proceeds during the pause. After explicit resumption and account recovery, reconcile the partial catalogue before completing it; database discussion and additional predictor implementation remain later phases. The partial catalogue phase is sealed locally; do not replay its old /tmp-dependent publisher or mutate its receipt. Remaining operations and recoverable text custody are listed in the checkpoint.
 
@@ -454,9 +459,12 @@ These UI tasks do not prevent using the published catalogue and conversations.
 
 ## Versioned catalogue and initial family navigation
 
-This file is the maintained navigation point. The
+The [scientific resources index](scientific_resources/README.md) is the current
+navigation point. The
 [2026-10-29 generative-resource survey](generative_resource_survey.md) remains a
 dated source assessment, with its [exact source inventory](evidence/generative_resource_survey.json).
+The [CPP catalogue pilot](cpp_catalogue_pilot_2026_11_23.md) preserves the
+reconciliation that informed the linked predictor and dataset records.
 New observations can update maintained records without rewriting what a previous
 source snapshot established. Installation, full hashes, measured outputs and
 qualification assertions stay in the corresponding technical records.

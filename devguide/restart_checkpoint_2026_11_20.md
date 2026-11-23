@@ -1,5 +1,12 @@
 # Restart checkpoint — Forgejo pause, 2026-11-20
 
+**Resumed on 2026-11-23.** The investigator directed resuming the local
+catalogue phase and approved migrating the Discussions material into
+`scientific_resources/`. The catalogue holds the curated cards, local indexes
+and historical identity map. This checkpoint records the previous pause,
+source baseline and local custody. GitHub access remains prohibited.
+[Current scientific catalogue](scientific_resources/README.md).
+
 **Later investigator-authorized custody maintenance — 2026-11-20:** The redundant
 old reception clone has now been removed after clean-tree/ref checks and fresh
 verification of its 126 private files against the received copies. This explicit

@@ -7,6 +7,11 @@ superseded history. Use the generated indexes to find current work. Read an
 archived report when tracing a decision, then check the current replacement
 before treating it as a rule.
 
+For scientific catalogue work, read [the catalogue instructions](scientific_resources/AGENTS.md)
+and the applicable section instructions. Resource cards and historical provenance
+live in that catalogue. Issue-backed analyses continue to use this guide's
+reporting lifecycle.
+
 Keep technical facts and defect details in maintained documents, tests and
 owning issues. Put only lasting working instructions specific to this
 directory here, and repository-wide working instructions in the root

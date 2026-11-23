@@ -1,6 +1,15 @@
 # Decisions and discussion history
 
-**Current investigator pause — 2026-11-20:** Start with the [Forgejo restart checkpoint](restart_checkpoint_2026_11_20.md). Only the authorized checkpoint closure, source commit/push to private Forgejo and verification may finish before the pause; further development, scientific or catalogue work waits for explicit resumption. GitHub remains unavailable and must not be contacted. Scientific acceptances, exact workers and spent allowances remain unchanged.
+**Local catalogue migration approved on 2026-11-23.** The investigator directs
+moving the scientific Discussions material into `devguide/scientific_resources/`
+and adding operating instructions at catalogue and section levels. Maintained
+resource cards are Markdown. Forgejo issues and PRs support concrete follow-up
+and review. Historical texts and native receipts remain in private custody,
+with a provenance map for the curated records. The next distinct discussions
+concern the evidence database and then additional predictors. This is an
+operational decision. [Catalogue](scientific_resources/README.md) ·
+[CPP pilot](cpp_catalogue_pilot_2026_11_23.md) ·
+[November 20 checkpoint](restart_checkpoint_2026_11_20.md).
 
 Navigation: [index](README.md) · [scope](vision_scope.md) · [alternatives](architecture_alternatives.md).
 Date of initial record: **2026-10-26**. Approval authority: the investigators.

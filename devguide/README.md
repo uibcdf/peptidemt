@@ -1,11 +1,15 @@
 # PeptideMT design guide
 
-**Current investigator pause — 2026-11-20:** Start with the [Forgejo restart checkpoint](restart_checkpoint_2026_11_20.md). Only the authorized checkpoint closure, source commit/push to private Forgejo and verification may finish before the pause; further development, scientific or catalogue work waits for explicit resumption. GitHub remains unavailable and must not be contacted. Scientific acceptances, exact workers and spent allowances remain unchanged.
+**Local scientific catalogue.** The investigators approved migrating the
+Discussions material into `scientific_resources/`. The index links 123 resource
+cards, reading leads and the provenance map. The November 20 checkpoint records
+the source baseline and custody. [Scientific catalogue](scientific_resources/README.md) ·
+[Forgejo restart checkpoint](restart_checkpoint_2026_11_20.md).
 
 [Issue tracking](ISSUE_TRACKING.md) records the internal tracker,
 GitHub issue mappings and recovery status.
 
-Updated: **2026-11-20**. This is the maintained design source of truth.
+Updated: **2026-11-23**. This is the maintained design source of truth.
 It supports scientific discussion rather than replacing it with a completed
 specification. The bounded W1 core is implemented; one installed Macrel CPU
 bundle is accepted for exploratory assessment/ranking under D37, with its
@@ -14,7 +18,11 @@ recorded scientific limits and exact execution evidence retained. The provisiona
 
 ## Reading path
 
-**Current catalogue priority/access review — 2026-11-15:** The [catalogue access and backup review](catalogue_access_review_2026_11_15.md) records nine new data threads and one CPPsite3 reply before a native HTTP 403 restricted further publication. CLI account LMMV fails access; the investigator test #71 used dprada. Public #71/repository respond 200 while #14/LMMV profile respond 404; deletion/root cause is not established. A verified private text backup preserves 50 discussion texts and three comments. The catalogue is **not complete remotely**; preserve native IDs and resolve access before reconciliation/resumption. Database design and additional predictor implementation wait for later investigator discussion.
+**Catalogue migration.** Local reconciliation maps 50 historical threads and
+three comments to the maintained catalogue. Final GitHub readback remains
+pending. Database design and further predictor work retain their own discussion
+and review. [Migration provenance](scientific_resources/provenance.md) ·
+[Access and backup review](catalogue_access_review_2026_11_15.md).
 
 **Current proposal assessment — 2026-11-15:** The [catalogue/data/portfolio assessment](cpp_catalogue_data_portfolio_proposal_2026_11_15.md) supports extending the existing Discussions catalogue, designing an optional multi-family peptide evidence index, and investigating four to six additional complementary CPP predictors. It recommends GraphCPP/CPP2Vec readiness first and preserves chemistry/context, source lineage and native outputs. These are recommendations for discussion: no database/API design, named model admission, implementation, publication or new execution is adopted. C1 and its spent ledger remain unchanged.
 

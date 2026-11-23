@@ -1,6 +1,8 @@
 # Restart checkpoint — investigator pause, 2026-11-15
 
-**Current investigator pause — 2026-11-20:** Start with the [Forgejo restart checkpoint](restart_checkpoint_2026_11_20.md). Only the authorized checkpoint closure, source commit/push to private Forgejo and verification may finish before the pause; further development, scientific or catalogue work waits for explicit resumption. GitHub remains unavailable and must not be contacted. Scientific acceptances, exact workers and spent allowances remain unchanged.
+This dated record precedes the Forgejo receiving and the November 23 local
+catalogue resumption. [Forgejo restart checkpoint](restart_checkpoint_2026_11_20.md) ·
+[Current catalogue pilot](cpp_catalogue_pilot_2026_11_23.md).
 
 Status: **paused at investigator request until the GitHub account suspension is
 resolved and the investigators explicitly resume work**. This checkpoint is

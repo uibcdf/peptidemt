@@ -1,12 +1,15 @@
 # peptidemt contributor instructions
 
-## Investigator pause — 2026-11-20
+## Investigator resumption — 2026-11-23
 
-Read `devguide/restart_checkpoint_2026_11_20.md` first. The investigator requests a pause after closing the checkpoint, verifying local receiving and committing/pushing authorized PeptideMT source changes to private Forgejo. Complete that bounded closure; then stop development, scientific, provider and catalogue work until explicit resumption. GitHub remains unavailable and prohibited. Retain exact scientific contracts, original workers/receipts, private custody and spent allowances. Current local locators are `local_data/PAUSE_CHECKPOINT_2026_11_20.json` and `local_data/DEVELOPMENT_CONTEXT.json`; private material is not uploaded. This
-single source-backup checkpoint uses `[skip ci]` to avoid the inherited
-GitHub-dependent/publication workflows under the restriction, as recorded in
-Forgejo issue #6 and the new checkpoint. The exception does not waive CI gates
-or authorize routine skipped pushes; reassess on explicit resumption.
+The investigator resumes local catalogue work in this Forgejo checkout. Start
+with `devguide/restart_checkpoint_2026_11_20.md` and the maintained catalogue in
+`devguide/scientific_resources/`. Retain exact scientific contracts, worker and
+receipt identities, private custody and spent allowances. GitHub access remains
+prohibited. The November 20 CI deferral applied to the recorded checkpoint and
+custody commits. Consult the applicable gates before any new push. Local custody
+locators remain `local_data/PAUSE_CHECKPOINT_2026_11_20.json` (historical) and
+`local_data/DEVELOPMENT_CONTEXT.json`.
 
 ## Current Forgejo development context
 
@@ -40,8 +43,9 @@ python -m pytest --receptor=llm
 python devtools/devguide_index.py --check
 ```
 
-Before curating PeptideMT Discussions, read `devguide/tools_catalog.md` for
-the approved category routing, family/role labels and resource-record lifecycle.
+Before catalogue work, read `devguide/scientific_resources/AGENTS.md` and the
+relevant section instructions. `devguide/tools_catalog.md` preserves the earlier
+Discussions routing and publication history.
 
 Generated member Conda environments remain CI/bootstrap/clean qualification
 fixtures. Routine work uses the authorized named shared profile; the original

@@ -1,6 +1,11 @@
 # PeptideMT development governance
 
-**Current investigator pause — 2026-11-20:** Start with the [Forgejo restart checkpoint](restart_checkpoint_2026_11_20.md). Only the authorized checkpoint closure, source commit/push to private Forgejo and verification may finish before the pause; further development, scientific or catalogue work waits for explicit resumption. GitHub remains unavailable and must not be contacted. Scientific acceptances, exact workers and spent allowances remain unchanged.
+The investigators approved the scientific catalogue as Markdown in the Forgejo
+checkout. The former Discussions identities remain traceable through the
+provenance map. Scientific scope and execution authority are governed by the
+decisions and work orders below. GitHub access remains prohibited.
+[Scientific catalogue](scientific_resources/README.md) ·
+[Restart checkpoint](restart_checkpoint_2026_11_20.md).
 
 Read this map and root `AGENTS.md` before starting work. The root
 [MOLSYSSUITE_GUIDE.md](../MOLSYSSUITE_GUIDE.md) is the synchronized operational
@@ -20,9 +25,10 @@ routes, owning-issue feedback, domain ownership and release/resource rules.
 Use its common policy index and the actual registered provider guides when a
 boundary becomes applicable; do not keep another copied common-rule table here.
 
-For PeptideMT Discussions, follow the [local resource catalogue and curation
-rules](tools_catalog.md): category routing, family/role labels, maintainer ownership,
-duplicate avoidance and links to durable scientific records and owning issues.
+For resource curation, follow the [local catalogue instructions](scientific_resources/AGENTS.md).
+The [Discussions record](tools_catalog.md) describes the historical publication
+surface. Current catalogue review uses the Markdown cards and Forgejo review
+workflow. Concrete work keeps its owning issues and durable scientific records.
 
 PeptideMT owns the peptide-specific design question, scientific requirements,
 occurrence mappings, evaluation/selection policy, composition and interpretation

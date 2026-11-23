@@ -5,7 +5,10 @@
 [![Python 3.11 | 3.12 | 3.13](https://img.shields.io/badge/Python-3.11%20%7C%203.12%20%7C%203.13-3776AB?logo=python&logoColor=white)](https://github.com/uibcdf/molsyssuite/blob/main/devguide/python_policy.md)
 [![License](https://img.shields.io/github/license/uibcdf/peptidemt)](https://github.com/uibcdf/peptidemt/blob/main/LICENSE)
 
-**Development is paused at investigator request — 2026-11-20.** Start with the [Forgejo restart checkpoint](devguide/restart_checkpoint_2026_11_20.md). Sources and sanitized documentation are preserved in private Forgejo; private evidence and historical qualified workers remain in local custody. Routine work on resumption uses `MolI_dev@3.14`. GitHub remains unavailable and must not be contacted. No scientific campaign resumes automatically.
+**The scientific catalogue is maintained in `devguide/scientific_resources/`.**
+Browse the tools, datasets and reading notes from the Forgejo checkout.
+Development uses `MolI_dev@3.14`. [Scientific catalogue](devguide/scientific_resources/README.md) ·
+[Restart checkpoint](devguide/restart_checkpoint_2026_11_20.md).
 
 **Incubating MolSysSuite component; official W0 engineering baseline received.**
 

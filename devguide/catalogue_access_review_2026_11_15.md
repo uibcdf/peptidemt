@@ -1,5 +1,11 @@
 # Catalogue publication access review and text custody
 
+**Local migration on 2026-11-23.** The investigators approved the move into
+the Forgejo checkout's developer guide. The original backup remains in private
+custody. The historical publication backlog below describes the GitHub phase.
+[Scientific catalogue](scientific_resources/README.md) ·
+[Historical identity map](scientific_resources/provenance.md).
+
 **Current Forgejo continuation — 2026-11-19:** The investigators resume local development in the Forgejo checkout using `MolI_dev@3.14`. Read [continuity receiving](forgejo_continuity_2026_11_19.md) and the [issue identity map](ISSUE_TRACKING.md) first. GitHub remains unavailable and must not be contacted. The November 15 pause and old paths below are historical; exact scientific acceptances, original workers, receipts and spent allowances are preserved. Catalogue first, database discussion next, then additional predictors remains the investigator-selected order.
 
 Status: **catalogue completion commissioned; remote publication partial and

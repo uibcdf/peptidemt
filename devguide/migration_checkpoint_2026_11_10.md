@@ -1,6 +1,8 @@
 # Development migration checkpoint — 2026-11-10
 
-**Current investigator pause — 2026-11-20:** Start with the [Forgejo restart checkpoint](restart_checkpoint_2026_11_20.md). Only the authorized checkpoint closure, source commit/push to private Forgejo and verification may finish before the pause; further development, scientific or catalogue work waits for explicit resumption. GitHub remains unavailable and must not be contacted. Scientific acceptances, exact workers and spent allowances remain unchanged.
+The November 20 checkpoint records the later Forgejo receiving and pause.
+Local catalogue work resumed on November 23. [Forgejo restart checkpoint](restart_checkpoint_2026_11_20.md) ·
+[Current catalogue pilot](cpp_catalogue_pilot_2026_11_23.md).
 
 **Historical operational state — investigator pause, 2026-11-15:** **Paused by the investigators — 2026-11-15.** The [restart checkpoint](restart_checkpoint_2026_11_15.md) is the first reading for any future session. Preserve the active detached development worktree and all uncommitted work. No origin/GitHub interaction, auth probe, publication, source commit/push or scientific/provider work proceeds during the pause. After explicit resumption and account recovery, reconcile the partial catalogue before completing it; database discussion and additional predictor implementation remain later phases. The original migration and later history below are retained. Private location/control and uncommitted-source recovery material is preserved; no remote freshness, source publication or new scientific qualification is claimed.
 
