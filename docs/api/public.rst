@@ -16,6 +16,35 @@ Preparing proposals
 
 .. autofunction:: peptidemt.read_fasta
 
+Reporting saved interface burial
+--------------------------------
+
+Read the complete saved result with ``BindingInterface.read`` and identify
+the peptide participant. Supply two disjoint collections of local atom
+indices that cover its full side. The result has ``core`` and ``terminal``
+views with signed area loss and the original full-side denominator.
+
+.. code-block:: python
+
+   from bindingmt import BindingInterface
+   from peptidemt.interface import summarize_burial_contributions
+
+   interface = BindingInterface.read(saved_result, experimental=True)
+   views = summarize_burial_contributions(
+       interface,
+       participant="peptide",
+       core_atom_indices=core,
+       terminal_atom_indices=termini,
+   )
+   loss = views["core"].area_loss.to_quantity(
+       field="peptidemt.interface_burial.area_loss", unit="nm**2"
+   )
+
+.. autofunction:: peptidemt.interface.summarize_burial_contributions
+
+.. autoclass:: peptidemt.interface.BurialContributionView
+   :members: selected_atom_count
+
 Receiving and selecting results
 -------------------------------
 

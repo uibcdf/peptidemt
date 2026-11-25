@@ -1,25 +1,41 @@
-"""Export and receive peptide sequence correspondence on an explicit H5MSM carrier."""
+"""Receive peptide interface inputs and report saved burial contributions."""
 
 import hashlib
 import json
+import math
 import os
 import re
 from collections import defaultdict
 from collections.abc import Mapping
 from dataclasses import dataclass
+from numbers import Integral
 from pathlib import Path
 from tempfile import TemporaryDirectory
+from typing import TYPE_CHECKING
 
 from ._data import load_json, mapping
 from .inputs import _ALPHABET
 
-__all__ = ["InterfaceInput", "InterfaceInputError", "export_interface_input"]
+if TYPE_CHECKING:
+    from bindingmt import BindingInterface
+    from pyunitwizard.record import QuantityRecord
+
+__all__ = [
+    "BurialContributionView",
+    "InterfaceInput",
+    "InterfaceInputError",
+    "export_interface_input",
+    "summarize_burial_contributions",
+]
 
 _SCHEMA = "peptidemt.interface_input@1"
 _SHA256 = re.compile(r"[a-f0-9]{64}")
 _ENDS = {"n_terminal_cap": "ACE", "c_terminal_cap": "NME"}
 _GROUP_KEYS = ("index", "name", "label", "chain_index", "chain_id")
 _ATOM_KEYS = ("index", "name", "element", "group_index")
+_BURIAL_AREA_FIELD = "bindingmt.burial.area"
+_SUBSET_AREA_FIELD = "peptidemt.interface_burial.area_loss"
+_AREA_UNIT = "nm**2"
 
 
 class InterfaceInputError(ValueError):
@@ -508,3 +524,118 @@ def export_interface_input(h5msm_path, *, chains, correspondence, structure_inde
         raise InterfaceInputError(
             f"Invalid interface export inputs: {error}"
         ) from error
+
+
+@dataclass(frozen=True)
+class BurialContributionView:
+    """A selection and its signed contribution to one saved participant side.
+
+    ``area_loss`` is a PyUnitWizard record in square nanometers bound to
+    ``peptidemt.interface_burial.area_loss``. ``denominator`` preserves the
+    original ``bindingmt.burial.area`` record for the full participant.
+    ``fraction`` is the signed ratio, or ``None`` when that denominator is zero.
+    """
+
+    record_id: str
+    analysis_id: str
+    source_id: str
+    structure_index: int
+    participant: str
+    atom_indices: tuple[int, ...]
+    participant_atom_count: int
+    area_loss: "QuantityRecord"
+    denominator: "QuantityRecord"
+    fraction: float | None
+
+    @property
+    def selected_atom_count(self) -> int:
+        """Number of atoms contributing to the view."""
+        return len(self.atom_indices)
+
+
+def _burial_selection(name, indices):
+    if isinstance(indices, (str, bytes, Mapping)):
+        raise TypeError(f"{name} must be an iterable of local atom indices")
+    indices = tuple(indices)
+    if any(
+        isinstance(i, bool) or not isinstance(i, Integral) or i < 0 for i in indices
+    ):
+        raise ValueError(f"{name} must contain nonnegative integer atom indices")
+    selection = set(map(int, indices))
+    if len(selection) != len(indices):
+        raise ValueError(f"{name} repeats an atom index")
+    return selection
+
+
+def summarize_burial_contributions(
+    interface: "BindingInterface",
+    *,
+    participant,
+    core_atom_indices,
+    terminal_atom_indices,
+) -> dict[str, BurialContributionView]:
+    """Report the ``core`` and ``terminal`` partitions of one saved peptide side.
+
+    Supply a BindingMT interface with usable native burial evidence and two
+    disjoint selections in its local atom axis. Together they must cover the
+    entire named participant. Views follow the saved atom order. This function
+    reads the stored losses without performing a molecular calculation.
+    """
+    import pyunitwizard as puw
+    from bindingmt import BindingInterface
+    from pyunitwizard.record import QuantityRecord
+
+    if not isinstance(interface, BindingInterface):
+        raise TypeError("Expected a BindingMT BindingInterface")
+    calculation = interface.surface_calculation
+    if calculation is None or calculation["numerical"]["burial_usable"] is not True:
+        raise ValueError("Expected a usable saved BindingMT burial calculation")
+    if not _text(participant) or participant not in calculation["participants"]:
+        raise ValueError("Participant is absent from the saved burial calculation")
+    side = calculation["participants"][participant]
+    axis = side["local_atom_indices"]
+    core = _burial_selection("core_atom_indices", core_atom_indices)
+    terminal = _burial_selection("terminal_atom_indices", terminal_atom_indices)
+    if core & terminal or core | terminal != set(axis):
+        raise ValueError(
+            "Selections must form a disjoint partition of the participant atoms"
+        )
+
+    denominator = QuantityRecord.from_dict(side["side_loss"])
+    losses = QuantityRecord.from_dict(side["atomic_loss"])
+    options = dict(
+        field=_BURIAL_AREA_FIELD,
+        unit=_AREA_UNIT,
+        dimensionality={"[L]": 2},
+        form="pint",
+    )
+    full_loss = float(
+        puw.get_value(denominator.to_quantity(**options), to_unit=_AREA_UNIT)
+    )
+    atomic_losses = puw.get_value(losses.to_quantity(**options), to_unit=_AREA_UNIT)
+    context = calculation["context"]
+    views = {}
+    for name, selection in (("core", core), ("terminal", terminal)):
+        selected = tuple(index for index in axis if index in selection)
+        total = math.fsum(
+            loss
+            for index, loss in zip(axis, atomic_losses, strict=True)
+            if index in selection
+        )
+        views[name] = BurialContributionView(
+            record_id=interface.record_id,
+            analysis_id=calculation["analysis_id"],
+            source_id=context["source_id"],
+            structure_index=context["structure_index"],
+            participant=participant,
+            atom_indices=selected,
+            participant_atom_count=len(axis),
+            area_loss=QuantityRecord.from_quantity(
+                puw.quantity(total, _AREA_UNIT, form="pint"),
+                field=_SUBSET_AREA_FIELD,
+                unit=_AREA_UNIT,
+            ),
+            denominator=denominator,
+            fraction=total / full_loss if full_loss != 0.0 else None,
+        )
+    return views
