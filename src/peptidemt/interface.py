@@ -60,6 +60,15 @@ def _file_digest(path):
         return hashlib.file_digest(stream, "sha256").hexdigest()
 
 
+def _save_interface_record(record, path, *, prefix):
+    path = Path(path)
+    with TemporaryDirectory(prefix=prefix, dir=path.parent) as stage:
+        temporary = Path(stage) / path.name
+        temporary.touch(mode=0o600, exist_ok=False)
+        temporary.write_text(_json(_portable(record)) + "\n", encoding="utf-8")
+        os.link(temporary, path)
+
+
 def _index(value):
     return type(value) is int and value >= 0
 
@@ -476,12 +485,7 @@ class InterfaceInput:
 
     def save(self, path):
         """Save a complete JSON record while preserving any existing file."""
-        path = Path(path)
-        with TemporaryDirectory(prefix=".interface-input-", dir=path.parent) as stage:
-            temporary = Path(stage) / path.name
-            temporary.touch(mode=0o600, exist_ok=False)
-            temporary.write_text(_json(_portable(self.data)) + "\n", encoding="utf-8")
-            os.link(temporary, path)
+        _save_interface_record(self.data, path, prefix=".interface-input-")
 
     def validate_carrier(self, h5msm_path):
         """Check the explicitly paired file and its molecular axes through MolSysMT."""
