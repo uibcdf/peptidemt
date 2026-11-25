@@ -1,5 +1,19 @@
 # peptidemt contributor instructions
 
+## Mandatory MolSysSuite instructions
+
+Read and follow `MOLSYSSUITE_GUIDE.md` before working in this repository.
+
+Within their stated scope, its common rules take precedence over this file
+and any nested `AGENTS.md`. Local instructions may refine them; deviations
+require the documented policy exception process.
+
+The synchronized guide is owned by `uibcdf/molsyssuite`. It includes the
+[reusable-tool ownership rules](MOLSYSSUITE_GUIDE.md#modular-reusable-tools)
+and [working-instruction rules](MOLSYSSUITE_GUIDE.md#durable-working-instructions).
+For work under `devguide/`, also read `devguide/AGENTS.md` and its local
+reporting protocol. Keep repository-specific instructions below.
+
 ## Investigator resumption — 2026-11-23
 
 The investigator resumes local catalogue work in this Forgejo checkout. Start
@@ -16,20 +30,6 @@ locators remain `local_data/PAUSE_CHECKPOINT_2026_11_20.json` (historical) and
 The investigators resume development in this Forgejo checkout. Read `devguide/forgejo_continuity_2026_11_19.md`, `devguide/ISSUE_TRACKING.md` and the sibling `../MolI-git/AGENTS.md` and `../MolI-git/MOLI_GIT_GUIDE.md` before internal operations. Use full Forgejo URLs for new records; historical GitHub numbers keep their original meaning. GitHub remains unavailable: no GitHub requests, fetch/pull/push, authentication probes or account switching to bypass the restriction.
 
 Routine development uses **`MolI_dev@3.14`** with PeptideMT installed editable from this checkout. Verify the interpreter and import origin; tool shells may inherit an older profile. Select the new interpreter explicitly when needed. `local_data/DEVELOPMENT_CONTEXT.json` locates the current checkout/profile and private receiving receipt. Keep detailed host inventory and native data outside Git. Exact historical workers, environments, scientific bases and receipts retain their original identities; copied environments are evidence, not relocated qualification. The old dated restart locator and pause remain historical. No models, GPU, training, new scientific case or provider admission follows from this operational receiving. Preserve accepted campaigns and spent ledgers.
-
-## Mandatory MolSysSuite instructions
-
-Read and follow `MOLSYSSUITE_GUIDE.md` before working in this repository.
-
-Within their stated scope, its common rules take precedence over this file
-and any nested `AGENTS.md`. Local instructions may refine them; deviations
-require the documented policy exception process.
-
-The synchronized guide is owned by `uibcdf/molsyssuite`. It includes the
-[reusable-tool ownership rules](MOLSYSSUITE_GUIDE.md#modular-reusable-tools)
-and [working-instruction rules](MOLSYSSUITE_GUIDE.md#durable-working-instructions).
-For work under `devguide/`, also read `devguide/AGENTS.md` and its local
-reporting protocol. Keep repository-specific instructions below.
 
 ## Local working context
 
