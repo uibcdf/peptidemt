@@ -71,6 +71,7 @@ def inputs(tmp_path, monkeypatch):
     msm = SimpleNamespace(
         get=metadata,
         h5msm=SimpleNamespace(read=read_carrier),
+        element=SimpleNamespace(atom=SimpleNamespace()),
         compose_atom_maps=lambda maps: maps[0],
         pyunitwizard=SimpleNamespace(get_value=lambda value, *, to_unit: value),
     )

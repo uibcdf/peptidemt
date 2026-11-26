@@ -332,7 +332,7 @@ def _validate_record(record):
 
 
 def _carrier_projection(path, structure_index, chains, correspondence):
-    from ._molsysmt import _load_molsysmt
+    from ._molsysmt import _compose_atom_maps, _load_molsysmt
 
     path = Path(path)
     _require(path.suffix.lower() == ".h5msm", "Supply the explicit H5MSM carrier")
@@ -396,7 +396,7 @@ def _carrier_projection(path, structure_index, chains, correspondence):
                 )
             )
         )
-    normalized = _portable(msm.compose_atom_maps([correspondence["atom_map"]]))
+    normalized = _portable(_compose_atom_maps(msm, [correspondence["atom_map"]]))
     map_fields = (
         "source_to_output_atom_indices",
         "output_to_source_atom_indices",

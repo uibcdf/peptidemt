@@ -6,6 +6,7 @@ from dataclasses import dataclass
 from pathlib import Path
 
 from ._data import load_json, mapping
+from ._molsysmt import _compose_atom_maps
 from .interface import (
     _SHA256,
     InterfaceInputError,
@@ -272,7 +273,7 @@ def _owner_map(msm, atom_map_path):
         isinstance(report, Mapping) and report.get("schema") == "molsysmt.atom_map@1",
         "Supply a MolSysMT atom map",
     )
-    return _portable(msm.compose_atom_maps([report]))
+    return _portable(_compose_atom_maps(msm, [report]))
 
 
 def _members(context, size):
@@ -417,7 +418,7 @@ def _check_lineage(msm, systems, sizes, contexts, atom_map, relation, attachment
         "Supply the typed MolSysMT terminal attachment report",
     )
     stages = atom_map.get("stages", [])
-    attachment_stages = _portable(msm.compose_atom_maps([attachment]))["stages"]
+    attachment_stages = _portable(_compose_atom_maps(msm, [attachment]))["stages"]
     _require(
         len(stages) == 2
         and stages[0]["origin_schema"] == "molsysmt.atom_map@1"
