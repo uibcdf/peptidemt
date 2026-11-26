@@ -190,3 +190,77 @@ def test_matched_bytes_still_require_the_right_observation(
     config["burial"] = {**config["burial"], field: value}
     with pytest.raises(InterfaceInputError, match=diagnosis):
         export_interface_context(**files, **config)
+
+
+@pytest.fixture
+def lineage_declaration(inputs):
+    files, config, _ = inputs
+    body = _portable(export_interface_context(**files, **config).data)
+    body.pop("content_sha256")
+    body["schema"] = "peptidemt.interface_context@2"
+    body["relation"].update(
+        attachment_report_sha256="2" * 64,
+        source_to_derived_atom_indices=[0, -1, 1, 2],
+        derived_to_source_atom_indices=[0, 2, 3, -1],
+        moved_source_atom_indices=[],
+        removed_source_atom_indices=[1],
+        generated_derived_atom_indices=[3],
+    )
+    body["confidence"] = {
+        "original": {
+            "sha256": "3" * 64,
+            "record_id": "test-record",
+            "origin": "authored fixture",
+            "context": body["original"],
+            "value_kind": "test score",
+            "values": [{"source_atom_index": 1, "value": 0.73}],
+        },
+        "derivative": body["derived_burial"],
+    }
+    return body
+
+
+def test_detached_lineage_read_retains_source_only_confidence(
+    lineage_declaration, tmp_path
+):
+    body = lineage_declaration
+    record = InterfaceContext({**body, "content_sha256": _digest(body)})
+    path = tmp_path / "lineage.json"
+    record.save(path)
+    restored = InterfaceContext.read(path)
+    assert restored.data == record.data
+    assert restored.data["relation"]["derived_to_source_atom_indices"][3] == -1
+    assert (
+        restored.data["confidence"]["original"]["values"][0]["source_atom_index"] == 1
+    )
+    assert restored.data["confidence"]["derivative"]["value"] is None
+
+
+@pytest.mark.parametrize(
+    ("field", "value"),
+    [
+        ("derived_to_source_atom_indices", [0, 1, 3, -1]),
+        ("source_to_derived_atom_indices", [False, -1, 1, 2]),
+        ("removed_source_atom_indices", [2]),
+    ],
+)
+def test_version_two_refuses_false_detached_axes(lineage_declaration, field, value):
+    body = lineage_declaration
+    body["relation"][field] = value
+    with pytest.raises(InterfaceInputError, match="atom"):
+        InterfaceContext({**body, "content_sha256": _digest(body)})
+
+
+@pytest.mark.parametrize(
+    "rows",
+    [
+        [{"source_atom_index": 4, "value": 0.73}],
+        [{"source_atom_index": 1, "value": True}],
+        [{"source_atom_index": 1, "value": 0.73}] * 2,
+    ],
+)
+def test_version_two_refuses_invalid_original_scores(lineage_declaration, rows):
+    body = lineage_declaration
+    body["confidence"]["original"]["values"] = rows
+    with pytest.raises(InterfaceInputError, match="[Cc]onfidence"):
+        InterfaceContext({**body, "content_sha256": _digest(body)})

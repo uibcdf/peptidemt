@@ -107,6 +107,22 @@ retained preparation receipt as ``monomer_evidence_path``. The
 The current receipt profile has ``poses``, ``coordinates_cip`` and
 an ``owner_report`` with ``software`` and ``source``.
 
+For the second P1 case, select ``schema_version=2`` and add
+``attachment_report_path`` and ``original_confidence_path`` to ``files``
+above. Supply an empty ``moved_source_atom_indices`` list for the
+single-H replacement. The composed owner map must contain the extraction
+and the recorded terminal attachment. It carries inverse direct indices
+with ``-1`` for an absent correspondence.
+
+The original-confidence JSON supplies ``record_id``, ``origin``,
+``value_kind``, ``context`` and ordered ``values`` rows. The context uses
+the saved original H5MSM SHA-256, frame, state and participant records.
+Each row has a ``source_atom_index`` and a finite numeric ``value``.
+Validation reports the original rows and the generated atom's verified
+parent and group. On the derivative, burial and confidence both carry
+unavailable status, the ``not_evaluated`` reason and a null value.
+The default version 1 retains the all-retained input contract.
+
 .. autofunction:: peptidemt.interface_context.export_interface_context
 
 .. autoclass:: peptidemt.interface_context.InterfaceContext

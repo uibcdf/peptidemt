@@ -1,5 +1,6 @@
-"""Peptide interface evidence on a saved original and its coordinate derivative."""
+"""Peptide interface evidence on a saved original and its mapped derivative."""
 
+import math
 from collections.abc import Mapping
 from dataclasses import dataclass
 from pathlib import Path
@@ -20,6 +21,8 @@ from .interface import (
 __all__ = ["InterfaceContext", "export_interface_context"]
 
 _SCHEMA = "peptidemt.interface_context@1"
+_LINEAGE_SCHEMA = "peptidemt.interface_context@2"
+_ATTACHMENT_SCHEMA = "molsysmt.terminal_attachment@1"
 _PAIR_FIELDS = {"sha256", "structure_index", "chemical_state_index", "participants"}
 _OBSERVATION_FIELDS = {
     "sha256",
@@ -29,6 +32,7 @@ _OBSERVATION_FIELDS = {
     "producer",
 }
 _ATOM_FIELDS = ("atom_id", "atom_name", "atom_type", "group_index")
+_CONFIDENCE_FIELDS = {"record_id", "origin", "context", "value_kind", "values"}
 _UNAVAILABLE = {"status": "unavailable", "reason": "not_evaluated", "value": None}
 
 
@@ -89,6 +93,67 @@ def _validate_participants(participants):
     )
 
 
+def _validate_lineage(record):
+    relation = record["relation"]
+    forward = relation["source_to_derived_atom_indices"]
+    reverse = relation["derived_to_source_atom_indices"]
+    _require(
+        _sha256(relation["attachment_report_sha256"])
+        and isinstance(reverse, list)
+        and len(forward) == len(reverse)
+        and len(forward) > 1
+        and all(type(index) is int and -1 <= index < len(reverse) for index in forward)
+        and all(type(index) is int and -1 <= index < len(forward) for index in reverse)
+        and all(
+            reverse[target] == source
+            for source, target in enumerate(forward)
+            if target >= 0
+        )
+        and all(
+            forward[source] == target
+            for target, source in enumerate(reverse)
+            if source >= 0
+        ),
+        "Invalid direct atom correspondence",
+    )
+    removed = [index for index, target in enumerate(forward) if target == -1]
+    generated = [index for index, source in enumerate(reverse) if source == -1]
+    _require(
+        len(removed) == len(generated) == 1
+        and removed == relation["removed_source_atom_indices"]
+        and generated == relation["generated_derived_atom_indices"],
+        "This profile requires one removed atom and one generated atom",
+    )
+    confidence = record["confidence"]
+    _fields(confidence, {"original", "derivative"}, "confidence contexts")
+    _require(
+        confidence["derivative"] == _UNAVAILABLE, "Derivative confidence is unavailable"
+    )
+    original = confidence["original"]
+    _fields(original, _CONFIDENCE_FIELDS | {"sha256"}, "original confidence")
+    _require(
+        original["context"] == record["original"]
+        and _sha256(original["sha256"])
+        and all(_text(original[key]) for key in ("record_id", "origin", "value_kind"))
+        and isinstance(original["values"], list)
+        and original["values"],
+        "Confidence must identify an observation on the original context",
+    )
+    indices = []
+    for entry in original["values"]:
+        _fields(entry, {"source_atom_index", "value"}, "original confidence row")
+        value = entry["value"]
+        _require(
+            type(value) is int or (type(value) is float and math.isfinite(value)),
+            "Original confidence values must be finite numbers",
+        )
+        indices.append(entry["source_atom_index"])
+    _require(
+        _indices(indices) and max(indices) < len(forward),
+        "Confidence rows must name unique atoms on the original axis",
+    )
+
+
 def _validate_record(record):
     _fields(
         record,
@@ -105,7 +170,11 @@ def _validate_record(record):
         },
         "interface context",
     )
-    _require(record["schema"] == _SCHEMA, "Unsupported interface context schema")
+    _require(
+        record["schema"] in (_SCHEMA, _LINEAGE_SCHEMA),
+        "Unsupported interface context schema",
+    )
+    lineage = record["schema"] == _LINEAGE_SCHEMA
     contents = {key: value for key, value in record.items() if key != "content_sha256"}
     _require(
         _digest(contents) == record["content_sha256"],
@@ -117,30 +186,37 @@ def _validate_record(record):
         _validate_axes(context)
         _validate_participants(context["participants"])
     relation = record["relation"]
-    _fields(
-        relation,
-        {
-            "atom_map_sha256",
-            "source_to_derived_atom_indices",
-            "moved_source_atom_indices",
-            "removed_source_atom_indices",
-            "generated_derived_atom_indices",
-        },
-        "relation",
-    )
+    fields = {
+        "atom_map_sha256",
+        "source_to_derived_atom_indices",
+        "moved_source_atom_indices",
+        "removed_source_atom_indices",
+        "generated_derived_atom_indices",
+    }
+    if lineage:
+        fields.update(("attachment_report_sha256", "derived_to_source_atom_indices"))
+    _fields(relation, fields, "relation")
     forward = relation["source_to_derived_atom_indices"]
     moved = relation["moved_source_atom_indices"]
     _require(
         _sha256(relation["atom_map_sha256"])
-        and _indices(forward)
-        and forward
-        and max(forward) == len(forward) - 1
+        and isinstance(forward, list)
         and _indices(moved)
-        and all(index < len(forward) for index in moved)
-        and relation["removed_source_atom_indices"] == []
-        and relation["generated_derived_atom_indices"] == [],
-        "This context profile requires a complete retained-atom permutation",
+        and all(index < len(forward) for index in moved),
+        "Invalid atom map digest or moved membership",
     )
+    if lineage:
+        _validate_lineage(record)
+        _require(not moved, "This profile preserves retained coordinates")
+    else:
+        _require(
+            _indices(forward)
+            and forward
+            and max(forward) == len(forward) - 1
+            and relation["removed_source_atom_indices"] == []
+            and relation["generated_derived_atom_indices"] == [],
+            "This context profile requires a complete retained-atom permutation",
+        )
     observation = record["original_burial"]
     _fields(observation, _OBSERVATION_FIELDS, "original burial")
     _require(
@@ -153,7 +229,8 @@ def _validate_record(record):
         "Invalid saved burial identity",
     )
     _require(
-        record["derived_burial"] == _UNAVAILABLE and record["confidence"] is None,
+        record["derived_burial"] == _UNAVAILABLE
+        and (lineage or record["confidence"] is None),
         "Derivative burial and confidence require their own evaluation",
     )
     if (monomer := record["monomer"]) is not None:
@@ -207,6 +284,17 @@ def _members(context, size):
     return members
 
 
+def _atom_axis(msm, system, fields=_ATOM_FIELDS):
+    return _portable(
+        msm.get(
+            system,
+            element="atom",
+            output_type="dictionary",
+            **dict.fromkeys(fields, True),
+        )
+    )
+
+
 def _check_map(msm, systems, sizes, contexts, atom_map, relation):
     forward = atom_map["source_to_output_atom_indices"]
     _require(
@@ -226,17 +314,7 @@ def _check_map(msm, systems, sizes, contexts, atom_map, relation):
         "Atom map changes participant membership",
     )
 
-    def axis(system):
-        return _portable(
-            msm.get(
-                system,
-                element="atom",
-                output_type="dictionary",
-                **dict.fromkeys(_ATOM_FIELDS, True),
-            )
-        )
-
-    source_axes, derived_axes = map(axis, systems)
+    source_axes, derived_axes = (_atom_axis(msm, system) for system in systems)
     _require(
         all(
             axes[field] == atom_map.get(f"{side}_{field}s")
@@ -252,6 +330,182 @@ def _check_map(msm, systems, sizes, contexts, atom_map, relation):
         ),
         "Retained atom axes differ across the coordinate edit",
     )
+
+
+def _check_chemical_graph(msm, systems, contexts, chemical_projection):
+    graphs = []
+    atom_states = []
+    for system, context in zip(systems, contexts, strict=True):
+        _require(
+            msm.get(
+                system,
+                connectivity_completeness=True,
+                chemical_state=context["chemical_state_index"],
+            )
+            == "complete",
+            "Both carriers must have complete stored connectivity",
+        )
+        report = msm.physchem.get_chemical_readiness(
+            system,
+            structure_indices=[context["structure_index"]],
+            chemical_state="structure",
+        )
+        fields = report["fields"]
+        orders = fields["bond_order"]["values"]
+        _require(
+            orders is not None and all(order in (1, 2, 3) for order in orders),
+            "Both carriers must declare supported bond orders",
+        )
+        graphs.append(
+            {
+                (min(a, b), max(a, b), order)
+                for (a, b), order in zip(
+                    report["bonded_atom_pairs"], orders, strict=True
+                )
+            }
+        )
+        names = (
+            "formal_charge",
+            "n_implicit_hydrogens",
+            "n_explicit_hydrogens",
+            "n_unpaired_electrons",
+            "atom_is_aromatic",
+            "atom_stereochemistry",
+        )
+        _require(
+            all(fields[name]["status"] == "present" for name in names),
+            "Both carriers must declare the supported atom state",
+        )
+        atom_states.append([fields[name]["values"] for name in names])
+    original, derivative = graphs
+    _require(
+        {
+            (
+                min(chemical_projection[a], chemical_projection[b]),
+                max(chemical_projection[a], chemical_projection[b]),
+                order,
+            )
+            for a, b, order in original
+        }
+        == derivative,
+        "The replacement must preserve the declared bond graph and orders",
+    )
+    _require(
+        all(
+            list(source) == [target[index] for index in chemical_projection]
+            for source, target in zip(*atom_states, strict=True)
+        ),
+        "The replacement must preserve the declared atom state",
+    )
+    return derivative
+
+
+def _check_lineage(msm, systems, sizes, contexts, atom_map, relation, attachment):
+    forward, reverse = (
+        relation["source_to_derived_atom_indices"],
+        relation["derived_to_source_atom_indices"],
+    )
+    _require(
+        list(sizes) == [len(forward), len(reverse)]
+        and atom_map["source_to_output_atom_indices"] == forward
+        and atom_map["output_to_source_atom_indices"] == reverse,
+        "Owner map differs from the declared direct atom axes",
+    )
+    _require(
+        isinstance(attachment, Mapping)
+        and attachment.get("schema") == _ATTACHMENT_SCHEMA,
+        "Supply the typed MolSysMT terminal attachment report",
+    )
+    stages = atom_map.get("stages", [])
+    attachment_stages = _portable(msm.compose_atom_maps([attachment]))["stages"]
+    _require(
+        len(stages) == 2
+        and stages[0]["origin_schema"] == "molsysmt.atom_map@1"
+        and stages[1:] == attachment_stages,
+        "Owner map must compose the extraction and the supplied attachment",
+    )
+    history = systems[1].chemical_states.get_preparation_history()
+    _require(
+        any(
+            _digest(_portable(entry["report"])) == _digest(attachment)
+            for entry in history
+        ),
+        "Attachment report differs from the derivative preparation history",
+    )
+    (removed,) = relation["removed_source_atom_indices"]
+    (generated,) = relation["generated_derived_atom_indices"]
+    ((parent, attached),) = attachment_stages[0]["parent_atom_pairs"]
+    _require(
+        attached == generated
+        and reverse[parent] >= 0
+        and attachment["structure_indices"] == [contexts[1]["structure_index"]]
+        and attachment["source"]["chemical_state_index"]
+        == contexts[1]["chemical_state_index"],
+        "Attachment parent, frame or state differs from the derivative context",
+    )
+    identity_fields = (*_ATOM_FIELDS, "chain_id", "group_name")
+    original, derivative = (
+        _atom_axis(msm, system, identity_fields) for system in systems
+    )
+    _require(
+        all(
+            original[field][source] == derivative[field][target]
+            for source, target in enumerate(forward)
+            if target >= 0
+            for field in identity_fields
+        ),
+        "Retained atom identity differs across the mapped carriers",
+    )
+    _require(
+        original["atom_type"][removed] == derivative["atom_type"][generated] == "H"
+        and derivative["atom_id"][generated] not in original["atom_id"]
+        and attachment["generated_atom_ids"] == [derivative["atom_id"][generated]]
+        and all(
+            original[field][removed] == derivative[field][generated]
+            for field in identity_fields
+            if field != "atom_id"
+        )
+        and derivative["group_index"][parent] == derivative["group_index"][generated],
+        "Generated H identity or group differs from the declared replacement",
+    )
+    chemical_projection = list(forward)
+    chemical_projection[removed] = generated
+    source_members, derived_members = (
+        _members(context, size) for context, size in zip(contexts, sizes, strict=True)
+    )
+    _require(
+        tuple(source_members) == tuple(derived_members)
+        and all(
+            {chemical_projection[index] for index in members}
+            == set(derived_members[name])
+            for name, members in source_members.items()
+        )
+        and any(
+            parent in members and generated in members
+            for members in derived_members.values()
+        ),
+        "Replacement changes participant membership",
+    )
+    derivative_graph = _check_chemical_graph(
+        msm, systems, contexts, chemical_projection
+    )
+    _require(
+        {bond for bond in derivative_graph if generated in bond[:2]}
+        == {(min(parent, generated), max(parent, generated), 1)},
+        "Generated H has a conflicting covalent parent",
+    )
+    return [
+        {
+            "derived_atom_index": generated,
+            "source_atom_index": None,
+            "parent_derived_atom_index": parent,
+            "atom_id": derivative["atom_id"][generated],
+            "group_index": derivative["group_index"][generated],
+            "group_name": derivative["group_name"][generated],
+            "chain_id": derivative["chain_id"][generated],
+            "coordinate_evidence": attachment["coordinate_evidence"],
+        }
+    ]
 
 
 def _check_moved(msm, systems, contexts, relation):
@@ -270,14 +524,27 @@ def _check_moved(msm, systems, contexts, relation):
         np.isfinite(before).all() and np.isfinite(after).all(),
         "Nonfinite coordinates cannot establish moved membership",
     )
-    forward = relation["source_to_derived_atom_indices"]
+    forward = np.asarray(relation["source_to_derived_atom_indices"])
+    retained = np.flatnonzero(forward >= 0)
     # The retained cross-unit control uses this absolute storage tolerance.
-    changed = np.any(~np.isclose(before, after[forward], rtol=0, atol=1e-15), axis=1)
+    changed = np.any(
+        ~np.isclose(before[retained], after[forward[retained]], rtol=0, atol=1e-15),
+        axis=1,
+    )
     _require(
-        set(np.flatnonzero(changed).tolist())
-        == set(relation["moved_source_atom_indices"]),
+        set(retained[changed].tolist()) == set(relation["moved_source_atom_indices"]),
         "Moved atoms disagree with the two mapped coordinate frames",
     )
+    if relation["generated_derived_atom_indices"]:
+        _require(
+            np.allclose(
+                before[relation["removed_source_atom_indices"]],
+                after[relation["generated_derived_atom_indices"]],
+                rtol=0,
+                atol=1e-15,
+            ),
+            "Replacement H does not preserve the supplied fixture coordinate",
+        )
 
 
 def _check_burial(path, system, context, observation):
@@ -379,13 +646,16 @@ class InterfaceContext:
         burial_result_path,
         monomer_h5msm=None,
         monomer_evidence_path=None,
+        attachment_report_path=None,
+        original_confidence_path=None,
     ):
         """Validate supplied byte identities, owner axes and the saved burial context.
 
         Returns an immutable mapping of the verified contexts, relation and
-        observation availability. This profile covers changes in atom order
-        and coordinates with all atoms retained. Supply both monomer files
-        when the record includes the optional separate CIP observation.
+        observation availability. Version 1 covers changes in atom order and
+        coordinates with all atoms retained. Version 2 requires the attachment
+        and original-confidence files. Supply both monomer files when the
+        record includes the optional separate CIP observation.
         """
         from ._molsysmt import _load_molsysmt
 
@@ -393,6 +663,12 @@ class InterfaceContext:
         original, derivative = record["original"], record["derivative"]
         relation, observation = record["relation"], record["original_burial"]
         monomer = record["monomer"]
+        lineage = record["schema"] == _LINEAGE_SCHEMA
+        _require(
+            lineage == (attachment_report_path is not None)
+            and lineage == (original_confidence_path is not None),
+            "Version 2 requires the attachment and original-confidence files",
+        )
         _require(
             (monomer is not None) == (monomer_h5msm is not None)
             and (monomer is not None) == (monomer_evidence_path is not None),
@@ -415,6 +691,21 @@ class InterfaceContext:
                     ),
                 ]
             )
+        if lineage:
+            sources.extend(
+                [
+                    (
+                        Path(attachment_report_path),
+                        relation["attachment_report_sha256"],
+                        "attachment",
+                    ),
+                    (
+                        Path(original_confidence_path),
+                        record["confidence"]["original"]["sha256"],
+                        "original confidence",
+                    ),
+                ]
+            )
         for path, digest, name in sources:
             _require(_file_digest(path) == digest, f"SHA-256 mismatch for {name}")
 
@@ -431,9 +722,26 @@ class InterfaceContext:
                 (source_system, derived_system),
                 (source_size, derived_size),
             )
-            _check_map(
-                msm, systems, sizes, contexts, _owner_map(msm, sources[2][0]), relation
-            )
+            atom_map = _owner_map(msm, sources[2][0])
+            if lineage:
+                attachment = load_json(
+                    Path(attachment_report_path).read_text(encoding="utf-8")
+                )
+                generated = _check_lineage(
+                    msm, systems, sizes, contexts, atom_map, relation, attachment
+                )
+                confidence = load_json(
+                    Path(original_confidence_path).read_text(encoding="utf-8")
+                )
+                _fields(confidence, _CONFIDENCE_FIELDS, "original confidence file")
+                expected = dict(record["confidence"]["original"])
+                expected.pop("sha256")
+                _require(
+                    _digest(confidence) == _digest(expected),
+                    "Original confidence file differs from the declared observation",
+                )
+            else:
+                _check_map(msm, systems, sizes, contexts, atom_map, relation)
             _check_moved(msm, systems, contexts, relation)
             checked = _check_burial(sources[3][0], systems[0], original, observation)
             if monomer is not None:
@@ -457,6 +765,7 @@ class InterfaceContext:
                 "derived_burial": record["derived_burial"],
                 "monomer": monomer,
                 "confidence": record["confidence"],
+                **({"generated_atoms": generated} if lineage else {}),
                 "moved_derived_atom_indices": [
                     relation["source_to_derived_atom_indices"][index]
                     for index in relation["moved_source_atom_indices"]
@@ -478,6 +787,9 @@ def export_interface_context(
     monomer=None,
     monomer_h5msm=None,
     monomer_evidence_path=None,
+    schema_version=1,
+    attachment_report_path=None,
+    original_confidence_path=None,
 ):
     """Validate and export a finite original/derivative case for saved burial.
 
@@ -487,8 +799,24 @@ def export_interface_context(
     atom map file and the moved original atom indices. Optional monomer evidence
     supplies frame, state, atom index, CIP assignment and producer from the
     retained preparation record. File digests are computed from the supplied paths.
+
+    Opt in with `schema_version=2` for the single-H replacement profile.
+    It requires the terminal attachment report and original-confidence JSON.
+    The score file declares its record ID, provenance, original context, value
+    kind and ordered source-atom values.
     """
     from ._molsysmt import _load_molsysmt
+
+    _require(
+        type(schema_version) is int and schema_version in (1, 2),
+        "Unsupported schema version",
+    )
+    lineage = schema_version == 2
+    _require(
+        lineage == (attachment_report_path is not None)
+        and lineage == (original_confidence_path is not None),
+        "Version 2 requires the attachment and original-confidence files",
+    )
 
     def carrier(declaration, path):
         context = _portable(declaration)
@@ -528,24 +856,50 @@ def export_interface_context(
             "sha256": _file_digest(monomer_h5msm),
             "evidence_sha256": _file_digest(monomer_evidence_path),
         }
+    relation = {
+        "atom_map_sha256": _file_digest(atom_map_path),
+        "source_to_derived_atom_indices": atom_map["source_to_output_atom_indices"],
+        "moved_source_atom_indices": _portable(moved_source_atom_indices),
+        "removed_source_atom_indices": [],
+        "generated_derived_atom_indices": [],
+    }
+    confidence = None
+    if lineage:
+        relation.update(
+            attachment_report_sha256=_file_digest(attachment_report_path),
+            derived_to_source_atom_indices=atom_map["output_to_source_atom_indices"],
+            removed_source_atom_indices=[
+                source
+                for source, target in enumerate(
+                    atom_map["source_to_output_atom_indices"]
+                )
+                if target == -1
+            ],
+            generated_derived_atom_indices=atom_map["generated_output_atom_indices"],
+        )
+        original_confidence = load_json(
+            Path(original_confidence_path).read_text(encoding="utf-8")
+        )
+        _fields(original_confidence, _CONFIDENCE_FIELDS, "original confidence file")
+        confidence = {
+            "original": {
+                **original_confidence,
+                "sha256": _file_digest(original_confidence_path),
+            },
+            "derivative": _UNAVAILABLE,
+        }
     body = {
-        "schema": _SCHEMA,
+        "schema": _LINEAGE_SCHEMA if lineage else _SCHEMA,
         "original": carrier(original, original_h5msm),
         "derivative": carrier(derivative, derivative_h5msm),
-        "relation": {
-            "atom_map_sha256": _file_digest(atom_map_path),
-            "source_to_derived_atom_indices": atom_map["source_to_output_atom_indices"],
-            "moved_source_atom_indices": _portable(moved_source_atom_indices),
-            "removed_source_atom_indices": [],
-            "generated_derived_atom_indices": [],
-        },
+        "relation": relation,
         "original_burial": {
             **burial,
             "sha256": _file_digest(burial_result_path),
         },
         "derived_burial": _UNAVAILABLE,
         "monomer": monomer,
-        "confidence": None,
+        "confidence": confidence,
     }
     declaration = InterfaceContext({**body, "content_sha256": _digest(body)})
     declaration.validate(
@@ -555,5 +909,7 @@ def export_interface_context(
         burial_result_path=burial_result_path,
         monomer_h5msm=monomer_h5msm,
         monomer_evidence_path=monomer_evidence_path,
+        attachment_report_path=attachment_report_path,
+        original_confidence_path=original_confidence_path,
     )
     return declaration
