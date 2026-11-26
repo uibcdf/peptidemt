@@ -93,7 +93,9 @@ def example(tmp_path, monkeypatch):
 
     mock = SimpleNamespace(
         get=get,
-        compose_atom_maps=lambda maps: maps[0],
+        element=SimpleNamespace(
+            atom=SimpleNamespace(compose_atom_maps=lambda maps: maps[0])
+        ),
         convert=lambda item, **_: {"amino_acids_3:ALA": "A"}[item],
         chemical_states=SimpleNamespace(
             get_peptide_termini=lambda *_args, **_kwargs: termini

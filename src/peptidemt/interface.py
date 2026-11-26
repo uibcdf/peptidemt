@@ -60,6 +60,15 @@ def _file_digest(path):
         return hashlib.file_digest(stream, "sha256").hexdigest()
 
 
+def _save_interface_record(record, path, *, prefix):
+    path = Path(path)
+    with TemporaryDirectory(prefix=prefix, dir=path.parent) as stage:
+        temporary = Path(stage) / path.name
+        temporary.touch(mode=0o600, exist_ok=False)
+        temporary.write_text(_json(_portable(record)) + "\n", encoding="utf-8")
+        os.link(temporary, path)
+
+
 def _index(value):
     return type(value) is int and value >= 0
 
@@ -323,7 +332,7 @@ def _validate_record(record):
 
 
 def _carrier_projection(path, structure_index, chains, correspondence):
-    from ._molsysmt import _load_molsysmt
+    from ._molsysmt import _compose_atom_maps, _load_molsysmt
 
     path = Path(path)
     _require(path.suffix.lower() == ".h5msm", "Supply the explicit H5MSM carrier")
@@ -387,7 +396,7 @@ def _carrier_projection(path, structure_index, chains, correspondence):
                 )
             )
         )
-    normalized = _portable(msm.compose_atom_maps([correspondence["atom_map"]]))
+    normalized = _portable(_compose_atom_maps(msm, [correspondence["atom_map"]]))
     map_fields = (
         "source_to_output_atom_indices",
         "output_to_source_atom_indices",
@@ -476,12 +485,7 @@ class InterfaceInput:
 
     def save(self, path):
         """Save a complete JSON record while preserving any existing file."""
-        path = Path(path)
-        with TemporaryDirectory(prefix=".interface-input-", dir=path.parent) as stage:
-            temporary = Path(stage) / path.name
-            temporary.touch(mode=0o600, exist_ok=False)
-            temporary.write_text(_json(_portable(self.data)) + "\n", encoding="utf-8")
-            os.link(temporary, path)
+        _save_interface_record(self.data, path, prefix=".interface-input-")
 
     def validate_carrier(self, h5msm_path):
         """Check the explicitly paired file and its molecular axes through MolSysMT."""
