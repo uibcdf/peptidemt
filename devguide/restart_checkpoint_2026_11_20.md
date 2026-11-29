@@ -1,5 +1,7 @@
 # Restart checkpoint — Forgejo pause, 2026-11-20
 
+For current development, start with the [November 28 restart checkpoint](restart_checkpoint_2026_11_28.md).
+
 **Resumed on 2026-11-23.** The investigator directed resuming the local
 catalogue phase and approved migrating the Discussions material into
 `scientific_resources/`. The catalogue holds the curated cards, local indexes

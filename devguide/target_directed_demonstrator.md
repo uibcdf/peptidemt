@@ -1,5 +1,54 @@
 # Target-directed design demonstrator: active preparation
 
+**BindingMT consumer handoff, 2026-11-25.** The [case disposition](d52_bindingmt_consumer_case_disposition_2026_11_24.md)
+records the inputs, evidence and remaining export boundaries for the supplied
+and independently absent Site cases and Interface P1/P2/P3. P2 and P3
+are on Forgejo main and jointly accepted within their finite synthetic
+scopes. The first Interface P1 export and its fixed-frame comparison
+are jointly accepted at the verified PeptideMT producer commit on
+the private delivery branch. PeptideMT has received MolSysMT's
+receptor-only 1YCR carrier for geometry and correspondence. The
+[current receiving record](d52_bindingmt_consumer_case_disposition_2026_11_24.md#receptor-receiving-and-independent-first-p1-checks)
+contains the saved experimental C15 projection for K and the independent
+receptor read for N. The [effective K/N requests](d52_bindingmt_consumer_case_disposition_2026_11_24.md#effective-kn-requests-and-local-receiving)
+passed local export and relocated read with BindingMT's sequence-first API.
+N was constructed and read with access to K, C15 and the evaluation CIF
+blocked. The source and receiving handoff are in private Forgejo.
+BindingMT independently reproduced the packages and isolated N. The
+finite pre-provider exchange is jointly accepted.
+[K/N handoff](https://git.uibcdf.org/MolI/bindingmt/issues/43#issuecomment-11716) ·
+[K/N joint acceptance](https://git.uibcdf.org/MolI/bindingmt/issues/43#issuecomment-11738).
+[MolSysMT delivery in PeptideMT #15](https://git.uibcdf.org/MolI/peptidemt/issues/15#issuecomment-11512) ·
+[P3 joint decision](https://git.uibcdf.org/MolI/bindingmt/issues/44#issuecomment-11466) ·
+[P1 exchange proposal](https://git.uibcdf.org/MolI/bindingmt/issues/44#issuecomment-11477).
+
+The [second Interface P1 proposal](d52_bindingmt_consumer_case_disposition_2026_11_24.md#second-interface-p1-atom-lineage-and-confidence-proposal)
+defines a synthetic replacement of one alanine backbone H and
+original-only test confidence. A [local derivative preflight](d52_bindingmt_consumer_case_disposition_2026_11_24.md#technical-preflight-of-the-saved-synthetic-derivative)
+verifies complete stored connectivity, atom lineage and refusal of
+the original burial on the derivative. The
+[versioned exchange](d52_bindingmt_consumer_case_disposition_2026_11_24.md#public-export-for-the-confirmed-second-p1)
+has a published producer on a private delivery branch and a
+reproducible receiving package in local custody. BindingMT independently
+verified the published P1 producer. The [API transition record](d52_bindingmt_consumer_case_disposition_2026_11_24.md#second-p1-independent-receiving-and-molsysmt-api-transition)
+records the published compatibility revision and the independent replay
+of the second P1 with the relocated MolSysMT composer. The migrated
+synthetic exchange is jointly accepted.
+[P1 compatibility handoff](https://git.uibcdf.org/MolI/bindingmt/issues/44#issuecomment-11718) ·
+[Second P1 joint acceptance](https://git.uibcdf.org/MolI/bindingmt/issues/44#issuecomment-11740).
+
+BindingMT recorded these two acceptances and completed the agreed PeptideMT
+receiving scope for its 0.2.0 source milestone. Complete molecular
+preparation, provider translation and evaluation remain separate D52 work.
+[BindingMT milestone record](https://git.uibcdf.org/MolI/bindingmt/src/commit/7f870bfdaa0b2f8b1c7098b073c52774fb7d2bb9/devguide/releases/0.2.0_candidate.md#initial-profiles-accepted-for-the-source-milestone).
+
+The [local PeptideMT integration candidate](d52_bindingmt_consumer_case_disposition_2026_11_24.md#local-integration-candidate-for-peptidemt-main)
+combines the accepted K/N and Interface sources on the verified Forgejo main
+base. Focused validation passed. The investigator deferred the full suite and
+published the lightweight numeric tag `0.1.0` as a historical marker for
+the exact candidate tree.
+[PeptideMT checkpoint tag](https://git.uibcdf.org/MolI/peptidemt/src/tag/0.1.0).
+
 Current independent P4 priority, 2026-11-12: The investigator clarifies BindingMT is working on BindingSite/BindingInterface before providers and redirects PeptideMT to an independent front. The [first P4 experimental-eligibility review](mdm2_p4_experimental_eligibility_2026_11_12.md) starts the already planned source/assay gap ledger. Saved T1a fields distinguish the p53 17–28 competitor from the 15–29 immobilized tracer and the selected 17–29 structural analogue. No new molecular/assay cohort or independent benchmark is adopted. Provider work waits with BindingMT; existing C15/application and chemistry decisions are preserved. [Authority/source record](evidence/d52_p4_experimental_eligibility_2026_11_12.json). Full D52 remains incomplete.
 
 

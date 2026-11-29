@@ -6,6 +6,7 @@
 - ID: `cpp2vec`
 - Labels: `family:cpp`, `role:prediction`
 - Source snapshot: 2026-11-15 catalogue review
+- Classification readiness reviewed: 2026-11-26
 
 ## Scope
 
@@ -13,22 +14,40 @@ Word2Vec/ML CPP classification; distinct uptake and PMO-delivery tasks.
 
 ## Access, terms and evidence
 
-Apache-2.0 code and model directories/notebooks observed; no model bytes
-acquired or loaded. Original data/base-asset terms remain separate.
+Two versioned Zenodo deposits declare Apache-2.0. The 2025 evaluation
+notebook identifies the received Word2Vec and classifier pair. The later
+Word2Vec–PCA–SVM tutorial has an unresolved Git LFS
+payload. Model and dataset reuse require the applicable file-level provenance
+and terms. The review used ZIP metadata and selected source text.
 
-Previously inspected frozen sources and maintained review; new source metadata
-only where explicitly described. No full corpus/model acquisition.
+The 2025 pair and its matching source have since passed
+[passive receiving](../../cpp2vec_readiness_2026_11_26.md#authorized-passive-receiving).
+Static metadata identify the historical `C=1.0` SVC with scikit-learn 1.0.2.
+The [synthetic check](../../cpp2vec_readiness_2026_11_26.md#synthetic-contract-receiving)
+verifies the receiving contract with invented vectors and scores. The
+[load-only check](../../cpp2vec_readiness_2026_11_26.md#load-only-compatibility-check)
+receives both historical objects on Python 3.14 and preserves the SVC
+cross-version warning. The [first CPU pilot](../../cpp2vec_readiness_2026_11_26.md#executed-first-cpu-inference-pilot)
+verifies finite same-runtime technical parity and saved replay. The
+[installed adapter](../../cpp2vec_adapter_proposal_2026_11_26.md#installed-worker-parity)
+reproduces the saved features and both probability columns for the same
+three technical views. [D73](../../cpp2vec_experimental_acceptance_2026_11_27.md)
+accepts this exact route for local exploratory CPP scores. The approved
+eight-view BaggingCPP batch completed on the received CPU worker.
+Historical numerical equivalence remains open.
 
 ## Limitations
 
-Select one exact embedding/preprocessing/classifier chain. Separate CPP,
-conditional uptake and cargo-specific delivery; no current Python 3.14 or
-resource fit established.
+The received 2025 classifier has fitted class order `[0, 1]`. Its exact
+training exposure remains unknown. The later tutorial uses a different
+pipeline, whose fitted SVM and Python 3.14 execution remain unverified. CPP
+classification, uptake and cargo-specific delivery have distinct endpoints.
 
 ## Sources
 
 - [Primary implementation/documentation](https://github.com/SSvolou/CPP2Vec/tree/49c8f058ca6d8b95b1fc005ad7d38fda281ed3df)
 - [Original task/data Methods](https://doi.org/10.1371/journal.pcbi.1014118)
+- [Classification readiness review](../../cpp2vec_readiness_2026_11_26.md)
 - [Maintained PeptideMT review](../../cpp_ml_portfolio_review_2026_11_13.md)
 
 ## Related resources

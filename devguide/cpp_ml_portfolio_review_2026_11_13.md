@@ -145,6 +145,10 @@ before choosing any environment, acquisition or patch.
 
 ### GraphCPP
 
+**2026-11-26 follow-up.** The [documentary readiness review](graphcpp_readiness_2026_11_26.md)
+verifies the checkpoint mismatch and the dashboard cutoff, identifies a split
+count discrepancy and recommends reviewing CPP2Vec before a GraphCPP pilot.
+
 The [original study](https://doi.org/10.1111/bph.17388) describes graph-based CPP
 prediction. The [inspected source](https://github.com/attilaimre99/GraphCPP/tree/628c4fb9b9fc345f37bc2844ea2ed63efef6eea8)
 offers explicit [CPU prediction dependencies](https://github.com/attilaimre99/GraphCPP/blob/628c4fb9b9fc345f37bc2844ea2ed63efef6eea8/predict.yml)

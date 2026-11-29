@@ -7,6 +7,16 @@ Status: **investigator-directed resource review delivered for discussion**,
 [D72 completed C1 case](cpp_C1_2026_11_15.md) ·
 [CPP provider portfolio](cpp_ml_portfolio_review_2026_11_13.md).
 
+**2026-11-26 follow-up.** The [Sanders panel review](cpp_sanders_assay_panel_2026_11_26.md)
+verifies the CellPPD negative list against Table 8, finds its 34 strings in
+two deposited CPP2Vec corpora and proposes six specimens from the paper's
+matched validation assay for descriptive comparison.
+
+The [second-panel source review](cpp_second_panel_review_2026_11_26.md)
+traces the historical transportan negatives back to the original assay with
+separate 0 °C and 37 °C readings. It also reviews two alternatives at 37 °C
+and the evidence needed for a follow-up panel.
+
 The investigators support comparison with experimental negatives, but request
 this data-resource investigation **before any further LightCPPgen/PerseuCPP
 tests**. Future incorporation of important literature datasets and improvement
@@ -86,7 +96,9 @@ chemistry to turn every record into a supported complete-molecule prediction.
 
 The repository declares MIT, and received metadata for
 [Zenodo 20065423](https://doi.org/10.5281/zenodo.20065423) declares `mit-license`.
-Only record/file metadata is read; the archived ZIP is not downloaded or verified.
+The November 15 review read only record and file metadata. The
+[later distribution check](peptide_evidence_snapshot_refresh_proposal_2026_11_24.md#cppsite3-distribution-check)
+verified the archived license and the byte-identical main CSV.
 The older author-namespace repository URL redirects to the same repository
 identity, not another independent dataset. [CPPsite2's original
 record](https://doi.org/10.1093/nar/gkv1266) remains useful for ancestry and source

@@ -1,7 +1,11 @@
 # PeptideMT design guide
 
+**Resume at the [November 28 restart checkpoint](restart_checkpoint_2026_11_28.md).**
+It records the received source, completed pilots and the next CPP,
+data-distribution and BindingMT work.
+
 **Local scientific catalogue.** The investigators approved migrating the
-Discussions material into `scientific_resources/`. The index links 123 resource
+Discussions material into `scientific_resources/`. The index links resource
 cards, reading leads and the provenance map. The November 20 checkpoint records
 the source baseline and custody. [Scientific catalogue](scientific_resources/README.md) ·
 [Forgejo restart checkpoint](restart_checkpoint_2026_11_20.md).
@@ -9,7 +13,7 @@ the source baseline and custody. [Scientific catalogue](scientific_resources/REA
 [Issue tracking](ISSUE_TRACKING.md) records the internal tracker,
 GitHub issue mappings and recovery status.
 
-Updated: **2026-11-23**. This is the maintained design source of truth.
+Updated: **2026-11-28**. This is the maintained design source of truth.
 It supports scientific discussion rather than replacing it with a completed
 specification. The bounded W1 core is implemented; one installed Macrel CPU
 bundle is accepted for exploratory assessment/ranking under D37, with its
@@ -18,6 +22,60 @@ recorded scientific limits and exact execution evidence retained. The provisiona
 
 ## Reading path
 
+**Peptide evidence database — 2026-11-24.** The investigator agrees to a first
+release focused on source records, annotations and experimental observations.
+Saved predictions belong to a later phase. The [proposed query contract](peptide_evidence_database_proposal_2026_11_24.md)
+uses penetratin and Hydraganan-2 to test sequence matching, specimen identity,
+assay context and provenance. The [proposed five-record pilot](peptide_evidence_database_proposal_2026_11_24.md#proposed-pilot-sources-and-retention)
+has verified source versions, a bounded local retention plan and a CPPsite3
+sequence/name conflict to test. The [pilot contract](peptide_evidence_pilot_contract_2026_11_24.md)
+proposes offline import of curated records, snapshot coverage and both
+query responses for review. Its developer prototype has synthetic import
+and lookup evidence. The [five-record mapping review](peptide_evidence_pilot_contract_2026_11_24.md#five-record-mapping-review)
+checks the source fields. [Finite real receiving](peptide_evidence_pilot_contract_2026_11_24.md#finite-real-receiving)
+verifies both queries and exact replay from one local snapshot.
+The [full CPPsite3 source audit](cppsite3_full_source_import_proposal_2026_11_24.md)
+accounts for all 6,788 records and proposes the next import contract, with
+4,857 indexable rows and 1,931 preserved raw notations without a literal key.
+The [SQLite prototype receiving](cppsite3_full_source_import_proposal_2026_11_24.md#sqlite-prototype-receiving)
+verifies those dispositions, 160 ordered penetratin hits and exact replay.
+The [multi-source SQLite pilot](peptide_evidence_multisource_contract_2026_11_24.md#local-sqlite-receiving)
+receives 6,791 records from CPPsite3, Wender and HydrAMP, verifies source
+selection and coverage and replays both queries from a copied snapshot.
+The [installed public reader](peptide_evidence_public_api_proposal_2026_11_24.md#installed-reader-receiving)
+replays seven pilot queries and the unindexed locator from a copied snapshot.
+The [snapshot refresh pilot](peptide_evidence_snapshot_refresh_proposal_2026_11_24.md#local-receiving)
+compares two invented versions, verifies the results through the installed
+reader and installs the candidate alongside the verified baseline.
+The [offline reconstruction](peptide_evidence_multisource_contract_2026_11_24.md#offline-reconstruction-from-retained-inputs)
+rebuilds the two intermediate artifacts and the exact combined database from
+the reviewed mapping and retained source files. The isolated installed reader
+reproduces seven queries and the unindexed locator from the rebuilt copy.
+The [first real-source candidate review](peptide_evidence_snapshot_refresh_proposal_2026_11_24.md#first-real-source-candidate-review)
+verifies that the Zenodo CPPsite3 CSV is an alternate copy of the frozen
+source. The [historical replay](peptide_evidence_snapshot_refresh_proposal_2026_11_24.md#local-historical-replay)
+compares six selected CPPsite 2.0 records with CPPsite3. The installed
+reader verifies both scopes and preserves all three fixed observations.
+The [local reader integration candidate](peptide_evidence_public_api_proposal_2026_11_24.md#local-integration-candidate-on-forgejo-main)
+contains the verified reader, documentation and invented-data tests.
+The [full documentation comparison](peptide_evidence_public_api_proposal_2026_11_24.md#full-documentation-comparison)
+confirms six doctests and the same seven HTML warnings on the candidate
+and Forgejo main.
+The [combined local branch](peptide_evidence_public_api_proposal_2026_11_24.md#local-integration-with-the-accepted-d52-work)
+adds the verified reader to the accepted D52 work and records its focused
+checks and one saved-snapshot query.
+The [strict documentation repair](peptide_evidence_public_api_proposal_2026_11_24.md#strict-documentation-repair)
+passes HTML and doctests without warnings.
+The [distribution assessment](peptide_evidence_distribution.md) records
+the source-specific reuse terms and the custody of the combined snapshot.
+A [CPPsite3 v1 candidate](peptide_evidence_distribution.md#cppsite3-v1-snapshot-for-distribution-review)
+contains the verified native catalogue and original MIT notice for review.
+The [independent rebuild and bundle check](peptide_evidence_distribution.md#offline-rebuild-and-bundle-receiving)
+reproduce the archive-derived snapshot and verify retrieval from a portable ZIP.
+The [recipient check](peptide_evidence_distribution.md#recipient-check-with-the-installed-reader)
+executes the documented file verification and query outside the development
+checkout with the installed reader.
+
 **Catalogue migration.** Local reconciliation maps 50 historical threads and
 three comments to the maintained catalogue. Final GitHub readback remains
 pending. Database design and further predictor work retain their own discussion
@@ -25,6 +83,119 @@ and review. [Migration provenance](scientific_resources/provenance.md) ·
 [Access and backup review](catalogue_access_review_2026_11_15.md).
 
 **Current proposal assessment — 2026-11-15:** The [catalogue/data/portfolio assessment](cpp_catalogue_data_portfolio_proposal_2026_11_15.md) supports extending the existing Discussions catalogue, designing an optional multi-family peptide evidence index, and investigating four to six additional complementary CPP predictors. It recommends GraphCPP/CPP2Vec readiness first and preserves chemistry/context, source lineage and native outputs. These are recommendations for discussion: no database/API design, named model admission, implementation, publication or new execution is adopted. C1 and its spent ledger remain unchanged.
+
+**GraphCPP readiness — 2026-11-26.** The [documentary audit](graphcpp_readiness_2026_11_26.md)
+records the checkpoint, cutoff and split discrepancies. It recommends review
+of one CPP2Vec classification pipeline while the GraphCPP pilot awaits an
+executable model identity, score contract and reuse terms.
+
+**CPP2Vec classification readiness — 2026-11-26.** The [documentary audit](cpp2vec_readiness_2026_11_26.md)
+identifies the versioned 2025 Word2Vec/classifier route for proposed passive
+receiving. The later tutorial has a separate PCA and an unresolved SVM payload.
+
+**CPP2Vec passive receiving — 2026-11-26.** The [received historical pair](cpp2vec_readiness_2026_11_26.md#authorized-passive-receiving)
+has verified hashes and matching source. Its static SVC metadata identify
+`C=1.0`, distinct from the final paper's `C=5.0` selection.
+
+**CPP2Vec synthetic contract — 2026-11-26.** The [completed check](cpp2vec_readiness_2026_11_26.md#synthetic-contract-receiving)
+verifies feature order, batch shape, class-column mapping, partial refusal
+and saved replay with invented data. It also reproduces the historical
+single-row shape loss. The [later load-only check](cpp2vec_readiness_2026_11_26.md#load-only-compatibility-check)
+verifies both historical model objects on Python 3.14, including the SVC
+class order and its scikit-learn version warning. The [executed first CPU pilot](cpp2vec_readiness_2026_11_26.md#executed-first-cpu-inference-pilot)
+matches the historical helper and the configured assessment exactly for
+three technical inputs in the same Python 3.14 worker. Its two-load and
+six-row allowance is spent. Engine-free replay passed.
+The [optional CPU adapter](cpp2vec_adapter_proposal_2026_11_26.md#model-free-implementation-received)
+has passed source and artificial installed-layout controls. The
+[installed numerical worker](cpp2vec_adapter_proposal_2026_11_26.md#installed-worker-parity)
+matched the saved features and both probability columns exactly on the same
+three views. Its separate two-load, three-row allowance is spent. Engine-free
+replay retained the version warning in stderr. The subsequent structured
+warning fix passed model-free checks.
+
+**CPP2Vec scientific-use proposal — 2026-11-26.** The [experimental-use review](cpp2vec_scientific_use_review_2026_11_26.md)
+recommends the exact May 2025 `C=1.0` pair as an optional source of exploratory
+sequence-level CPP scores. It records the limits on publication metrics, model
+exposure, score calibration and chemistry.
+
+**D73 CPP2Vec admission and BaggingCPP extension — 2026-11-27.**
+The investigator [accepts the exact May 2025 pair for exploratory CPP scores](cpp2vec_experimental_acceptance_2026_11_27.md).
+The approved batch completes two loads and eight rows. CPP2Vec agrees
+with both primary angiotensin I assay directions and reverses both
+secondary cortistatin directions. Exact re-reading compares all three
+saved assessments with zero new calls. The case ledger is closed.
+
+**Milech CPP cargo-delivery panel reviewed — 2026-11-27.** The [catalogue
+record](scientific_resources/datasets/milech-see.md) verifies twelve
+N-terminal fragments and distinguishes the split-GFP cargo-delivery
+endpoint from standalone peptide classification. All eleven conventional
+CPP fragments have source matches within two edits. Only the peptide
+negative check has no hit. Independent classifier validation remains open.
+
+**Matched CPP uptake source review — 2026-11-27.** The [Chu
+catalogue card](scientific_resources/datasets/chu-u2os.md) verifies the
+transcribed intensity pairs and reports fourteen same-linker cores without
+a reference hit. The [five-view U2OS proposal](cpp_matched_uptake_review_2026_11_27.md)
+compares higher and lower fluorescence at one condition. It documents
+a separate measured negative check with a conflicting GenSet label.
+The source review used zero model calls.
+
+**Chu U2OS CPP pilot completed — 2026-11-28.** The [executed
+case](cpp_chu_u2os_pilot_2026_11_28.md) scores five views once per accepted
+method. CPP2Vec agrees with five of six declared fluorescence contrasts,
+PerseuCPP with two and LightCPPgen with one. Exact engine-free replay
+passes. The fifteen-row case ledger is closed.
+
+**Primary CPP negative lineage — 2026-11-28.** The [Stalmans source record](scientific_resources/datasets/stalmans-cp-response.md)
+maps five negative-labelled rows to the same γ-secretase study and
+documents two candidate within-protein contrasts without inspected
+source hits. Primary assay verification remains pending.
+
+**CPP experimental assay panel — 2026-11-26.** The [Sanders panel review](cpp_sanders_assay_panel_2026_11_26.md)
+identifies six numbered specimens with five positive and one negative outcome
+in the same microscopy assay. Two of the corresponding sequence views occur
+in CPP2Vec v2 GenSet. The 34 older CellPPD Sanders negatives match the original
+Table 8 and occur in both CPP2Vec source corpora reviewed. The six-view
+descriptive comparison is proposed for review.
+
+**Sanders CPP pilot completed — 2026-11-26.** In the [executed six-view comparison](cpp_sanders_pilot_2026_11_26.md),
+both accepted classifiers assign four positives a higher score than Peptide-5
+and assign the remaining positive, Peptide-6, a lower score. Three artifact
+loads, twelve CPP rows and two conditional efficiency rows completed. Exact
+engine-free replay passed. The matched-assay comparison is descriptive.
+
+**Second CPP panel source review — 2026-11-26.** The [review](cpp_second_panel_review_2026_11_26.md)
+documents the Soomets transportan series as a candidate retrospective control
+with three negative readings at 0 °C and ambiguous readings for the same
+specimens at 37 °C. It records exact predictor-source overlaps and identifies
+Kohl and Ramaker as leads for distinct follow-up questions at 37 °C. The next
+live case remains open.
+
+**CPP assay identity follow-up — 2026-11-26.** The [source and overlap audit](cpp_second_panel_identity_followup_2026_11_26.md)
+verifies five Gronewold peptide cores with matched HeLa observations at
+37 °C. The three undetected controls at 1 µM are reported in prose. All five
+cores carry positive labels in CPP2Vec v2 GenSet. This is a proposed
+retrospective control. Kohl's exact TX2 and TX3 identities remain unresolved.
+
+**Ramaker CPP uptake source received — 2026-11-26.** The [catalogue record](scientific_resources/datasets/ramaker.md)
+verifies all 474 sequence identities and both fluorescence measurements
+per conjugate from Table TS1. A conservative screen against the three
+method reference groups leaves eight low-signal cores and zero high-signal
+cores. The source is available for retrospective assay comparisons.
+
+**BaggingCPP HeLa panel reviewed — 2026-11-26.** The [catalogue
+record](scientific_resources/datasets/baggingcpp-hela.md) documents eight
+selected candidates and four measured controls at two concentrations.
+The stricter source screen flags the cortistatin fragment and the known
+CPP controls. A proposed descriptive comparison pairs the author-detected
+angiotensin I row with two below-control candidates.
+
+**BaggingCPP pilot completed — 2026-11-27.** In the [eight-candidate case](cpp_baggingcpp_pilot_2026_11_27.md),
+PerseuCPP agrees with both primary assay directions and LightCPPgen with
+one. PerseuCPP assigns category `0` to all eight views. Three artifact
+loads and sixteen CPP sequence rows completed, with zero conditional
+efficiency evaluations and exact saved replay.
 
 **Current CPP data-resource review — 2026-11-15:** The [CPP dataset resource review](cpp_dataset_resources_2026_11_15.md) is delivered before further LightCPPgen/PerseuCPP tests. CPPsite3 supplies positive/context evidence; historical negative releases require assay/chemistry and exposure review. Passive source checks find 43 distinct negative strings from 93 rows, known training overlap and one unresolved LightCPP independent target/header conflict. No cohort, benchmark, new inference, calibration or training is adopted; completed C1 and its spent ledger remain unchanged.
 
@@ -97,6 +268,28 @@ D59 completes [first real LightCPPgen output receiving](lightcpp_first_real_rece
 **Earlier consumer direction and ownership:** The investigator directs proceeding with the proposed consumer direction and reaffirms that HADDOCK3/Boltz-2 integration belongs to BindingMT. PeptideMT prioritizes reviewed collective regional HADDOCK guidance and native Boltz pocket conditioning without additional forced-pocket steering, with their different information disclosed. This accepts the consumer design direction, not a completed numerical profile, provider implementation or execution. BindingMT owns translation/adapters and public operation delivery; MolSysMT owns preparation/maps. P1 remains partial. [Direction record](evidence/d52_mdm2_k_application_direction_2026_11_12.json). The next independent PeptideMT discussion is receptor structural/template information and flexibility. Original receipts, historical custody and owner work remain unchanged.
 
 **Earlier P1-B application discussion:** The [native application review](mdm2_k_site_provider_translation_2026_11_12.md#native-translation-review-concrete-choices--2026-11-12) compares collective regional and conventional active-list HADDOCK options with native Boltz conditioning/steering. Static source inspection confirms per-active AIR generation, refusal of two passive-only partners, and Boltz distance/label conditioning even with force disabled. C15 remains the accepted annotation; application meanings, additional priors and numerical parameters remain proposed. Existing BindingMT #109/#110/#111 retain ownership; no provider implementation or execution is received. [Review record](evidence/d52_mdm2_k_native_site_review_2026_11_12.json).
+
+**BindingMT consumer handoff — 2026-11-25.** The [case disposition](d52_bindingmt_consumer_case_disposition_2026_11_24.md)
+addresses [PeptideMT #15](https://git.uibcdf.org/MolI/peptidemt/issues/15).
+The C15 source addresses and saved 1YCR and artificial lineage evidence
+were verified. The [synthetic P2 export](d52_bindingmt_p2_export_proposal_2026_11_24.md#independent-receiving-and-forgejo-handoff)
+is jointly accepted for the three verified synthetic pairs. The next-case
+[assessment](d52_bindingmt_consumer_case_disposition_2026_11_24.md#follow-up-after-joint-p2-acceptance)
+proposes a finite P3 reporting case. The [P3 input and calculation proposal](d52_bindingmt_consumer_case_disposition_2026_11_24.md#p3-pilot-input-and-numerical-receiving-proposal)
+checks a retained coordinate seed and chemical reference. It specifies the
+two atom populations, the saved owner result and the expected reporting
+partition. The [prepared pair](d52_bindingmt_consumer_case_disposition_2026_11_24.md#prepared-p3-pair-and-public-call-review)
+passes MolSysMT's template and saved readback checks. The [local P3 reference and replay](d52_bindingmt_consumer_case_disposition_2026_11_24.md#p3-reference-calculation-and-saved-reporting)
+verify both reporting views through the public PeptideMT call with
+recalculation blocked. [BindingMT's independent receiving](d52_bindingmt_consumer_case_disposition_2026_11_24.md#p3-independent-receiving-and-local-delivery-candidate)
+verified both saved calculations and the exact P3 source. P2 and P3 are
+published on Forgejo main, with [joint acceptance for P3](d52_bindingmt_consumer_case_disposition_2026_11_24.md#joint-p3-acceptance)
+on the saved BindingMT reference. The [November 25 receiving update](d52_bindingmt_consumer_case_disposition_2026_11_24.md#receptor-receiving-and-independent-first-p1-checks)
+records joint acceptance of the first P1 export and its fixed-frame
+comparison, and PeptideMT's receipt of MolSysMT's receptor-only 1YCR
+carrier. K has a saved regional projection with complete membership
+coverage. N has a separately checked receptor-only input. Both
+effective request exports remain pending.
 
 **Current P1-B: C15 annotation accepted:** The investigator directs proceeding with the recommended C15 annotation for K. [C15 and its explicit literature/1YCR ancestry](mdm2_k_site_proposal_2026_11_12.md) are now accepted on author chain A, including Gln72. C14 remains proposal history. This adopts a candidate receptor region, not fifteen mandatory contacts, a provider restraint or execution. [Provider-application options](mdm2_k_site_provider_translation_2026_11_12.md) identify stronger native semantics and the finite mapping/parameter decisions still open. P1-B application and the rest of P1 remain partial; N excludes C15/derived localization and both tests reserve reference peptide geometry for evaluation. [Authority/status record](evidence/d52_mdm2_k_C15_adoption_2026_11_12.json).
 

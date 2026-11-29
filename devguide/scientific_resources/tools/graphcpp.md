@@ -6,6 +6,7 @@
 - ID: `graphcpp`
 - Labels: `family:cpp`, `role:prediction`
 - Source snapshot: 2026-11-15 catalogue review
+- Readiness reviewed: 2026-11-26
 
 ## Scope
 
@@ -22,13 +23,16 @@ only where explicitly described. No full corpus/model acquisition.
 
 ## Limitations
 
-Resolve dashboard/checkpoint mismatch, native score-versus-sigmoid threshold
-semantics, trained chemistry and exact environment/terms. A graph input is not
-general modified-peptide validation.
+The frozen dashboard requests a different checkpoint from the one listed in
+its source tree and applies its cutoff on the raw score. A technical pilot is
+deferred pending a reproducible checkpoint, score contract and reuse terms.
+The graph route's applicability to modified peptides also requires evidence.
 
 ## Sources
 
 - [Primary implementation/documentation](https://github.com/attilaimre99/GraphCPP/tree/628c4fb9b9fc345f37bc2844ea2ed63efef6eea8)
+- [Original GraphCPP study](https://doi.org/10.1111/bph.17388)
+- [Documentary readiness review](../../graphcpp_readiness_2026_11_26.md)
 - [Maintained PeptideMT review](../../cpp_ml_portfolio_review_2026_11_13.md)
 
 ## Related resources

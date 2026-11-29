@@ -15,10 +15,12 @@ This index continues the navigation of [GitHub Discussions #12](https://github.c
 | [AMPSphere metagenomic AMP candidate resource](ampsphere.md) | `family:amp` | Sealed inventory |
 | [APD antimicrobial peptide database](apd.md) | `family:amp` | Sealed inventory |
 | [ARCADIAMP published preparation and splits](arcadiamp-data.md) | `family:amp` | Sealed inventory |
+| [BaggingCPP HeLa experimental panel](baggingcpp-hela.md) | `family:cpp` | Local source review |
 | [BioEmu molecular-dynamics training deposits](bioemu-data.md) | — | Sealed inventory |
 | [BOND-PEP deposited data and embeddings](bond-data.md) | — | Sealed inventory |
 | [CellPPD classification and high/low-uptake datasets](cellppd-sets.md) | `family:cpp` | [#62](../provenance.md#github-discussions-62) |
 | [CellPPD-Mod modified-peptide datasets](cellppdmod-data.md) | `family:cpp` | Sealed inventory |
+| [Chu et al. U2OS peptide fluorescence screen](chu-u2os.md) | `family:cpp` | Local source review |
 | [CPP Knowledge Graph](cppkg.md) | `family:cpp` | Sealed inventory |
 | [CPP1708 / GraphCPP molecular dataset](cpp1708.md) | `family:cpp` | Sealed inventory |
 | [CPP2Vec-GenSet and task-specific data collections](cpp2vec-data.md) | `family:cpp` | Sealed inventory |
@@ -35,6 +37,7 @@ This index continues the navigation of [GitHub Discussions #12](https://github.c
 | [Hällbrink 2005 CPP benchmark release](hallbrink.md) | `family:cpp` | [#66](../provenance.md#github-discussions-66) |
 | [KELM CPP benchmark lineage](kelm.md) | `family:cpp` | [#70](../provenance.md#github-discussions-70) |
 | [Macrel training and publication benchmarks](macrel-data.md) | `family:amp` | Sealed inventory |
+| [Milech et al. split-GFP cytosolic cargo delivery panel](milech-see.md) | `family:cpp` | Local source receiving |
 | [MLCPP2.0 layer-specific training and evaluation data](mlcpp-data.md) | `family:cpp` | [#67](../provenance.md#github-discussions-67) |
 | [OmegAMP generative, embedding and activity data](omegamp-data.md) | `family:amp` | Sealed inventory |
 | [PepBDB peptide–protein structural collection](pepbdb.md) | — | Sealed inventory |
@@ -50,9 +53,11 @@ This index continues the navigation of [GitHub Discussions #12](https://github.c
 | [Propedia peptide–protein interaction collections](propedia.md) | — | Sealed inventory |
 | [ProPepBA reported peptide–protein affinity data](propepba.md) | — | Sealed inventory |
 | [Protein Data Bank structural archive](pdb.md) | — | Sealed inventory |
+| [Ramaker et al. HeLa FAM-conjugate uptake data](ramaker.md) | `family:cpp` | Local source review |
 | [SAbDab structural antibody data](sabdab.md) | — | Sealed inventory |
 | [Sanders 2011b experimental-negative compilation](sanders.md) | `family:cpp` | [#63](../provenance.md#github-discussions-63) |
 | [SATPdb therapeutic peptide annotations](satpdb.md) | — | Sealed inventory |
+| [Stalmans et al. CP-response compilation and negative lineage](stalmans-cp-response.md) | `family:cpp` | Local source review |
 | [TPDB task-specific peptide benchmarks](tpdb.md) | `family:cpp` | Sealed inventory |
 | [UniProt / SwissProt sequence background](uniprot.md) | — | Sealed inventory |
 | [Xiao 2025 multifunctional therapeutic peptide dataset](xiao-data.md) | — | Sealed inventory |

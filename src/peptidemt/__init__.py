@@ -41,6 +41,8 @@ __all__ = [
     "AssessmentLimits",
     "PythonAssessmentExecution",
     "PerseuCPPBundle",
+    "CPP2VecBundle",
+    "cpp2vec_method",
     "LightCPPBundle",
     "lightcpp_method",
     "AssessmentProfile",
@@ -105,6 +107,10 @@ def __getattr__(name):
         from .perseucpp import PerseuCPPBundle
 
         return PerseuCPPBundle
+    if name in ("CPP2VecBundle", "cpp2vec_method"):
+        from . import cpp2vec
+
+        return getattr(cpp2vec, name)
     # Core imports and saved replay do not even initialize the optional route.
     if name in ("MacrelLimits", "assess_macrel"):
         from .macrel import MacrelLimits, assess_macrel

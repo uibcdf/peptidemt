@@ -9,6 +9,7 @@ assessment. The {ref}`public-api` documents the actual development API.
 :maxdepth: 2
 
 quickstart
+peptide_evidence
 common_assessments
 assessment_execution
 perseucpp_receiving

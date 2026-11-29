@@ -20,6 +20,21 @@ When a concrete change is needed, open the owning issue first and create its rep
 using the local [reporting protocol](reporting_protocol.md). Link that issue here.
 Do not add unused runtime dependencies to fill this worksheet.
 
+## CPP2Vec historical classification route
+
+The [optional CPU adapter](cpp2vec_adapter_proposal_2026_11_26.md#model-free-implementation-received)
+uses the explicitly selected worker and exact May 2025 source/model
+identities. Core imports and detached assessment replay need no CPP2Vec
+engine. Gensim is a soft dependency guarded in the worker, with installer
+hints disabled. The [installed-worker qualification](cpp2vec_adapter_proposal_2026_11_26.md#installed-worker-parity)
+passed identity refusal, exact same-runtime comparison of features and both
+probability columns, and fresh engine-free replay. The spent allowance covers
+two original-artifact loads and one three-row batch. The historical SVC version
+warning remains in the recorded stderr. The structured warning correction
+has model-free evidence. The [scientific-use review](cpp2vec_scientific_use_review_2026_11_26.md)
+proposes narrow experimental admission for this exact route and awaits the
+investigator's decision.
+
 ## Current D71 accepted PerseuCPP boundary — 2026-11-15
 
 D71 [accepts the exact received PerseuCPP resource for experimental CPP supporting evidence](perseucpp_experimental_acceptance_2026_11_15.md), with conditional efficiency retained as an auxiliary unvalidated hypothesis. Native stages/fields/thresholds and chemistry unknowns remain unchanged; efficiency supplies no primary eligibility gate or optimization objective. Published accuracy, calibrated uptake/delivery, full chemistry and historical equivalence are not accepted. No new model run, selector, environment or publication is commissioned. The [static provenance continuation](perseucpp_provenance_review_2026_11_15.md) matches all 546 classifier feature names/order across artifact, source and repository importance table; the paper's 522-feature variant and assay mapping remain unresolved. Repository metric files are distinct source claims. Two bounded supplementary-download attempts time out, with both receipts retained. Further case preparation retains concrete scientific questions and fresh bounded ledgers under D49. Acceptance is a scientific use condition for exact already received resources, not another environment, public installer, platform support claim or model execution.

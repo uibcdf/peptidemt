@@ -81,8 +81,10 @@ Family view for `cpp`. Historical navigation [GitHub Discussions #11](https://gi
 
 ### Data and benchmarks
 
+- [BaggingCPP HeLa experimental panel](datasets/baggingcpp-hela.md)
 - [CellPPD classification and high/low-uptake datasets](datasets/cellppd-sets.md)
 - [CellPPD-Mod modified-peptide datasets](datasets/cellppdmod-data.md)
+- [Chu et al. U2OS peptide fluorescence screen](datasets/chu-u2os.md)
 - [CPP Knowledge Graph](datasets/cppkg.md)
 - [CPP1708 / GraphCPP molecular dataset](datasets/cpp1708.md)
 - [CPP2Vec-GenSet and task-specific data collections](datasets/cpp2vec-data.md)
@@ -93,8 +95,11 @@ Family view for `cpp`. Historical navigation [GitHub Discussions #11](https://gi
 - [Hansen 2008 CPP benchmark release](datasets/hansen.md)
 - [Hällbrink 2005 CPP benchmark release](datasets/hallbrink.md)
 - [KELM CPP benchmark lineage](datasets/kelm.md)
+- [Milech et al. split-GFP cytosolic cargo delivery panel](datasets/milech-see.md)
 - [MLCPP2.0 layer-specific training and evaluation data](datasets/mlcpp-data.md)
 - [PeptiVerse / PepLand task data](datasets/peptiverse.md)
 - [PerseuCPP published training and validation collections](datasets/perseu-data.md)
+- [Ramaker et al. HeLa FAM-conjugate uptake data](datasets/ramaker.md)
 - [Sanders 2011b experimental-negative compilation](datasets/sanders.md)
+- [Stalmans et al. CP-response compilation and negative lineage](datasets/stalmans-cp-response.md)
 - [TPDB task-specific peptide benchmarks](datasets/tpdb.md)

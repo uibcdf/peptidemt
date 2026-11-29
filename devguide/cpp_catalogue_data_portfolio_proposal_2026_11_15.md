@@ -52,6 +52,10 @@ No Discussions write or fresh remote completeness count occurs in this review.
 
 ## 2. Searchable peptide evidence resource
 
+The [November 24 query proposal](peptide_evidence_database_proposal_2026_11_24.md)
+records the agreed first-release scope and two worked responses for review.
+The assessment below retains its original design reasoning.
+
 **Recommendation: useful product capability; design a small optional evidence
 index first.** A sequence query should retrieve source memberships and reported
 observations across families. It must not imply one authoritative property row
@@ -148,6 +152,18 @@ Python 3.14 operator is not evidence that every external model already supports
 that minor. No framework or GPU fit is inferred here.
 
 ## Order proposed for discussion
+
+**2026-11-26 follow-up.** The [GraphCPP audit](graphcpp_readiness_2026_11_26.md)
+defers a technical pilot pending checkpoint identity, score semantics and
+terms. The [CPP2Vec audit](cpp2vec_readiness_2026_11_26.md) proposes passive
+receiving for the historical classification pair from one versioned deposit.
+Its later tutorial and other tasks remain separate.
+
+The historical CPP2Vec classification pair subsequently passed
+[finite CPU transport and replay](cpp2vec_readiness_2026_11_26.md#executed-first-cpu-inference-pilot).
+The [optional adapter proposal](cpp2vec_adapter_proposal_2026_11_26.md)
+defines a model-free integration candidate and keeps installed-worker parity
+and scientific use open for review.
 
 First reconcile the existing resource inventory with the reviewed database and
 tool records, preparing a bounded catalogue update. In parallel at the design

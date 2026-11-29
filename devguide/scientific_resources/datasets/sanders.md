@@ -29,6 +29,11 @@ between cell systems. Across the four releases, 93 negative rows contain only
 43 distinct raw sequence strings. Known training exposure and context conflicts
 prevent automatic independent-cohort adoption.
 
+The 2026-11-26 review matched all 34 released negative strings to Table 8
+in source order and found them in the May KELM reference and CPP2Vec v2
+GenSet. It proposes six different specimens measured in a common assay
+from Table 10. [Matched-assay proposal](../../cpp_sanders_assay_panel_2026_11_26.md).
+
 ## Sources
 
 - [Release index](https://webs.iiitd.edu.in/raghava/cellppd/dataset.php)

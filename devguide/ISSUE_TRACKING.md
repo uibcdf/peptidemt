@@ -22,11 +22,66 @@ shows the number copied and the count reported by GitHub.
 | [#37](https://github.com/uibcdf/peptidemt/issues/37) | [#3](https://git.uibcdf.org/MolI/peptidemt/issues/3) | open | 0 / 0 |
 | [#61](https://github.com/uibcdf/peptidemt/issues/61) | [#4](https://git.uibcdf.org/MolI/peptidemt/issues/4) | open | 4 / 4 |
 
+## Interim recovery from local captures
+
+On 2026-11-23, PeptideMT created and verified eight attributed continuity
+summaries in private Forgejo from the local November 10 capture. Each source
+issue was open at capture. Its later GitHub state is unknown. The eight
+Forgejo issues are open pending review of their disposition. The pilot covered
+#32 and #33 and was verified before the other six summaries were created.
+See the [recovery study and closeout](interim_issue_recovery_plan_2026_11_23.md).
+
+| GitHub source | Forgejo continuity summary | Comments held in the local capture |
+| --- | --- | ---: |
+| [#7](https://github.com/uibcdf/peptidemt/issues/7) | [#11](https://git.uibcdf.org/MolI/peptidemt/issues/11) | 1 |
+| [#28](https://github.com/uibcdf/peptidemt/issues/28) | [#12](https://git.uibcdf.org/MolI/peptidemt/issues/12) | 0 |
+| [#29](https://github.com/uibcdf/peptidemt/issues/29) | [#13](https://git.uibcdf.org/MolI/peptidemt/issues/13) | 1 |
+| [#30](https://github.com/uibcdf/peptidemt/issues/30) | [#14](https://git.uibcdf.org/MolI/peptidemt/issues/14) | 1 |
+| [#32](https://github.com/uibcdf/peptidemt/issues/32) | [#7](https://git.uibcdf.org/MolI/peptidemt/issues/7) | 36 |
+| [#33](https://github.com/uibcdf/peptidemt/issues/33) | [#8](https://git.uibcdf.org/MolI/peptidemt/issues/8) | 19 |
+| [#34](https://github.com/uibcdf/peptidemt/issues/34) | [#9](https://git.uibcdf.org/MolI/peptidemt/issues/9) | 1 |
+| [#38](https://github.com/uibcdf/peptidemt/issues/38) | [#10](https://git.uibcdf.org/MolI/peptidemt/issues/10) | 1 |
+
+The 60 original comments remain in local custody. The capture preserves their
+IDs and author names and has no original comment timestamps. The summaries
+cite selected comments where they provide context. The source repository and
+issue number in each interim marker are the reconciliation keys until the
+original global issue IDs can be verified. Consult this map before recreating
+any of these records through a future import.
+
+## Additional evidence and continuations
+
+The November 23 follow-up matched the available opening texts against the
+private tracker, including the issues without an import marker. Two further
+opening texts are available in a November 13 search capture. Its hash matches
+the [source receipt](evidence/lightcpp_admission_api_review_2026_11_13.json).
+The capture leaves author, state and date fields empty. The investigator
+identifies the locally retained issues missing from the original migration as
+LMMV's work. This attribution comes from the investigator and the migration
+comparison. The archived reports below record the project's disposition.
+
+| GitHub source | Evidence and project disposition | Forgejo disposition |
+| --- | --- | --- |
+| [#6](https://github.com/uibcdf/peptidemt/issues/6) | Opening text retained. [The W2–W4 record](archive/implement_w2_macrel.md) records resolution under D37. | [#16](https://git.uibcdf.org/MolI/peptidemt/issues/16) is open for review. |
+| [#8](https://github.com/uibcdf/peptidemt/issues/8) | Opening text retained. [The increment-2 record](archive/qualify_hydramp_increment_2.md) records resolution under D41. | [#17](https://git.uibcdf.org/MolI/peptidemt/issues/17) is open for review. |
+| [#60](https://github.com/uibcdf/peptidemt/issues/60) | [BindingMT's private archive](https://git.uibcdf.org/MolI/bindingmt/src/commit/e0f4c8380d43c8c51f4bdd48b1f6718a6b4515b2/owner-requests.txt) retains the LMMV opening and a published clarification. | [#15](https://git.uibcdf.org/MolI/peptidemt/issues/15) continues the owner work and links the archive. |
+
+Forgejo #6 tracks migration continuity and has its own identity. The team's
+resolution records for GitHub #6 and #8 describe the work delivered. Their
+GitHub state remains unverified. The two summaries were created and verified
+on November 23. Issue recovery is paused pending restoration of LMMV's access.
+See the [follow-up assessment](interim_issue_recovery_plan_2026_11_23.md#follow-up-comparison-2026-11-23).
+
 ## Historical references awaiting recovery
 
 These references occur in versioned documents or commits and were absent
-from the authenticated GitHub listing. The evidence identifies the reference.
-Verify authorship and availability when the source becomes accessible.
+from the November 19 authenticated GitHub listing. The table preserves that
+historical gap and the source of each reference. Ten entries have interim
+summaries, and GitHub #60 has a separate continuation. The local review found
+no verified opening text for #2–#5. Verify their authorship and availability
+when the source becomes accessible. The [targeted search record](interim_issue_recovery_plan_2026_11_23.md#targeted-search-for-the-earliest-issues)
+points to surviving project evidence for these issues. #190 remains
+unclassified.
 
 | GitHub | Type | Evidence |
 | --- | --- | --- |

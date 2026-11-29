@@ -3,6 +3,7 @@
 from ._diagnostics import RequiredDependencyError
 
 LIBRARIES = {
+    "gensim": {"type": "soft", "pypi": None, "conda": None},
     "lightgbm": {"type": "soft", "pypi": None, "conda": None},
     "numpy": {"type": "soft", "pypi": None, "conda": None},
     "pandas": {"type": "soft", "pypi": None, "conda": None},

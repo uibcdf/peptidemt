@@ -15,12 +15,12 @@ sequence strings, not that many independently tested chemical entities.
 
 ## Access, terms and evidence
 
-Pinned CSV bytes/counts received; repository and Zenodo metadata declare MIT.
-Archived ZIP and live API operation are unreceived. Earlier releases are
-ancestry, not new independent cohorts.
-
-Previously inspected frozen sources and maintained review; new source metadata
-only where explicitly described. No full corpus/model acquisition.
+The pinned CSV and the main CSV in Zenodo `v1` match byte for byte. The
+repository, deposit metadata and the archived license declare MIT. The
+live API has been reviewed at the documentation level. A comparison of
+50 records on one CPPsite 2.0 page confirms matches on the displayed
+fields and supports a proposal for a historical replay. Earlier releases
+document the lineage of the dataset. [Version and reuse review](../../peptide_evidence_snapshot_refresh_proposal_2026_11_24.md#first-real-source-candidate-review).
 
 ## Limitations
 
@@ -38,6 +38,7 @@ and frozen-file counts differ; counts above identify the frozen file.
 - [Versioned deposit](https://doi.org/10.5281/zenodo.20065423)
 - [Maintained PeptideMT review](../../cpp_dataset_resources_2026_11_15.md)
 - [CPP pilot source reconciliation](../../cpp_catalogue_pilot_2026_11_23.md#cppsite-family)
+- [Full CSV audit and proposed import contract](../../cppsite3_full_source_import_proposal_2026_11_24.md)
 
 ## Related resources
 

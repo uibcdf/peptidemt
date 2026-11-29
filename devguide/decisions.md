@@ -1,5 +1,12 @@
 # Decisions and discussion history
 
+**First peptide evidence database scope agreed, 2026-11-24.** The investigator
+agrees to base the initial sequence lookup on source records, traceable
+annotations and experimental observations. Saved prediction lookup belongs to
+a later phase. The [query proposal](peptide_evidence_database_proposal_2026_11_24.md)
+records two evidence-based cases for review. The scientific lookup contract,
+source selection, schema and implementation remain open.
+
 **Local catalogue migration approved on 2026-11-23.** The investigator directs
 moving the scientific Discussions material into `devguide/scientific_resources/`
 and adding operating instructions at catalogue and section levels. Maintained
@@ -13,6 +20,44 @@ operational decision. [Catalogue](scientific_resources/README.md) ·
 
 Navigation: [index](README.md) · [scope](vision_scope.md) · [alternatives](architecture_alternatives.md).
 Date of initial record: **2026-10-26**. Approval authority: the investigators.
+
+**Chu U2OS CPP pilot commissioned and completed, 2026-11-28.** The
+investigator directs the [five-view descriptive fluorescence case](cpp_chu_u2os_pilot_2026_11_28.md)
+using the accepted D60, D71 and D73 resources. One batch per method
+completes fifteen CPP rows with five artifact-file loads started and
+zero conditional efficiency evaluations. Exact replay uses zero model
+calls. The case ledger is closed. Independent validation remains open.
+
+**D73 CPP2Vec experimental use accepted, 2026-11-27.** The investigator
+approves the exact May 2025 `C=1.0` resource for local exploratory sequence
+CPP scores and the [finite eight-view BaggingCPP extension](cpp2vec_experimental_acceptance_2026_11_27.md).
+Two loads, one probability batch and eight CPP scores complete.
+CPP2Vec agrees with both primary assay directions and reverses both
+secondary cortistatin directions. Three exact engine-free replays pass.
+The batch ledger is spent.
+
+**BaggingCPP CPP pilot commissioned and completed, 2026-11-27.** The
+investigator directs continuation of the [eight-view descriptive case](cpp_baggingcpp_pilot_2026_11_27.md)
+using the accepted D60 and D71 resources. The base case consumed three
+artifact loads and sixteen CPP rows. Both primary contrasts follow the
+experimental mean ordering for PerseuCPP and one follows it for LightCPPgen.
+All eight PerseuCPP scores fall below its native threshold. The case and
+its bounded allowance are closed. CPP2Vec admission was decided separately
+under D73.
+
+**CPP2Vec scientific-use review delivered, 2026-11-26.** The [proposal](cpp2vec_scientific_use_review_2026_11_26.md)
+recommends the exact received `C=1.0` pair for exploratory classification of
+compatible sequence views. The fitted artifact's exposure, performance and
+calibration remain open. D73 records the subsequent investigator disposition.
+The review used saved evidence and spent zero model calls.
+
+**Sanders CPP pilot commissioned and completed, 2026-11-26.** The investigator
+directs the [six-view descriptive case](cpp_sanders_pilot_2026_11_26.md) with
+the accepted D60 and D71 resources. Both methods score Peptide-6 below the
+assay negative and rank the four other positives above it. The case used
+three artifact loads, twelve CPP rows and two conditional efficiency rows.
+CPP2Vec admission, calibrated probabilities and independent validation remain
+separate decisions.
 
 **Investigator pause and local restart checkpoint, 2026-11-15:** **Paused by the investigators — 2026-11-15.** The [restart checkpoint](restart_checkpoint_2026_11_15.md) is the first reading for any future session. Preserve the active detached development worktree and all uncommitted work. No origin/GitHub interaction, auth probe, publication, source commit/push or scientific/provider work proceeds during the pause. After explicit resumption and account recovery, reconcile the partial catalogue before completing it; database discussion and additional predictor implementation remain later phases. This is an operational pause, not a new scientific decision number, accepted database/API or provider case. The user confirms the account suspension; earlier access observations retain their limits and do not establish deletion.
 
@@ -408,6 +453,7 @@ D32 closes that conceptual question without retroactively changing those decisio
 | D70 | Commission built-in isolated modern CPU PerseuCPP assessment adapter and finite public-route receiving. | Investigator continua after D69 identifies this next concrete front, 2026-11-15. Explicit bundle/factory, exact worker identity before loading, unique canonical view dispatch and complete occurrences, conditional/empty/partial outputs, durable stage recovery, bounded diagnostics and actual Ackredit. 155 selected model-free controls pass; 23 affected controls pass after diagnosed warning-hook correction. Initial/corrected real cases each load two original artifacts and execute CPP4/efficiency2, matching retained D68 features/results exactly by view and projecting six occurrences; fresh engine-free replay passes. Total spent 4 loads/8 CPP/4 efficiency, no automatic remaining budget. Original source/models/prefixes/receipts and scientific acceptances preserved; only new private worker refreshed. No GPU/training/conversion, historical-runtime requirement, new scientific admission/selector, external publication/commit/push/release/contact. Next prepare scientific-use review without another model run. |
 | D71 | Accept the exact received native PerseuCPP resource for experimental CPP supporting evidence, with auxiliary unvalidated conditional efficiency. | Investigator explicitly agrees with the detailed scientific-use recommendation and directs continuation, 2026-11-15. Retain exact source/original models/546-and-5 feature order and D70 corrected modern worker/runtime, native inclusive thresholds/conditions, complete occurrences/views/chemistry unknowns and saved replay. No independent accuracy, calibrated uptake/delivery/full chemistry, paper-metric inheritance, efficiency eligibility/optimization objective, selector/consensus or historical-runtime prerequisite. Future bounded cases are not limited to four technical controls; concrete questions/inputs/interpretation and fresh stage/load ledgers precede execution under D49. This acceptance/static provenance step executes zero models/features/predictions; old spent ledgers unchanged. Six pinned text records establish exact 546-name/source/artifact correspondence and distinct repository metrics; supplementary receiving times out twice and label/publication provenance remains partial. No scientific source/environment change, new cohort, GPU/training, external post/contact/commit/push/release. |
 | D72 | Accept C1 as a bounded three-core CPP-classification case, with model-assigned percentage display and explicit calibration/chemistry limits. | Investigator accepts the C1 proposal and clarifies sequence CPP-class probability rather than quantitative physicochemical prediction, 2026-11-15. Two original LightCPP rows reused; one new LightCPP Tat and three Perseu CPP/three conditional efficiency rows complete with three artifact-file loads and seven spent sequence-stage evaluations. New matching LightCPP route received model-free without engine installation or old-prefix changes; D70 Perseu worker unchanged. Exact fresh engine-free saved replay and original provenance/attribution retained. Model-free output-alias/admission/replay diagnostics preserved with diagnosed corrections, zero scientific retry. Both providers give high CPP scores with differing descriptive orders; no calibration, independent benchmark, quantitative uptake/full chemistry, threshold/selector/consensus/winner or new resource acceptance. Optional Arg-fraction heuristic omitted. No new open allowance, GPU/training/publication/commit/push/release/contact. |
+| D73 | Accept the exact May 2025 CPP2Vec resource for local exploratory sequence CPP scores and commission the finite eight-view BaggingCPP extension. | The investigator explicitly approves both decisions on 2026-11-27. [Acceptance and results](cpp2vec_experimental_acceptance_2026_11_27.md). Preserve the original helper, Word2Vec and `C=1.0` SVC, the exact received CPU worker and the native class-1 continuous score. The approved two loads, one probability batch and eight rows complete with the scikit-learn warning preserved. Exact replay of CPP2Vec and the two saved comparators adds zero calls. Independent validation, calibration, thresholds and the later CPP2Vec variants retain separate scopes. The case allowance is closed. |
 
 On 2026-11-05, following the D49 paired-codec checkpoint, the investigator
 directs continuing the unchanged fixed historical comparison. A separate
