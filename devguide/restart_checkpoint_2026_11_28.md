@@ -24,6 +24,22 @@ receipts, environment snapshots, raw captures, weights and experimental
 data in private custody. The tracked tree carries curated evidence,
 source code and tests.
 
+## Handoff validation
+
+On Linux x86_64 with Python 3.14.10, 105 focused tests passed. They cover
+the CPP2Vec adapter and synthetic contract, peptide evidence reader and
+ingestion/refresh tools, Interface P1/P2/P3 and the reporting protocol.
+The 13 warnings are expected negative controls. Ruff lint and format,
+the generated index and relative file destinations also passed.
+This check set used no learned artifacts or scientific calls.
+
+The full manual suite awaits the coordinated Ixtlilton turn. This source
+handoff uses an explicit skip marker to hold the inherited hosted
+workflows during the current pause. The marker applies to this handoff.
+Recovery follows the interim manual policy and the Forgejo CI transition
+record below. Installed-package, multi-interpreter and release gates
+remain pending.
+
 ## Work received
 
 | Front | State |
