@@ -16,19 +16,20 @@ reporting protocol. Keep repository-specific instructions below.
 
 ## Current restart checkpoint — 2026-11-28
 
-Start with `devguide/restart_checkpoint_2026_11_28.md` and the maintained
+Start with the [current restart checkpoint](devguide/restart_checkpoint_2026_11_28.md) and the maintained
 catalogue in `devguide/scientific_resources/`. Retain exact scientific
 contracts, worker and receipt identities, private custody and spent
 allowances. GitHub access remains prohibited. Consult the applicable
 Forgejo and interim manual validation gates before each handoff.
-The ignored `local_data/RESTART_CHECKPOINT_2026_11_28.json` and
-`local_data/DEVELOPMENT_CONTEXT.json` locate the current records.
+The private `RESTART_CHECKPOINT_2026_11_28.json` and
+`DEVELOPMENT_CONTEXT.json` are in the
+[shared development data directory](devguide/README.md#shared-development-data).
 
 ## Current Forgejo development context
 
 The investigators resume development in this Forgejo checkout. Read `devguide/forgejo_continuity_2026_11_19.md`, `devguide/ISSUE_TRACKING.md` and the sibling `../MolI-git/AGENTS.md` and `../MolI-git/MOLI_GIT_GUIDE.md` before internal operations. Use full Forgejo URLs for new records; historical GitHub numbers keep their original meaning. GitHub remains unavailable: no GitHub requests, fetch/pull/push, authentication probes or account switching to bypass the restriction.
 
-Routine development uses **`MolI_dev@3.14`** with PeptideMT installed editable from this checkout. Verify the interpreter and import origin; tool shells may inherit an older profile. Select the new interpreter explicitly when needed. `local_data/DEVELOPMENT_CONTEXT.json` locates the current checkout/profile and private receiving receipt. Keep detailed host inventory and native data outside Git. Exact historical workers, environments, scientific bases and receipts retain their original identities; copied environments are evidence, not relocated qualification. The old dated restart locator and pause remain historical. No models, GPU, training, new scientific case or provider admission follows from this operational receiving. Preserve accepted campaigns and spent ledgers.
+Routine development uses **`MolI_dev@3.14`** with PeptideMT installed editable from this checkout. Verify the interpreter and import origin; tool shells may inherit an older profile. Select the new interpreter explicitly when needed. The shared `DEVELOPMENT_CONTEXT.json` records the checkout, profile and private receipt for its receiving environment. Keep detailed host inventory and native data outside Git. Exact historical workers, environments, scientific bases and receipts retain their original identities; copied environments are evidence, not relocated qualification. The old dated restart locator and pause remain historical. No models, GPU, training, new scientific case or provider admission follows from this operational receiving. Preserve accepted campaigns and spent ledgers.
 
 ## Local working context
 
@@ -49,6 +50,16 @@ Discussions routing and publication history.
 Generated member Conda environments remain CI/bootstrap/clean qualification
 fixtures. Routine work uses the authorized named shared profile; the original
 W0 engineering baseline does not qualify Macrel or M1–M8.
+
+## Shared development data
+
+On Ixtlilton, store reusable untracked test inputs, benchmark data and retained
+validation evidence in `/fast_data_2/MolI/peptidemt/local_data/`. Resolve current
+`local_data/...` references there and use the existing shared files across
+checkouts and developer accounts. Verify access, provenance and checksums
+before using a snapshot or retiring a local copy. Preserve the custody and
+recorded identities of historical artifacts. Follow the
+[shared development data procedure](devguide/README.md#shared-development-data).
 
 ## Standing execution authority and shared-host resources
 

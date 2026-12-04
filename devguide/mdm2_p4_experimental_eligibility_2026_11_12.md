@@ -6,6 +6,53 @@ P4 remains in progress**,
 Plan: [D52 P1–P10](d52_continuation_plan_2026_11_11.md).
 [Authority/source record](evidence/d52_p4_experimental_eligibility_2026_11_12.json).
 
+## Yadahalli source-table review — 2026-11-29
+
+The Europe PMC JATS record `PMC6345774` supplied the complete Tables 2
+and 3 after the earlier publisher table redirects. The Cambridge
+repository supplied the PDF of the same article, DOI
+`10.1038/s41598-018-36589-5`. The article declares CC BY 4.0. The JATS
+is the reading basis for the checks below.
+[Journal article](https://doi.org/10.1038/s41598-018-36589-5) ·
+[Source XML](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6345774/fullTextXML) ·
+[Cambridge PDF](https://api.repository.cam.ac.uk/server/api/core/bitstreams/4cb4bedb-54c0-4e24-a35a-f492171ee8a0/content).
+
+The two binding tables report the same 13 labelled peptide occurrences,
+and their printed peptide notations agree in the XML. Their measurements
+have different coverage and source interpretations.
+
+| Method and locator | Reported Kd values | p53-WT example | Evidence boundary |
+| --- | ---: | --- | --- |
+| Stopped-flow kinetic ratio, Table 2 | 12/13 | 5.5 ± 0.5 µM | Ratio of fitted rates under a two-state assumption. The rate uncertainties are fit errors. The quadruple variant has no exponential signal under the reported conditions. |
+| Equilibrium fluorescence, Table 2 | 9/13 | 3.0 ± 1.2 µM | The fitted fluorescence titration has four blank cells. Preserve each blank and its available context. |
+| ITC, Table 3 | 11/13 | 1.8 µM | The Kd is the parenthesized value beside log Ka. Two rows are marked undetermined. The table gives no per-row Kd uncertainty. |
+
+Eight occurrences have both equilibrium fluorescence and ITC values.
+The methods describe repeated titrations and identify a stoichiometry
+departure from the assumed 1:1 model in ITC. Preserve the authors'
+interpretation of partial MDM2 binding competence as an interpretation.
+Keep the three endpoint series separate, and carry blank, signal-limited
+and undetermined observations with their original method context.
+[Tables 2–3 and Materials and Methods](https://pmc.ncbi.nlm.nih.gov/articles/PMC6345774/).
+
+The p53-WT fragment has the selected 17–29 boundaries and two terminal
+modifications. The experiment pairs it with expressed MDM2 2–125.
+The selected 1YCR analogue uses receptor A25–109 with its own declared
+caps. This supports contextual affinity evidence for the capped peptide
+against the reported construct. A measured affinity for the exact
+1YCR analogue remains unavailable. The already received Li SPR panel
+has different peptide and assay identities. Review a proposed source-
+scoped endpoint and population before any comparative evaluation.
+[Source methods](https://pmc.ncbi.nlm.nih.gov/articles/PMC6345774/#Sec10) ·
+[1YCR hypothesis](mdm2_1ycr_state_stereo_preparation_2026_11_11.md#frozen-modelling-hypothesis) ·
+[Li T1a qualification](mdm2_t1a_qualification.md).
+
+The source XML, PDF and reproducible source-only audit are in
+`local_data/mdm2-p4-yadahalli-2019-2026-11-29/`. `source-receipt.json`
+records the source hashes and count checks. The first local identity
+assertion expected a `pmc` tag. The retry used the actual `pmcid` field
+and passed against the same bytes. This review used zero model calls.
+
 ## Source-stratified cohort matrix — 2026-11-12
 
 The [P4 source-stratified eligibility matrix](mdm2_p4_cohort_eligibility_matrix_2026_11_12.md) separates fixed-length PMI/p53 and their truncations, retaining both targets, original aliases and unavailable outcomes. Its private derived view preserves all source relationships. Within-series quantitative and sensitivity questions are proposed for discussion, with no new cohort, molecular case, metric or predictor adopted. Current 1YCR chemistry, prior receiving and owner-team waits remain unchanged. [Authority/source record](evidence/d52_p4_t1a_cohort_matrix_2026_11_12.json).
@@ -40,7 +87,7 @@ Keep three contexts separate:
 | --- | --- | --- |
 | Selected structural analogue | Observed 1YCR receptor A25–109 with chosen ACE/NME and p53 B17–29 with chosen N-acetyl/primary-amide; nominal pH 8.0 | Accepted modelling hypothesis, with its existing state/stereo uncertainties. Full owner preparation is pending. This is not a measured affinity for that exact capped system. |
 | Received Li 2010 T1a reference | Synthetic MDM2 25–109 and, separately, MDMX 24–108; PMI and p53 17–28 series plus reported truncations | Source quantities are qualified within D53. The subsequent P29 observation reports no N-acetylation/C-amidation; complete chemistry remains unqualified and original fields stay unchanged. This is a retrospective evidence reference, not an admitted chemically matched prediction panel. |
-| Yadahalli 2019 source | Acetylated/amidated p53 17–29 variants against expressed MDM2 2–125 | Closer peptide-terminal/boundary analogue; different receptor construct. Its numerical panel is not received here. No new panel or chemical case is adopted. |
+| Yadahalli 2019 source | Acetylated/amidated p53 17–29 variants against expressed MDM2 2–125 | Closer peptide-terminal/boundary analogue with a different receptor construct. [The later table review](#yadahalli-source-table-review--2026-11-29) documents the available readouts and uncertainty. |
 
 The current chemistry remains as recorded in the
 [fixed state/stereo hypothesis](mdm2_1ycr_state_stereo_preparation_2026_11_11.md).
@@ -78,10 +125,10 @@ Kd notation is not an instruction to pool them. Phosphorylated and substituted
 variants need their own chemical declarations; their presence in the article
 does not expand our approved molecular domain.
 
-The main methods were readable. Individual Table 2/3 pages failed at the
-publisher redirect in this review. No complete table, numerical reference,
-supplement content or new data receiver is claimed. The broader source review
-already identifies this paper; this pass targets domain/assay gaps only.
+At the November 12 review, the main methods were readable and the
+individual table pages failed at the publisher redirect. The later
+[source-table review](#yadahalli-source-table-review--2026-11-29) uses
+the archival JATS representation for the table and instrument evidence.
 
 ## Source-gap and admissibility ledger
 

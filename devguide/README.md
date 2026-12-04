@@ -1,8 +1,9 @@
 # PeptideMT design guide
 
 **Resume at the [November 28 restart checkpoint](restart_checkpoint_2026_11_28.md).**
-It records the received source, completed pilots and the next CPP,
-data-distribution and BindingMT work.
+It records the received source, completed pilots and open work. The
+[current product priority](roadmap.md#current-product-priority--2026-11-29)
+describes the proposed first increment for reusable peptide design.
 
 **Local scientific catalogue.** The investigators approved migrating the
 Discussions material into `scientific_resources/`. The index links resource
@@ -19,6 +20,61 @@ specification. The bounded W1 core is implemented; one installed Macrel CPU
 bundle is accepted for exploratory assessment/ranking under D37, with its
 recorded scientific limits and exact execution evidence retained. The provisional
 [user documentation](../docs/index.md) follows the suite component conventions.
+
+## Shared development data
+
+On Ixtlilton, use `/fast_data_2/MolI/peptidemt/local_data/` for reusable
+untracked test fixtures, benchmark inputs, data snapshots and retained
+validation evidence. All PeptideMT checkouts use this copy. The site alias
+`/storage/ssd-work/MolI/peptidemt/local_data/` reaches the same directory.
+The site's scientific project area is `/fast_data_2/projects/`.
+[MolI adoption](https://git.uibcdf.org/MolI/MolI/issues/73) ·
+[Ixtlilton setup](https://git.uibcdf.org/MolI/MolI-Infraestructura/issues/2) ·
+[Forgejo workflow](https://git.uibcdf.org/MolI/MolI-git/issues/16).
+The PeptideMT rollout and Ixtlilton checks are recorded in
+[MolI #93](https://git.uibcdf.org/MolI/MolI/issues/93) and
+[MolI-Infraestructura #8](https://git.uibcdf.org/MolI/MolI-Infraestructura/issues/8).
+
+Resolve current `local_data/...` references against the shared directory
+and pass the absolute path to the tool. On another machine, use the
+authorized mount or verified copy documented by its site profile. Check
+access from the account and session that will run the tool. The private
+development and restart locators are at the PeptideMT data root.
+
+```bash
+peptidemt_local_data=/fast_data_2/MolI/peptidemt/local_data
+test -r "$peptidemt_local_data/DEVELOPMENT_CONTEXT.json"
+(
+    cd "$peptidemt_local_data/mixed-round-validation-2026-12-04"
+    sha256sum --quiet -c SHA256SUMS
+)
+```
+
+The MolI root, PeptideMT directory and `local_data` directory use
+`2770 root:moli-users`. Setgid propagates the group to new entries.
+Use `umask 0007` when creating group-writable working files. Retained
+receipts and pinned inputs can be group-readable with write access limited
+to their owner. Check access after importing an existing tree, since a
+move can preserve its original ownership and mode.
+
+Before downloading or copying an input into a checkout, check for its
+recorded revision in shared storage. For a new retained input, record the
+source, revision, checksum and applicable access scope. When relocating
+an existing input, copy it to a new location, verify it against the
+source and check that the intended session can open it before removing the
+redundant local copy. Keep confined files under their existing custody.
+Use task scratch for caches, generated documentation and disposable
+extractions. Retain the source manifests, input files and validation
+receipts needed to reproduce the checks.
+
+On 2026-12-04, both Ixtlilton paths resolved to the same directory and a
+probe from Diego's active session inherited `moli-users` and mode `0660`.
+The checkout's earlier design-cycle extractions matched the shared source
+manifests, and their retained reports matched the shared evidence. Retiring
+the verified duplicates and regenerable output recovered about 55 MiB from
+that checkout. The underlying benchmark inputs were already shared. The
+remaining validation launch recipes and coordination receipts are in
+`local_data/design-cycle-validation-support-2026-12-04/`.
 
 ## Reading path
 
@@ -68,6 +124,8 @@ The [strict documentation repair](peptide_evidence_public_api_proposal_2026_11_2
 passes HTML and doctests without warnings.
 The [distribution assessment](peptide_evidence_distribution.md) records
 the source-specific reuse terms and the custody of the combined snapshot.
+For local reader work, the [CPPsite3 source and local snapshot](peptide_evidence_distribution.md#cppsite3-source-and-local-snapshot)
+records the authors' public DOI and the verified shared SQLite path.
 A [CPPsite3 v1 candidate](peptide_evidence_distribution.md#cppsite3-v1-snapshot-for-distribution-review)
 contains the verified native catalogue and original MIT notice for review.
 The [independent rebuild and bundle check](peptide_evidence_distribution.md#offline-rebuild-and-bundle-receiving)

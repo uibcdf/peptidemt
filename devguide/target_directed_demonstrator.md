@@ -73,6 +73,164 @@ Owner: [PeptideMT #33](https://github.com/uibcdf/peptidemt/issues/33).
 Authority: [commission record](evidence/target_directed_demonstrator_authorization.json).
 This follows the [completed D51 T0 reference](mdm2_t0_qualification.md).
 
+## 1YCR and K/N owner status — 2026-11-29
+
+The receptor-only carrier and the independent K/N pre-provider exports
+retain their accepted geometry, correspondence and declared-information
+scope. The complete analogue needs the owner-supported peptide
+primary-amide, complete fixed-state chemistry and the atom/group map.
+MolSysMT's native `add_missing_terminal_cappings` at the inspected Forgejo
+head `a8bf1f17` explicitly limits C-terminal capping to NME or no cap.
+The capped-reference request remains open in MolSysMT #655. The earlier
+endpoint and unsupported-cap corrections have their own receipts.
+[MolSysMT native cap contract](https://git.uibcdf.org/MolI/molsysmt/src/commit/a8bf1f17a94032216e7dcd9b924b2fdba6892375/molsysmt/build/add_missing_terminal_cappings.py#L35) ·
+[Capped-reference request](https://git.uibcdf.org/MolI/molsysmt/issues/655) ·
+[Accepted pre-provider exchange](https://git.uibcdf.org/MolI/bindingmt/issues/43#issuecomment-11738).
+
+BindingMT's inspected Forgejo head `d7cc3850` exposes the existing Vina
+route. The recovered HADDOCK3 and Boltz-2 issues are open and have no
+receiving comments. The next provider artifact for D52 is each owner's
+inspectable effective K and N inputs, including the prepared-system and
+provider-axis correspondence and the information-boundary checks. Preserve
+K's accepted C15 region and the independent construction of N. The
+[consumer translation review](mdm2_k_site_provider_translation_2026_11_12.md#finite-receiving-obligations)
+records the required fields and the open provider settings.
+[BindingMT API](https://git.uibcdf.org/MolI/bindingmt/src/commit/d7cc385070afbc91cfac587bd3a525ff99a000ad/bindingmt/__init__.py) ·
+[HADDOCK3](https://git.uibcdf.org/MolI/bindingmt/issues/54) ·
+[Boltz-2](https://git.uibcdf.org/MolI/bindingmt/issues/55).
+
+The independent P4 review now has both Yadahalli binding tables with
+explicit method coverage and uncertainty limits. The capped p53 ligand
+supports a contextual comparison across sources while the receptor
+construct difference stays visible. The complete 1YCR preparation and
+provider delivery retain their own evidence requirements.
+[Yadahalli source-table review](mdm2_p4_experimental_eligibility_2026_11_12.md#yadahalli-source-table-review--2026-11-29).
+
+## Saved docking result receiving — 2026-11-29
+
+BindingMT qualified its H5BDM 0.1 reader and writer using the private wheel
+from `9442a721`. Its 3PTB walkthrough covers one dry, rigid Vina redocking
+and a standalone archive. Its 5X72 study demonstrates two named docking
+entries with independent molecular carriers and an outcome ledger that
+retains the original refusal as a study asset.
+[3PTB walkthrough](https://git.uibcdf.org/MolI/bindingmt/src/commit/e1023206bc110b828f13fff644bbf23b785eb732/examples/docking_3ptb/README.md) ·
+[BindingMT installed qualification and study contract](https://git.uibcdf.org/MolI/bindingmt/src/commit/e1023206bc110b828f13fff644bbf23b785eb732/devguide/h5bdm_implementation_plan.md#installed-successor-wheel-and-5x72-chromium-readback).
+
+A read-only check from the PeptideMT development profile imported the
+editable PeptideMT `b2843be`, BindingMT `e1023206` and MolSysMT `b8208fe8`
+sources under Python 3.14.10. The imported paths and source heads identify
+the check because the editable distribution metadata predates those heads.
+The public `h5bdm.read`, `read_docking_result` and `verify_pose_bindings`
+calls verified all five 3PTB pose bindings and all five 5X72 pose bindings
+across `p59-main` and `p69-main` (three and two). Both owner archive digests
+matched before and after readback. The initial audit guard blocked Python's
+`uname -p` platform probe. The retry allowed that exact host probe and
+passed in 3.48 seconds on one logical CPU and one numerical thread, with
+211.9 MiB peak RSS and zero docking calls. These results establish local
+source-level readback of the two owner artifacts.
+[MolSysMT source identity](https://git.uibcdf.org/MolI/molsysmt/src/commit/b8208fe8dafcef58795870b156d80de8072ebd1b).
+
+For a future D52 case, first keep K and N in independent execution and
+receiving records. A proposed downstream use is to package each successful
+result with its own carrier and explicit pose-to-structure/state bindings,
+then assemble them as named entries for review. Keep native preparation,
+effective provider inputs, refusals and evaluation provenance in their
+original records or explicitly identified assets. Check N's information
+boundary at request construction and provider submission. Archive-level
+pose binding verifies saved result/ligand correspondence. Complete mapped
+1YCR chemistry and effective HADDOCK3/Boltz-2 profiles for K and N remain
+the owner prerequisites for this case.
+[1YCR preparation](mdm2_1ycr_state_stereo_preparation_2026_11_11.md) ·
+[K/N receiving](d52_bindingmt_consumer_case_disposition_2026_11_24.md#effective-kn-requests-and-local-receiving).
+
+## HADDOCK3 owner status and K/N readback — 2026-11-30
+
+The Forgejo readback found the optional HADDOCK3 docking adapter proposal
+open with zero comments. The inspected BindingMT source at `60cced01`
+exports the Vina backend and shares its carrier inspection between
+sequence-first requests and the new BindingSite ensemble export. HADDOCK3
+remains a proposed BindingMT provider. MolSysMT's mapped capped-reference
+request is also open. The complete 1YCR preparation still needs the
+declared peptide primary amide and its atom/group correspondence.
+[BindingMT HADDOCK3 proposal](https://git.uibcdf.org/MolI/bindingmt/issues/54) ·
+[BindingMT source](https://git.uibcdf.org/MolI/bindingmt/src/commit/60cced01ff914687aba7670aa81789b09688620f) ·
+[MolSysMT capped-reference request](https://git.uibcdf.org/MolI/molsysmt/issues/655).
+
+The refreshed consumer check read both relocated K/N packages with
+`BindingRequest.read` and `validate_carrier` using BindingMT `60cced01`,
+MolSysMT `a8bf1f17` and PyUnitWizard `e26492d6` in `MolI_dev@3.14`.
+Both request and receptor digests matched the accepted delivery. K retained
+the C15 site and N had an absent site. The independent Linux Landlock
+process for N denied reads of the K manifest and receptor, C15 projection,
+original N manifest and migration archive. The checks used one logical
+CPU and one numerical thread, with zero docking calls. The scripts and
+receipts are in `local_data/d52-kn-reader-compatibility-2026-11-30/`.
+
+For D52, the next owner deliverables are the mapped 1YCR preparation
+and an inspectable HADDOCK3 route in BindingMT. PeptideMT can then check
+what reaches the provider for K and N, with the accepted C15 input in K
+and an independent construction of N. The saved Vina/H5BDM readback above
+covers its own provider and fixtures.
+
+## Pose evaluation reference for K/N — 2026-11-30
+
+The P3 review now has ordered reference axes from the saved T0 atom map
+for 1YCR revision 1.5. The receptor axis contains **85 C-alpha atoms**
+from author chain A, residues 25–109. The peptide axis contains **52
+backbone atoms**, ordered N, CA, C and O for each of the 13 residues in
+author chain B, residues 17–29. Each axis retains native indices and
+both deposition identity fields, including insertion and alternate-location
+metadata. Caps and OXT fall outside the proposed comparison domain.
+
+The old T0 directory alias resolves in a symlink loop. The migration
+archive supplied the saved map and the result and retention documents.
+The latter two matched their recorded T0 digests. The review records the
+archive member's atom-map digest and checks its axes against the
+admitted T0 population and source identities. Two runs produced identical
+axis manifests from the saved data, with zero new geometry or provider
+calls. The manifests and script are in
+`local_data/d52-pose-evaluation-reference-2026-11-30/`. Keep this
+reference in downstream evaluation custody for both cases.
+[T0 execution receipt](evidence/mdm2_t0_execution.json) ·
+[T0 geometry controls](mdm2_t0_qualification.md#fixed-geometry-outcomes).
+
+The H5BDM pose verifier in BindingMT `aaad8570` confirms ligand atoms
+and coordinates against the stored pose. The later K/N comparison also
+needs traceable receptor coordinates for each provider output. The
+proposed evaluator uses the owner-supplied correspondence on both axes,
+applies MolSysMT's receptor fit to the whole predicted complex, and
+measures the peptide backbone in the fitted frame. Report both RMSDs
+in nm alongside mapped/expected counts. Keep raw, completed and refined
+structures as separate observations.
+[BindingMT pose verification](https://git.uibcdf.org/MolI/bindingmt/src/commit/aaad8570974da057782da1de718f7192625e819d/bindingmt/_private/h5bdm_profiles.py#L247) ·
+[MolSysMT receptor fit](https://git.uibcdf.org/MolI/molsysmt/src/commit/a8bf1f17a94032216e7dcd9b924b2fdba6892375/molsysmt/structure/least_rmsd_fit.py).
+
+| Receiving case | Proposed result |
+| --- | --- |
+| Both axes map uniquely to a complete native pose and frame | Report fitted receptor and peptide RMSDs, coverage, and the provider's native score and rank separately. |
+| Missing atom, wrong molecular identity, duplicate mapping or unknown receptor frame | Retain the pose and the affected correspondence reason. Withhold the fixed-domain RMSD. |
+| Native top entry ranks a cluster | Require the provider's declared representative and ranking convention before reporting top-1 geometry. |
+| Native top-1 has incomplete receiving | Record that outcome at native rank 1. Report any reviewed best-of-available geometry separately with its actual denominator. |
+| Provider failure or partial output | Retain the native outcome and accounting for that case and stage. |
+
+This is the P3 reference and review matrix. Adoption of the evaluator,
+the exact native ranking convention and the model runs retain their
+separate review. The known 1YCR geometry supplies a structural
+reference. Measured affinity has its own experimental record.
+
+## Saved HADDOCK3 tutorial pose in a design round — 2026-12-01
+
+PeptideMT received one saved pose from the BindingMT #54 tutorial handoff.
+The installed consumer verified the mapped ligand and exact sequence
+correspondence to a selected occurrence. It saved the native pose, carrier
+and score references alongside a controlled functional assessment and
+recovered the binding from a relocated archive. This local check covers
+the archived mouse MDM2–p53 tutorial pose and its ligand view. Live
+HADDOCK3, evaluation of the receptor–peptide fit, complete 1YCR chemistry
+and effective K/N provider inputs retain their separate gates.
+[Infrastructure check](infrastructure_review_2026_12_01.md#saved-target-evidence-alongside-functional-results) ·
+[BindingMT #54](https://git.uibcdf.org/MolI/bindingmt/issues/54).
+
 ## Objective and scientific boundary
 
 Complete one target-directed peptide design/selection demonstrator and assess

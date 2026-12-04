@@ -1,7 +1,7 @@
 # Preliminary roadmap
 
 For the current delivered state and immediate continuation, use the
-[migration checkpoint](migration_checkpoint_2026_11_10.md). The staged roadmap
+[restart checkpoint](restart_checkpoint_2026_11_28.md). The staged roadmap
 below preserves the earlier design trajectory; dated preparation language is
 not a request to repeat completed W0–W4 or HydrAMP qualification.
 
@@ -12,6 +12,170 @@ accepted under D37**, updated 2026-10-29. The next
 is commissioned under D38. Exact bundle/use conditions and fresh host limits
 precede model loading/inference; later increments and publication remain outside scope.
 Navigation: [index](README.md) · [decisions](decisions.md).
+
+## Infrastructure review — 2026-12-01
+
+The investigator asks to prioritize reusable infrastructure for peptide design.
+The review identifies a complete, portable design round as the proposed next
+engineering milestone, followed by assessment composition, provider execution
+and saved target evidence integration. It checks the available APIs and the
+handoff that still depends on developer tools.
+[Infrastructure review and proposed work order](infrastructure_review_2026_12_01.md).
+
+The [installed design-round workflow](infrastructure_review_2026_12_01.md#installed-design-round-workflow)
+now prepares and verifies versioned rounds through the public package. The
+[saved assessment composition](infrastructure_review_2026_12_01.md#saved-assessment-composition)
+combines selected runs on one ordered candidate pool. The
+[verified round assessment path](infrastructure_review_2026_12_01.md#verified-round-assessment-and-recovery)
+connects one requested assessment to a configured adapter and supports
+recovery from a saved result. The
+[saved redesign handoff](infrastructure_review_2026_12_01.md#verified-saved-redesign-handoff)
+binds a held analogue receipt to an explicit action. Dispatch from a redesign
+action remains separate from saved receiving. A
+[saved docking pose](infrastructure_review_2026_12_01.md#saved-target-evidence-alongside-functional-results)
+can now be bound to a selected occurrence through BindingMT and MolSysMT,
+with the functional assessment retained as a source of the round.
+[The two-round quickstart](../docs/content/user/quickstart.md#run-two-rounds-with-saved-evidence)
+shows how a scoped follow-up and a revised policy lead to the next saved round.
+[Saved follow-up verification](infrastructure_review_2026_12_01.md#verify-a-saved-follow-up-without-provider-setup)
+supports review and composition with the verified files and the original digest.
+[Saved redesign proposals](infrastructure_review_2026_12_01.md#redesign-proposals-in-the-next-round)
+can now form the next round's candidate pool with their original ancestry.
+The [design-cycle checkpoint](infrastructure_review_2026_12_01.md#reproducible-design-cycle-checkpoint)
+isolates this source and verifies the complete handoff in two installed
+environments with saved and controlled data.
+The candidate also passed the [Ixtlilton full suite](infrastructure_review_2026_12_01.md#ixtlilton-full-suite-validation).
+Its [cross-host replay](infrastructure_review_2026_12_01.md#cross-host-replay-on-nauta)
+reproduced the saved workflow on nauta.
+[Verified pose availability in selection](infrastructure_review_2026_12_01.md#verified-pose-availability-in-selection)
+lets a later policy use a saved ligand pose alongside functional evidence.
+[Batch receiving](infrastructure_review_2026_12_01.md#saved-pose-batches-in-selection)
+applies the same declared-context check across candidates, retaining each
+verified pose and its context outcome.
+[Reuse between rounds](infrastructure_review_2026_12_01.md#saved-pose-evidence-across-rounds)
+carries the original saved pose evidence into a new pool through explicit
+occurrence links and an exact proposal match.
+[Functional assessment reuse](infrastructure_review_2026_12_01.md#saved-functional-evidence-across-rounds)
+brings a verified action's result into a later pool with the original method,
+view, and partial outcomes preserved.
+[Joint two-round review](infrastructure_review_2026_12_01.md#joint-functional-and-pose-review-across-two-rounds)
+uses both reused results in the same selection and shows unresolved evidence
+for each occurrence.
+[Saved-round review](infrastructure_review_2026_12_01.md#inspect-a-saved-round-for-continuation)
+exposes the policy, check outcomes, reuse links and original action requests
+through the installed package.
+[Consolidated design-cycle source](infrastructure_review_2026_12_01.md#consolidated-design-cycle-source-candidate)
+pins the current implementation and the portable replay inputs for complete
+validation and wheel receiving.
+[Dispatch from a verified redesign action](infrastructure_review_2026_12_01.md#dispatch-one-verified-redesign-action)
+uses an explicit adapter and preserves the existing receipt and replay route.
+[Functional reuse in one batch](infrastructure_review_2026_12_01.md#reuse-functional-assessments-as-one-run)
+carries several saved actions from one method into a shared selection run.
+[The mixed design round](infrastructure_review_2026_12_01.md#close-a-round-with-reused-and-newly-assessed-proposals)
+uses the same check for carried results and a redesigned child's assessment,
+with exact saved replay of the selection, missing output and evidence links.
+
+## Current product priority — 2026-11-29
+
+The investigator prioritizes a reusable PeptideMT workflow for designing
+peptides with pharmacological potential. The PMI–MDM2 historical reanalysis
+is deferred as a candidate benchmark. Its [prepared comparison and MBAR
+evidence](mdm2_pmi_retrospective_question_2026_11_12.md) remain available for
+a later study.
+
+**Proposed first increment for review.** Start with a candidate pool that the
+scientist supplies or receives from a generator. Use the existing input,
+assessment and saved-result routes to answer a concrete question: which
+candidates merit further evaluation under the stated requirements, and why?
+The scientist chooses the action and policy, including required properties,
+preferences and how the policy uses missing evidence. The report retains each
+candidate's molecular identity or assessed view, assessments, tradeoffs, and
+the grounds for selection, exclusion or a pending decision. Requirements with
+missing or inapplicable evidence remain unresolved. A completed workflow can
+return an empty shortlist and explain which requirements prevented selection.
+
+The existing AMP/hemolysis workflow offers a first qualification case. The
+same saved candidate pool already supports two reproducible rankings. In the
+bounded H4 result, all nine Macrel AMP-positive candidates were also
+hemolysis-positive under Macrel's native labels. A small controlled example
+can compare the existing rankings with a user-chosen joint requirement, verify
+an empty-shortlist case and a missing-assessment case, and reproduce the
+decision report from saved inputs. The AMP and hemolysis outputs retain their
+exploratory meaning. Review the precise selection contract before adding a
+policy or API. [Existing saved workflow](../docs/content/user/hydramp_workflow.md) ·
+[Assessment contract](assessment_execution_implementation_2026_11_14.md).
+
+The [developer prototype](evaluation_and_selection.md#developer-prototype-for-explicit-selection-policies)
+applies explicit user policies to saved assessments. The invented-data checks
+cover two user-chosen decisions, an empty shortlist and exact replay.
+The [saved HydrAMP and Macrel case](evaluation_and_selection.md#selection-policies-on-saved-h4-assessments--2026-11-30)
+now verifies both decisions on real saved outputs, including the original
+reason for unassessed proposals. The developer command also verifies
+[reusable policies with explicit evidence bindings](evaluation_and_selection.md#reusing-a-policy-with-explicit-evidence-bindings--2026-11-30).
+The [provisional Python entry point and saved report](evaluation_and_selection.md#python-selection-and-saved-reports--2026-11-30)
+now replay the same decisions from an isolated installed build. The next
+round can now be prepared from the saved decisions. The
+[developer planning check](evaluation_and_selection.md#preparing-a-second-design-round--2026-11-30)
+retains original candidate identity and evidence for explicitly requested
+assessment and redesign actions.
+
+The [guided-redesign comparison preflight](evaluation_and_selection.md#preflight-for-a-guided-redesign-comparison--2026-11-30)
+identified one saved batch where guidance changes a parent sequence. The
+[R3 archive audit and saved readback](evaluation_and_selection.md#r3-runtime-archive-audit-and-saved-readback--2026-11-30)
+verify the source materials for worker reconstruction. The
+[reconstructed isolated candidates](evaluation_and_selection.md#reconstructed-model-free-r3-worker-candidates--2026-11-30)
+pass dependency and import checks. The
+[matched host and archive checks](evaluation_and_selection.md#matched-host-and-archived-artifact-checks--2026-11-30)
+verify the common PeptideMT source and the pinned artifact bytes. The
+[saved parent–child comparison](evaluation_and_selection.md#saved-parent-child-comparison-and-h4-review-proposal--2026-11-30)
+reproduces both Macrel score changes in R3 and documents the H4
+bindings, sampling and descriptive report. The
+[executed H4 pilot](evaluation_and_selection.md#executed-h4-redesign-comparison--2026-11-30)
+completed four HydrAMP attempts per arm. Both arms returned zero children
+and the paired Macrel comparison has zero observations. The
+[saved attempt diagnostics](evaluation_and_selection.md#h4-attempt-diagnostics--2026-11-30)
+account for all eight attempts, which produced three distinct decoded
+strings before the native return criterion. The
+[assessment coverage review](evaluation_and_selection.md#assessment-coverage-of-saved-h4-views--2026-11-30)
+identifies two changed views that pass input checks and lack saved
+assessments in the original pool. The
+[completed two-view assessment](evaluation_and_selection.md#executed-assessment-of-saved-h4-views--2026-11-30)
+finds higher Macrel AMP and hemolysis scores for both views relative to
+their recorded parents, with six trace occurrences linked to two
+observations. The [parent-relative selection replay](evaluation_and_selection.md#selection-on-saved-parent-relative-scores--2026-11-30)
+uses these saved observations with explicit policies that address native
+scores and the changes from each parent. The
+[planning replay](evaluation_and_selection.md#planning-from-a-parent-relative-selection--2026-11-30)
+uses the resulting reports to prepare only explicitly requested
+actions, with occurrence ancestry and the supporting checks. The
+[draft verifier](evaluation_and_selection.md#verifying-a-saved-design-draft--2026-11-30)
+rebuilds saved preparations using their bound assessment, report and
+request inputs.
+
+The [experimental AMP and hemolysis reference review](amp_hemolysis_reference_review_2026_12_01.md)
+examines a ten-specimen series and checks it against the thirteen retained
+HydrAMP source pools. The [follow-up](amp_hemolysis_reference_review_2026_12_01.md#primary-assays-and-macrel-training-sources)
+verifies a historical primary MIC and human hemolysis crosswalk and checks both
+DBAASP leads against HemoPI-1 Main. Exposure to the exact Macrel AMP and
+hemolysis fitting sets remains unresolved. The [private evidence readback](amp_hemolysis_reference_review_2026_12_01.md#paired-observations-through-the-evidence-reader)
+verifies that the current reader preserves three MICs and one human hemolysis
+observation on that specimen, with their original units and provenance.
+The [local DBAASP intake proposal](amp_hemolysis_reference_review_2026_12_01.md#proposed-dbaasp-intake-for-local-captures)
+checks retention of five native cards, including a card with an empty name
+and assay rows with compound concentration expressions. The
+[implemented maintainer command](amp_hemolysis_reference_review_2026_12_01.md#implemented-local-dbaasp-intake)
+builds a verified snapshot from those captures and the four reviewed observations.
+The [combined local snapshot](amp_hemolysis_reference_review_2026_12_01.md#combined-local-evidence-snapshot)
+supports exact queries and source filters across DBAASP, CPPsite3, Wender and HydrAMP.
+
+A later increment can use assessment results to guide additional proposals
+and compare this search with generate-and-filter at a matched evaluation
+budget. Target recognition and additional pharmacological properties can
+enter through their reviewed assessments as the scientific cases require.
+[Scientific trajectory](scientific_trajectory.md) ·
+[Target-directed preparation](target_directed_demonstrator.md).
+
+## Staged capability roadmap
 
 The tracks below are incremental capabilities, not a commitment to one
 demonstrator or a redesign-only entry point.

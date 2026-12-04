@@ -12,6 +12,11 @@ and the applicable section instructions. Resource cards and historical provenanc
 live in that catalogue. Issue-backed analyses continue to use this guide's
 reporting lifecycle.
 
+For current untracked test, benchmark and validation artifacts, document
+paths relative to the [shared data directory](README.md#shared-development-data)
+and record the exact artifact identity and access scope. Keep historical
+source paths and recorded successes or failures in their original receipts.
+
 Keep technical facts and defect details in maintained documents, tests and
 owning issues. Put only lasting working instructions specific to this
 directory here, and repository-wide working instructions in the root

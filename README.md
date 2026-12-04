@@ -8,7 +8,8 @@
 **The scientific catalogue is maintained in `devguide/scientific_resources/`.**
 Browse the tools, datasets and reading notes from the Forgejo checkout.
 Development uses `MolI_dev@3.14`. [Scientific catalogue](devguide/scientific_resources/README.md) ·
-[Restart checkpoint](devguide/restart_checkpoint_2026_11_20.md).
+[Restart checkpoint](devguide/restart_checkpoint_2026_11_28.md) ·
+[Shared development data](devguide/README.md#shared-development-data).
 
 **Incubating MolSysSuite component; official W0 engineering baseline received.**
 

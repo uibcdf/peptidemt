@@ -52,10 +52,13 @@ Original byte identities, retained in the H4 execution receipt:
 
 ## Replay a batch
 
-From the repository root, run the maintained example against seed 1001:
+From the repository root, set `peptidemt_local_data` to the absolute path of
+your authorized shared PeptideMT data directory and run the maintained
+example against seed 1001.
 
 ```bash
-saved_dir=local_data/hydramp-h4-qualification-mc6nax6v/run/assessment
+peptidemt_local_data=/path/to/shared/peptidemt/local_data
+saved_dir="$peptidemt_local_data/hydramp-h4-qualification-mc6nax6v/run/assessment"
 python -B -I examples/replay_hydramp_workflow.py \
   --generation "$saved_dir/seed_1001-generation.json" \
   --generation-sha256 ecf2b2744a573b93dae55975562c0ddd7bf8a7486fe7e75c19ca93a3c8ee3161 \

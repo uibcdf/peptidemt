@@ -5,7 +5,7 @@ checkout. The former Discussions identities remain traceable through the
 provenance map. Scientific scope and execution authority are governed by the
 decisions and work orders below. GitHub access remains prohibited.
 [Scientific catalogue](scientific_resources/README.md) ·
-[Restart checkpoint](restart_checkpoint_2026_11_20.md).
+[Restart checkpoint](restart_checkpoint_2026_11_28.md).
 
 Read this map and root `AGENTS.md` before starting work. The root
 [MOLSYSSUITE_GUIDE.md](../MOLSYSSUITE_GUIDE.md) is the synchronized operational

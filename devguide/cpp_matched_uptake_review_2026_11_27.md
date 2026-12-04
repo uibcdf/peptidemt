@@ -75,3 +75,115 @@ their original scope. [BaggingCPP](scientific_resources/datasets/baggingcpp-hela
 **Disposition, 2026-11-28.** The investigator approved the five-view
 proposal. The three CPU batches and exact saved-result replay are
 complete. See the [pilot results and closed ledger](cpp_chu_u2os_pilot_2026_11_28.md).
+
+## TriplEP-CPP microscopy panel — 2026-11-28
+
+Serebrennikova et al. report a McCoy-cell confocal microscopy comparison
+of seven candidates selected using their TriplEP-CPP predictor. They report
+intracellular fluorescence for one candidate and describe six as negative
+under their assay conditions. They also include a separate low-signal
+peptide control, a free-tag control and a penetratin reference.
+[Primary study, §§2.3 and 4.4.4](https://www.mdpi.com/1422-0067/25/13/6869).
+
+The archived supplement links all seven Table S4 candidate strings to
+Figure S2. CpRE12 appears in F–I with reported intracellular fluorescence.
+CpRE13 appears in J and K. L–P show CpHI4, CpHM5, CpHM6, CpHM7 and CpOH10,
+respectively. The authors describe these six distinct candidates as negative
+under the microscopy conditions. Panel E identifies the separate peptide
+control CpHM15. Its literal sequence remains unverified because Table S4
+covers the seven selected candidates. The independent-replicate count for
+the microscopy observations remains open. Table S5's five replicates
+apply to cell viability. [PMC11241344.1, Table S4 and Figure S2](https://pmc-oa-opendata.s3.amazonaws.com/PMC11241344.1/ijms-25-06869-s001.zip).
+
+This qualitative, model-selected panel spans four source organisms and
+contains one reported higher-signal candidate. Organism labels leave
+sequence-family separation open. The reported exposure concentration is
+20 mM in §4.4.4 and is retained as printed. Detection criteria and
+quantitative replicate values remain unverified. The archived
+supplement ZIP is 5,947,344 bytes and its verified SHA-256 is
+`d67c4220f13a4ad79b70bef3a77f6311f5fcde4c5dfd40c2e41d8f0094bd0fab`.
+
+### Partial reference overlap screen
+
+The seven Table S4 strings were checked against the four named CPP2Vec
+text files and the literal canonical keys in CPPsite3 v1. The extended
+criterion counts a whole-string edit distance of at most two, a global
+edit similarity of at least 0.70, or any shared exact seven-residue stretch.
+Ambiguous uppercase letters in the CPP2Vec texts were compared literally.
+The same criterion found zero matches among the 21 candidate pairs.
+[Previous extended screen](scientific_resources/datasets/milech-see.md#source-overlap-and-disposition).
+
+| Reference file | Rows scanned | Exact hits among candidates | Extended hits among candidates |
+| --- | ---: | ---: | ---: |
+| May CPP2Vec `KELM-CPPpred_training.txt` | 826 | 0 | 0 |
+| May CPP2Vec `KELM-CPPpred_independent.txt` | 192 | 0 | 0 |
+| May CPP2Vec `MLCPP_independent.txt` | 622 | 0 | 0 |
+| v2 `CPP2Vec-GenSet.txt` | 5,197 | 0 | 0 |
+| CPPsite3 v1 literal canonical records | 4,857 | 0 | 0 |
+
+CPP2Vec text members were received from their versioned archives by
+bounded byte ranges and verified against their ZIP CRCs. The CPPsite3
+CSV matched the established full-source SHA-256. Python 3.14.10 checked
+the recorded input digests and row counts. The screen covers these five
+text files. The exact LightCPPgen, PerseuCPP and other historical reference
+files still require the retained copies. Sequence ancestry, fitted-artifact
+exposure and the panel's suitability for an independent validation remain
+open. The panel still has a single reported higher-signal candidate.
+[May deposit](https://zenodo.org/records/15401029) ·
+[v2 deposit](https://zenodo.org/records/17884470) ·
+[CPPsite3 frozen input](cppsite3_full_source_import_proposal_2026_11_24.md#frozen-input).
+
+## Cytoplasmic cargo-delivery source — 2026-11-28
+
+Polderdijk et al. measured nine peptide cores fused to HiBiT in two
+orientations in a reporter HeLa cell line. Figure 1 reports several
+detectable responses and places two tested cores and the cargo-only
+control in its group without apparent internalization. The authors
+report viability alongside delivery and distinguish the fusion
+orientations. The signal measures complementation by the cargo in the
+reporter compartment. Sequence-class prediction addresses a different
+endpoint. Preserve fusion orientation, time and viability when comparing
+the source observations. [Primary article, Tables 1–2 and Figure 1](https://doi.org/10.1371/journal.pone.0305848).
+
+The archived S1 workbook covers nine named cores in `Table 1`. In
+`Figure 1`, both orientations have six time points and three experiments
+per fusion and corresponding cargo-only control. The data check found
+360 raw reporter readings and 360 raw viability readings in those
+blocks. All 360 cached background-subtracted reporter values agree
+with the raw readings and the workbook's stated backgrounds. The
+1,052,501-byte workbook matches the archive checksum and has SHA-256
+`f27e58fb72ae34bdf734f258981ef45046bcce22403b0e98cfdd8b9fa4044c4e`.
+This supplies a retrospective cargo-delivery control.
+[Archived S1 Data workbook](https://pmc-oa-opendata.s3.amazonaws.com/PMC11371239.1/pone.0305848.s018.xlsx).
+
+### Polderdijk reference overlap
+
+All nine Table 1 entries print canonical residue strings between an acetyl
+prefix and an amide suffix. The screen used those literal residue strings
+as sequence views. The terminal declarations and the separate experimental
+HiBiT fusion identities remain attached to the source records. The same
+five reference files, digests, row counts and extended criterion as the
+[TriplEP-CPP screen](#partial-reference-overlap-screen) were used here.
+
+| Reference file | Rows scanned | Exact hits among nine cores | Extended hits among nine cores |
+| --- | ---: | ---: | ---: |
+| May CPP2Vec `KELM-CPPpred_training.txt` | 826 | 0 | 4 |
+| May CPP2Vec `KELM-CPPpred_independent.txt` | 192 | 0 | 5 |
+| May CPP2Vec `MLCPP_independent.txt` | 622 | 0 | 3 |
+| v2 `CPP2Vec-GenSet.txt` | 5,197 | 5 | 9 |
+| CPPsite3 v1 literal canonical records | 4,857 | 5 | 9 |
+
+GenSet labels each of its five exact matches `1`. Both low-signal cores,
+pHD24 and NRTN, have extended matches in GenSet and CPPsite3. Their nearest
+whole-string distances in each collection are four and one, respectively.
+Both have zero extended hits in the three May reference texts. The May
+texts and v2 GenSet retain their separate source identities. Presence in
+these reference collections supports a retrospective comparison. Fitted
+artifact exposure and coverage in the retained LightCPPgen and PerseuCPP
+files remain open. This screen used zero model calls.
+
+The separate Bhandari et al. preprint reports an expanded CHAMP comparison
+in its abstract. The bioRxiv API confirms version 1, dated November 16,
+2026. Its linked source XML returned HTTP 403. Mammalian specimen-to-row
+identity, controls and replicate values remain open.
+[bioRxiv metadata](https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.13.766535).

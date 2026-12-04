@@ -7,6 +7,12 @@ Navigation: [design guide](README.md), [decisions](decisions.md),
 [D52 objective](target_directed_demonstrator.md).
 [Plan authority/status snapshot](evidence/d52_continuation_plan_2026_11_11.json).
 
+**Later P4 disposition, 2026-11-29.** The PMI–MDM2 retrospective is deferred
+while PeptideMT prioritizes its reusable design workflow. The independent D52
+molecular and provider stages retain their recorded owner and status.
+[Current product priority](roadmap.md#current-product-priority--2026-11-29) ·
+[Retrospective checkpoint](mdm2_pmi_retrospective_question_2026_11_12.md).
+
 The investigator asks for a detailed plan to follow while MolSysMT and DockingMT
 retain their implementation responsibilities. This document orders the work and
 its decision points. Writing the plan does not approve undecided scientific
@@ -73,11 +79,11 @@ The [P4 terminal-source addendum](mdm2_t1a_terminal_source_addendum_2026_11_12.m
 Next continue the source-scoped series/length/assay eligibility matrix.
 BindingMT and MolSysMT retain their owner implementation work and existing wait.
 
-## Current priority: independent P4 review — 2026-11-12
+## Earlier priority: independent P4 review — 2026-11-12
 
 The investigator clarifies BindingMT is working on BindingSite/BindingInterface before providers and redirects PeptideMT to an independent front. The [first P4 experimental-eligibility review](mdm2_p4_experimental_eligibility_2026_11_12.md) starts the already planned source/assay gap ledger. Saved T1a fields distinguish the p53 17–28 competitor from the 15–29 immobilized tracer and the selected 17–29 structural analogue. No new molecular/assay cohort or independent benchmark is adopted. Provider work waits with BindingMT; existing C15/application and chemistry decisions are preserved. [Authority/source record](evidence/d52_p4_experimental_eligibility_2026_11_12.json).
 P4 is in progress; this first slice is documentary, not new T1b or predictor work.
-Earlier next-P1/provider wording records prior stages; the present priority is P4.
+Earlier next-P1/provider wording records stages before this P4 review.
 
 ## Objective, inherited evidence and present scope
 
@@ -198,7 +204,10 @@ operations and method-specific mappings remain P5 receiving, not assumed APIs.
 
 ## P3 — Freeze the evaluation and consumer-receiving specification
 
-**Status: open. Owner: PeptideMT, using owner-supported operations.**
+**Status: reference axes and review matrix prepared on 2026-11-30.
+Scientific agreement remains open. Owner: PeptideMT, using
+owner-supported operations.**
+[P3 reference and pose receiving review](target_directed_demonstrator.md#pose-evaluation-reference-for-kn--2026-11-30).
 
 Specify the consumer's required inputs/outputs before writing integration code:
 whole-complex coordinates, molecular/frame maps, native results, ranking,
@@ -227,9 +236,12 @@ implementation brief if new data-only consumer code is actually needed.
 
 ## P4 — Review experimental eligibility and independent-evaluation feasibility
 
-**Status: in progress; source-domain, terminal-correction and cohort-matrix slices delivered during owner wait. Owner: PeptideMT.**
+**Status: in progress. D74 approves the first retrospective comparison and its artificial workflow is verified. Owner: PeptideMT.**
 
-See the [first source/assay eligibility matrix](mdm2_p4_experimental_eligibility_2026_11_12.md). Full admissibility/exposure review and any new scientific cohort remain pending.
+See the [source/assay eligibility matrix](mdm2_p4_experimental_eligibility_2026_11_12.md)
+and [D74](mdm2_pmi_retrospective_question_2026_11_12.md#d74-approval-and-data-only-qualification).
+Method selection, molecular admissibility and exposure review remain pending
+for real scoring.
 
 Use the received T1a evidence rather than rerunning extraction: 72 occurrences,
 70 linked evidence records, 66 quantified and four unquantified outcomes. Prepare
@@ -408,8 +420,8 @@ scientific disposition against the original design/selection objective.
 | --- | --- | --- |
 | P1 | Partial; P1-A accepted, P1-B next | Both information ledgers agreed |
 | P2 | Open, design available | Reviewed native-to-complete-system obligations |
-| P3 | Open, design available | Agreed evaluation and consumer-acceptance matrix |
-| P4 | In progress: source-domain review, terminal correction and cohort matrix delivered | Retrospective claim/population discussion; full chemistry and independent evaluation remain unqualified |
+| P3 | Reference axes and pose receiving matrix prepared for review | Agreed evaluation and consumer-acceptance matrix |
+| P4 | PMI–MDM2 retrospective deferred; D74 cohort, metric and artificial workflow evidence retained | Review an exact method, molecular applicability and exposure before real scoring |
 | P5-C/H/B | Open, owner-dependent | Exact owner route and receiving decision per profile |
 | P6 | Conditional | Scoped implementation/qualification order and run prescription |
 | P7 | Conditional | Finite native receiving and fresh replay |

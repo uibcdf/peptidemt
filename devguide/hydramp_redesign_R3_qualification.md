@@ -9,6 +9,13 @@ real R3 separate. Preparation was followed by explicit investigator execution
 authorization; the outcome below consumes that separate allowance and does not
 establish new scientific acceptance.
 
+The later [migration archive audit and saved readback](evaluation_and_selection.md#r3-runtime-archive-audit-and-saved-readback--2026-11-30)
+record file and package identities for future receiving. The later
+[isolated candidates](evaluation_and_selection.md#reconstructed-model-free-r3-worker-candidates--2026-11-30)
+pass model-free dependency and import checks with the current Python base.
+The original runtime qualification and the exhausted evaluation allowance are
+historical evidence.
+
 ## Exact reviewable experiment
 
 Retained task: `local_data/hydramp-redesign-R3-yq620q_v`.

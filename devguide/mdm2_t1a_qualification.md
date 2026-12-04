@@ -12,6 +12,22 @@ The [owner-issue outcome](https://github.com/uibcdf/peptidemt/issues/33#issuecom
 is published and read back exactly; [closeout checks](evidence/mdm2_t1a_closeout.json)
 retain the documentation checks and publication receipt. The parent issue remains open.
 
+## Shared reference receiving — 2026-11-29
+
+The historical task-directory alias in the shared `local_data` returned
+`ELOOP`. The November 10 migration ZIP retained both the original and
+the saved-only `reference.json` members. Selective readback verified their
+byte-for-byte agreement, the 582,445-byte size and the original SHA-256
+`b9af350ef8a39febcb807c18c7d56d8a11391c2c6284ab689ac9d3293007cea6`.
+The independent shared copy is now at
+`local_data/mdm2-t1a-reference-receiving-2026-11-29/reference.json`.
+Its adjacent `reference-receiving.json` records both archive member paths
+and the checked identity. The historical alias remains part of the
+migration record. This byte recovery and metadata check reuse the original
+receipt and producer identity.
+[Shared data root](README.md#shared-development-data) ·
+[P4 cohort proposal](mdm2_pmi_retrospective_question_2026_11_12.md#proposed-comparison-contract--2026-11-29).
+
 ## Later documentary source clarification — 2026-11-12
 
 The [P4 terminal-source addendum](mdm2_t1a_terminal_source_addendum_2026_11_12.md) corrects the earlier documentary assessment: Li 2010 P29 explicitly reports absent N-acetylation and C-amidation in its study peptides. Original T1a unassessed fields/receipts remain unchanged. These source observations do not qualify complete chemistry or change the accepted capped 1YCR analogue. P4 continues; no new receiver, predictor or molecular case is commissioned. [Source/authority record](evidence/d52_p4_t1a_terminal_declaration_2026_11_12.json).
