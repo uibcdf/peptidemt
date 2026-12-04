@@ -53,6 +53,9 @@ W0 engineering baseline does not qualify Macrel or M1–M8.
 
 ## Shared development data
 
+Keep code, tests, examples and documentation intended for version control in
+the checkout. Publish those changes through the appropriate Forgejo branch.
+
 On Ixtlilton, store reusable untracked test inputs, benchmark data and retained
 validation evidence in `/fast_data_2/MolI/peptidemt/local_data/`. Resolve current
 `local_data/...` references there and use the existing shared files across
@@ -64,9 +67,11 @@ recorded identities of historical artifacts. Follow the
 ## Temporary development resources
 
 Give task-created caches, builds, extractions and disposable environments an
-explicit scratch path and owner. At closeout, retain and verify the necessary
-evidence, check that the task processes have exited and remove the disposable
-paths after their last use. Apply this review after success, failure and
+explicit scratch path and owner. Regenerable files for local use may stay in
+an ignored path in the checkout while useful and within the site's scratch
+policy. At closeout, retain and verify the necessary evidence, check that
+the task processes have exited and remove disposable paths after their
+last use. Apply this review after success, failure and
 interruption. For anything still needed, record its path, owner, purpose and
 next review or removal trigger. Preserve shared development profiles, exact
 historical workers and retained artifacts within their existing custody.

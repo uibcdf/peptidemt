@@ -23,6 +23,10 @@ recorded scientific limits and exact execution evidence retained. The provisiona
 
 ## Shared development data
 
+Keep work intended for Git in the checkout and deliver it through `main` or
+a working branch in Forgejo. This includes changes to source, tests, small
+versioned fixtures, examples and documentation.
+
 On Ixtlilton, use `/fast_data_2/MolI/peptidemt/local_data/` for reusable
 untracked test fixtures, benchmark inputs, data snapshots and retained
 validation evidence. All PeptideMT checkouts use this copy. The site alias
@@ -79,11 +83,13 @@ remaining validation launch recipes and coordination receipts are in
 ## Temporary development resources
 
 Use one identifiable scratch directory per task for caches, test workspaces,
-builds, extractions and disposable Conda or virtual environments. Place it on
-the storage approved for the workload. Set tool-specific cache and output
-paths at launch. For pytest, direct `cache_dir` and `--basetemp` to task
-scratch. For Ruff, `--no-cache` is suitable for one-off checks. Prefer a
-managed lifetime with the required logs and outputs saved separately.
+builds, extractions and disposable Conda or virtual environments. An ignored
+path in the checkout is suitable for regenerable files with a local use.
+Choose scratch storage under the site's workload policy. Set tool-specific
+cache and output paths at launch. For pytest, direct `cache_dir` and
+`--basetemp` to task scratch. For Ruff, `--no-cache` is suitable for one-off
+checks. Prefer a managed lifetime and save required logs and outputs
+separately.
 
 At the end of the task, including failed or interrupted runs:
 
