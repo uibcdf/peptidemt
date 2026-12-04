@@ -61,6 +61,17 @@ before using a snapshot or retiring a local copy. Preserve the custody and
 recorded identities of historical artifacts. Follow the
 [shared development data procedure](devguide/README.md#shared-development-data).
 
+## Temporary development resources
+
+Give task-created caches, builds, extractions and disposable environments an
+explicit scratch path and owner. At closeout, retain and verify the necessary
+evidence, check that the task processes have exited and remove the disposable
+paths after their last use. Apply this review after success, failure and
+interruption. For anything still needed, record its path, owner, purpose and
+next review or removal trigger. Preserve shared development profiles, exact
+historical workers and retained artifacts within their existing custody.
+Follow the [cleanup procedure](devguide/README.md#temporary-development-resources).
+
 ## Standing execution authority and shared-host resources
 
 The investigator delegates routine tests, measurements, debugging and reasonable

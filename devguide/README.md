@@ -76,6 +76,36 @@ that checkout. The underlying benchmark inputs were already shared. The
 remaining validation launch recipes and coordination receipts are in
 `local_data/design-cycle-validation-support-2026-12-04/`.
 
+## Temporary development resources
+
+Use one identifiable scratch directory per task for caches, test workspaces,
+builds, extractions and disposable Conda or virtual environments. Place it on
+the storage approved for the workload. Set tool-specific cache and output
+paths at launch. For pytest, direct `cache_dir` and `--basetemp` to task
+scratch. For Ruff, `--no-cache` is suitable for one-off checks. Prefer a
+managed lifetime with the required logs and outputs saved separately.
+
+At the end of the task, including failed or interrupted runs:
+
+1. Preserve the test result or failure and its source, inputs, environment
+   and command. Keep any exact artifact still required for verification or
+   replay. Verify the retained bytes before removing their working copies.
+   A package and its reproducible build and install records can serve as
+   the retained artifact once a disposable installed environment has finished
+   its purpose.
+2. Check that the task's processes have exited and that the paths still
+   contain only task-owned, disposable files. Remove those explicit paths
+   after their last use and confirm cleanup. Report cleanup failures.
+3. For any cache or environment still needed, record its path, owner,
+   purpose and review date or concrete removal trigger in the task record.
+   Review that entry when resuming the work or handing it to another
+   developer.
+
+Use the named development profile for routine work. Shared profiles, exact
+historical workers, original inputs and required qualification artifacts
+retain their declared custody and lifecycle.
+[MolSysSuite temporary-resource policy](../MOLSYSSUITE_GUIDE.md#temporary-development-resources).
+
 ## Reading path
 
 **Peptide evidence database — 2026-11-24.** The investigator agrees to a first
