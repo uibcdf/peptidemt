@@ -140,11 +140,12 @@ def _validate_sources(source_rows):
     return sources, selected
 
 
-def _validate_record(row, key, observations):
+def _validate_record(row, key, observations, *, allow_unnamed=False):
     original = row.get("original")
+    name = original.get("name") if isinstance(original, dict) else None
     _require(
         isinstance(original, dict)
-        and _text(original.get("name"))
+        and (_text(name) or (allow_unnamed and (name is None or isinstance(name, str))))
         and isinstance(original.get("notation"), str)
         and isinstance(original.get("fields"), dict),
         f"Missing original source fields: {key}",
@@ -251,7 +252,7 @@ def _validate_observation(observation, records):
         )
 
 
-def _validate_evidence(source_rows, payload):
+def _validate_evidence(source_rows, payload, *, allow_unnamed=False):
     sources, selected = _validate_sources(source_rows)
     _require(isinstance(payload, dict), "Expected a prepared payload mapping")
     records = _records_by_key(payload.get("records"), RECORD_ID)
@@ -261,7 +262,7 @@ def _validate_evidence(source_rows, payload):
     )
     observations = _records_by_key(payload.get("observations"), ("id",))
     for key, record in records.items():
-        _validate_record(record, key, observations)
+        _validate_record(record, key, observations, allow_unnamed=allow_unnamed)
     for observation in observations.values():
         _validate_observation(observation, records)
     return sources, {key: records[key] for key in selected}, observations

@@ -13,6 +13,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 
 from devtools import cppsite3_evidence_index, peptide_evidence_pilot
+from peptidemt.evidence import open_snapshot
 
 FORMAT = "peptidemt.multisource_evidence_sqlite@1"
 CPPSITE3_SNAPSHOT = "815ee9260525df815730ce574c569b7e20cfeebeae2be5afeb09d6363b975cf8"
@@ -193,9 +194,7 @@ def verify(path):
         return result
 
 
-def build(cppsite3, curated, store):
-    """Assemble the two pinned inputs into an immutable developer snapshot."""
-    manifest, records, observations = _assemble(cppsite3, curated)
+def _write_snapshot(manifest, records, observations, store):
     identity = _digest(manifest)
     store = Path(store)
     store.mkdir(mode=0o700, parents=True, exist_ok=True)
@@ -224,6 +223,69 @@ def build(cppsite3, curated, store):
         "publication": publication,
         "manifest": manifest,
     }
+
+
+def build(cppsite3, curated, store):
+    """Assemble the two pinned inputs into an immutable developer snapshot."""
+    return _write_snapshot(*_assemble(cppsite3, curated), store)
+
+
+def _file_sha256(path):
+    with path.open("rb") as stream:
+        return hashlib.file_digest(stream, "sha256").hexdigest()
+
+
+def combine(inputs, store):
+    """Combine ordered (path, logical ID, SHA-256) pins for disjoint snapshots."""
+    _require(len(inputs) >= 2, "Supply at least two pinned evidence snapshots")
+    sources, records, observations, pins = {}, [], {}, []
+    for path, identity, digest in inputs:
+        path = Path(path)
+        _require(
+            peptide_evidence_pilot.SHA256.fullmatch(identity), "Invalid snapshot ID"
+        )
+        _require(
+            _file_sha256(path) == digest, "Snapshot file digest differs from its pin"
+        )
+        with open_snapshot(path, expected_id=identity) as snapshot:
+            conn = snapshot._open_connection()
+            (manifest_json,) = conn.execute("SELECT manifest FROM snapshot").fetchone()
+            for source in json.loads(manifest_json)["sources"]:
+                source_id = source["source"]
+                _require(
+                    source_id not in sources, f"Duplicate snapshot source: {source_id}"
+                )
+                sources[source_id] = source
+
+            native_rows = conn.execute(
+                "SELECT source, locator, sequence, payload FROM records ORDER BY ordinal"
+            )
+            records.extend(
+                (ordinal, *row)
+                for ordinal, row in enumerate(native_rows, len(records) + 1)
+            )
+            for observation_id, payload in conn.execute(
+                "SELECT id, payload FROM observations"
+            ):
+                _require(
+                    observation_id not in observations,
+                    f"Duplicate observation ID: {observation_id}",
+                )
+                observations[observation_id] = payload
+        _require(_file_sha256(path) == digest, "Snapshot bytes changed during assembly")
+        pins.append({"id": identity, "sha256": digest})
+
+    ordered_observations = sorted(observations.items())
+    manifest = {
+        "format": FORMAT,
+        "inputs": {
+            f"snapshot_{ordinal}": pin["id"] for ordinal, pin in enumerate(pins, 1)
+        },
+        "sources": list(sources.values()),
+        "content_sha256": _digest((records, ordered_observations)),
+    }
+    result = _write_snapshot(manifest, records, ordered_observations, store)
+    return {**result, "input_snapshots": pins}
 
 
 def _selector(text):
@@ -360,6 +422,18 @@ def main(argv=None):
     receiving.add_argument("--cppsite3", required=True, type=Path)
     receiving.add_argument("--curated", required=True, type=Path)
     receiving.add_argument("--store", required=True, type=Path)
+    combined = commands.add_parser(
+        "combine", help="Combine pinned snapshots with disjoint sources"
+    )
+    combined.add_argument(
+        "--input",
+        action="append",
+        nargs=3,
+        metavar=("PATH", "ID", "SHA256"),
+        required=True,
+        help="Snapshot path, logical identity and file SHA-256, in source order",
+    )
+    combined.add_argument("--store", required=True, type=Path)
     for operation in ("lookup", "get", "verify"):
         command = commands.add_parser(operation)
         command.add_argument("--snapshot", required=True, type=Path)
@@ -377,6 +451,8 @@ def main(argv=None):
     try:
         if args.operation == "build":
             result = build(args.cppsite3, args.curated, args.store)
+        elif args.operation == "combine":
+            result = combine(args.input, args.store)
         elif args.operation == "lookup":
             result = lookup(args.snapshot, args.sequence, args.source)
         elif args.operation == "get":

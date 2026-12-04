@@ -8,6 +8,7 @@ from contextlib import closing
 from pathlib import Path
 
 import pytest
+from test_evidence import _save
 from test_peptide_evidence_pilot import (
     identity,
     measurement,
@@ -19,6 +20,7 @@ from test_peptide_evidence_pilot import (
 from devtools import cppsite3_evidence_index as catalogue
 from devtools import peptide_evidence_multisource as tool
 from devtools import peptide_evidence_pilot as receiving
+from peptidemt.evidence import RecordRef, SourceRef, open_snapshot
 
 
 @pytest.fixture
@@ -91,6 +93,119 @@ def reviewed_fixture(data, directory, monkeypatch):
     )
     monkeypatch.setattr(tool, "CURATED_SNAPSHOT", digest)
     return path
+
+
+def _snapshot_pin(path):
+    return path, path.stem, hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def _additional_snapshot(directory, source_id="assays", observation_id="binding"):
+    locator = "8"  # Same locator as the CPPsite3 fixture, with a separate source.
+    row = record(source_id, locator, "MNPQ", observation_id)
+    native = record(source_id, "unindexed", None)
+    native.update(match_basis=None, specimen=None)
+    native["original"]["notation"] = "original notation"
+    observed = observation(
+        observation_id,
+        identity(source_id, locator),
+        "invented response",
+        [measurement("concentration", "1.00", "µM")],
+    )
+    manifest = {
+        "format": tool.FORMAT,
+        "inputs": {"invented": "f" * 64},
+        "sources": [
+            {
+                **source(source_id, [locator, "unindexed"]),
+                "scope": "selected_rows",
+                "retained_records": 2,
+                "indexed_records": 1,
+                "unindexed_records": 1,
+            }
+        ],
+    }
+    rows = [
+        (ordinal, source_id, item["locator"], item["sequence"], tool._json(item))
+        for ordinal, item in enumerate((row, native), 1)
+    ]
+    path = directory / "additional.sqlite3"
+    logical = _save(path, manifest, rows, [(observation_id, tool._json(observed))])
+    return path.rename(directory / f"{logical}.sqlite3")
+
+
+def test_combines_disjoint_sources_without_rebinding_evidence(inputs, monkeypatch):
+    cpp, data, _, directory = inputs
+    curated = reviewed_fixture(data, directory, monkeypatch)
+    old = Path(tool.build(cpp, curated, directory / "old")["path"])
+    additional = _additional_snapshot(directory)
+    pins = [_snapshot_pin(old), _snapshot_pin(additional)]
+    combined = tool.combine(pins, directory / "combined")
+    assert combined["publication"] == "created"
+    assert combined["input_snapshots"] == [
+        {"id": snap_id, "sha256": digest} for _, snap_id, digest in pins
+    ]
+    with (
+        open_snapshot(old, expected_id=old.stem) as original,
+        open_snapshot(combined["path"], expected_id=combined["snapshot"]) as snapshot,
+    ):
+        before = original.lookup("MNPQ")
+        after = snapshot.lookup("MNPQ")
+        assert snapshot.sources[:2] == original.sources
+        assert after.hits[:2] == before.hits
+        assert after.observations[:1] == before.observations
+        assert after.hits[-1].ref == RecordRef("assays", "1", "8")
+        assert after.observations[-1].subject == after.hits[-1].ref
+        assert after.coverage[-1].scope == "selected_rows"
+        assert after.coverage[-1].metadata["unindexed_records"] == 1
+        unindexed = snapshot.get_record(RecordRef("assays", "1", "unindexed"))
+        assert unindexed.record.original["notation"] == "original notation"
+        assert unindexed.record.sequence is None
+        selected = [SourceRef("cppsite3")]
+        baseline_subset = original.lookup("MNPQ", sources=selected)
+        combined_subset = snapshot.lookup("MNPQ", sources=selected)
+        assert (
+            combined_subset.observation_references
+            == baseline_subset.observation_references
+        )
+        assert combined_subset.observations == baseline_subset.observations == ()
+
+    reused = tool.combine(pins, directory / "combined")
+    assert (
+        reused["publication"] == "reused" and reused["snapshot"] == combined["snapshot"]
+    )
+    assert [_snapshot_pin(old), _snapshot_pin(additional)] == pins
+
+
+@pytest.mark.parametrize(
+    ("invalid", "diagnostic"),
+    [
+        ("file_pin", "file digest differs from its pin"),
+        ("logical_pin", "identity mismatch"),
+        ("source", "Duplicate snapshot source"),
+        ("observation", "Duplicate observation ID"),
+    ],
+)
+def test_failed_combination_preserves_inputs(inputs, monkeypatch, invalid, diagnostic):
+    cpp, data, _, directory = inputs
+    curated = reviewed_fixture(data, directory, monkeypatch)
+    old = Path(tool.build(cpp, curated, directory / "old")["path"])
+    additional = _additional_snapshot(
+        directory,
+        source_id="cppsite3" if invalid == "source" else "assays",
+        observation_id="fit" if invalid == "observation" else "binding",
+    )
+    old_pin, new_pin = _snapshot_pin(old), _snapshot_pin(additional)
+    path, identity, digest = new_pin
+    bad = (
+        path,
+        "0" * 64 if invalid == "logical_pin" else identity,
+        "0" * 64 if invalid == "file_pin" else digest,
+    )
+    candidate = directory / "combined"
+    with pytest.raises(ValueError, match=diagnostic):
+        tool.combine([old_pin, bad], candidate)
+    assert not candidate.exists()
+    assert _snapshot_pin(old) == old_pin and _snapshot_pin(additional) == new_pin
 
 
 def test_source_selection_and_shared_observation(inputs, monkeypatch):
