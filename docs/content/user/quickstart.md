@@ -85,3 +85,149 @@ tokens. A failure or missing value never becomes a negative model prediction.
 Neither policy adds label filters, deduplication, rounding, score imputation or
 a biological acceptance threshold. `k=0` retains ranking but selects nothing.
 Inspect exclusions and model meaning before using a selected list for a purpose.
+
+For a caller-defined policy and a portable round with explicit follow-up
+actions, see {ref}`common assessments and design rounds <save-and-verify-a-design-round>`.
+
+(run-two-rounds-with-saved-evidence)=
+## Run two rounds with saved evidence
+
+Download {download}`design_round_workflow.py <../../../examples/design_round_workflow.py>`
+and run it with PeptideMT installed. The example uses invented markers and
+four proposal occurrences, including a repeated sequence and an incomplete
+record. The values demonstrate the workflow and have no biological meaning.
+
+```bash
+python design_round_workflow.py prepare saved-design
+python design_round_workflow.py replay saved-design
+```
+
+`prepare` creates a new directory. The first policy selects `input-0` and
+`input-1`. An explicit request evaluates only `input-1` with the example
+adapter. It returns one marker and leaves a second field missing. The second
+round combines the saved runs, applies a policy that requires both baseline
+and follow-up evidence, and records a proposed `redesign` action for
+`input-1`. All four occurrences stay in the assessment.
+
+Copy the whole directory to replay elsewhere. `replay` verifies both rounds,
+checks the saved follow-up's digest and reconstructs the assessment used in
+the second round using the saved method and execution records. Replay needs
+only the saved files and their expected digest. The proposed redesign stays in
+the request list for review. To adapt the example, replace the controlled
+methods, policies and requests with those for your study.
+
+(run-a-mixed-design-round)=
+## Run a mixed design round
+
+Download {download}`mixed_design_round.py <../../../examples/mixed_design_round.py>`
+and run it with PeptideMT installed. The script creates its own synthetic
+inputs, including one saved redesign receipt. Choose the numeric marker
+threshold for the final selection.
+
+```bash
+python mixed_design_round.py prepare mixed-design --threshold 0.7
+python mixed_design_round.py replay mixed-design
+```
+
+The previous round saves two assessments. The current round reorders those
+proposals, adds one redesigned child and calls the example evaluator only
+for that child. With a threshold of `0.7`, the saved selection contains the
+child (`input-1`) and its parent (`input-2`). The review shows the child's
+missing label and its reason. The numeric marker determines selection,
+and the label is displayed for review.
+
+Copy the whole `mixed-design` directory to replay elsewhere. The replay
+checks the redesign receipt, compares the destination pool, combines the
+saved results and verifies the recorded selection. The JSON review includes
+links to each original assessment digest. The replay requires zero evaluator
+calls. To try a threshold of `0.85` and select only the child, use a new
+output directory. {ref}`API walkthrough <include-new-results-in-the-same-selection-run>`.
+
+(review-reused-functional-and-pose-evidence)=
+## Review reused functional and pose evidence together
+
+In a reordered round, use the same destination files to
+{ref}`reuse a saved functional assessment <reuse-a-saved-functional-assessment-in-another-round>`
+and {ref}`reuse saved poses <reuse-saved-poses-in-another-round>`. Link each result
+to the destination occurrence chosen by the investigator. Both assessments
+then cover the same ordered candidate pool.
+
+This example uses an invented functional marker and checks for a verified
+ligand mapping in the declared target context. Its policy requires both checks
+and records the optional marker separately for review.
+
+```python
+from peptidemt import compose_assessments, select_assessments
+
+review = compose_assessments(
+    [(reused_function, ["previous-functional-run"]), (reused_poses, ["previous-pose"])],
+    snapshot_id="second-round-review",
+)
+policy = {
+    "purpose": "Review the function and saved ligand pose of each candidate",
+    "checks": {
+        "function": {
+            "run": "previous-functional-run",
+            "output": "marker",
+            "operator": ">",
+            "threshold": 0.7,
+        },
+        "pose": {
+            "run": "previous-pose",
+            "output": "verified_ligand_pose",
+            "equals": True,
+        },
+        "optional": {
+            "run": "previous-functional-run",
+            "output": "optional_marker",
+            "operator": ">",
+            "threshold": 0.7,
+        },
+    },
+    "select_when": [{"function": "met", "pose": "met"}],
+}
+report = select_assessments(review, policy=policy)
+for candidate in report.candidates:
+    outcomes = {name: check["outcome"] for name, check in candidate["checks"].items()}
+    print(candidate["token"], outcomes)
+```
+
+In a controlled round, an unchanged candidate can satisfy both required checks
+after moving. A repeat with evidence for just its own pose keeps the functional
+check unresolved. A new redesign without evidence remains unresolved on both
+checks. Inspect the reasons and evaluated views in the report, then
+{ref}`save the review as a round <save-and-verify-a-design-round>` with your
+chosen action requests.
+
+(inspect-a-saved-round-before-continuing)=
+## Inspect a saved round before continuing
+
+Use `review_round` to reopen the four files from a saved round and inspect
+the selection and its requested actions together.
+
+```python
+import json
+from pathlib import Path
+
+from peptidemt import review_round
+
+folder = Path("saved-design/second")
+files = tuple(
+    (folder / name).read_bytes()
+    for name in ("assessment.json", "selection.json", "requests.json", "round.json")
+)
+review = review_round(*files)
+print(json.dumps(review, ensure_ascii=False, indent=2))
+```
+
+The review identifies the run, output and provider behind each policy check.
+It lists the outcome and available value or unresolved reasons for each
+occurrence. The row indices point to the saved assessment rows. When a link
+was recorded during functional or pose reuse, `round_reuse` shows the source
+round, source occurrence and saved result digest. The four checked files
+remain the full record of the current round. The original receipt supplies
+the source evidence for any separate verification of that link.
+
+The `actions` list preserves the order and reasons in the original request
+file. Use the saved check outcomes to decide which evaluations or redesigns
+to request in a later round.

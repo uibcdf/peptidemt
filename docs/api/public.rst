@@ -167,6 +167,43 @@ Receiving and selecting results
 
 .. autofunction:: peptidemt.select
 
+.. autoclass:: peptidemt.SelectionReport
+   :members:
+
+.. autofunction:: peptidemt.select_assessments
+
+.. autofunction:: peptidemt.prepare_round
+
+.. autofunction:: peptidemt.verify_round
+
+.. autofunction:: peptidemt.review_round
+
+.. autofunction:: peptidemt.assess_round_action
+
+.. autofunction:: peptidemt.verify_round_assessment
+
+.. autofunction:: peptidemt.reuse_round_assessment
+
+.. autofunction:: peptidemt.reuse_round_assessments
+
+.. autofunction:: peptidemt.redesign_round_action
+
+.. autofunction:: peptidemt.bind_round_redesign
+
+.. autofunction:: peptidemt.verify_round_redesign
+
+.. autofunction:: peptidemt.receive_round_redesign_batch
+
+.. autofunction:: peptidemt.bind_round_docking
+
+.. autofunction:: peptidemt.verify_round_docking
+
+.. autofunction:: peptidemt.import_round_docking_assessment
+
+.. autofunction:: peptidemt.import_round_docking_assessments
+
+.. autofunction:: peptidemt.reuse_round_docking_assessment
+
 Common assessment receiving
 ----------------------------
 
@@ -181,6 +218,8 @@ Common assessment receiving
 
 .. autoclass:: peptidemt.AssessmentSet
    :members:
+
+.. autofunction:: peptidemt.compose_assessments
 
 .. autoclass:: peptidemt.AssessmentValue
    :members:

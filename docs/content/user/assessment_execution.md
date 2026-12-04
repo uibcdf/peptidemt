@@ -16,7 +16,7 @@ a peptide, quantitative uptake or a physicochemical property. Do not average
 providers, invent a LightCPP binary cutoff or interpret rounded 100% as certainty.
 Other scores, labels, quantities and peptide functions retain their own profiles;
 percentage display is not universal normalization or a new `assess` option.
-The [D72 case](../../../devguide/cpp_C1_2026_11_15.md) records a finite received use.
+The [D72 case](https://git.uibcdf.org/MolI/peptidemt/src/commit/b2843be9c4c4e8a860ba8b91e2b0e75e507bcd5e/devguide/cpp_C1_2026_11_15.md) records a finite received use.
 
 ## A complete model-free example
 
@@ -121,7 +121,7 @@ No acquisition, retry, training, anomaly fitting, GPU or environment repair is
 performed. One started native prediction remains spent if it fails.
 
 The worker must contain the **same PeptideMT Python source** and selected runtime
-dependencies. The separate D62 worker now has [D63 finite numerical receiving](../../../devguide/lightcpp_installed_adapter_qualification_2026_11_14.md):
+dependencies. The separate D62 worker now has [D63 finite numerical receiving](https://git.uibcdf.org/MolI/peptidemt/src/commit/b2843be9c4c4e8a860ba8b91e2b0e75e507bcd5e/devguide/lightcpp_installed_adapter_qualification_2026_11_14.md):
 three original D59 views produce exactly the saved native CSV and binary64 values.
 The original D55 worker remains unchanged. D60 resource admission and the exhausted
 D59/D63 three-call ledgers retain their separate scope; this is not an independent
@@ -135,14 +135,14 @@ retains the last atomic call ledger and incomplete-ledger status. Loading uses a
 reviewed pickle-global restriction on explicitly identified local artifacts;
 this is not a general untrusted-pickle sandbox.
 
-A [separate installed worker is now received](../../../devguide/lightcpp_installed_worker_receiving_2026_11_14.md)
+A [separate installed worker is now received](https://git.uibcdf.org/MolI/peptidemt/src/commit/b2843be9c4c4e8a860ba8b91e2b0e75e507bcd5e/devguide/lightcpp_installed_worker_receiving_2026_11_14.md)
 from frozen artifacts/source wheels. Package origins, exact Python source, actual
 availability guards, controlled identity rejection and engine-free replay pass.
-The later [D63 qualification](../../../devguide/lightcpp_installed_adapter_qualification_2026_11_14.md)
+The later [D63 qualification](https://git.uibcdf.org/MolI/peptidemt/src/commit/b2843be9c4c4e8a860ba8b91e2b0e75e507bcd5e/devguide/lightcpp_installed_adapter_qualification_2026_11_14.md)
 adds the finite real public-route comparison and fresh engine-free replay, with
 actual optional attribution and no change to the original runtime.
 
-The [D64 source correction](../../../devguide/lightcpp_worker_hygiene_2026_11_14.md)
+The [D64 source correction](https://git.uibcdf.org/MolI/peptidemt/src/commit/b2843be9c4c4e8a860ba8b91e2b0e75e507bcd5e/devguide/lightcpp_worker_hygiene_2026_11_14.md)
 adds `run.details["diagnostics"]` for invoked workers: start/exit/termination facts
 and separate stdout/stderr prefixes with byte counts, base64, derived UTF-8 text
 and truncation flags. Retention is at most 64 KiB per stream, reduced by the

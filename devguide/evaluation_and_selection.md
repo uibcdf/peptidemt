@@ -432,3 +432,674 @@ Numerical requirements and operational rules need a stated scientific use.
 P04 is conceptually closed; no universal fitness, selector, formal constraint
 solver, code or issue is introduced. The [V0.1 alternatives](v0_1_alternatives.md)
 are the current bounded scope decision, not another general architecture review.
+
+## First candidate-selection increment for review — 2026-11-29
+
+**User-selected policy.** Use a fixed candidate pool and saved assessments to
+support an action chosen by the caller. The caller selects or supplies the
+policy for that action, including which criteria are requirements or preferences,
+how checks combine, and how unresolved evidence affects the decision. The
+caller binds each check to the relevant assessment run, output and candidate
+view. The common assessment reader supplies per-occurrence evidence and
+receiving diagnostics. The decision records the chosen action and policy,
+along with the referenced snapshot, each check, its native value and its
+reason. An AMP score or hemolysis score keeps its model-specific meaning.
+[Product priority](roadmap.md#current-product-priority--2026-11-29) ·
+[Common assessment API](../docs/content/user/common_assessments.md).
+
+The example below illustrates a caller who requires both checks for one
+shortlist. The same evidence supports a different policy that chooses what
+to evaluate next. An unresolved check keeps that status in either decision.
+Contract review concerns how to declare, apply and replay an explicit
+user policy. The policy representation, ranking, diversity and search
+feedback remain open for their own use cases.
+
+### Invented AMP and hemolysis control
+
+Six artificial occurrences test an invented AMP minimum of `0.75` and a
+hemolysis maximum of `0.25`, both inclusive. These values belong to the
+technical example. The existing D35 selectors retain their documented rules.
+
+| Occurrence | AMP score | Hemolysis score | Outcome under both checks |
+| --- | ---: | ---: | --- |
+| `input-0` | 0.95 | 0.80 | Excluded by hemolysis check |
+| `input-1` | 0.40 | 0.05 | Excluded by AMP check |
+| `input-2` | 0.80 | 0.10 | Eligible |
+| `input-3` | 0.90 | Missing | Pending hemolysis evidence |
+| `input-4` | 0.35 | Missing | Excluded by AMP check, with hemolysis still unresolved |
+| `input-5` | 0.75 | 0.25 | Eligible at both inclusive bounds |
+
+The existing `amp-first` ranking includes `input-0` in its first three and
+`hemolysis-first` includes `input-1`. The shortlist under both requirements
+contains `input-2` and `input-5`. Applying an invented hemolysis maximum of `0.09`
+to the same saved assessments returns an empty shortlist and keeps
+`input-3` pending. These outcomes distinguish a known failed check from
+insufficient evidence while preserving the original assessments.
+
+A second technical check reused the exact same assessment snapshot for two
+caller-chosen actions. The policy requiring both checks returned `input-2`
+and `input-5`. A policy to prioritize missing hemolysis evidence among
+candidates meeting the AMP check returned `input-3`. Its hemolysis check
+remained unresolved and the saved assessments were byte-identical.
+
+The development probe ran in `MolI_dev@3.14` with Python 3.14.10 and zero
+model calls. A fresh process reading the saved assessments and declared
+checks reproduced the decision report byte for byte. The scripts, inputs,
+outputs and resource receipt are in
+`local_data/design-selection-review-2026-11-29/`.
+[Shared data location](README.md#shared-development-data).
+
+### Developer prototype for explicit selection policies
+
+The [development command](../devtools/design_selection.py) takes the saved
+`AssessmentSet` and the caller's JSON policy from separate files. Each named
+check binds an assessment run and a scalar output. The caller supplies the
+comparison and threshold on the received output scale. A policy's
+`select_when` list expresses alternative combinations of check outcomes.
+Every named condition within one alternative must match, and any matching
+alternative selects the occurrence for the declared purpose. The report keeps
+input order, matching alternatives, all check outcomes and diagnostics, and
+the SHA-256 of both source files.
+
+The evidence files contain two policies using the same checks. In
+`joint-policy.json`, `select_when` is `[{"amp": "met", "hemolysis": "met"}]`.
+In `pending-policy.json`, it is `[{"amp": "met", "hemolysis": "unresolved"}]`
+and the purpose is to prioritize missing hemolysis evidence. Use the command
+from the checkout root with the development interpreter.
+
+```bash
+shared_data=/fast_data_2/MolI/peptidemt/local_data
+python -B -m devtools.design_selection \
+  "$shared_data/design-selection-review-2026-11-29/common.json" \
+  "$shared_data/design-selection-cli-2026-11-29/pending-policy.json"
+```
+
+The joint, pending-evidence and stricter invented policies return two, one
+and zero occurrences, respectively. A fresh replay of the pending policy
+produced the same report bytes. The [focused tests](../devtools/tests/test_design_selection.py)
+also check inclusive bounds, preserved duplicate and failed evidence, and
+refusal of malformed policies. The CLI receipts are in
+`local_data/design-selection-cli-2026-11-29/`. This is a development prototype
+over existing saved data with zero provider calls. Public API design, ranking
+and unit-aware quantity checks remain open.
+
+### Saved HydrAMP and Macrel inputs received — 2026-11-30
+
+Recovered both H4 generation receipts and their matching Macrel assessments
+from the retained migration ZIP. All four files match their original SHA-256
+identities. The saved readers verified exact correspondence of generation
+and assessment inputs. Each batch retains 16 proposals and 15 native
+assessment rows. The common reader produced separate replayable assessment
+snapshots, preserving occurrence order and native evidence. The originals,
+derived snapshots and receipt are in
+`local_data/h4-selection-receiving-2026-11-30/`.
+[Original workflow and digests](../docs/content/user/hydramp_workflow.md).
+
+This receiving step performed zero provider calls and zero selection runs.
+
+### Selection policies on saved H4 assessments — 2026-11-30
+
+Two example policies exercised the developer command on each recovered
+snapshot. Both used `amp_score > 0.5` and `hemolysis_score <= 0.5` to
+reproduce the saved Macrel AMP-positive and NonHemo labels for all 30 native
+rows. The first policy selected only occurrences that met both checks. The
+second presented occasions for follow-up: an AMP-positive prediction paired
+with a Hemo prediction, or both outputs unresolved. The report retained
+which alternative matched each occurrence. The thresholds are the example's
+native classifier boundaries. The results describe those saved predictions.
+
+| Batch | Proposals | Met both checks | AMP-positive and Hemo | Both unresolved |
+| --- | ---: | ---: | ---: | ---: |
+| Seed 1001 | 16 | 0 | 4 | 1 |
+| Seed 1002 | 16 | 0 | 5 | 1 |
+| Total | 32 | 0 | 9 | 2 |
+
+The first report described the skipped inputs only as `not_requested`.
+The prototype now also retains the original reason for a skipped legacy
+Macrel input when that run supplied the evidence. In H4, the provider's
+preprocessing would have removed the leading methionine. A separate control
+verifies that an independent run can still contribute its own assessment for
+the same input. The original snapshots and assessment providers retain their
+existing behavior.
+
+All four reports reproduced byte for byte in fresh processes. The two
+policies produced identical check records within each snapshot. The reports,
+policy files and source receipts are in
+`local_data/h4-selection-policy-check-2026-11-30/`. The run used zero model
+calls and adds no biological observations.
+
+### Reusing a policy with explicit evidence bindings — 2026-11-30
+
+The developer command now accepts `--bindings` to apply the same policy
+across assessment snapshots. The reusable policy contains the purpose,
+named checks with their operators and thresholds, and selection
+alternatives. The separate JSON file maps each check name to the actual
+`run` and `output`. The caller chooses the appropriate evidence and score
+scale. A run requires exactly one binding for each named check and validates
+the referenced numeric outputs. Inline policies continue to work with the
+original two-argument command.
+
+```bash
+peptidemt_shared_data=/fast_data_2/MolI/peptidemt/local_data
+python -B -m devtools.design_selection \
+  "$peptidemt_shared_data/h4-selection-receiving-2026-11-30/seed_1002-common-assessment.json" \
+  "$peptidemt_shared_data/h4-reusable-selection-policy-2026-11-30/review-policy.json" \
+  --bindings "$peptidemt_shared_data/h4-reusable-selection-policy-2026-11-30/seed_1002-bindings.json"
+```
+
+Reused both H4 policies byte for byte across seeds 1001 and 1002. The report
+retained the same policy digest for each purpose, the explicit run/output
+bindings and their separate digest. All four reports matched the earlier
+candidate decisions, check results and reasons. Fresh replays were byte
+identical, as were the four replays through the inline format. The exact
+policy files, bindings, reports and receipts are in
+`local_data/h4-reusable-selection-policy-2026-11-30/`. This qualification
+used saved assessments and zero provider calls.
+
+### Python selection and saved reports — 2026-11-30
+
+The provisional library entry point `select_assessments` applies the user's
+policy and bindings to an `AssessmentSet`. `SelectionReport.to_json()`
+saves the complete decisions, exact numeric values, assessment digest and
+policy and binding digests in `peptidemt.selection_report@1`. Reading the
+report checks its internal consistency. Replaying it verifies the original
+assessment digest and recomputes all decisions. Evidence binding and
+selection use the existing detached assessment and data codecs. The
+developer command shares the same policy evaluation and preserves its
+historical byte-level file hashes and report format.
+[User workflow](../docs/content/user/common_assessments.md#apply-your-own-selection-policy) ·
+[Python entry point](../src/peptidemt/design_selection.py).
+
+The local source checks passed 53 focused tests. An offline wheel built
+from a temporary source copy was installed and resolved from an isolated
+Python 3.14.10 prefix. It reproduced the four H4 decisions and reasons,
+and each versioned report reopened and replayed exactly against its
+source assessment. The eight developer reports matched their previous
+bytes across the inline and separate-binding modes. Six doctests passed;
+the strict HTML build produced the same seven warnings as the unchanged
+source baseline. All runs used saved data and zero model calls.
+The exact private test wheel, reports and installed receipt are in
+`local_data/selection-library-check-2026-11-30/`.
+
+### Preparing a second design round — 2026-11-30
+
+The [developer command](../devtools/design_round.py) takes the saved
+`AssessmentSet`, its `SelectionReport` and an ordered list of user-supplied
+requests. Each request names a selected occurrence, an `assess` or
+`redesign` action, and the reason for that action. It replays the report
+against the supplied assessment before preparing the draft. The draft
+records the original proposal, evaluated views and checks, matching
+alternatives, and the assessment, report, policy, binding and request digests.
+Two occurrences with the same sequence retain their separate ancestry.
+
+```bash
+peptidemt_shared_data=/fast_data_2/MolI/peptidemt/local_data
+python -B -m devtools.design_round \
+  "$peptidemt_shared_data/h4-selection-receiving-2026-11-30/seed_1001-common-assessment.json" \
+  "$peptidemt_shared_data/selection-library-check-2026-11-30/seed_1001-review-library-report.json" \
+  "$peptidemt_shared_data/design-round-preparation-2026-11-30/seed_1001-requests.json"
+```
+
+The H4 check used one illustrative parent and one unresolved proposal per
+batch. The parent was the first selected occurrence, in source order,
+with AMP-positive and Hemo predictions. The assessment request retained the
+original sequence and the reason that Macrel did not evaluate it. Both drafts
+replayed byte for byte. The two empty selections produced empty drafts. A
+request using a report from the other batch was refused. The
+[invented-data controls](../devtools/tests/test_design_round.py) also verify
+distinct ancestry for identical sequence strings and rejection of a request
+for an unselected occurrence.
+
+The example requests and technical evidence are in
+`local_data/design-round-preparation-2026-11-30/`. The drafts prepare user
+actions using existing evidence and used zero model calls. A future live
+comparison needs its own reviewed parent pool, evaluator and equal budgets
+for guided redesign and the generate-and-filter baseline.
+[Scientific trajectory](scientific_trajectory.md#milestone-3--functional-evidence-changes-subsequent-exploration).
+
+### Preflight for a guided-redesign comparison — 2026-11-30
+
+Replayed the saved H4 snapshots and reports. Both batches have 15 parent
+occurrences compatible with the current HydrAMP analogue and unchanged-view
+Macrel input contracts. The proposed fixed allocation takes the first two of
+these occurrences in source order. The illustrative guided allocation takes
+the first two compatible occurrences with the saved AMP-positive and Hemo
+decisions. These are rules for the control comparison under review.
+
+| H4 batch | Fixed parents | Guided parents | Parent sequences changed |
+| --- | --- | --- | ---: |
+| Seed 1001 | `input-0`, `input-1` | `input-0`, `input-1` | 0 |
+| Seed 1002 | `input-0`, `input-1` | `input-0`, `input-2` | 1 |
+
+The second batch supports a finite comparison where the guidance changes one
+parent sequence. The first illustrates coincident allocations. Both batches
+are already inspected, so this is a retrospective preflight. The analogue
+adapter expects consecutive batch-local occurrence indices. Rebuilding those
+indices with `prepare_sequences` preserved the original proposals exactly and
+retained the source-token mapping. A fresh run reproduced the report byte for
+byte. The preflight and its execution evidence are in
+`local_data/design-feedback-preflight-2026-11-30/`. Model calls were zero.
+
+**Proposed first live comparison for review.** Take the two allocations in
+seed 1002 through the same analogue route with the same declared settings.
+Give each arm two parents and two native attempts per parent. This bounds
+each arm at one analogue call and at most four returned occurrences for
+Macrel assessment. Apply one user-supplied final policy to both child pools
+after generation and assessment. Retain counts of actual attempts, returned
+and assessed occurrences, duplicate proposals, incompatibilities and empty
+buckets. Each arm keeps its original allocation and unused opportunities.
+
+Compare each assessed child with its actual parent using both Macrel
+outputs. Record the directional changes and the outcome of a user-chosen
+joint policy. Keep the native HydrAMP scores alongside the comparison.
+The pilot asks whether choosing parents from existing scores changes the
+computational follow-up. It uses saved evidence from one preinspected pool.
+
+Before any live run, review the exact parent and decision policy, freeze the
+provider bundle and verify the worker environments, and record a fresh
+execution allowance. The R3 plan in the migration ZIP matches its published
+digest and the archive includes the two interpreter entries. The old shared
+alias resolves in a symlink loop, so both workers still need receiving at a
+usable location. The prior R3 allowance remains exhausted.
+[Historical worker and execution evidence](hydramp_redesign_R3_qualification.md#frozen-artifacts-and-two-installed-profiles).
+
+### R3 runtime archive audit and saved readback — 2026-11-30
+
+Verified 247 of the old plan's non-model file pins from the migration ZIP.
+The current checkout supplied the same bytes for the operator and its test
+file pinned in the plan. The host supplied the same pinned `uname` executable.
+All 250 non-model pins now have a verified source. The two model-file pins
+and the checkpoint were outside this audit. The package metadata in the two
+archived workers matched the plan's inventories of 21 distinct generation
+distributions and 95 assessment distributions.
+
+The assessment archive also contains the matching W3 Python 3.14.10 binary
+and a standard-library tree. The generation worker's original Python 3.14.7
+base path is absent from the archive. The T0 copy contains a Python 3.14.7
+environment, with a different interpreter identity from the R3 generation
+pin. The ZIP supplies candidate package data for reconstructing isolated
+environments. Complete runtime linkage and provider imports remain pending.
+
+Both exact R3 wheels and the original analogue and assessment receipts were
+recovered by hash. An offline test installed the two wheels in an isolated
+readback environment based on `MolI_dev@3.14`. Its PeptideMT reader matched
+the saved child with its assessment and reproduced both saved selections.
+This check used the shared Python 3.14.10 base and made zero provider imports
+or model calls. The prior R3 environment qualification and spent allowance
+retain their original identity.
+
+The exact private audit, readback files and artifacts are in
+`local_data/hydramp-r3-runtime-audit-2026-11-30/`. The next runtime step is to
+receive new isolated worker environments with verified dependency closures
+and interpreter identities before a live comparison is considered.
+
+### Reconstructed model-free R3 worker candidates — 2026-11-30
+
+Reconstructed two fresh isolated prefixes under
+`local_data/hydramp-r3-worker-candidates-2026-11-30/`. Both use the active
+`MolI_dev@3.14` Python 3.14.10 base, with system site-packages disabled. This
+gives the generation candidate a different interpreter identity from its
+historical Python 3.14.7. The archived runtime evidence retains its original
+identity and the prior R3 allowance remains exhausted.
+
+Verified 18,823 evaluation files and 16,878 generation files during shared
+placement. The reconstruction used the archived installed `RECORD` hashes
+and the W3 Conda `sha256_in_prefix` records where those bytes had been
+rewritten at installation. The two configuration files and the 148 rejected
+wheel-record files were reconciled to the original W3 Conda records. The
+selected layout omits model assets, startup hooks, caches, entry points
+outside site-packages and mismatched `INSTALLER` markers.
+
+| Candidate | Recorded distributions received | Model-free import checks |
+| --- | ---: | --- |
+| `assessment-candidate` | 95 | NumPy, ContourPy, ONNX Runtime, Macrel, MolSysMT, PeptideMT |
+| `generation-candidate` | 21 | NumPy, Torch CPU, HydrAMP, PeptideMT |
+
+Both inventories match the recorded names and versions. All applicable
+declared requirements passed the metadata closure check. Fresh probes from
+the shared prefixes reproduced the scratch results byte for byte. Each
+checked package import resolved inside its own prefix. The probe guard
+blocked a Pint/flexcache cache write during assessment startup. Imports
+completed and the probe opened no model files. Scientific model calls were
+zero. The complete proofs and file inventories are in the candidate
+directory's `evidence/` subdirectory.
+
+These prefixes support the examined model-free use. A live case still needs
+an exact matching PeptideMT host/worker source and version, reviewed model
+artifact receiving and a fresh study-specific execution allowance.
+
+### Matched host and archived artifact checks — 2026-11-30
+
+The evaluation prefix served as the host for a model-free identity probe.
+It started a fresh Python process in each isolated prefix. The host and both
+children resolved PeptideMT from their own prefixes and reported the same
+version (`0.1.0+unknown`) and the same 26-file Python source manifest pinned
+by R3. The active development checkout has its own source and distribution
+identity. It remains the route for data preparation and selection replay.
+
+The archive check verified all 59 files in the HydrAMP checkpoint manifest
+and the two compressed Macrel model files, for 5,531,995 bytes total. The
+Macrel paths in the old assessment prefix resolve to the same archived W3
+members as the authoritative model directory. This check hashed the archive
+members as bytes. The reconstructed prefixes remain model-free and the
+check performed zero provider calls. The receipts are in
+`local_data/hydramp-r3-host-artifact-check-2026-11-30/`.
+
+The proposed ceiling for the H4 seed 1002 comparison is two HydrAMP analogue
+calls in total, with two parents and two attempts per parent in each arm.
+That gives eight attempted proposal slots and at most 14 native forward
+operations across both calls. The Macrel ceiling is two batches, up to eight
+returned occurrences and four native head invocations in total. These are
+maximums for review. Empty or incompatible batches keep their actual counts
+and cannot transfer unused capacity to another attempt.
+
+Before execution, freeze the sampling settings and the user's criterion for
+reporting or selecting children in both arms, and record approval of the
+exact case and resource limits. Materialize the reviewed assets in a
+study-specific location at that point. The prior 27-evaluation R3 allowance
+remains exhausted.
+
+### Saved parent-child comparison and H4 review proposal — 2026-11-30
+
+The [developer comparison command](../devtools/design_compare.py) reads a
+saved HydrAMP analogue receipt, the parent and child Macrel results, and an
+ordered JSON list of source tokens for the receipt's batch-local parents.
+It verifies each complete parent proposal and the receipt-bound child
+occurrences. Both assessments must declare the same Macrel bundle. Separate
+AMP and hemolysis deltas subtract the recorded parent score from the child
+score. Missing, incompatible and ambiguous fields retain their diagnostic
+evidence and leave the corresponding delta empty. The report retains parent
+outcomes, native HydrAMP scores and input digests. Any shortlist can use a
+policy supplied by the user.
+
+The archived R3 parent evaluation matched its execution-receipt digest.
+The comparison recovered the link from child `input-0` to parent `input-6`
+and reproduced these values from the original R3 receipts.
+
+| Macrel score | Parent | Child | Child minus parent |
+| --- | ---: | ---: | ---: |
+| AMP | 0.5742574930 | 0.2970298529 | −0.2772276402 |
+| Hemolysis | 0.3168318272 | 0.4851486087 | +0.1683167815 |
+
+The command-line replay produced byte-identical output. The focused suite
+passed 95 tests, including controls for duplicate sequences, swapped
+bindings and missing or duplicated score rows. The saved replay blocked
+engine imports and made zero model calls. The historical R3 allowance
+remains exhausted.
+
+The H4 seed 1002 review record pins the saved parent assessments, arm
+allocation and comparison implementation. It proposes the R3 sampling
+settings of seed `431` and temperature `1.0` in both arms, with two native
+attempts per parent. The fixed arm binds `input-0` and `input-1`, and the
+guided arm binds `input-0` and `input-2` from the original H4 snapshot.
+The proposed report is descriptive, with the same two score deltas in both
+arms and explicit coverage of the available pairs. A user-supplied
+shortlist policy can be applied identically to both arms. Review the
+scientific comparison, exact executing inputs and allowance before the
+live pilot. Its scope is one previously inspected H4 pool.
+
+The input pins, retained R3 parent bytes, comparison and review draft are
+in `local_data/h4-redesign-comparison-preparation-2026-11-30/`.
+
+### Executed H4 redesign comparison — 2026-11-30
+
+The investigator confirmed the single retrospective seed 1002 pilot with
+seed `431`, temperature `1.0` and two attempts per parent in both arms.
+The operator froze and verified plan
+`d551f25164355523485ae61fa5ec0bf7c1bd8a096ab47e75ca037d7effd836bb`
+before either model call. The plan binds the original H4 parent scores,
+the recorded allocations, the received installed package versions and
+source, the exact archived model files and the D49 shared-host limits.
+
+The initial transport check exposed four missing MolSysMT group-name
+tables in the reconstructed assessment prefix. The study copy received
+the exact 89,443 bytes from the archived owner package after checking its
+installed RECORD and the static data format. An invented sequence then
+round-tripped through the unchanged MolSysMT FASTA transport. Both
+preflight attempts are retained. The two live HydrAMP calls used the
+matched Python 3.14.10 generation worker with the exact archived
+checkpoint. The assessment worker reached transport preflight only.
+
+| Arm | Parent source tokens | Native attempts | Returned children | Macrel scores |
+| --- | --- | ---: | ---: | ---: |
+| Fixed | `input-0`, `input-1` | 4 | 0 | 0 |
+| Guided | `input-0`, `input-2` | 4 | 0 | 0 |
+
+Every parent outcome was `no_hit`. None of the eight attempts increased
+both of HydrAMP's native AMP and low-MIC-class scores, which is the
+existing analogue return criterion. Two guided attempts reproduced their
+parent sequence. Macrel received zero compatible child inputs and made
+zero model calls. The descriptive report has zero paired Macrel score
+changes. The observed result is equal returned-child count for this one
+pool and budget. Relative performance on Macrel remains unmeasured.
+
+The ledgers record two HydrAMP calls, 14 completed native forward
+operations, zero Macrel batches and zero retries. Across the four serial
+stages, total wall time was 10.87 s and peak sampled aggregate
+RSS was 395 MiB. The finite pilot is closed. Saved replay blocked engine
+imports and consumed zero calls. The developer comparison now accepts the
+explicit unexecuted Macrel record when there are no compatible child
+inputs, while requiring matching bundles for scored input. The focused
+source checks passed 96 tests.
+
+The exact authorization, plan, raw native receipts, assessment records,
+score comparisons and execution evidence are in
+`local_data/h4-redesign-comparison-execution-2026-11-30/`.
+
+### H4 attempt diagnostics — 2026-11-30
+
+The [developer comparison](../devtools/design_compare.py) now reports
+every recorded HydrAMP attempt. Each entry includes the source parent,
+raw trace row, local attempt index, native score values and deltas, and
+the provider's original decision flags. It identifies the first trace
+row with the same decoded sequence for that parent, including attempts
+outside the native retained pool. A returned attempt also carries its
+child occurrence. The report uses the receipt's validated mapping.
+
+| Parent source | Arms | Attempts per arm | Native AMP delta | Native low-MIC-class delta |
+| --- | --- | ---: | ---: | ---: |
+| `input-0` | Fixed and guided | 2 | 0 | +0.0005990863 |
+| `input-1` | Fixed | 2 | +0.0000035763 | −0.0039924383 |
+| `input-2` | Guided | 2 | 0 | 0 |
+
+Both attempts for each arm and parent decoded the same sequence. The
+shared parent also produced the same decoded sequence and scores in both
+arms. Across eight attempts there were three distinct decoded strings,
+including the guided reconstruction of `input-2`. The native duplicate
+flag was false throughout because the provider checks duplication
+within its improving pool. The two score columns report HydrAMP
+outputs. Paired Macrel changes remain unavailable for this pilot.
+
+This explains where the user-configured policy loses coverage in H4.
+The policy receives the provider's returned children, and every recorded
+attempt fell outside that pool. Offering further attempts to an
+independent assessment would change the analogue receiving contract.
+The added report gives a way to review such a proposal from saved
+evidence.
+
+The engine-blocked replay added zero model calls. Removing the new
+attempt section reproduces each preceding report. Both command-line
+reports matched fresh replay byte for byte, and 97 focused tests
+passed. Reports and input digests are in
+`local_data/h4-redesign-attempt-diagnostics-2026-11-30/`.
+
+### Assessment coverage of saved H4 views — 2026-11-30
+
+All eight decoded views pass the existing Macrel sequence input checks.
+Six attempt occurrences differ from their parents and refer to two
+distinct decoded views. Neither decoded view occurs in the saved Macrel
+snapshots from H4 seeds 1001 and 1002. The two remaining attempts reproduce
+the seed 1002 parent `input-2`, which has its own saved evaluation. The
+exact sequence comparison identifies existing source occurrences. Each
+assessment stays attached to its original input and observation.
+
+The following finite follow-up is proposed for investigator review.
+It asks whether Macrel supplies different score directions for the two
+changed views that the native HydrAMP return criterion excluded.
+
+| Proposed view | Saved representative | Other trace occurrences of the same view | Baseline parent |
+| --- | --- | --- | --- |
+| Shared by both arms | Fixed row 0 | Fixed row 2 and guided rows 0 and 2 | `input-0` |
+| Fixed arm only | Fixed row 1 | Fixed row 3 | `input-1` |
+
+Use the exact saved decoded views. The two representatives are a reporting
+choice for this case. Keep all six trace occurrences, receipt IDs and
+original parent links. One Macrel batch with the same pinned AMP and
+hemolysis heads would evaluate two views at most. Use the established D49
+CPU limits, with zero HydrAMP calls and zero retries. The reconstruction
+keeps its original parent reference.
+
+Report the two Macrel score changes against the corresponding stored
+parent scores independently. Multiple trace occurrences can reference
+one evaluation with explicit correspondence. That gives two descriptive
+pairs from the same retrospective pool, including one view shared across
+the arms. Any shortlist requires an explicit user policy.
+
+The review manifest binds the exact receipts, trace rows, parent
+assessments and proposed call limits. Engine-blocked replay reproduced
+it byte for byte with zero model calls. The manifest and replay are in
+`local_data/h4-decoded-view-assessment-review-2026-11-30/`. Evaluating the
+stored views requires separate approval of this case.
+
+### Executed assessment of saved H4 views — 2026-11-30
+
+The investigator confirmed one Macrel batch for the two reviewed decoded
+views. The operator froze the execution plan at
+`b93e439528da60858185595a2dcc17922233c83d425f2ca8de0f1b15bbd8b27e`.
+The plan verified the saved parent and attempt receipts, the correspondence
+of all six changed attempt occurrences, and the exact Macrel model and
+source hashes. It received 18,823 checked files in the isolated Macrel
+assessment profile plus the two model files and the four MolSysMT
+transport tables from the earlier pilot.
+
+The two exact decoded views passed the unchanged FASTA transport control
+before inference. The scored batch reported the same transport digest.
+The probe retained the MolSysMT Tier 2 warning for the Biopython
+`SeqRecord` route. The completed result contains the two native rows,
+their original features and Ackredit attribution.
+
+| View | Parent source | Native AMP score, parent → view | Native hemolysis score, parent → view |
+| --- | --- | ---: | ---: |
+| Shared by both arms | `input-0` | 0.554456 → 0.564357 (+0.009901) | 0.782178 → 0.861386 (+0.079208) |
+| Fixed arm only | `input-1` | 0.297030 → 0.386139 (+0.089109) | 0.623762 → 0.831683 (+0.207921) |
+
+Both views score higher on Macrel AMP and hemolysis. Their native labels
+match their respective parents. The shared view has an AMP-positive
+label, the fixed-only view has an AMP-negative label, and both have a
+`Hemo` label. These paired score differences use the same Macrel
+models, code and recorded dependency versions across observations. The
+saved parent batch used two ONNX intra-operation threads. The new batch
+used one. The comparison is descriptive for these two views from one
+previously inspected pool. A user policy can weigh the two outputs
+according to its stated purpose.
+
+One batch assessed two distinct views through two ONNX heads, with
+zero HydrAMP calls and zero retries. Four trace occurrences reference
+the first observation and two reference the second. The reconstruction
+keeps its saved parent reference. The supervised Macrel stage took
+9.00 s and reached 502 MiB sampled aggregate peak RSS. The fresh
+allowance is closed. Two engine-blocked readbacks produced byte-identical
+reports with zero additional calls.
+
+The plan, authorization, native result, original trace and parent records,
+and replay are in
+`local_data/h4-decoded-view-assessment-execution-2026-11-30/`.
+
+### Selection on saved parent-relative scores — 2026-11-30
+
+The [developer receiver](../devtools/design_relative.py) prepares a common
+assessment from two saved Macrel `ResultSet` files. The binding document
+provides `parent_assessment_sha256`, `child_assessment_sha256`, and a
+`parents_by_child` object mapping each child token to its source parent
+token. It checks both file digests and any recorded decoded-view ancestry.
+The source run holds the native child scores. A derived run exposes
+`amp_score_delta` and `hemolysis_score_delta` as signed child-minus-parent
+differences. It retains both score operands, diagnostics and source rows.
+If either score is unavailable or ambiguous, that difference is unresolved.
+
+From the repository root, the model-free preparation command is
+
+```bash
+python -m devtools.design_relative parents.json children.json parent-bindings.json > assessment.json
+```
+
+Pass the resulting `AssessmentSet` and an explicit policy to the existing
+`select_assessments` entry point. A policy can bind checks to the original
+Macrel scores, the derived differences, or both. The two H4 observations
+retain their complete input context and links to the six trace occurrences.
+The originating observations record their respective ONNX thread settings.
+
+| Illustrative policy | Selected H4 views |
+| --- | --- |
+| Native AMP score greater than 0.5 | Shared view |
+| Native AMP score increases relative to its own parent | Both views |
+| Native AMP score increases and hemolysis score does not increase | None |
+
+These are explicit example policies supplied for replay. The comparison
+supports the user's choice of criteria. The derived assessment reproduced
+both original paired differences exactly. The command line reproduced
+the prepared assessment. Two engine-blocked replays yielded
+byte-identical assessments and reports.
+Fifty focused tests passed, covering native and derived checks, unresolved
+fields and refusal of stale or conflicting ancestry. The private evidence,
+including each policy and selection report, is in
+`local_data/h4-parent-relative-selection-2026-11-30/`. The work used zero
+provider calls.
+
+### Planning from a parent-relative selection — 2026-11-30
+
+The [selection command](../devtools/design_selection.py) can write a
+replayable `SelectionReport` directly. The
+[planning command](../devtools/design_round.py) takes that report, the
+source assessment and an ordered list of requested actions. Each
+request contains a selected `token`, an `action` of `assess` or
+`redesign`, and a `reason`. An empty list prepares a draft with no
+actions.
+
+```bash
+python -B -m devtools.design_selection assessment.json policy.json \
+  --bindings policy-bindings.json --selection-report > selection.json
+python -B -m devtools.design_round assessment.json selection.json requests.json > draft.json
+```
+
+Three example H4 drafts exercise the saved workflow. The absolute
+AMP policy selects the shared view and the request names one
+assessment action. The parent-relative AMP gain policy selects
+both views and the request names only the fixed-arm view for redesign.
+The policy that requires AMP gain with no higher hemolysis selects
+zero views and produces an empty draft. The nonempty drafts retain
+the original parent reference, score evidence and all four or two
+trace links for the requested occurrence.
+
+The CLI reports match the saved `SelectionReport` bytes. The default
+diagnostic output matched the earlier command for all three inputs.
+The planner refused both an action for an unselected occurrence and
+a modified assessment with the same snapshot name. Thirty focused
+tests passed, and two engine-blocked replays reproduced the drafts
+byte for byte. The example requests, drafts and checks are in
+`local_data/h4-parent-relative-round-preparation-2026-11-30/`. This
+step used zero provider calls.
+
+### Verifying a saved design draft — 2026-11-30
+
+The [planning command](../devtools/design_round.py) can verify a saved
+draft against its original assessment, selection report and requests.
+It replays the selection, rebuilds the complete draft and compares
+its JSON content. Whitespace and object key order in the draft are
+accepted. The order of requested actions, occurrence identity, evidence
+and original file digests are checked. A revised request file can be
+used to prepare a new draft.
+
+```bash
+python -B -m devtools.design_round assessment.json selection.json requests.json \
+  --verify-draft draft.json
+```
+
+The command reproduced all three saved H4 drafts, including the empty
+one. Reformatted copies verified and emitted the same canonical output.
+An edited action and a request file with changed bytes were rejected.
+The focused suite passed 36 tests, including controls for altered
+proposals, action order and numeric types. Two engine-blocked replays
+produced the same verification record with zero provider calls.
+The reproduction commands and record are in
+`local_data/h4-design-draft-verification-2026-11-30/`.

@@ -1,7 +1,8 @@
 """Configured functional methods and explicit adapters, independent of engines."""
 
 import hashlib
-from collections.abc import Mapping
+import json
+from collections.abc import Mapping, Sequence
 from dataclasses import dataclass, field, fields, replace
 from typing import Protocol
 from uuid import uuid4
@@ -91,14 +92,12 @@ class AssessmentMethod:
 
     @property
     def fingerprint(self):
-        import json
+        return _method_fingerprint(self.describe())
 
-        return (
-            "sha256:"
-            + hashlib.sha256(
-                json.dumps(encode(self.describe()), sort_keys=True).encode()
-            ).hexdigest()
-        )
+
+def _method_fingerprint(description):
+    payload = json.dumps(encode(description), sort_keys=True).encode("utf-8")
+    return "sha256:" + hashlib.sha256(payload).hexdigest()
 
 
 @dataclass(frozen=True)
@@ -125,6 +124,7 @@ def assess(
     context=None,
     snapshot_id=None,
     run_id=None,
+    tokens=None,
 ):
     """Assess with one configured method, keeping all original occurrences.
 
@@ -132,6 +132,9 @@ def assess(
     only the adapter can record which fields the method actually used. A direct
     unchanged sequence view is recorded by default. No global AMP gates, model
     selection, normalization, fitting, retry or scientific cutoff is applied.
+    ``tokens`` optionally restricts assessment to specified occurrence tokens
+    while retaining the complete input pool and its original order. Explicit
+    views must belong to that scope.
     Exceptions from explicit user adapter code become scoped operation failures;
     interrupts propagate. Existing legacy assessment/selection APIs are unchanged.
     """
@@ -150,14 +153,27 @@ def assess(
     items = tuple(inputs)
     if not all(isinstance(item, InputRecord) for item in items):
         items = prepare_sequences(items)
+    scope = {item.token for item in items}
+    if tokens is not None:
+        if not isinstance(tokens, Sequence) or isinstance(tokens, (str, bytes)):
+            raise TypeError("tokens must be a sequence of occurrence tokens")
+        selected = {nonempty_text(token, "occurrence token") for token in tokens}
+        if len(selected) != len(tokens) or not selected <= scope:
+            raise ValueError(
+                "tokens must identify distinct occurrences in the input pool"
+            )
+        scope = selected
     actual_views = mapping(
         views
         if views is not None
         else {
             item.token: {"sequence": item.proposal.sequence, "provider_id": item.token}
             for item in items
+            if item.token in scope
         }
     )
+    if tokens is not None and set(actual_views) - scope:
+        raise ValueError("Evaluated views extend beyond the selected occurrence scope")
     requested_context = mapping({} if context is None else context)
     empty = AssessmentRun(
         run_id,
@@ -173,13 +189,19 @@ def assess(
         raise ValueError("Cannot execute an unsupported profile version")
     failures = {}
     for item in items:
+        if item.token not in scope:
+            continue
         if item.token not in actual_views:
             failures[item.token] = "missing_evaluated_view"
         else:
             issues = _input_issues(method.profile, item, actual_views[item.token])
             if issues:
                 failures[item.token] = ";".join(issues)
-    requested = tuple(item.token for item in items if item.token not in failures)
+    requested = tuple(
+        item.token
+        for item in items
+        if item.token in scope and item.token not in failures
+    )
     request = AssessmentRequest(
         snapshot_id,
         run_id,

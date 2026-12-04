@@ -591,7 +591,7 @@ def test_parent_death_kills_worker_group_without_changing_host_signal_policy(
                 try:
                     if "State:\tZ" in Path(f"/proc/{pid}/status").read_text():
                         break
-                except FileNotFoundError:
+                except (FileNotFoundError, ProcessLookupError):
                     break
                 time.sleep(0.02)
             else:

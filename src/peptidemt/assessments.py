@@ -4,8 +4,9 @@ import json
 import math
 import operator
 from collections import Counter
-from collections.abc import Mapping
+from collections.abc import Mapping, Sequence
 from dataclasses import dataclass, field, fields
+from hashlib import sha256
 
 from ._data import decode, encode, freeze, load_json, mapping, nonempty_text
 from .inputs import InputRecord, SequenceRecord
@@ -363,6 +364,17 @@ def _pack(item):
     return {f.name: getattr(item, f.name) for f in fields(item)}
 
 
+def _pack_input(item):
+    return {"occurrence": item.occurrence, "proposal": _pack(item.proposal)}
+
+
+def _pack_profile(profile):
+    return {
+        **_pack(profile),
+        "outputs": tuple(_pack(output) for output in profile.outputs),
+    }
+
+
 @dataclass(frozen=True)
 class AssessmentSet:
     """Shared detached assessments with native profiles, no universal family enum.
@@ -429,7 +441,7 @@ class AssessmentSet:
 
     @property
     def findings(self):
-        """Operation/row facts: (run ID, token or None, row index or None, reason)."""
+        """Return run ID, optional token, optional row index and reason for each finding."""
         findings = []
         profiles = {p.profile_id: p for p in self.profiles}
         tokens = {item.token for item in self.inputs}
@@ -553,14 +565,8 @@ class AssessmentSet:
         """Versioned detached data with exact float values and original anomalies."""
         data = {
             "snapshot_id": self.snapshot_id,
-            "inputs": tuple(
-                {"occurrence": item.occurrence, "proposal": _pack(item.proposal)}
-                for item in self.inputs
-            ),
-            "profiles": tuple(
-                {**_pack(p), "outputs": tuple(_pack(o) for o in p.outputs)}
-                for p in self.profiles
-            ),
+            "inputs": tuple(_pack_input(item) for item in self.inputs),
+            "profiles": tuple(_pack_profile(profile) for profile in self.profiles),
             "runs": tuple(
                 {
                     **_pack(r),
@@ -624,3 +630,73 @@ class AssessmentSet:
             return cls(data["snapshot_id"], inputs, profiles, runs, data["details"])
         except (KeyError, TypeError) as error:
             raise ValueError("Malformed assessment data") from error
+
+
+def _encoded_key(value):
+    return json.dumps(encode(value), sort_keys=True, allow_nan=False)
+
+
+def compose_assessments(sources, *, snapshot_id: str) -> AssessmentSet:
+    """Compose explicitly selected saved runs over identical ordered occurrences.
+
+    Supply ordered ``(AssessmentSet, run_ids)`` pairs, each with a nonempty
+    sequence of run IDs. The original proposals must agree in full, including
+    chemistry, context and ancestry. Runs keep their IDs and original views,
+    rows and diagnostics. Require unique run IDs and compatible definitions
+    of every referenced profile. Source identities and details are retained.
+    """
+    nonempty_text(snapshot_id, "snapshot_id")
+    inputs = None
+    profiles, runs, origins = {}, {}, []
+    for source, run_ids in sources:
+        if not isinstance(source, AssessmentSet):
+            raise TypeError("Each source must be an AssessmentSet")
+        if snapshot_id == source.snapshot_id:
+            raise ValueError("Use a new snapshot ID for the composition")
+        if not isinstance(run_ids, Sequence) or isinstance(run_ids, (str, bytes)):
+            raise TypeError("Supply run IDs in an ordered collection")
+        run_ids = tuple(run_ids)
+        if not run_ids:
+            raise ValueError("Select at least one run from each source")
+        if inputs is None:
+            inputs = source.inputs
+            pool = _encoded_key(tuple(_pack_input(item) for item in inputs))
+        elif pool != _encoded_key(tuple(_pack_input(item) for item in source.inputs)):
+            raise ValueError(
+                "Assessment sources have different ordered candidate pools"
+            )
+
+        available = {run.run_id: run for run in source.runs}
+        definitions = {profile.profile_id: profile for profile in source.profiles}
+        for run_id in run_ids:
+            nonempty_text(run_id, "run ID")
+            if run_id not in available:
+                raise ValueError(f"Unknown run in {source.snapshot_id!r}: {run_id!r}")
+            if run_id in runs:
+                raise ValueError(f"Duplicate selected run ID: {run_id!r}")
+            run = available[run_id]
+            profile = definitions.get(run.profile_id)
+            packed = None if profile is None else _encoded_key(_pack_profile(profile))
+            if run.profile_id in profiles and profiles[run.profile_id][1] != packed:
+                raise ValueError(f"Conflicting assessment profile: {run.profile_id!r}")
+            profiles.setdefault(run.profile_id, (profile, packed))
+            runs[run_id] = run
+        origins.append(
+            {
+                "snapshot_id": source.snapshot_id,
+                "assessment_sha256": sha256(
+                    source.to_json().encode("utf-8")
+                ).hexdigest(),
+                "run_ids": run_ids,
+                "details": source.details,
+            }
+        )
+    if inputs is None:
+        raise ValueError("Supply at least one assessment source")
+    return AssessmentSet(
+        snapshot_id,
+        inputs,
+        tuple(profile for profile, _ in profiles.values() if profile is not None),
+        tuple(runs.values()),
+        {"composition": origins},
+    )

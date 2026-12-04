@@ -43,6 +43,123 @@ Controlled evidence stays labelled controlled. Replay creates no fresh credit.
 An unsupported schema or changed content digest raises an error at loading;
 supported envelopes retain malformed native fields with recomputed issues.
 
+(dispatch-a-redesign-action)=
+## Dispatch a redesign action from a verified round
+
+Use `redesign_round_action` to pass one selected proposal to an explicit
+adapter. The four files are the same as for `verify_round`. The action
+index identifies the saved `redesign` request. The adapter accepts the
+complete proposal and new snapshot ID as positional arguments and returns
+a `HydrAMPAnalogueReceipt` for that one parent and snapshot.
+
+```python
+import json
+from pathlib import Path
+
+from peptidemt import redesign_round_action, verify_round_redesign
+
+names = ("assessments.json", "selection.json", "requests.json", "round.json")
+sources = tuple(Path(name).read_bytes() for name in names)
+receipt, binding = redesign_round_action(
+    *sources,
+    action_index=0,
+    snapshot_id="redesign-attempt-1",
+    adapter=controlled_adapter,
+)
+Path("analogue-receipt.json").write_bytes(receipt)
+binding_bytes = json.dumps(binding, indent=2).encode("utf-8")
+Path("redesign-binding.json").write_bytes(binding_bytes)
+
+verified = verify_round_redesign(*sources, receipt, binding_bytes)
+print(verified["outcome"]["status"])
+```
+
+The controlled example calls the adapter once. The receipt and binding keep
+the original candidate and outcome, including a completed empty return or
+an interruption reported by the adapter. Unhandled adapter exceptions reach
+the caller. Save the returned receipt bytes directly so their digest matches
+the binding. Reopen the saved files with `verify_round_redesign` and use
+{ref}`batch receiving <review-proposals-in-the-next-round>` to prepare the next
+pool. Those readers use the saved data alone.
+
+## Bind a saved receipt to a design round
+
+When you have a verified round with a `redesign` action and a saved analogue
+receipt, use `bind_round_redesign` to record which receipt parent corresponds to
+the action. Indices start at zero. The round and receipt number their
+occurrences independently. Specify the parent index from the recorded
+correspondence, especially when the same proposal appears more than once.
+The complete proposal must match, including its context and chemistry.
+
+```python
+import json
+from pathlib import Path
+
+from peptidemt import HydrAMPAnalogueReceipt, bind_round_redesign, verify_round_redesign
+
+files = ("assessments.json", "selection.json", "requests.json", "round.json")
+sources = tuple(Path(name).read_bytes() for name in files)
+saved_receipt = Path("analogue-receipt.json").read_bytes()
+binding = bind_round_redesign(*sources, saved_receipt, action_index=0, parent_index=0)
+path = Path("redesign-binding.json")
+path.write_text(json.dumps(binding, indent=2), encoding="utf-8")
+
+# Open the same sources and binding in a fresh process.
+verified = verify_round_redesign(*sources, saved_receipt, path.read_bytes())
+print(verified["outcome"]["status"])
+if verified["child_links"]:
+    proposals = HydrAMPAnalogueReceipt.from_json(saved_receipt).proposals()
+    for link in verified["child_links"]:
+        child = proposals[link["child_occurrence"]]
+        print(child.token, link["attempt_index"], link["trace_row"])
+```
+
+Keep the binding, receipt and round sources together. The binding remembers
+the exact receipt bytes and the declared parent correspondence. Its status
+distinguishes a completed result with no candidates, an incompatible parent,
+a native analogue operation with no recorded attempt, an interruption and
+invalid output. The original receipt retains the native data, failures and progress.
+Binding and verification make zero provider calls. They verify consistency
+with the declared correspondence. Retain the execution record for the
+provenance of that declaration.
+{ref}`Prepare a verified round <save-and-verify-a-design-round>`.
+
+(review-proposals-in-the-next-round)=
+## Review proposals in the next round
+
+Use `receive_round_redesign_batch` to build the next candidate pool from one
+analogue receipt and the saved bindings you choose to carry forward. The
+binding order determines the order of parents in the batch. Each parent keeps
+the native order of its proposals. Supply distinct action indices and receipt
+parent indices. Equal sequences with distinct origins remain separate
+occurrences and receive their own batch-local tokens.
+
+```python
+from peptidemt import AssessmentSet, receive_round_redesign_batch
+
+batch = receive_round_redesign_batch(
+    *sources,
+    saved_receipt,
+    [Path("redesign-binding.json").read_bytes()],
+    snapshot_id="next-candidates",
+)
+path = Path("next-candidates.json")
+path.write_text(batch.to_json(), encoding="utf-8")
+restored = AssessmentSet.from_json(path.read_bytes())
+for candidate in restored.inputs:
+    print(candidate.token, candidate.proposal.context["redesign_action"])
+```
+
+The result is an `AssessmentSet` with proposals and zero assessment runs.
+Its candidate context keeps the source snapshot, action and parent token
+alongside the receipt ID, native child occurrence and attempt row. Pass
+`restored.inputs` to an explicitly configured evaluator, then select with your
+policy. Inspect `restored.details["redesign"]["bindings"]` for each original
+outcome, including a completed result with no candidates or an interrupted
+execution. Keep the original round files, bindings and receipt to verify
+and reproduce the batch. Batch receiving makes zero provider calls.
+{ref}`Configure an evaluator <assessment-execution>`.
+
 ## Input compatibility and returned views
 
 Use the existing prepare_sequences, parse_fasta or read_fasta tools. FASTA

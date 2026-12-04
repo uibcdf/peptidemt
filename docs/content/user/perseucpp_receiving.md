@@ -30,7 +30,7 @@ value and provenance. Biological calibration remains unestablished: this is not 
 measured uptake fraction or quantitative physicochemical property. `prob_eff`
 retains its separate conditional High/Low-class meaning and is not another CPP
 probability or quantitative uptake. No selector/calibrator or new output field
-is introduced. The [D72 case](../../../devguide/cpp_C1_2026_11_15.md) completes a
+is introduced. The [D72 case](https://git.uibcdf.org/MolI/peptidemt/src/commit/b2843be9c4c4e8a860ba8b91e2b0e75e507bcd5e/devguide/cpp_C1_2026_11_15.md) completes a
 finite three-core example; its raw scores and detailed receipts stay private.
 
 ## Receive a saved result with duplicates

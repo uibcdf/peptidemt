@@ -19,7 +19,10 @@ from .assessments import (
     AssessmentSet,
     AssessmentValue,
     OutputDefinition,
+    compose_assessments,
 )
+from .design_round import prepare_round, review_round, verify_round
+from .design_selection import SelectionReport, select_assessments
 from .inputs import (
     InputRecord,
     SequenceRecord,
@@ -30,6 +33,12 @@ from .inputs import (
 from .lightcpp_receiving import import_lightcpp_assessments
 from .perseucpp_receiving import import_perseucpp_assessments, perseucpp_method
 from .results import Outcome, Provenance, ProviderRow, ResultSet
+from .round_redesign import (
+    bind_round_redesign,
+    receive_round_redesign_batch,
+    redesign_round_action,
+    verify_round_redesign,
+)
 from .selection import Selection, select
 
 __all__ = [
@@ -50,6 +59,7 @@ __all__ = [
     "AssessmentSet",
     "AssessmentValue",
     "OutputDefinition",
+    "compose_assessments",
     "import_perseucpp_assessments",
     "perseucpp_assessment_profile",
     "perseucpp_method",
@@ -73,6 +83,24 @@ __all__ = [
     "ResultSet",
     "Selection",
     "select",
+    "SelectionReport",
+    "select_assessments",
+    "prepare_round",
+    "verify_round",
+    "review_round",
+    "assess_round_action",
+    "verify_round_assessment",
+    "reuse_round_assessment",
+    "reuse_round_assessments",
+    "redesign_round_action",
+    "bind_round_redesign",
+    "verify_round_redesign",
+    "receive_round_redesign_batch",
+    "bind_round_docking",
+    "import_round_docking_assessment",
+    "import_round_docking_assessments",
+    "reuse_round_docking_assessment",
+    "verify_round_docking",
     "MacrelLimits",
     "assess_macrel",
     "HydrAMPBundle",
@@ -84,6 +112,25 @@ __all__ = [
 
 
 def __getattr__(name):
+    if name in (
+        "bind_round_docking",
+        "import_round_docking_assessment",
+        "import_round_docking_assessments",
+        "reuse_round_docking_assessment",
+        "verify_round_docking",
+    ):
+        from . import round_docking
+
+        return getattr(round_docking, name)
+    if name in (
+        "assess_round_action",
+        "verify_round_assessment",
+        "reuse_round_assessment",
+        "reuse_round_assessments",
+    ):
+        from . import round_assessment
+
+        return getattr(round_assessment, name)
     if name in (
         "AssessmentAdapter",
         "AssessmentExecution",
