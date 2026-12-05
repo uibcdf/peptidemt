@@ -1,6 +1,7 @@
 """Exercise the installed-facing contract with invented assessment data."""
 
 import json
+from hashlib import sha256
 
 import pytest
 
@@ -14,6 +15,7 @@ from peptidemt import (
     SequenceRecord,
     prepare_round,
     prepare_sequences,
+    review_assessments,
     review_round,
     select_assessments,
     verify_round,
@@ -115,6 +117,78 @@ def test_empty_round_can_reopen():
     round_data = prepare_round(*sources)
     assert round_data["actions"] == round_data["selected"] == []
     assert verify_round(*sources, json.dumps(round_data).encode()) == round_data
+
+
+def test_review_assessments_preserves_partial_and_unmatched_evidence():
+    profile = AssessmentProfile(
+        "control",
+        (
+            OutputDefinition("score", "native_score", "Score", numeric_text=True),
+            OutputDefinition("extra", "extra", "Conditional result"),
+        ),
+        version=2,
+    )
+    run = AssessmentRun(
+        "saved",
+        profile.profile_id,
+        (
+            ProviderRow("input-0", {"native_score": "0.8"}),
+            ProviderRow("input-1", {"native_score": float("nan")}),
+            ProviderRow("unmatched", {"native_score": 0.9}),
+        ),
+        Provenance("invented", "invented-bundle", "controlled-fixture"),
+        views={"input-0": {"sequence": "ACD"}},
+        details={
+            "output_status": {
+                "input-0": {
+                    "extra": {"status": "condition_not_met", "reason": "native branch"}
+                },
+                "input-2": {
+                    "score": {"status": "abstained", "reason": "missing sequence"}
+                },
+            },
+        },
+    )
+    assessment = AssessmentSet(
+        "pool",
+        prepare_sequences(["ACD", "ACD", SequenceRecord(None)]),
+        (profile,),
+        (run,),
+    )
+    saved = assessment.to_json()
+    review = review_assessments(AssessmentSet.from_json(saved))
+
+    assert set(review) == {"snapshot_id", "assessment_sha256", "runs", "candidates"}
+    assert review["assessment_sha256"] == sha256(saved.encode()).hexdigest()
+    assert review["runs"]["saved"]["bundle_id"] == "invented-bundle"
+    assert review["runs"]["saved"]["findings"] == [
+        {"token": "unmatched", "row_index": 2, "reason": "unknown_provider_token"},
+        {"token": "input-2", "row_index": None, "reason": "missing_provider_row"},
+    ]
+    first, repeated, missing = review["candidates"]
+    assert [item["token"] for item in (first, repeated, missing)] == [
+        "input-0",
+        "input-1",
+        "input-2",
+    ]
+    assert first["sequence"] == repeated["sequence"] == "ACD"
+    assert first["runs"]["saved"]["view"] == {"sequence": "ACD"}
+    score, extra = first["runs"]["saved"]["outputs"]
+    assert score["row_index"] == 0
+    assert score["native_value"] == "0.8"
+    assert score["value"] == 0.8
+    assert not extra["available"]
+    assert extra["status"] == "condition_not_met"
+    assert extra["status_reason"] == "native branch"
+    invalid = repeated["runs"]["saved"]["outputs"][0]
+    assert invalid["native_value"] == {"float_hex": "nan"}
+    assert invalid["issues"] == ["missing_evaluated_view", "invalid_numeric_value"]
+    assert missing["input_issues"] == ["incomplete_sequence"]
+    assert missing["runs"]["saved"]["outputs"] == []
+    assert missing["runs"]["saved"]["field_status"] == {
+        "score": {"status": "abstained", "reason": "missing sequence"}
+    }
+    assert json.loads(json.dumps(review, allow_nan=False)) == review
 
 
 def test_saved_round_review_keeps_policy_bindings_outcomes_and_request_order():

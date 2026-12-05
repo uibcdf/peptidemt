@@ -1,15 +1,17 @@
-"""Prepare and verify portable peptide design rounds from saved evidence."""
+"""Review saved evidence and prepare and verify portable peptide design rounds."""
 
 import json
+import math
+from collections import defaultdict
 from collections.abc import Mapping
 from dataclasses import fields
 from hashlib import sha256
 
 from ._data import encode, load_json
 from .assessments import AssessmentSet
-from .design_selection import SelectionReport, _policy_checks
+from .design_selection import SelectionReport, _assessment_sha256, _policy_checks
 
-__all__ = ["prepare_round", "verify_round", "review_round"]
+__all__ = ["prepare_round", "verify_round", "review_assessments", "review_round"]
 _SCHEMA = "peptidemt.design_round@1"
 
 
@@ -139,6 +141,109 @@ def verify_round(
     return _verify_draft(stored, expected)
 
 
+def review_assessments(assessments: AssessmentSet) -> dict:
+    """Review the available evidence in an assessment before choosing a policy.
+
+    Return a JSON-ready summary with original candidate and run order. The
+    run definitions give the declared outputs, provenance and receiving
+    findings. Each candidate keeps the evaluated views, values with their
+    row indices, declared field statuses and any recorded round links.
+    The digest identifies the canonical assessment, which retains the
+    complete source data. This operation applies no selection policy and
+    makes no provider calls.
+    """
+    if not isinstance(assessments, AssessmentSet):
+        raise TypeError("assessments must be an AssessmentSet")
+
+    profiles = {profile.profile_id: profile for profile in assessments.profiles}
+    findings = defaultdict(list)
+    for run_id, token, row_index, reason in assessments.findings:
+        findings[run_id].append(
+            {"token": token, "row_index": row_index, "reason": reason}
+        )
+
+    values = defaultdict(list)
+    for value in assessments.values:
+        values[value.run_id, value.token].append(
+            {
+                "row_index": value.row_index,
+                "output_key": value.output_key,
+                "present": value.present,
+                "available": value.available,
+                "native_value": _review_value(value.native_value),
+                "value": _review_value(value.value),
+                "issues": list(value.issues),
+                "status": value.status,
+                "status_reason": value.status_reason,
+            }
+        )
+
+    runs = {}
+    field_statuses = {}
+    for run in assessments.runs:
+        profile = profiles.get(run.profile_id)
+        provenance = run.provenance
+        runs[run.run_id] = {
+            "profile_id": run.profile_id,
+            "profile_version": None if profile is None else profile.version,
+            "outputs": [
+                {
+                    "key": output.key,
+                    "native_field": output.native_field,
+                    "meaning": output.meaning,
+                    "kind": output.kind,
+                }
+                for output in (() if profile is None else profile.outputs)
+            ],
+            "provider": provenance.provider,
+            "bundle_id": provenance.bundle_id,
+            "evidence_kind": provenance.evidence_kind,
+            "qualification_reference": provenance.qualification_reference,
+            "findings": findings[run.run_id],
+        }
+        if profile is not None and profile.version == 2:
+            field_statuses[run.run_id] = run.details.get("output_status", {})
+
+    candidates = []
+    for item in assessments.inputs:
+        candidate_runs = {}
+        for run in assessments.runs:
+            view = run.views.get(item.token)
+            statuses = field_statuses.get(run.run_id, {}).get(item.token, {})
+            candidate_runs[run.run_id] = {
+                "view": (
+                    None
+                    if view is None
+                    else {key: _review_value(value) for key, value in view.items()}
+                ),
+                "outputs": values[run.run_id, item.token],
+                "field_status": {
+                    output: dict(status) for output, status in statuses.items()
+                },
+                **_reviewed_links(run, item.token),
+            }
+        candidates.append(
+            {
+                "token": item.token,
+                "sequence": item.proposal.sequence,
+                "input_issues": list(item.issues),
+                "runs": candidate_runs,
+            }
+        )
+    return {
+        "snapshot_id": assessments.snapshot_id,
+        "assessment_sha256": _assessment_sha256(assessments),
+        "runs": runs,
+        "candidates": candidates,
+    }
+
+
+def _review_value(value):
+    if type(value) is float and math.isfinite(value):
+        return value
+    return encode(value)
+
+
 def review_round(
     assessment_bytes: bytes,
     selection_bytes: bytes,
@@ -214,6 +319,12 @@ def _reviewed_check(check, run, token):
         result["value"] = check["value"]
     else:
         result["reasons"] = list(check["reasons"])
+    result.update(_reviewed_links(run, token))
+    return result
+
+
+def _reviewed_links(run, token):
+    result = {}
     reuse = _recorded_reuse(run, token)
     if reuse is not None:
         result["round_reuse"] = reuse

@@ -192,6 +192,35 @@ and duplicate-key refusal of the existing data layer. It needs no scientific
 engine, model, network or new environment. No package release or installed-artifact
 qualification is implied by this source API.
 
+(inspect-assessments-before-choosing-a-policy)=
+## Inspect assessments before choosing a policy
+
+Load the saved assessment for a candidate pool, or the assessment file from a
+saved design round. Use `review_assessments` to read its evidence without
+applying a selection policy.
+
+```python
+import json
+from pathlib import Path
+
+from peptidemt import AssessmentSet, review_assessments
+
+assessments = AssessmentSet.from_json(Path("assessment.json").read_bytes())
+review = review_assessments(assessments)
+print(json.dumps(review, indent=2, allow_nan=False))
+```
+
+The review lists every candidate occurrence in order, including repeated
+sequences and candidates with missing evidence. Use `review["runs"]` to look up
+output meanings, provider identities and receiving findings by run ID.
+Each candidate lists the evaluated view and field values for each run, with
+native values and row indices. The review also shows declared field statuses
+and reasons for missing rows. Finite scalar scores
+appear as numbers. Compound values and non-finite floats use the detached
+assessment encoding. Keep the original assessment for complete provenance
+and replay. If you decide to select candidates, apply your own policy to that
+same assessment.
+
 ## Apply your own selection policy
 
 {func}`peptidemt.select_assessments` applies an explicit policy to an
@@ -282,8 +311,8 @@ and conflicting definitions of a shared profile ID are refused. A missing
 definition remains unavailable unless the other selected runs expose a
 conflicting definition, in which case composition is refused. The result
 records the source snapshot IDs, canonical assessment digests and source
-details. Apply a policy with explicit run/output bindings to review the
-combined evidence. You can revise the policy against the same saved file.
+details. Inspect the combined evidence with `review_assessments`. You can apply
+or revise a policy with explicit run/output bindings against the same saved file.
 
 (save-and-verify-a-design-round)=
 ## Save and verify a design round

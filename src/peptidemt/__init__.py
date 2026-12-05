@@ -21,7 +21,7 @@ from .assessments import (
     OutputDefinition,
     compose_assessments,
 )
-from .design_round import prepare_round, review_round, verify_round
+from .design_round import prepare_round, review_assessments, review_round, verify_round
 from .design_selection import SelectionReport, select_assessments
 from .inputs import (
     InputRecord,
@@ -87,6 +87,7 @@ __all__ = [
     "select_assessments",
     "prepare_round",
     "verify_round",
+    "review_assessments",
     "review_round",
     "assess_round_action",
     "verify_round_assessment",

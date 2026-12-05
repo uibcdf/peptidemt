@@ -202,6 +202,10 @@ chosen action requests.
 (inspect-a-saved-round-before-continuing)=
 ## Inspect a saved round before continuing
 
+To inspect the scores and available evidence before choosing a policy, use
+{ref}`review_assessments <inspect-assessments-before-choosing-a-policy>` with
+`assessment.json`.
+
 Use `review_round` to reopen the four files from a saved round and inspect
 the selection and its requested actions together.
 
