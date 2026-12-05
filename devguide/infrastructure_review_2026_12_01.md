@@ -1020,6 +1020,48 @@ native retained children. Its two Macrel-assessed decoded views remain
 attempt diagnostics linked to their parents. The preflight made zero
 model or provider calls. [H4 saved views and paired outputs](evaluation_and_selection.md#executed-assessment-of-saved-h4-views--2026-11-30).
 
+### R3 parent-relative review inputs
+
+The [saved comparison](../devtools/design_compare.py) verifies the original
+R3 receipt against the full parent and child input records. The single
+returned child, `input-0`, links to the original parent `input-6`.
+The comparison retains all ten parent outcomes. Macrel leaves parent
+`input-1` unassessed for an incomplete sequence and parent `input-5`
+unassessed for explicit chemistry outside the assessed view.
+
+The [parent-relative receiver](../devtools/design_relative.py) now prepares
+this archived case with the original child Macrel run and a derived
+child-minus-parent run. The derived AMP and hemolysis score differences
+are `-0.27722764015197754` and `+0.1683167815208435`, respectively.
+The source results, original model meanings and attribution remain
+available for review. The analyst supplies the selection policy.
+
+Both developer commands reproduced the saved outputs byte for byte in
+fresh processes with scientific engine imports and dispatch blocked.
+The comparison, bindings and preparation receipt are in
+`local_data/r3-saved-parent-relative-review-2026-12-04/`. The readback used
+zero model calls and applied zero selection policies.
+
+- Prepared assessment SHA-256 `7b0e934985f1b9074fcf0959fbdaa483488a39d4973df0019647654cb77e71f3`
+- Preparation receipt SHA-256 `2d83c4589e4a25e03c03a511d215ac8351bd8539fed6619481f75650a5e109be`
+
+### R3 review without a filter
+
+**2026-12-05.** The investigator chose to review the stored model outputs
+with the selection decision left open. HydrAMP's native AMP and
+low-MIC-class scores both increase for the retained child. Macrel's AMP
+score decreases and its AMP label changes from true to false. Macrel's
+hemolysis score increases while both native labels remain `NonHemo`.
+The saved evidence covers the two models' predictions and parent
+outcomes. Paired experimental observations are missing from this case.
+
+Two guarded reads produced the same review bytes. The review makes zero
+model calls and leaves the selection policy unset. The review and
+verification receipts are in
+`local_data/r3-and-continuity-review-2026-12-05/`.
+
+- Review SHA-256 `6f58b647238c2b2762f9b8501fdb93a891ed60bf3b5780f43ff413fcc5d4ee6e`
+
 ### Ixtlilton validation of the mixed round
 
 **2026-12-04.** The 903-file export updates the December 2 design-cycle

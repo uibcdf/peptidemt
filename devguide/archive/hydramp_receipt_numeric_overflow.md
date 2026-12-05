@@ -1,9 +1,9 @@
 ---
 summary: Diagnose oversized numeric receipt values without OverflowError during anomaly inspection.
 issue: uibcdf/peptidemt#34
-status: partial
+status: resolved
 opened: 2026-11-04
-closed:
+closed: 2026-12-05
 severity: low
 verification: reproduced
 area: [results, diagnostics]
@@ -14,6 +14,16 @@ supersedes: []
 ---
 
 # HydrAMP receipt numeric overflow during anomaly inspection
+
+## Technical resolution — 2026-12-05
+
+Forgejo main `84e14a4a1e002688fa4295cb7885cdb149b2923b` contains
+the source fix and the regression for each sign across all seven
+affected fields. All 14 cases re-passed with Python 3.14.10, including
+direct inspection and JSON replay. This resolves the verified source
+defect. The historical capture and its original status remain
+documented in [Forgejo #9](https://git.uibcdf.org/MolI/peptidemt/issues/9).
+Earlier partial status refers to the local correction checkpoint.
 
 ## Local correction delivered — 2026-11-04
 

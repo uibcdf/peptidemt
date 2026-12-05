@@ -15,6 +15,19 @@ supersedes: []
 
 # Thread-created children are missing from process-tree RSS
 
+## Forgejo verification and remaining H4 scope — 2026-12-05
+
+The durable guard passed on main `84e14a4a1e002688fa4295cb7885cdb149b2923b`.
+A separate control started a single artificial child from a secondary
+thread and compared both current supervisors. The direct parent-plus-child
+readings and `src/peptidemt/_hydramp_process.py` both reported
+55,975,936 bytes. The historical H4 runner in
+`devtools/hydramp_h4_qualification.py` omitted the child and reported
+26,251,264 bytes. The current package path has the correction. The H4
+path remains open in [Forgejo #10](https://git.uibcdf.org/MolI/peptidemt/issues/10).
+Review that path before any future reuse. Original H4 executions, sampled
+receipts and spent budgets retain their identities.
+
 ## What
 
 The private Linux supervisor reads only the main task's `/proc` children file.

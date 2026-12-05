@@ -72,6 +72,19 @@ GitHub state remains unverified. The two summaries were created and verified
 on November 23. Issue recovery is paused pending restoration of LMMV's access.
 See the [follow-up assessment](interim_issue_recovery_plan_2026_11_23.md#follow-up-comparison-2026-11-23).
 
+## Technical dispositions — 2026-12-05
+
+The four Forgejo records retain their open continuity state and original
+capture identities. The current technical dispositions are grounded in
+the delivered source and the earlier acceptance records.
+
+| Forgejo issue | Technical disposition |
+| --- | --- |
+| [#9](https://git.uibcdf.org/MolI/peptidemt/issues/9#issuecomment-13749) | The delivered HydrAMP numeric overflow fix passes all 14 focused cases on main. [Archived report](archive/hydramp_receipt_numeric_overflow.md). |
+| [#10](https://git.uibcdf.org/MolI/peptidemt/issues/10#issuecomment-13750) | The package counts subprocesses from secondary threads. The historical H4 runner still misses them. [Remaining scope](pending_bugs/thread_children_rss.md#forgejo-verification-and-remaining-h4-scope--2026-12-05). |
+| [#16](https://git.uibcdf.org/MolI/peptidemt/issues/16#issuecomment-13751) | The finite Macrel W2 scope is resolved under D37. [Archived record](archive/implement_w2_macrel.md). |
+| [#17](https://git.uibcdf.org/MolI/peptidemt/issues/17#issuecomment-13752) | The finite HydrAMP increment-2 scope is resolved under D41. Subsequent work is tracked in [Forgejo #7](https://git.uibcdf.org/MolI/peptidemt/issues/7). [Archived record](archive/qualify_hydramp_increment_2.md). |
+
 ## Historical references awaiting recovery
 
 These references occur in versioned documents or commits and were absent
