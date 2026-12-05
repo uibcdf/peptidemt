@@ -176,6 +176,8 @@ Receiving and selecting results
 
 .. autofunction:: peptidemt.prepare_round
 
+.. autofunction:: peptidemt.prepare_manual_round
+
 .. autofunction:: peptidemt.verify_round
 
 .. autofunction:: peptidemt.review_round

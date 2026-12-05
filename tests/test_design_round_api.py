@@ -13,6 +13,7 @@ from peptidemt import (
     Provenance,
     ProviderRow,
     SequenceRecord,
+    prepare_manual_round,
     prepare_round,
     prepare_sequences,
     review_assessments,
@@ -23,7 +24,7 @@ from peptidemt import (
 from peptidemt._data import decode
 
 
-def _sources(*, empty=False):
+def _assessment():
     inputs = prepare_sequences(
         [
             SequenceRecord("ACD", context={"parent": "first"}),
@@ -44,7 +45,11 @@ def _sources(*, empty=False):
         Provenance("invented", "invented", "controlled-fixture"),
         views={item.token: {"sequence": item.proposal.sequence} for item in inputs[:2]},
     )
-    assessment = AssessmentSet("control", inputs, (profile,), (run,))
+    return AssessmentSet("control", inputs, (profile,), (run,))
+
+
+def _sources(*, empty=False):
+    assessment = _assessment()
     policy = {
         "purpose": "Review invented evidence",
         "checks": {
@@ -79,6 +84,29 @@ def _sources(*, empty=False):
     )
 
 
+def _manual_sources(*, empty=False):
+    assessment = _assessment()
+    manual = {
+        "schema": "peptidemt.manual_selection@1",
+        "assessment_sha256": review_assessments(assessment)["assessment_sha256"],
+        "purpose": "Investigate the repeated proposal and its missing evidence",
+        "selected": [] if empty else ["input-2", "input-1"],
+    }
+    requests = (
+        []
+        if empty
+        else [
+            {"token": "input-1", "action": "assess", "reason": "Inspect the repeat"},
+            {"token": "input-2", "action": "redesign", "reason": "Inspect the gap"},
+        ]
+    )
+    return (
+        assessment.to_json().encode(),
+        json.dumps(manual).encode(),
+        json.dumps(requests).encode(),
+    )
+
+
 def test_versioned_round_preserves_incomplete_and_repeated_occurrences():
     sources = _sources()
     draft = prepare_round(*sources)
@@ -93,9 +121,13 @@ def test_versioned_round_preserves_incomplete_and_repeated_occurrences():
 
 
 @pytest.mark.parametrize("index", [0, 1, 2])
-def test_verify_pins_exact_source_bytes(index):
-    sources = list(_sources())
-    stored = json.dumps(prepare_round(*sources)).encode()
+@pytest.mark.parametrize(
+    ("sources_factory", "prepare"),
+    [(_sources, prepare_round), (_manual_sources, prepare_manual_round)],
+)
+def test_verify_pins_exact_source_bytes(index, sources_factory, prepare):
+    sources = list(sources_factory())
+    stored = json.dumps(prepare(*sources)).encode()
     sources[index] += b"\n"
     with pytest.raises(ValueError, match="Saved draft differs"):
         verify_round(*sources, stored)
@@ -117,6 +149,53 @@ def test_empty_round_can_reopen():
     round_data = prepare_round(*sources)
     assert round_data["actions"] == round_data["selected"] == []
     assert verify_round(*sources, json.dumps(round_data).encode()) == round_data
+
+
+@pytest.mark.parametrize("empty", [False, True])
+def test_manual_round_reopens_with_original_candidates_and_reasons(empty):
+    sources = _manual_sources(empty=empty)
+    draft = prepare_manual_round(*sources)
+    assert draft["schema"] == "peptidemt.manual_design_round@1"
+    assert draft["selected"] == ([] if empty else ["input-2", "input-1"])
+    raw = json.dumps(draft, indent=4).encode()
+    assert verify_round(*sources, raw) == draft
+
+    review = review_round(*sources, raw)
+    assert review["selection_mode"] == "manual"
+    assert review["selected"] == draft["selected"]
+    assert "checks" not in review and "policy_sha256" not in draft
+    assert review["runs"]["saved"]["findings"] == [
+        {"token": "input-2", "row_index": None, "reason": "missing_provider_row"}
+    ]
+    assert [item["sequence"] for item in review["candidates"]] == ["ACD", "ACD", None]
+    assert review["actions"] == [
+        {"index": index, **request}
+        for index, request in enumerate(json.loads(sources[2]))
+    ]
+    if not empty:
+        repeat, missing = (action["source_occurrence"] for action in draft["actions"])
+        assert repeat["index"] == 1 and decode(repeat["proposal"])["context"] == {}
+        assert missing["index"] == 2 and decode(missing["proposal"])["sequence"] is None
+        draft["actions"][0]["source_occurrence"]["token"] = "input-0"
+        with pytest.raises(ValueError, match="Saved draft differs"):
+            verify_round(*sources, json.dumps(draft).encode())
+
+
+@pytest.mark.parametrize(
+    ("key", "value", "message"),
+    [
+        ("assessment_sha256", "0" * 64, "does not match the manual selection"),
+        ("purpose", " ", "State the purpose"),
+        ("selected", ["input-1", "input-1"], "duplicate occurrence"),
+        ("selected", ["input-9"], "known candidate occurrence"),
+        ("selected", ["input-0"], "does not match the verified selection"),
+    ],
+)
+def test_manual_selection_refuses_wrong_scope(key, value, message):
+    assessment, manual, requests = _manual_sources()
+    choice = {**json.loads(manual), key: value}
+    with pytest.raises(ValueError, match=message):
+        prepare_manual_round(assessment, json.dumps(choice).encode(), requests)
 
 
 def test_review_assessments_preserves_partial_and_unmatched_evidence():

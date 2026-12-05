@@ -355,6 +355,66 @@ Round preparation and verification operate on saved data.
 {ref}`Inspect a saved round <inspect-a-saved-round-before-continuing>` to see
 the check outcomes, recorded reuse links and requested actions together.
 
+(save-a-round-from-a-manual-selection)=
+## Save a round from a manual selection
+
+Use `prepare_manual_round` after you review a saved assessment and choose
+which occurrences to follow up. Start with the second assessment from the
+{ref}`two-round example <run-two-rounds-with-saved-evidence>`, where
+`input-1` has a reported marker and a missing optional field.
+
+```python
+import json
+from pathlib import Path
+
+from peptidemt import (
+    AssessmentSet,
+    prepare_manual_round,
+    review_assessments,
+    review_round,
+)
+
+raw = Path("saved-design/second/assessment.json").read_bytes()
+review = review_assessments(AssessmentSet.from_json(raw))
+choice = {
+    "schema": "peptidemt.manual_selection@1",
+    "assessment_sha256": review["assessment_sha256"],
+    "purpose": "Investigate the missing follow-up marker",
+    "selected": ["input-1"],
+}
+requests = [
+    {
+        "token": "input-1",
+        "action": "assess",
+        "reason": "Request evidence for the missing field",
+    }
+]
+sources = (raw, json.dumps(choice).encode(), json.dumps(requests).encode())
+round_data = prepare_manual_round(*sources)
+folder = Path("saved-design/manual")
+folder.mkdir()
+names = ("assessment.json", "manual-selection.json", "requests.json", "round.json")
+for name, content in zip(
+    names, (*sources, json.dumps(round_data).encode()), strict=True
+):
+    (folder / name).write_bytes(content)
+
+# Reopen the same four files in a fresh Python process.
+report = review_round(*(folder.joinpath(name).read_bytes() for name in names))
+print(report["selection_mode"], report["actions"])
+```
+
+Use occurrence tokens from the review, including for candidates with identical
+sequences. List each chosen token once and give a reason for each requested
+action. To record a completed review with no follow-up, save an empty request
+list. An empty selection is valid too.
+
+The manual round pins all three input files and records the selected
+occurrences and requests. Use the same four files in that order for
+`verify_round`, `review_round` and the assessment and redesign action
+APIs. Review shows all saved assessments and the manual decision. To execute
+an action, supply the explicit adapter and execution configuration for it.
+
 ## Run and recover a requested assessment
 
 `assess_round_action` verifies the saved round and its three sources before

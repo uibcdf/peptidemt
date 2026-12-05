@@ -6,7 +6,7 @@ from hashlib import sha256
 
 import pytest
 from test_assessment_methods import InventedAdapter, method
-from test_design_round_api import _sources
+from test_design_round_api import _manual_sources, _sources
 
 from peptidemt import (
     AssessmentExecution,
@@ -17,6 +17,7 @@ from peptidemt import (
     SequenceRecord,
     assess_round_action,
     compose_assessments,
+    prepare_manual_round,
     prepare_round,
     prepare_sequences,
     reuse_round_assessment,
@@ -77,6 +78,22 @@ def test_only_requested_occurrence_is_evaluated_and_recovery_reuses_it(round_sou
             execution=AssessmentExecution("another"),
             reuse=(raw, pin),
         )
+    assert len(adapter.calls) == 1
+
+
+def test_manual_round_assessment_recovers_the_chosen_occurrence():
+    source = _manual_sources()
+    files = (*source, json.dumps(prepare_manual_round(*source)).encode())
+    adapter = InventedAdapter()
+    output = _run(files, method(adapter))
+    assert [call.requested_tokens for call in adapter.calls] == [("input-1",)]
+    assert output.details["round_action"]["reason"] == "Inspect the repeat"
+
+    raw = output.to_json().encode()
+    recovered = verify_round_assessment(
+        *files, raw, action_index=0, result_sha256=sha256(raw).hexdigest()
+    )
+    assert recovered.to_json().encode() == raw
     assert len(adapter.calls) == 1
 
 

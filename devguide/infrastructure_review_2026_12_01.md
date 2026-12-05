@@ -1062,6 +1062,24 @@ verification receipts are in
 
 - Review SHA-256 `6f58b647238c2b2762f9b8501fdb93a891ed60bf3b5780f43ff413fcc5d4ee6e`
 
+### Continue a design round from a manual selection
+
+**2026-12-05.** After reviewing the saved assessment, the investigator can
+choose occurrence tokens and state a purpose and reasons for follow-up.
+`prepare_manual_round` verifies that the choice refers to the reviewed
+assessment and pins its file, the manual selection and ordered requests.
+`verify_round` and `review_round` reopen the resulting round. Existing
+assessment and redesign action APIs use the verified occurrence and request.
+An empty selection or request list records a review with no actions.
+Policy-based rounds retain their original format and verification.
+[User guide](../docs/content/user/common_assessments.md#save-a-round-from-a-manual-selection).
+
+The source validation follows the saved two-round example with a partial
+result and checks both fresh-process reopening and the exact policy-based
+files against the preceding revision. The focused suite exercises identical
+sequences at different occurrences, a changed assessment, empty requests
+and recovery through a controlled assessment adapter.
+
 ### Ixtlilton validation of the mixed round
 
 **2026-12-04.** The 903-file export updates the December 2 design-cycle

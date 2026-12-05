@@ -204,7 +204,8 @@ chosen action requests.
 
 To inspect the scores and available evidence before choosing a policy, use
 {ref}`review_assessments <inspect-assessments-before-choosing-a-policy>` with
-`assessment.json`.
+`assessment.json`. You can then
+{ref}`save a manually chosen follow-up <save-a-round-from-a-manual-selection>`.
 
 Use `review_round` to reopen the four files from a saved round and inspect
 the selection and its requested actions together.

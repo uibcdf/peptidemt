@@ -11,23 +11,54 @@ from ._data import encode, load_json
 from .assessments import AssessmentSet
 from .design_selection import SelectionReport, _assessment_sha256, _policy_checks
 
-__all__ = ["prepare_round", "verify_round", "review_assessments", "review_round"]
+__all__ = [
+    "prepare_round",
+    "prepare_manual_round",
+    "verify_round",
+    "review_assessments",
+    "review_round",
+]
 _SCHEMA = "peptidemt.design_round@1"
+_MANUAL_SELECTION_SCHEMA = "peptidemt.manual_selection@1"
+_MANUAL_ROUND_SCHEMA = "peptidemt.manual_design_round@1"
 
 
 def _prepare_draft(assessment_bytes, selection_bytes, requests_bytes):
     """Return a data-only draft for the user's ordered action requests."""
     assessment = AssessmentSet.from_json(assessment_bytes)
     selection = SelectionReport.from_json(selection_bytes).replay(assessment)
-    requests = load_json(requests_bytes)
-    if not isinstance(requests, list):
-        raise ValueError("Expected an ordered list of action requests")
-
     inputs = {item.token: item for item in assessment.inputs}
     selected = {
         token: selection.candidates[inputs[token].occurrence]
         for token in selection.selected
     }
+    planned = _plan_actions(inputs, selected, requests_bytes)
+    for action in planned:
+        decision = selected[action["source_occurrence"]["token"]]
+        action["selection_evidence"] = encode(
+            {
+                "checks": decision["checks"],
+                "matched_alternatives": decision["matched_alternatives"],
+            }
+        )
+    return {
+        "stage": "preparation",
+        "snapshot_id": assessment.snapshot_id,
+        "assessment_sha256": selection.assessment_sha256,
+        "selection_report_sha256": sha256(selection_bytes).hexdigest(),
+        "policy_sha256": selection.policy_sha256,
+        "bindings_sha256": selection.bindings_sha256,
+        "selection_purpose": selection.policy["purpose"],
+        "selected": selection.selected,
+        "requests_sha256": sha256(requests_bytes).hexdigest(),
+        "actions": planned,
+    }
+
+
+def _plan_actions(inputs, selected, requests_bytes):
+    requests = load_json(requests_bytes)
+    if not isinstance(requests, list):
+        raise ValueError("Expected an ordered list of action requests")
     planned = []
     for request in requests:
         if not isinstance(request, dict) or set(request) != {
@@ -47,7 +78,6 @@ def _prepare_draft(assessment_bytes, selection_bytes, requests_bytes):
             raise ValueError("State why each action is requested")
 
         item = inputs[token]
-        decision = selected[token]
         proposal = {
             field.name: getattr(item.proposal, field.name)
             for field in fields(item.proposal)
@@ -61,27 +91,10 @@ def _prepare_draft(assessment_bytes, selection_bytes, requests_bytes):
                     "index": item.occurrence,
                     "proposal": encode(proposal),
                 },
-                "selection_evidence": encode(
-                    {
-                        "checks": decision["checks"],
-                        "matched_alternatives": decision["matched_alternatives"],
-                    }
-                ),
             }
         )
 
-    return {
-        "stage": "preparation",
-        "snapshot_id": assessment.snapshot_id,
-        "assessment_sha256": selection.assessment_sha256,
-        "selection_report_sha256": sha256(selection_bytes).hexdigest(),
-        "policy_sha256": selection.policy_sha256,
-        "bindings_sha256": selection.bindings_sha256,
-        "selection_purpose": selection.policy["purpose"],
-        "selected": selection.selected,
-        "requests_sha256": sha256(requests_bytes).hexdigest(),
-        "actions": planned,
-    }
+    return planned
 
 
 def _draft_json(draft):
@@ -122,6 +135,54 @@ def prepare_round(
     }
 
 
+def prepare_manual_round(
+    assessment_bytes: bytes, selection_bytes: bytes, requests_bytes: bytes
+) -> dict:
+    """Prepare a saved round from an explicit manual choice of candidates.
+
+    The second file declares the ``peptidemt.manual_selection@1`` schema, the
+    canonical ``assessment_sha256`` from ``review_assessments``, a ``purpose``,
+    and an ordered list of unique ``selected`` occurrence tokens. Supply the
+    same ordered requests as in ``prepare_round`` for these occurrences. Both
+    lists can be empty. Keep all three input files to verify the saved round.
+    """
+    assessment = AssessmentSet.from_json(assessment_bytes)
+    selection = load_json(selection_bytes)
+    if (
+        not isinstance(selection, dict)
+        or set(selection) != {"schema", "purpose", "assessment_sha256", "selected"}
+        or selection["schema"] != _MANUAL_SELECTION_SCHEMA
+    ):
+        raise ValueError("Expected a versioned manual selection")
+    assessment_digest = _assessment_sha256(assessment)
+    if selection["assessment_sha256"] != assessment_digest:
+        raise ValueError("Assessment snapshot does not match the manual selection")
+    purpose, tokens = selection["purpose"], selection["selected"]
+    if not isinstance(purpose, str) or not purpose.strip():
+        raise ValueError("State the purpose of the manual selection")
+    inputs = {item.token: item for item in assessment.inputs}
+    if not isinstance(tokens, list) or any(
+        not isinstance(token, str) or token not in inputs for token in tokens
+    ):
+        raise ValueError("Manual selection must list known candidate occurrence tokens")
+    selected = set(tokens)
+    if len(selected) != len(tokens):
+        raise ValueError("Manual selection contains duplicate occurrence tokens")
+
+    return {
+        "schema": _MANUAL_ROUND_SCHEMA,
+        "assessment_file_sha256": sha256(assessment_bytes).hexdigest(),
+        "stage": "preparation",
+        "snapshot_id": assessment.snapshot_id,
+        "assessment_sha256": assessment_digest,
+        "manual_selection_sha256": sha256(selection_bytes).hexdigest(),
+        "selection_purpose": purpose,
+        "selected": tokens,
+        "requests_sha256": sha256(requests_bytes).hexdigest(),
+        "actions": _plan_actions(inputs, selected, requests_bytes),
+    }
+
+
 def verify_round(
     assessment_bytes: bytes,
     selection_bytes: bytes,
@@ -131,13 +192,20 @@ def verify_round(
     """Read a saved round, verify its sources and return the reproduced round.
 
     The source documents must match the bytes used in preparation. The round
-    itself can be reformatted without changing its content. Verification replays
-    the saved selection and checks the exact ordered actions and evidence.
+    itself can be reformatted without changing its content. Verification checks
+    the saved selection, whether manual or policy-based, and the exact ordered
+    actions and evidence.
     """
     stored = load_json(round_bytes)
-    if not isinstance(stored, dict) or stored.get("schema") != _SCHEMA:
+    schema = stored.get("schema") if isinstance(stored, dict) else None
+    if schema == _SCHEMA:
+        expected = prepare_round(assessment_bytes, selection_bytes, requests_bytes)
+    elif schema == _MANUAL_ROUND_SCHEMA:
+        expected = prepare_manual_round(
+            assessment_bytes, selection_bytes, requests_bytes
+        )
+    else:
         raise ValueError("Unsupported design round schema")
-    expected = prepare_round(assessment_bytes, selection_bytes, requests_bytes)
     return _verify_draft(stored, expected)
 
 
@@ -253,9 +321,11 @@ def review_round(
     """Summarize the evidence and action requests of a verified saved round.
 
     Accept the same four files as ``verify_round`` and return a JSON-ready
-    review in candidate order. The check definitions identify their resolved
-    run, output and provider. Each occurrence retains its outcomes, values
-    or unresolved reasons, and row indices with any field-local reason.
+    review in candidate order. A manual round shows the selected occurrences
+    with the saved assessment review. For a policy-based round, check
+    definitions identify the resolved run, output and provider. Each
+    occurrence retains its outcomes, values or unresolved reasons, and row
+    indices with any field-local reason.
     Recorded functional assessment and reuse links and pose reuse links are
     shown for their occurrences, with the digest of the saved evidence.
     These links are read from the verified assessment. Actions retain their
@@ -263,6 +333,15 @@ def review_round(
     """
     draft = verify_round(assessment_bytes, selection_bytes, requests_bytes, round_bytes)
     assessment = AssessmentSet.from_json(assessment_bytes)
+    if draft["schema"] == _MANUAL_ROUND_SCHEMA:
+        return {
+            "round_sha256": _round_digest(draft),
+            "selection_mode": "manual",
+            "selection_purpose": draft["selection_purpose"],
+            "selected": draft["selected"],
+            **review_assessments(assessment),
+            "actions": _reviewed_actions(draft),
+        }
     report = SelectionReport.from_json(selection_bytes)
     runs = {run.run_id: run for run in assessment.runs}
     definitions = _policy_checks(report.policy, report.bindings)
@@ -295,16 +374,20 @@ def review_round(
                 assessment.inputs, report.candidates, strict=True
             )
         ],
-        "actions": [
-            {
-                "index": index,
-                "token": action["source_occurrence"]["token"],
-                "action": action["action"],
-                "reason": action["reason"],
-            }
-            for index, action in enumerate(draft["actions"])
-        ],
+        "actions": _reviewed_actions(draft),
     }
+
+
+def _reviewed_actions(draft):
+    return [
+        {
+            "index": index,
+            "token": action["source_occurrence"]["token"],
+            "action": action["action"],
+            "reason": action["reason"],
+        }
+        for index, action in enumerate(draft["actions"])
+    ]
 
 
 def _reviewed_check(check, run, token):
