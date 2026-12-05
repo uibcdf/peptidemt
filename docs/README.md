@@ -6,7 +6,7 @@ and [MolSysViewer documentation conventions](https://github.com/uibcdf/molsysvie
 The structure is provisional; only implemented capabilities have user pages.
 The scientific decision history and immutable evidence remain in `devguide/`.
 
-Routine work uses `molsyssuite@uibcdf_3.14`, with the documentation tools supplied
+Routine work uses `MolI_dev@3.14`, with the documentation tools supplied
 by Conda. The minimal reproducible build fixture is
 [`docs_env.yaml`](../devtools/conda-envs/docs_env.yaml); it needs neither Macrel
 nor MolSysMT. Install this clone after its dependencies are present:
@@ -29,7 +29,7 @@ bundled downloads; building the page neither reads those receipts nor runs it.
 - `index.md`: landing page and section navigation.
 - `content/about/`: scope, development installation and citation.
 - `content/user/`: inputs, results, selectors and evaluator documentation.
-- `content/showcase/`: the original saved Macrel case and replay instructions.
+- `content/showcase/`: cookbook recipes, tested flows and the saved Macrel case.
 - `api/`: reference extracted from the installed public API.
 - `content/developer/`: contributor/build routes and links to design evidence.
 

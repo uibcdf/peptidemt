@@ -1,7 +1,7 @@
 # Preliminary roadmap
 
 For the current delivered state and immediate continuation, use the
-[restart checkpoint](restart_checkpoint_2026_11_28.md). The staged roadmap
+[pause checkpoint](pause_checkpoint_2026_12_05.md). The staged roadmap
 below preserves the earlier design trajectory; dated preparation language is
 not a request to repeat completed W0–W4 or HydrAMP qualification.
 
@@ -74,6 +74,9 @@ carries several saved actions from one method into a shared selection run.
 [The mixed design round](infrastructure_review_2026_12_01.md#close-a-round-with-reused-and-newly-assessed-proposals)
 uses the same check for carried results and a redesigned child's assessment,
 with exact saved replay of the selection, missing output and evidence links.
+[Manual selection after review](infrastructure_review_2026_12_01.md#continue-a-design-round-from-a-manual-selection)
+lets the investigator save and reopen explicit follow-up requests from the
+same evidence without choosing a scoring policy.
 
 ## Current product priority — 2026-11-29
 

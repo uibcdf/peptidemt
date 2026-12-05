@@ -1,9 +1,10 @@
 # PeptideMT design guide
 
-**Resume at the [November 28 restart checkpoint](restart_checkpoint_2026_11_28.md).**
-It records the received source, completed pilots and open work. The
-[current product priority](roadmap.md#current-product-priority--2026-11-29)
-describes the proposed first increment for reusable peptide design.
+**Resume at the [December 5 pause checkpoint](pause_checkpoint_2026_12_05.md).**
+It records the delivered design workflow, validation and first work after
+the pause. Use the [implemented workflow and study inventory](implemented_workflows_2026_12_05.md)
+to trace tested cases, or the [cookbook](../docs/content/showcase/index.md)
+to run an example.
 
 **Local scientific catalogue.** The investigators approved migrating the
 Discussions material into `scientific_resources/`. The index links resource
@@ -14,7 +15,7 @@ the source baseline and custody. [Scientific catalogue](scientific_resources/REA
 [Issue tracking](ISSUE_TRACKING.md) records the internal tracker,
 GitHub issue mappings and recovery status.
 
-Updated: **2026-11-28**. This is the maintained design source of truth.
+Updated: **2026-12-05**. This is the maintained design source of truth.
 It supports scientific discussion rather than replacing it with a completed
 specification. The bounded W1 core is implemented; one installed Macrel CPU
 bundle is accepted for exploratory assessment/ranking under D37, with its

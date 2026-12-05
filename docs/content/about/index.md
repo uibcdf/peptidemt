@@ -6,14 +6,14 @@ scientific questions, occurrence attribution, assessment orchestration and
 selection policy. MolSysMT owns general molecular-system operations and FASTA
 interpretation; MolSysViewer owns visualization, and TopoMT owns topography.
 
-The implemented increment evaluates external sequence proposals. Macrel is one
-optional evaluator: its AMP/hemolysis predictions keep their native method and
-domain limits. Predicted properties, experimental evidence and demonstrated
-activity remain different kinds of evidence. See {ref}`evaluator-catalog`.
+The library keeps proposal identity through generation, assessment, review and
+follow-up rounds. Macrel is one optional evaluator. Its AMP and hemolysis
+predictions keep their native method and domain limits. See {ref}`showcase`
+for runnable and retained cases.
 
 ## Installing development sources
 
-Routine development uses the suite's `molsyssuite@uibcdf_3.14` Conda profile and
+Routine development uses the `MolI_dev@3.14` Conda profile and
 editable component clones. With Conda supplying the dependencies, install this
 checkout using:
 
@@ -49,5 +49,5 @@ Reading a saved result creates no new scientific credit.
 ```
 
 For questions or actionable defects, use the
-[owning repository](https://github.com/uibcdf/peptidemt). Scientific scope and
+[owning repository](https://git.uibcdf.org/MolI/peptidemt). Scientific scope and
 decisions remain in its maintained developer guide.

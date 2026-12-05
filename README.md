@@ -8,7 +8,7 @@
 **The scientific catalogue is maintained in `devguide/scientific_resources/`.**
 Browse the tools, datasets and reading notes from the Forgejo checkout.
 Development uses `MolI_dev@3.14`. [Scientific catalogue](devguide/scientific_resources/README.md) ·
-[Restart checkpoint](devguide/restart_checkpoint_2026_11_28.md) ·
+[Pause and restart checkpoint](devguide/pause_checkpoint_2026_12_05.md) ·
 [Shared development data](devguide/README.md#shared-development-data).
 
 **Incubating MolSysSuite component; official W0 engineering baseline received.**
@@ -24,7 +24,8 @@ redesign are equally within the intended scope. A computational campaign can
 finish without experimental validation; predicted properties, experimental
 evidence and demonstrated activity must remain distinguishable.
 
-Start with the provisional [user guide](docs/content/user/quickstart.md) and
+Start with the [user guide](docs/content/user/quickstart.md), the
+[cookbook and tested cases](docs/content/showcase/index.md) and the
 [documentation build instructions](docs/README.md). The [design guide](devguide/README.md)
 retains scientific decisions and evidence. W1 supplies
 [ordered sequence/FASTA inputs, attributed saved results and two reproducible
@@ -148,7 +149,7 @@ contract tests, import, reporting and installed-package checks establish their
 engine-free behavior; they do not qualify a scientific model.
 No package has been publicly distributed and no OS-support claim is made.
 Required Python compatibility lanes cover 3.11–3.14, with 3.14 for routine work.
-Routine development uses the shared `molsyssuite@uibcdf_3.14` environment.
+Routine development uses the shared `MolI_dev@3.14` environment.
 The fresh fifteen-member editable integration passed on Linux/Python 3.14.10;
 its exact sources and scope are recorded in the [W0 record](devguide/archive/complete_w0.md).
 The badge above follows the frozen policy's public-admission inventory; the
@@ -156,24 +157,14 @@ executed source compatibility matrix separately covers Python 3.11–3.14.
 
 ## Development
 
-Destination continuation uses the separate `peptidemt-development` worktree,
-with historical custody preserved. The [receiving record](devguide/destination_receiving_2026_11_10.md)
-classifies the 837 historical unresolved links and the partially received global
-profile. The [D52 resource/method review](devguide/complex_prediction_infrastructure_review_2026_11_10.md)
-and [1YCR recipe proposal](devguide/mdm2_1ycr_preparation_proposal_2026_11_10.md)
-present current contracts and conditional pilots for review; they authorize no
-new chemistry, engine/model execution or GPU use.
-
-For the current development handoff and migration to another machine, start
-with the [migration checkpoint](devguide/migration_checkpoint_2026_11_10.md).
-The subsequent [transfer instructions](devguide/migration_transfer.md) separate
-the authorized GitHub source synchronization from private ZIP material and
-explain recovery without copying raw `.git` directories.
-It records the scientific state and next steps, including uncommitted sources,
-local HydrAMP worktrees and evidence absent from a fresh GitHub clone.
+Develop in the private Forgejo checkout. The
+[pause checkpoint](devguide/pause_checkpoint_2026_12_05.md) records the current
+working state. The [November 28 restart](devguide/restart_checkpoint_2026_11_28.md)
+and [historical transfer instructions](devguide/migration_transfer.md) retain
+earlier source receiving and private artifact custody.
 
 Read [MOLSYSSUITE_GUIDE.md](MOLSYSSUITE_GUIDE.md) and [AGENTS.md](AGENTS.md).
-Activate the shared Conda environment `molsyssuite@uibcdf_3.14`, then install
+Activate the shared Conda environment `MolI_dev@3.14`, then install
 this clone with `python -m pip install --no-deps --no-build-isolation --editable .`.
 Development uses the components' editable development sources in that shared
 environment; a new public package release is not a prerequisite for adopting an
@@ -191,11 +182,12 @@ any existing dependency findings explicitly, before running
 `python -m pytest --receptor=llm`, `ruff check .`, `ruff format --check .` and
 `python devtools/devguide_index.py --check`.
 
-The complete engine-free suite runs for pushes/PRs on Linux/Python 3.14, and on
-every supported minor through manual dispatch and the weekly matrix. W1 adds
-contract checks with controlled data, including replay with Macrel imports
-blocked. Coverage reporting is not maintained yet; no percentage or live-provider
-coverage is claimed. This is not a release or a public install route.
+The checked-in workflows define Linux/Python 3.14 push and PR checks and a
+full-minor matrix. During the Forgejo runner transition the
+[interim Linux route](devguide/pause_checkpoint_2026_12_05.md#validation-and-deferred-work)
+provides manual validation. The configured test suite exercises controlled
+and saved-data contracts. Each live scientific qualification has its own
+work record and scope.
 
 ## Working agreement
 

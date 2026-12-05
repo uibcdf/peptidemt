@@ -2,7 +2,7 @@
 # Developer guide
 
 The repository's
-[developer guide](https://github.com/uibcdf/peptidemt/tree/main/devguide) owns
+[developer guide](https://git.uibcdf.org/MolI/peptidemt/src/branch/main/devguide) owns
 scientific design, decisions and evidence. User documentation describes the
 implemented API and accepted scope. D37 records the investigator's Macrel
 acceptance; D35/D36 and M1–M8 retain their approved meanings.
@@ -10,7 +10,7 @@ acceptance; D35/D36 and M1–M8 retain their approved meanings.
 ## Working locally
 
 Read root `AGENTS.md`, `MOLSYSSUITE_GUIDE.md` and the relevant provider guides.
-Routine development uses `molsyssuite@uibcdf_3.14`, with Conda dependencies and
+Routine development uses `MolI_dev@3.14`, with Conda dependencies and
 no-deps editable clones. Inspect interpreter/import origins and distinguish
 known shared dependency findings from clean isolated qualification evidence.
 Reuse molecular operations from MolSysMT and report provider needs to their owners.
@@ -32,12 +32,12 @@ limits; the saved-result example only reads original evidence.
 With dependencies from `devtools/conda-envs/docs_env.yaml`, build from the root:
 
 ```bash
-python -m sphinx -b html -n -W --keep-going docs docs/_build/html
-python -m sphinx -b doctest -n -W --keep-going docs docs/_build/doctest
+python -B -m sphinx -b html -n -W --keep-going docs docs/_build/html
+python -B -m sphinx -b doctest -n -W --keep-going docs docs/_build/doctest
 python devtools/devguide_index.py --check
 ```
 
-See [the source build guide](https://github.com/uibcdf/peptidemt/blob/main/docs/README.md)
+See [the source build guide](https://git.uibcdf.org/MolI/peptidemt/src/branch/main/docs/README.md)
 for the inspected sibling revisions and dependency fixture. HTML/API/reference
 warnings fail the build. Doctests exercise only memory-input examples. Generated
 HTML is ignored; build CI retains a preview artifact and deploys no website.

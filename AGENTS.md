@@ -14,9 +14,9 @@ and [working-instruction rules](MOLSYSSUITE_GUIDE.md#durable-working-instruction
 For work under `devguide/`, also read `devguide/AGENTS.md` and its local
 reporting protocol. Keep repository-specific instructions below.
 
-## Current restart checkpoint — 2026-11-28
+## Current restart checkpoint — 2026-12-05
 
-Start with the [current restart checkpoint](devguide/restart_checkpoint_2026_11_28.md) and the maintained
+Start with the [current restart checkpoint](devguide/pause_checkpoint_2026_12_05.md) and the maintained
 catalogue in `devguide/scientific_resources/`. Retain exact scientific
 contracts, worker and receipt identities, private custody and spent
 allowances. GitHub access remains prohibited. Consult the applicable

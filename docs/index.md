@@ -1,27 +1,21 @@
 (peptidemt-home)=
 # PeptideMT
 
-PeptideMT develops peptide-specific assessment and selection workflows in
-MolSysSuite. The implemented first increment accepts sequence proposals,
-preserves their provenance, evaluates compatible views with an optional qualified
-Macrel resource and applies two reproducible computational ordering policies.
+PeptideMT supports reproducible peptide design rounds in MolSysSuite. Start
+with your own proposals or saved generation results. Combine assessments,
+review candidate evidence, and record a manual choice or apply your own
+selection policy. Save the sources and requested actions to verify and
+continue the round later.
 
-Macrel 1.6.1 is accepted for this bounded exploratory role under D37. Other
-evaluators can later contribute their own scoped evidence; their scores are not
-automatically interchangeable. The provisional HydrAMP data boundary receives
-and replays existing generation evidence without a model. The separate provisional
-generation execution adapter has controlled installed tests and one accepted
-real-checkpoint case under D41. The provisional analogue receiving/isolated
-redesign boundary now has artificial R1/R2 qualification; its real consumer R3
-case is technically received; useful optimization remains unqualified.
-Target-conditioned capabilities remain future work.
+Configured adapters supply generation, redesign and functional assessment.
+The received Macrel, HydrAMP and CPP routes each have their own bundle and use
+scope. Saved experimental records and BindingMT pose context can accompany
+functional predictions. Each observation retains the evaluated view and
+original provenance.
 
-The [common assessment reader](content/user/common_assessments.md) now adds
-source-qualified synthetic and saved-native receiving for extensible functions,
-with separate AMP/CPP profiles. [PerseuCPP receiving](content/user/perseucpp_receiving.md)
-adds explicit occurrence mapping and conditional outputs. Its factory now offers
-an explicit trusted adapter or the built-in isolated CPU bundle route. Technical
-receiving does not supply scientific admission, calibration or a new selector.
+The {ref}`showcase` includes a bundled Macrel replay, two-round examples and
+recipes for reopening retained results. See the {ref}`user-guide` for
+configuration, input requirements and evidence limits.
 
 ::::{grid} 1 2 2 3
 :gutter: 3
@@ -30,6 +24,12 @@ receiving does not supply scientific admission, calibration or a new selector.
 :link: user-quickstart
 :link-type: ref
 Prepare proposals and select from saved results without running a model.
+:::
+
+:::{grid-item-card} Cookbook and tested cases
+:link: showcase
+:link-type: ref
+Run a design round or reopen an existing assessment with its provenance.
 :::
 
 :::{grid-item-card} Macrel
