@@ -1,9 +1,9 @@
 ---
 summary: Include thread-created subprocesses in aggregate RSS supervision.
 issue: uibcdf/peptidemt#38
-status: partial
+status: resolved
 opened: 2026-11-06
-closed:
+closed: 2026-12-05
 severity: medium
 verification: reproduced
 area: [execution, resources]
@@ -15,7 +15,7 @@ supersedes: []
 
 # Thread-created children are missing from process-tree RSS
 
-## Forgejo verification and remaining H4 scope — 2026-12-05
+## Forgejo verification and H4 disposition — 2026-12-05
 
 The durable guard passed on main `84e14a4a1e002688fa4295cb7885cdb149b2923b`.
 A separate control started a single artificial child from a secondary
@@ -23,10 +23,15 @@ thread and compared both current supervisors. The direct parent-plus-child
 readings and `src/peptidemt/_hydramp_process.py` both reported
 55,975,936 bytes. The historical H4 runner in
 `devtools/hydramp_h4_qualification.py` omitted the child and reported
-26,251,264 bytes. The current package path has the correction. The H4
-path remains open in [Forgejo #10](https://git.uibcdf.org/MolI/peptidemt/issues/10).
-Review that path before any future reuse. Original H4 executions, sampled
-receipts and spent budgets retain their identities.
+26,251,264 bytes. The current package path has the correction and the durable
+regression guard.
+
+The H4 driver belongs to the completed [finite qualification](../hydramp_h4_qualification.md).
+Its remaining references are historical records and dedicated tests. Preserve
+the driver, original executions, sampled receipts and spent budgets. Any newly
+authorized work requiring process-tree RSS limits should use the maintained
+supervisor. The open [Forgejo #10](https://git.uibcdf.org/MolI/peptidemt/issues/10)
+record preserves migration continuity.
 
 ## What
 
@@ -49,8 +54,8 @@ per process. No dependency or public API changes are introduced. The real guard 
 15 tests: that guard, the existing timeout/output/host-memory/parent-death
 process guards and the T0 artificial checks. The
 [execution evidence](../evidence/mdm2_t0_execution.json) retains both outcomes.
-The issue stays partial until the reviewed source/guard is delivered; no commit
-or publication is authorized by this local correction.
+At the time of that correction, delivery of the reviewed source and guard was
+still pending.
 
 Earlier receipts retain their exact sampled facts. Their native-build traversal
 may have missed thread-created compiler children; a complete aggregate peak

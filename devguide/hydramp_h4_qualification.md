@@ -14,6 +14,16 @@ finite numerical analysis. It does not establish biological superiority or
 approve a new production precision policy. Keep dev3 unchanged and answer the
 remaining consumer-receiving question with this small functional experiment.
 
+## Historical supervisor scope — 2026-12-05
+
+This qualification and its finite execution allowance are complete. The
+archived H4 driver reads the main Linux task's child list when sampling
+process-tree RSS. It can miss children created by secondary threads.
+Interpret earlier RSS samples within that scope. The original driver,
+receipts and numerical results retain their identities. Newly authorized
+work requiring aggregate RSS limits should use the maintained package
+supervisor covered by the [thread-created subprocess regression](archive/thread_children_rss.md).
+
 ## Exact candidate and consumer route
 
 The local plan is `local_data/hydramp-h4-qualification-mc6nax6v/plan.json`,
