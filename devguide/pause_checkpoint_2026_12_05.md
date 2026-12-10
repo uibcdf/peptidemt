@@ -48,13 +48,19 @@ Fresh processes reopened the documented example with a missing field.
 The legacy two-round files matched the preceding revision byte for byte.
 A saved synthetic redesign verified the child's original ancestry.
 Strict HTML and six doctests passed. The bounded source record is in
-`local_data/manual-design-round-2026-12-05/`.
+`local_data/manual-design-round-2026-12-05/`. The documentation and cookbook
+replay checks for the [December 5 handoff revision](https://git.uibcdf.org/MolI/peptidemt/commit/44aec9af8d2a44a6228b203ef927c4ec433b08a8)
+are in `local_data/pre-pilot-docs-2026-12-05/`.
 
-The complete Linux check belongs to the scheduled Ixtlilton turn.
-The admission and outcome go in the
+**Status verified on 2026-12-10.** The complete Linux suite for the handoff
+revision is pending. Run it in a confirmed Ixtlilton turn and record the
+tested revision, admission and outcome in the
 [site coordination issue](https://git.uibcdf.org/MolI/MolI-Infraestructura/issues/1).
-Hosted workflow restoration is tracked separately in
-[MolI-git #9](https://git.uibcdf.org/MolI/MolI-git/issues/9).
+Forgejo cancelled the [CI](https://git.uibcdf.org/MolI/peptidemt/actions/runs/27)
+and [documentation](https://git.uibcdf.org/MolI/peptidemt/actions/runs/28)
+jobs before execution. The [policy workflow](https://git.uibcdf.org/MolI/peptidemt/actions/runs/29)
+reported an immediate failure. Hosted workflow restoration remains tracked
+in [MolI-git #9](https://git.uibcdf.org/MolI/MolI-git/issues/9).
 Earlier installed-wheel and cross-host receipts apply to their pinned
 candidates. [Previous complete suite and wheel](infrastructure_review_2026_12_01.md#ixtlilton-validation-of-the-mixed-round).
 
