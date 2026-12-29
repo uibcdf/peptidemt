@@ -1,0 +1,10 @@
+case,reference,A,B
+P1,positive,5,4
+P2,positive,4,2
+N1,negative,3,3
+N2,negative,2,1
+P3,positive,1,abstained
+N3,negative,6,failed
+P4,positive,abstained,5
+N4,negative,failed,0
+U,unlabelled,7,0

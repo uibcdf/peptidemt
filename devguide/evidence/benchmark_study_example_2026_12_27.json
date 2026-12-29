@@ -1,0 +1,93 @@
+{
+  "schema": "peptidemt.dev.benchmark_study@1",
+  "study_id": "invented-xy-v1",
+  "question": "How many distinct observations underlie the saved results shared by X and Y?",
+  "unit": "source_observation",
+  "endpoint": "invented event",
+  "context": "One invented panel under a single condition",
+  "missing_policy": "retain_and_report",
+  "snapshot_id": "invented-overlap",
+  "declarations_sha256": "40965ec5931373751337c8d40c3233eb5bd7bbc6c5684a45b31408997031bfc2",
+  "fields": [
+    ["X", "value"],
+    ["Y", "value"]
+  ],
+  "source": {
+    "source_id": "invented-panel",
+    "version": "1"
+  },
+  "references": {
+    "R1": {
+      "links": {
+        "input-0": "row-1",
+        "input-1": "row-2"
+      },
+      "basis": "The second row repeats the first observation.",
+      "outcome": "measured_positive",
+      "prior_use": {
+        "X": {
+          "role": "training",
+          "basis": "Listed in the invented X development record."
+        },
+        "Y": {
+          "role": "unknown",
+          "basis": "No history supplied for Y."
+        }
+      }
+    },
+    "R2": {
+      "links": {
+        "input-2": "row-3"
+      },
+      "basis": "The source contains no outcome.",
+      "outcome": "unlabelled",
+      "prior_use": {
+        "X": {
+          "role": "no_known_use",
+          "basis": "Absent from the reviewed X list."
+        },
+        "Y": {
+          "role": "unknown",
+          "basis": "No history supplied for Y."
+        }
+      }
+    },
+    "R3": {
+      "links": {
+        "input-3": "row-4"
+      },
+      "basis": "A distinct negative observation in the same panel.",
+      "outcome": "measured_negative",
+      "prior_use": {
+        "X": {
+          "role": "unknown",
+          "basis": "No identity match was possible."
+        },
+        "Y": {
+          "role": "evaluation",
+          "basis": "Listed in a previous evaluation of Y."
+        }
+      }
+    },
+    "R4": {
+      "links": {
+        "input-4": "row-5"
+      },
+      "basis": "A background example without a measurement.",
+      "outcome": "assumed_background",
+      "prior_use": {
+        "X": {
+          "role": "tuning",
+          "basis": "Listed in an invented tuning record."
+        },
+        "Y": {
+          "role": "unknown",
+          "basis": "No history supplied for Y."
+        }
+      }
+    }
+  },
+  "unlinked": {
+    "input-5": "The source has no matching record."
+  }
+}

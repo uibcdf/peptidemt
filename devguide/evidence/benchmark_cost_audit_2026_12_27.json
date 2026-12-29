@@ -1,0 +1,152 @@
+{
+  "schema": "peptidemt.dev.historical_cost_audit@1",
+  "rss_scope": "supervisor_and_descendants",
+  "cases": {
+    "chu": {
+      "document": "devguide/cpp_chu_u2os_pilot_2026_11_28.md",
+      "document_sha256": "013501348651d722d1f6f7074ba4c8c45575942b111bd746d5033b932ceac16c",
+      "operations": [
+        {
+          "route": "LightCPPgen",
+          "loads_started": 1,
+          "loads_completed": null,
+          "rows": 5,
+          "conditional_rows": 0,
+          "wall_seconds": "1.89",
+          "peak_sampled_rss_mib": "201.1"
+        },
+        {
+          "route": "PerseuCPP",
+          "loads_started": 2,
+          "loads_completed": 2,
+          "rows": 5,
+          "conditional_rows": 0,
+          "wall_seconds": "2.50",
+          "peak_sampled_rss_mib": "225.0"
+        },
+        {
+          "route": "CPP2Vec",
+          "loads_started": 2,
+          "loads_completed": 2,
+          "rows": 5,
+          "conditional_rows": 0,
+          "wall_seconds": "2.49",
+          "peak_sampled_rss_mib": "231.1"
+        }
+      ],
+      "totals": {
+        "operations": 3,
+        "loads_started": 5,
+        "unreported_load_completions": 1,
+        "rows": 15,
+        "conditional_rows": 0,
+        "sum_then_round_seconds": "6.88",
+        "sum_of_displayed_seconds": "6.88",
+        "max_sampled_rss_mib": "231.1"
+      }
+    },
+    "bagging": {
+      "document": "devguide/cpp_baggingcpp_pilot_2026_11_27.md",
+      "document_sha256": "973bf013a53af72d48931e68cff4f6fb65dbfca6442eee6a1a85fc056d84a861",
+      "operations": [
+        {
+          "route": "LightCPPgen",
+          "loads_started": 1,
+          "loads_completed": null,
+          "rows": 8,
+          "conditional_rows": 0,
+          "wall_seconds": "1.83",
+          "peak_sampled_rss_mib": "201.4"
+        },
+        {
+          "route": "PerseuCPP",
+          "loads_started": 2,
+          "loads_completed": 2,
+          "rows": 8,
+          "conditional_rows": 0,
+          "wall_seconds": "2.34",
+          "peak_sampled_rss_mib": "226.1"
+        }
+      ],
+      "totals": {
+        "operations": 2,
+        "loads_started": 3,
+        "unreported_load_completions": 1,
+        "rows": 16,
+        "conditional_rows": 0,
+        "sum_then_round_seconds": "4.18",
+        "sum_of_displayed_seconds": "4.17",
+        "max_sampled_rss_mib": "226.1"
+      }
+    },
+    "bagging_followup": {
+      "document": "devguide/cpp2vec_experimental_acceptance_2026_11_27.md",
+      "document_sha256": "1cfc4b8ed098f193709f271524e814c2bfd87216fb1d7a94b093e398da622641",
+      "operations": [
+        {
+          "route": "CPP2Vec",
+          "loads_started": 2,
+          "loads_completed": 2,
+          "rows": 8,
+          "conditional_rows": 0,
+          "wall_seconds": "2.80",
+          "peak_sampled_rss_mib": "231.8"
+        }
+      ],
+      "totals": {
+        "operations": 1,
+        "loads_started": 2,
+        "unreported_load_completions": 0,
+        "rows": 8,
+        "conditional_rows": 0,
+        "sum_then_round_seconds": "2.80",
+        "sum_of_displayed_seconds": "2.80",
+        "max_sampled_rss_mib": "231.8"
+      }
+    },
+    "sanders": {
+      "document": "devguide/cpp_sanders_pilot_2026_11_26.md",
+      "document_sha256": "94405368d73de2895567f45d493d83788e3a0989870ce6623dd66517a0ba3ffb",
+      "operations": [
+        {
+          "route": "LightCPPgen",
+          "loads_started": 1,
+          "loads_completed": null,
+          "rows": 6,
+          "conditional_rows": 0,
+          "wall_seconds": "3.96",
+          "peak_sampled_rss_mib": "201.7"
+        },
+        {
+          "route": "PerseuCPP",
+          "loads_started": 2,
+          "loads_completed": 2,
+          "rows": 6,
+          "conditional_rows": 2,
+          "wall_seconds": "3.65",
+          "peak_sampled_rss_mib": "226.2"
+        }
+      ],
+      "totals": {
+        "operations": 2,
+        "loads_started": 3,
+        "unreported_load_completions": 1,
+        "rows": 12,
+        "conditional_rows": 2,
+        "sum_then_round_seconds": "7.61",
+        "sum_of_displayed_seconds": "7.61",
+        "max_sampled_rss_mib": "226.2"
+      }
+    }
+  },
+  "totals": {
+    "operations": 8,
+    "loads_started": 13,
+    "unreported_load_completions": 3,
+    "rows": 51,
+    "conditional_rows": 2,
+    "sum_then_round_seconds": "21.46",
+    "sum_of_displayed_seconds": "21.46",
+    "max_sampled_rss_mib": "231.8"
+  }
+}

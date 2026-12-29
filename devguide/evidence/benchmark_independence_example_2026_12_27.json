@@ -1,0 +1,41 @@
+{
+  "schema": "peptidemt.dev.independence_evidence@1",
+  "study_sha256": "3f4841548ce52590d47b5c80ee41517b811fa909f58fa91387a98964205ed176",
+  "planned_file_sha256": "d1ea5ceec7db72165f60217f2f274e1f3bd1ae1257744ff9655ea369c1d3c6c7",
+  "selection": {
+    "finding": "supports",
+    "source_id": "invented-panel-records",
+    "version": "1",
+    "locator": "entry-rules"
+  },
+  "units": {
+    "finding": "supports",
+    "source_id": "invented-panel-records",
+    "version": "1",
+    "locator": "observation-groups"
+  },
+  "groups": {
+    "P1": "group-1",
+    "P2": "group-1",
+    "N1": "group-2",
+    "N2": "group-3",
+    "P3": "group-4",
+    "N3": "group-5",
+    "P4": "group-6",
+    "N4": "group-7"
+  },
+  "development": {
+    "A": {
+      "finding": "supports",
+      "source_id": "invented-method-records",
+      "version": "1",
+      "locator": "method-a"
+    },
+    "B": {
+      "finding": "supports",
+      "source_id": "invented-method-records",
+      "version": "1",
+      "locator": "method-b"
+    }
+  }
+}
