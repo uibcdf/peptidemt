@@ -528,7 +528,10 @@ def test_mixed_round_selects_with_one_check_and_preserves_both_origins(monkeypat
 
     files = mixed.to_json().encode(), report.to_json().encode(), b"[]"
     round_bytes = _json(prepare_round(*files))
-    review = review_round(*files, round_bytes)
+    review = review_round(*files, round_bytes, include_proposal_details=True)
+    origin = review["candidates"][1]["context"]["redesign_action"]
+    assert origin["parent_token"] == "input-4"
+    assert origin == mixed.inputs[1].proposal.context["redesign_action"]
     saved, child, rejected = [item["checks"]["score"] for item in review["candidates"]]
     assert saved["round_reuse"]["saved_assessment_sha256"] == links[0]["result_sha256"]
     assert (

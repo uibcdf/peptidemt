@@ -1,8 +1,10 @@
 """Exercise the public snapshot reader with invented evidence."""
 
+import json
 import shutil
 import sqlite3
 from contextlib import closing
+from dataclasses import replace
 
 import pytest
 from test_peptide_evidence_pilot import (
@@ -14,6 +16,13 @@ from test_peptide_evidence_pilot import (
 )
 
 from devtools import peptide_evidence_multisource as producer
+from peptidemt import (
+    AssessmentSet,
+    SequenceRecord,
+    prepare_sequences,
+    review_assessments,
+    review_candidate_evidence,
+)
 from peptidemt.evidence import (
     EvidenceSnapshotError,
     RecordRef,
@@ -257,3 +266,80 @@ def test_view_holds_verification_transaction_until_close(invented):
         writer.execute("UPDATE records SET sequence = 'ACDE' WHERE locator = 'first'")
     with pytest.raises(EvidenceSnapshotError, match="content digest mismatch"):
         open_snapshot(path)
+
+
+def test_candidate_review_keeps_specimens_and_lookup_coverage_separate(invented):
+    path, snapshot_id, *_ = invented
+    with open_snapshot(path, expected_id=snapshot_id) as snapshot:
+        complete = snapshot.lookup("MNPQ")
+        limited = snapshot.lookup("MNPQ", sources=[SourceRef("catalogue")])
+        empty = snapshot.lookup("ACD")
+
+    item = SequenceRecord("MNPQ", source="private", chemistry={"tag": "unknown"})
+    pool = AssessmentSet(
+        "saved", prepare_sequences([item, item, "MNPQ", "ACD", SequenceRecord(None)])
+    )
+    raw = pool.to_json()
+    lookups = {"input-1": complete, "input-2": limited, "input-3": empty}
+    review = review_candidate_evidence(pool, lookups=lookups)
+    assert json.loads(json.dumps(review, allow_nan=False)) == review
+    assert review["assessment_sha256"] == review_assessments(pool)["assessment_sha256"]
+    assert "private" not in json.dumps(review)
+    a, b, c, d, e = [row["sequence_evidence"] for row in review["candidates"]]
+    assert a is e is None
+    assert b["snapshot_id"] == snapshot_id and b["match_scope"] == "sequence_only"
+    assert [row["hit_count"] for row in b["coverage"]] == [3, 0, None, None]
+    assert b["coverage"][-1]["state"] == "unavailable"
+    assert b["hits"][2]["conflict"] == complete.hits[2].conflict
+    assert b["hits"][2]["issues"] == ["sequence_name_conflict"]
+    assert b["hits"][1]["specimen"]["chemistry"]["c_terminus"] == "free acid"
+    assert "original" not in b["hits"][0]
+    (obs,) = b["observations"]
+    assert obs["matched_records"][0]["ref"] == b["hits"][0]["ref"]
+    assert obs["subject"]["locator"] == "primary"
+    assert obs["reported_specimen"]["chemistry"]["c_terminus"] == "amide"
+    assert obs["measurements"][0]["raw"] == ">0.015"
+    assert obs["measurements"][0]["unit"] is None
+    assert c["observations"] == []
+    assert c["observation_references"][0]["id"] == obs["id"]
+    assert c["requested_sources"] == [{"source_id": "catalogue", "version": None}]
+    assert d["hits"] == [] and d["coverage"][0]["hit_count"] == 0
+    obs["measurements"].clear()
+    assert complete.observations[0].measurements
+    assert pool.to_json() == raw
+    detailed = review_candidate_evidence(pool, include_proposal_details=True)
+    assert detailed["candidates"][1]["chemistry"] == {"tag": "unknown"}
+    assert detailed["candidates"][1]["source"] == "private"
+
+
+def test_candidate_review_rejects_unlinked_source_evidence(invented):
+    with open_snapshot(invented[0]) as snapshot:
+        result = snapshot.lookup("MNPQ")
+    pool = AssessmentSet(
+        "pool", prepare_sequences(["MNPQ", "ACD", SequenceRecord(None)])
+    )
+    (obs,) = result.observations
+    (link,) = obs.matched_records
+    stale = replace(obs, matched_records=(replace(link, ref=result.hits[1].ref),))
+    for key, evidence, reason in [
+        ("unknown", result, "unknown occurrence"),
+        ("input-1", result, "Lookup sequence"),
+        ("input-2", result, "Lookup sequence"),
+        ("input-1", replace(result, sequence="ACD"), "Lookup sequence"),
+        ("input-0", replace(result, hits=()), "no matching lookup record"),
+        ("input-0", replace(result, hits=result.hits * 2), "Duplicate source record"),
+        (
+            "input-0",
+            replace(result, observations=(stale,)),
+            "no matching lookup record",
+        ),
+        ("input-0", replace(result, observations=()), "missing observation"),
+        ("input-0", replace(result, observations=result.observations * 2), "Duplicate"),
+    ]:
+        with pytest.raises(ValueError, match=reason):
+            review_candidate_evidence(pool, lookups={key: evidence})
+    with pytest.raises(TypeError, match="SequenceEvidence"):
+        review_candidate_evidence(pool, lookups={"input-0": {}})
+    with pytest.raises(TypeError, match="lookups"):
+        review_candidate_evidence(pool, lookups=[])
+    assert review_candidate_evidence(AssessmentSet("empty", ()))["candidates"] == []

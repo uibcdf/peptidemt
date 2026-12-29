@@ -210,6 +210,17 @@ class RecordLookup:
         return "found" if self.record is not None else "locator_absent"
 
 
+def _observation_matches(hits):
+    """Group links supplied by the matched records in their original order."""
+    matches = {}
+    for hit in hits:
+        for link in hit.data["observations"]:
+            matches.setdefault(link["id"], []).append(
+                ObservationMatch(hit.ref, link["basis"])
+            )
+    return matches
+
+
 def _record_ref(data):
     return RecordRef(data["source"], data["version"], data["locator"])
 
@@ -474,16 +485,9 @@ class EvidenceSnapshot:
         )
 
     def _linked_observations(self, conn, hits, selected):
-        matches = {}
-        for hit in hits:
-            for link in hit.data["observations"]:
-                matches.setdefault(link["id"], []).append(
-                    ObservationMatch(hit.ref, link["basis"])
-                )
-
         observed = []
         references = []
-        for identity, records in matches.items():
+        for identity, records in _observation_matches(hits).items():
             (encoded,) = conn.execute(
                 "SELECT payload FROM observations WHERE id = ?", (identity,)
             ).fetchone()

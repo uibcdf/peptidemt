@@ -2,12 +2,14 @@
 
 import json
 import math
+import re
 from collections import defaultdict
 from collections.abc import Mapping
 from dataclasses import fields
 from hashlib import sha256
 
 from ._data import encode, load_json
+from ._pose_evidence import POSE_PROFILE, recorded_pose_context
 from .assessments import AssessmentSet
 from .design_selection import SelectionReport, _assessment_sha256, _policy_checks
 
@@ -209,13 +211,194 @@ def verify_round(
     return _verify_draft(stored, expected)
 
 
-def review_assessments(assessments: AssessmentSet) -> dict:
+def _review_metadata(value):
+    """Keep nested proposal and pose fields readable in a detached JSON summary."""
+    if isinstance(value, Mapping):
+        return {key: _review_metadata(item) for key, item in value.items()}
+    if isinstance(value, (tuple, list)):
+        return [_review_metadata(item) for item in value]
+    return _review_value(value)
+
+
+def _reviewed_candidates(inputs, include_proposal_details):
+    if type(include_proposal_details) is not bool:
+        raise TypeError("include_proposal_details must be a bool")
+    for item in inputs:
+        proposal = item.proposal
+        candidate = {
+            "token": item.token,
+            "sequence": proposal.sequence,
+            "input_issues": list(item.issues),
+            "input_issues_scope": "macrel_increment_1",
+        }
+        if include_proposal_details:
+            candidate.update(
+                header=proposal.header,
+                source=proposal.source,
+                chemistry=_review_metadata(proposal.chemistry),
+                context=_review_metadata(proposal.context),
+            )
+        yield candidate
+
+
+class _RunReview:
+    """Index occurrence and field declarations independently of returned rows."""
+
+    def __init__(self, run, profile):
+        self.run = run
+        self.profile = profile
+        self.requested = (
+            None if run.requested_tokens is None else set(run.requested_tokens)
+        )
+        self.statuses = (
+            run.details.get("output_status", {})
+            if profile is not None and profile.version == 2
+            else {}
+        )
+
+    def occurrence(self, token):
+        result = {
+            "requested": self.requested is None or token in self.requested,
+            "failure": self.run.failures.get(token),
+            **_reviewed_links(self.run, token),
+        }
+        if self.profile == POSE_PROFILE:
+            context = recorded_pose_context(
+                self.run, token, self.statuses.get(token, {})
+            )
+            if context is not None:
+                result["pose_context"] = _review_metadata(context)
+        return result
+
+
+def _run_reviews(assessment):
+    profiles = {profile.profile_id: profile for profile in assessment.profiles}
+    return {
+        run.run_id: _RunReview(run, profiles.get(run.profile_id))
+        for run in assessment.runs
+    }
+
+
+def _text_notes(record, *names):
+    """Copy only the named text fields from a caller-supplied declaration."""
+    return {
+        name: record[name]
+        for name in names
+        if isinstance(record.get(name), str) and record[name].strip()
+    }
+
+
+def _reviewed_profile_notes(reviews, include_profile_notes, checks=None):
+    if type(include_profile_notes) is not bool:
+        raise TypeError("include_profile_notes must be a bool")
+    if not include_profile_notes:
+        return {}
+
+    # A policy review should expose notes only for the fields it references.
+    referenced = defaultdict(set)
+    if checks is not None:
+        for check in checks.values():
+            referenced[check["run"]].add(check["output"])
+
+    notes = {}
+    for run_id, review in reviews.items():
+        if checks is not None and run_id not in referenced:
+            continue
+        profile = review.profile
+        if profile is None:
+            notes[run_id] = None
+            continue
+        notes[run_id] = {
+            "profile_id": profile.profile_id,
+            "profile_version": profile.version,
+            **_text_notes(profile.details, "scope", "input_scope", "chemistry"),
+            "outputs": {
+                output.key: {
+                    "meaning": output.meaning,
+                    "bindings": [
+                        _text_notes(binding, "concept", "relation")
+                        for binding in output.bindings
+                    ],
+                    **_text_notes(output.details, "representation"),
+                }
+                for output in profile.outputs
+                if checks is None or output.key in referenced[run_id]
+            },
+        }
+    return {"profile_notes": notes}
+
+
+def _reviewed_composition(assessment, include_composition_sources):
+    """Read direct source references without exposing arbitrary source details."""
+    if type(include_composition_sources) is not bool:
+        raise TypeError("include_composition_sources must be a bool")
+    if not include_composition_sources:
+        return {}
+    if "composition" not in assessment.details:
+        return {"composition_sources": []}
+    return {"composition_sources": _composition_sources(assessment)}
+
+
+def _composition_sources(assessment):
+    # Details are user-supplied. Only present a complete map in saved run order.
+    origins = assessment.details["composition"]
+    if not isinstance(origins, tuple) or not origins:
+        return None
+    expected = tuple(run.run_id for run in assessment.runs)
+    offset = 0
+    sources = []
+    for origin in origins:
+        if not isinstance(origin, Mapping):
+            return None
+        snapshot = origin.get("snapshot_id")
+        digest = origin.get("assessment_sha256")
+        run_ids = origin.get("run_ids")
+        if (
+            not isinstance(snapshot, str)
+            or not snapshot
+            or snapshot == assessment.snapshot_id
+            or not isinstance(digest, str)
+            or not re.fullmatch(r"[0-9a-f]{64}", digest)
+            or not isinstance(run_ids, tuple)
+            or not run_ids
+            or run_ids != expected[offset : offset + len(run_ids)]
+        ):
+            return None
+        offset += len(run_ids)
+        sources.append(
+            {
+                "snapshot_id": snapshot,
+                "assessment_sha256": digest,
+                "run_ids": list(run_ids),
+            }
+        )
+    return sources if offset == len(expected) else None
+
+
+def review_assessments(
+    assessments: AssessmentSet,
+    *,
+    include_proposal_details: bool = False,
+    include_composition_sources: bool = False,
+    include_profile_notes: bool = False,
+) -> dict:
     """Review the available evidence in an assessment before choosing a policy.
 
     Return a JSON-ready summary with original candidate and run order. The
     run definitions give the declared outputs, provenance and receiving
     findings. Each candidate keeps the evaluated views, values with their
     row indices, declared field statuses and any recorded round links.
+    Set ``include_proposal_details=True`` to include the original header,
+    source, chemistry and context, which may contain private information.
+    With ``include_composition_sources=True``, ``composition_sources`` lists the
+    recorded source snapshots, canonical digests and run IDs in order.
+    An empty list means no composition was declared. None means the declaration
+    is malformed or inconsistent with the runs. Source files are not reopened.
+    With ``include_profile_notes=True``, ``profile_notes`` gives the saved
+    scope and output descriptions by run ID, or None for a missing profile.
+    These are declarations in the file. Their scientific validity is unchecked.
+    Input issues describe the legacy Macrel route. Inspect each run for its
+    own request scope, failures and recorded pose declarations.
     The digest identifies the canonical assessment, which retains the
     complete source data. This operation applies no selection policy and
     makes no provider calls.
@@ -223,7 +406,7 @@ def review_assessments(assessments: AssessmentSet) -> dict:
     if not isinstance(assessments, AssessmentSet):
         raise TypeError("assessments must be an AssessmentSet")
 
-    profiles = {profile.profile_id: profile for profile in assessments.profiles}
+    reviews = _run_reviews(assessments)
     findings = defaultdict(list)
     for run_id, token, row_index, reason in assessments.findings:
         findings[run_id].append(
@@ -247,9 +430,8 @@ def review_assessments(assessments: AssessmentSet) -> dict:
         )
 
     runs = {}
-    field_statuses = {}
-    for run in assessments.runs:
-        profile = profiles.get(run.profile_id)
+    for review in reviews.values():
+        run, profile = review.run, review.profile
         provenance = run.provenance
         runs[run.run_id] = {
             "profile_id": run.profile_id,
@@ -267,40 +449,37 @@ def review_assessments(assessments: AssessmentSet) -> dict:
             "bundle_id": provenance.bundle_id,
             "evidence_kind": provenance.evidence_kind,
             "qualification_reference": provenance.qualification_reference,
+            "operation_failure": run.operation_failure,
             "findings": findings[run.run_id],
         }
-        if profile is not None and profile.version == 2:
-            field_statuses[run.run_id] = run.details.get("output_status", {})
 
-    candidates = []
-    for item in assessments.inputs:
+    candidates = list(
+        _reviewed_candidates(assessments.inputs, include_proposal_details)
+    )
+    for candidate in candidates:
+        token = candidate["token"]
         candidate_runs = {}
-        for run in assessments.runs:
-            view = run.views.get(item.token)
-            statuses = field_statuses.get(run.run_id, {}).get(item.token, {})
-            candidate_runs[run.run_id] = {
+        for run_id, review in reviews.items():
+            view = review.run.views.get(token)
+            statuses = review.statuses.get(token, {})
+            candidate_runs[run_id] = {
                 "view": (
                     None
                     if view is None
                     else {key: _review_value(value) for key, value in view.items()}
                 ),
-                "outputs": values[run.run_id, item.token],
+                "outputs": values[run_id, token],
                 "field_status": {
                     output: dict(status) for output, status in statuses.items()
                 },
-                **_reviewed_links(run, item.token),
+                **review.occurrence(token),
             }
-        candidates.append(
-            {
-                "token": item.token,
-                "sequence": item.proposal.sequence,
-                "input_issues": list(item.issues),
-                "runs": candidate_runs,
-            }
-        )
+        candidate["runs"] = candidate_runs
     return {
         "snapshot_id": assessments.snapshot_id,
         "assessment_sha256": _assessment_sha256(assessments),
+        **_reviewed_composition(assessments, include_composition_sources),
+        **_reviewed_profile_notes(reviews, include_profile_notes),
         "runs": runs,
         "candidates": candidates,
     }
@@ -317,6 +496,10 @@ def review_round(
     selection_bytes: bytes,
     requests_bytes: bytes,
     round_bytes: bytes,
+    *,
+    include_proposal_details: bool = False,
+    include_composition_sources: bool = False,
+    include_profile_notes: bool = False,
 ) -> dict:
     """Summarize the evidence and action requests of a verified saved round.
 
@@ -325,7 +508,16 @@ def review_round(
     with the saved assessment review. For a policy-based round, check
     definitions identify the resolved run, output and provider. Each
     occurrence retains its outcomes, values or unresolved reasons, and row
-    indices with any field-local reason.
+    indices with any field-local reason. A declared field status can be
+    present even without a provider row. Saved ligand poses retain the
+    requested declaration and the scope recorded for each supplied pose.
+    Use ``include_proposal_details=True`` for the original header, source,
+    chemistry and context. These fields may contain private information.
+    Use ``include_composition_sources=True`` for the same recorded source
+    references as in ``review_assessments``.
+    Use ``include_profile_notes=True`` to read the saved descriptions by run.
+    Manual reviews include all runs. Policy reviews limit these notes to
+    the runs and outputs referenced by the verified checks.
     Recorded functional assessment and reuse links and pose reuse links are
     shown for their occurrences, with the digest of the saved evidence.
     These links are read from the verified assessment. Actions retain their
@@ -339,41 +531,44 @@ def review_round(
             "selection_mode": "manual",
             "selection_purpose": draft["selection_purpose"],
             "selected": draft["selected"],
-            **review_assessments(assessment),
+            **review_assessments(
+                assessment,
+                include_proposal_details=include_proposal_details,
+                include_composition_sources=include_composition_sources,
+                include_profile_notes=include_profile_notes,
+            ),
             "actions": _reviewed_actions(draft),
         }
     report = SelectionReport.from_json(selection_bytes)
-    runs = {run.run_id: run for run in assessment.runs}
+    runs = _run_reviews(assessment)
     definitions = _policy_checks(report.policy, report.bindings)
     check_runs = {name: runs[check["run"]] for name, check in definitions.items()}
 
+    candidates = list(_reviewed_candidates(assessment.inputs, include_proposal_details))
+    for candidate, decision in zip(candidates, report.candidates, strict=True):
+        candidate["checks"] = {
+            name: _reviewed_check(
+                check, check_runs[name], candidate["token"], definitions[name]["output"]
+            )
+            for name, check in decision["checks"].items()
+        }
     return {
         "round_sha256": _round_digest(draft),
         "snapshot_id": draft["snapshot_id"],
+        **_reviewed_composition(assessment, include_composition_sources),
+        **_reviewed_profile_notes(runs, include_profile_notes, definitions),
         "selection_purpose": draft["selection_purpose"],
         "selected": draft["selected"],
         "checks": {
             name: {
                 **check,
-                "provider": check_runs[name].provenance.provider,
-                "bundle_id": check_runs[name].provenance.bundle_id,
-                "evidence_kind": check_runs[name].provenance.evidence_kind,
+                "provider": check_runs[name].run.provenance.provider,
+                "bundle_id": check_runs[name].run.provenance.bundle_id,
+                "evidence_kind": check_runs[name].run.provenance.evidence_kind,
             }
             for name, check in definitions.items()
         },
-        "candidates": [
-            {
-                "token": item.token,
-                "sequence": item.proposal.sequence,
-                "checks": {
-                    name: _reviewed_check(check, check_runs[name], item.token)
-                    for name, check in candidate["checks"].items()
-                },
-            }
-            for item, candidate in zip(
-                assessment.inputs, report.candidates, strict=True
-            )
-        ],
+        "candidates": candidates,
         "actions": _reviewed_actions(draft),
     }
 
@@ -390,9 +585,11 @@ def _reviewed_actions(draft):
     ]
 
 
-def _reviewed_check(check, run, token):
+def _reviewed_check(check, review, token, output):
     result = {
         "outcome": check["outcome"],
+        "evaluated_sequence": review.run.views.get(token, {}).get("sequence"),
+        **review.occurrence(token),
         "evidence": [
             {"row_index": row["row_index"], "status_reason": row["status_reason"]}
             for row in check["evidence"]
@@ -402,7 +599,9 @@ def _reviewed_check(check, run, token):
         result["value"] = check["value"]
     else:
         result["reasons"] = list(check["reasons"])
-    result.update(_reviewed_links(run, token))
+    declaration = review.statuses.get(token, {}).get(output)
+    if declaration is not None:
+        result["field_status"] = dict(declaration)
     return result
 
 

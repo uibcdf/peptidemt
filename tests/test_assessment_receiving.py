@@ -591,6 +591,16 @@ import peptidemt
 saved = sys.stdin.read()
 data = peptidemt.AssessmentSet.from_json(saved)
 assert data.to_json() == saved
+sources = [(data, [data.runs[0].run_id])]
+raw = peptidemt.compose_assessments(sources, snapshot_id="review").to_json().encode()
+verified = peptidemt.verify_assessment_composition(raw, sources, snapshot_id="review")
+assert verified.to_json().encode() == raw
+review = peptidemt.review_assessments(verified, include_profile_notes=True)
+notes = review["profile_notes"][data.runs[0].run_id]
+assert notes["scope"] == data.profiles[0].details["scope"]
+assert notes["outputs"]["cpp_score"]["bindings"][0]["relation"] == (
+    data.profiles[0].outputs[0].bindings[0]["relation"]
+)
 assert data.values[0].passes_checks
 assert peptidemt.macrel_assessment_profile().profile_id
 assert peptidemt.lightcpp_assessment_profile().profile_id

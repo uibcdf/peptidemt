@@ -5,6 +5,42 @@ from smonitor.integrations import CatalogException, CatalogWarning, DiagnosticBu
 from ._private.smonitor import CATALOG, META, PACKAGE_ROOT
 
 
+class AssessmentCompositionMismatchError(CatalogException, ValueError):
+    catalog_key = "AssessmentCompositionMismatchError"
+
+    def __init__(self, message=None, *, location=None):
+        super().__init__(
+            message, catalog=CATALOG, meta=META, extra={"location": location}
+        )
+
+
+class AssessmentPoolMismatchError(CatalogException, ValueError):
+    catalog_key = "AssessmentPoolMismatchError"
+
+    def __init__(
+        self,
+        message=None,
+        *,
+        source_number=None,
+        token=None,
+        differences=None,
+        actual_count=None,
+        reference_count=None,
+    ):
+        super().__init__(
+            message,
+            catalog=CATALOG,
+            meta=META,
+            extra={
+                "source_number": source_number,
+                "token": token,
+                "differences": differences,
+                "actual_count": actual_count,
+                "reference_count": reference_count,
+            },
+        )
+
+
 class RequiredDependencyError(CatalogException, ImportError):
     catalog_key = "RequiredDependencyError"
 

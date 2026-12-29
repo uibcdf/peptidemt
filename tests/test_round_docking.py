@@ -3,6 +3,7 @@
 import json
 from dataclasses import replace
 from hashlib import sha256
+from pathlib import Path
 
 import pytest
 from test_assessment_methods import method as invented_method
@@ -13,6 +14,7 @@ from peptidemt import (
     AssessmentRun,
     AssessmentSet,
     OutputDefinition,
+    PoseObservation,
     ProviderRow,
     SelectionReport,
     SequenceRecord,
@@ -25,6 +27,8 @@ from peptidemt import (
     prepare_sequences,
     reuse_round_assessment,
     reuse_round_docking_assessment,
+    review_assessments,
+    review_candidate_evidence,
     review_round,
     round_assessment,
     round_docking,
@@ -229,6 +233,60 @@ def test_import_refuses_rebound_occurrence_using_original_digest(prepared):
         )
 
 
+@pytest.mark.parametrize(
+    ("declared", "requested", "issue"),
+    [("A", "A", None), ("B", "B", None), ("A", "B", "declared_site_does_not_match")],
+)
+def test_pose_review_separates_site_declarations_from_verified_scope(
+    prepared, declared, requested, issue
+):
+    original, options, calls = prepared
+    _, binding, pin = _pinned_pose(prepared, site=declared)
+    pool = import_round_docking_assessment(
+        *original,
+        binding,
+        binding_sha256=pin,
+        target=options["target"],
+        target_reference=options["target_reference"],
+        site=requested,
+        snapshot_id="saved",
+        run_id="reused",
+    )
+    report = select_assessments(pool, policy=_pose_policy())
+    sources = pool.to_json().encode(), report.to_json().encode(), b"[]"
+    calls.clear()
+    review = review_round(*sources, json.dumps(prepare_round(*sources)).encode())
+    unbound, bound, _ = [row["checks"]["pose"] for row in review["candidates"]]
+    assert review["selected"] == ([] if issue else ["input-1"])
+    assert unbound["pose_context"]["poses"] == []
+    assert unbound["pose_context"]["target_requirement"]["site"] == requested
+    assert bound["pose_context"] == {
+        "target_requirement": {
+            "target": options["target"],
+            "reference": options["target_reference"],
+            "site": requested,
+        },
+        "poses": [
+            {
+                "declared_target": json.loads(binding)["declared_target"],
+                "verified_scope": "ligand",
+                "context_issue": issue,
+                "candidate_token": "input-1",
+                "binding_sha256": pin,
+                "archive_sha256": options["archive_sha256"],
+                "entry": options["entry"],
+                "pose_index": options["pose_index"],
+            }
+        ],
+    }
+    if issue:
+        assert bound["field_status"] == {"status": "unsupported", "reason": issue}
+    before = review_assessments(pool)["candidates"][1]["runs"]["reused"]
+    assert before["pose_context"] == bound["pose_context"]
+    assert json.loads(json.dumps(review, allow_nan=False)) == review
+    assert calls == []
+
+
 def _pinned_pose(prepared, **changes):
     sources, options, _ = prepared
     binding = json.dumps(
@@ -313,6 +371,20 @@ def test_batch_checks_each_occurrence_and_keeps_every_pose_reference(prepared):
     raw = (combined.to_json().encode(), report.to_json().encode(), b"[]")
     draft = prepare_round(*raw)
     assert verify_round(*raw, json.dumps(draft).encode()) == draft
+    review = review_round(*raw, json.dumps(draft).encode())
+    for candidate, issues in zip(
+        review["candidates"][:2], expected_issues, strict=True
+    ):
+        assert "pose_context" not in candidate["checks"]["function"]
+        poses = candidate["checks"]["pose"]["pose_context"]["poses"]
+        assert [pose["context_issue"] for pose in poses] == issues
+        assert all(pose["candidate_token"] == candidate["token"] for pose in poses)
+    first = review["candidates"][0]["checks"]["pose"]["pose_context"]
+    assert [pose["pose_index"] for pose in first["poses"]] == [0, 1]
+    assert [pose["declared_target"]["site"] for pose in first["poses"]] == [
+        None,
+        "Required site",
+    ]
     assert SelectionReport.from_json(raw[1]).replay(
         AssessmentSet.from_json(raw[0])
     ).selected == ("input-0",)
@@ -549,6 +621,7 @@ def test_functional_and_pose_reuse_drive_the_same_second_round(prepared, monkeyp
     assert review["checks"]["pose"]["provider"] == "BindingMT"
     moved = review["candidates"][2]["checks"]
     assert moved["pose"]["value"] is True
+    assert moved["pose"]["pose_context"]["poses"][0]["candidate_token"] == "input-1"
     assert moved["optional"]["reasons"] == ["missing_native_field"]
     assert moved["function"]["round_reuse"]["saved_run_id"] == "saved-function"
     assert moved["pose"]["round_reuse"]["saved_run_id"] == "saved-poses"
@@ -717,3 +790,190 @@ def test_reuse_checks_saved_availability_against_the_original_context(prepared):
             replace(saved, runs=(forged,)),
             [("input-1", "input-0")],
         )
+
+
+def _pose_note(pin, **changes):
+    fields = dict(
+        run_id="saved-poses",
+        token="input-1",
+        binding_sha256=pin,
+        structure_index=3,
+        chemical_state_index=0,
+        source="Invented note 1",
+        status="reported",
+        regions=("A",),
+    )
+    return PoseObservation(**{**fields, **changes})
+
+
+def test_review_binds_observations_to_their_own_pose_in_the_cookbook(prepared):
+    original = AssessmentSet.from_json(prepared[0][0])
+    sources = [
+        _pinned_pose(prepared, pose_index=i, site=site)
+        for i, site in enumerate(("B", "A"))
+    ]
+    poses = _receive_pose_batch(prepared, sources, site="A")
+    joined = compose_assessments(
+        [(original, ["saved"]), (poses, ["saved-poses"])],
+        snapshot_id="invented-reader-example",
+    )
+    example = (
+        Path(__file__).resolve().parents[1] / "examples" / "invented_evidence.json"
+    )
+    assert AssessmentSet.from_json(example.read_bytes()).to_json() == joined.to_json()
+    first, second = (ref[-1] for ref in sources)
+    prepared[-1].clear()
+    raw = joined.to_json()
+    notes = [
+        _pose_note(second, regions=()),
+        _pose_note(first),
+        _pose_note(
+            first,
+            source="Invented note 2",
+            regions=("B", "B"),
+            status="partial",
+            reason="Some labels missing",
+        ),
+        _pose_note(
+            second,
+            source="Invented note 3",
+            regions=None,
+            status="unevaluated",
+            reason="Stopped before observation",
+        ),
+        _pose_note(
+            second,
+            source="Invented note 4",
+            regions=None,
+            status="unresolved",
+            reason="Missing participant map",
+        ),
+    ]
+    report = review_candidate_evidence(joined, pose_observations=notes)
+    assert json.loads(json.dumps(report, allow_nan=False)) == report
+    unbound, bound, _ = report["candidates"]
+    assert unbound["runs"]["saved-poses"]["pose_context"]["poses"] == []
+    assert "pose_context" not in bound["runs"]["saved"]
+    assert bound["runs"]["saved"]["outputs"][0]["value"] == 0.7
+    row = bound["runs"]["saved-poses"]
+    assert row["outputs"][0]["value"] is True
+    a, b = row["pose_context"]["poses"]
+    assert a["declared_target"]["site"] == "B"
+    assert a["context_issue"] == "declared_site_does_not_match"
+    assert b["declared_target"]["site"] == "A" and b["context_issue"] is None
+    assert [n["regions"] for n in a["region_observations"]] == [["A"], ["B", "B"]]
+    assert a["region_observations"][1]["status"] == "partial"
+    assert b["region_observations"][0]["regions"] == []
+    assert b["region_observations"][1]["regions"] is None
+    assert b["region_observations"][2]["reason"] == "Missing participant map"
+    assert [n["status"] for n in b["region_observations"]] == [
+        "reported",
+        "unevaluated",
+        "unresolved",
+    ]
+    a["region_observations"][0]["regions"].clear()
+    assert notes[1].regions == ("A",)
+    assert joined.to_json() == raw and not prepared[-1]
+    before = review_assessments(joined)["candidates"][1]["runs"]["saved-poses"]
+    assert "region_observations" not in before["pose_context"]["poses"][0]
+
+
+def test_single_and_reused_pose_keep_original_source_and_current_token(prepared):
+    sources, context = _pose_sources(prepared)
+    saved = import_round_docking_assessment(*sources, **context)
+    destination = _destination_round(prepared, saved.inputs[1].proposal)
+    moved = _reuse_pose(prepared, destination, saved, [("input-1", "input-0")])
+    for pool, run, token in [
+        (saved, "saved-pose", "input-1"),
+        (moved, "reused", "input-0"),
+    ]:
+        note = _pose_note(context["binding_sha256"], run_id=run, token=token)
+        report = review_candidate_evidence(pool, pose_observations=[note])
+        occurrence = next(c for c in report["candidates"] if c["token"] == token)
+        (pose,) = occurrence["runs"][run]["pose_context"]["poses"]
+        assert pose["candidate_token"] == "input-1"
+        assert pose["region_observations"][0]["source"] == note.source
+        assert (pose["structure_index"], pose["chemical_state_index"]) == (3, 0)
+        bare = review_candidate_evidence(pool)
+        record = next(c for c in bare["candidates"] if c["token"] == token)
+        assert (
+            record["runs"][run]["pose_context"]["poses"][0]["region_observations"] == []
+        )
+
+
+def test_candidate_review_rejects_stale_and_ambiguous_pose_notes(prepared):
+    ref = _pinned_pose(prepared)
+    saved = _receive_pose_batch(prepared, [ref])
+    note = _pose_note(ref[-1])
+    for change in [
+        {"run_id": "wrong"},
+        {"token": "input-0"},
+        {"binding_sha256": "b" * 64},
+        {"chemical_state_index": 1},
+        {"structure_index": 0},
+    ]:
+        with pytest.raises(ValueError, match="Observation"):
+            review_candidate_evidence(
+                saved, pose_observations=[replace(note, **change)]
+            )
+    with pytest.raises(ValueError, match="Duplicate observation source"):
+        review_candidate_evidence(saved, pose_observations=[note, note])
+    (run,) = saved.runs
+    duplicated = {
+        **run.views["input-1"],
+        "docking_bindings": run.views["input-1"]["docking_bindings"] * 2,
+    }
+    ambiguous = replace(saved, runs=(replace(run, views={"input-1": duplicated}),))
+    with pytest.raises(ValueError, match="ambiguous"):
+        review_candidate_evidence(ambiguous, pose_observations=[note])
+    with pytest.raises(TypeError, match="PoseObservation"):
+        review_candidate_evidence(saved, pose_observations="")
+
+
+def test_candidate_review_rejects_inconsistent_saved_pose_views(prepared):
+    ref = _pinned_pose(prepared)
+    saved = _receive_pose_batch(prepared, [ref])
+    (run,) = saved.runs
+    view = run.views["input-1"]
+    (source,) = view["docking_bindings"]
+    binding = source["docking_binding"]
+    mapping = binding["pose_binding"]
+
+    def review_with(**changes):
+        changed = replace(run, views={"input-1": {**view, **changes}})
+        return review_candidate_evidence(
+            replace(saved, runs=(changed,)), pose_observations=[_pose_note(ref[-1])]
+        )
+
+    with pytest.raises(ValueError, match="proposal sequence"):
+        review_with(sequence="DDD")
+    for change in [
+        {"candidate_token": "input-0"},
+        {"peptide_view": {"sequence": "DDD"}},
+        {"pose_index": 99},
+        {"pose_binding": {**mapping, "pose_index": True}},
+        {"pose_binding": {**mapping, "chemical_state_index": False}},
+    ]:
+        modified = {**source, "docking_binding": {**binding, **change}}
+        with pytest.raises(ValueError, match="source occurrence|chemical state"):
+            review_with(docking_bindings=[modified])
+
+
+@pytest.mark.parametrize(
+    "change",
+    [
+        {"structure_index": True},
+        {"chemical_state_index": -1},
+        {"source": " "},
+        {"status": "unknown"},
+        {"regions": "A"},
+        {"regions": [""]},
+        {"status": "partial"},
+        {"regions": None},
+        {"status": "unevaluated", "reason": "No result"},
+        {"binding_sha256": "wrong"},
+    ],
+)
+def test_invalid_observation(change):
+    with pytest.raises(ValueError):
+        _pose_note("f" * 64, **change)

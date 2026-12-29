@@ -21,12 +21,14 @@ from peptidemt import (
     prepare_round,
     prepare_sequences,
     select_assessments,
+    verify_assessment_composition,
     verify_round,
     verify_round_assessment,
 )
 
 PROVENANCE = Provenance("invented", "design-round-example", "controlled-fixture")
 ROUND_FILES = ("assessment.json", "selection.json", "requests.json", "round.json")
+SECOND_SNAPSHOT_ID = "second-round-assessments"
 
 
 class ExampleAdapter:
@@ -78,11 +80,8 @@ def save_round(folder, assessment, policy, requests):
     return (*sources, draft_bytes)
 
 
-def combine(baseline, followup):
-    return compose_assessments(
-        [(baseline, ["baseline"]), (followup, ["follow-up"])],
-        snapshot_id="second-round-assessments",
-    )
+def second_round_sources(baseline, followup):
+    return [(baseline, ["baseline"]), (followup, ["follow-up"])]
 
 
 def prepare(folder):
@@ -138,7 +137,9 @@ def prepare(folder):
 
     save_round(
         folder / "second",
-        combine(baseline, result),
+        compose_assessments(
+            second_round_sources(baseline, result), snapshot_id=SECOND_SNAPSHOT_ID
+        ),
         {
             "purpose": "Review occurrences with both markers available and above threshold",
             "checks": {
@@ -167,9 +168,11 @@ def replay(folder):
     recovered = verify_round_assessment(
         *first, saved, action_index=0, result_sha256=digest
     )
-    combined = combine(baseline, recovered)
-    if combined.to_json().encode("utf-8") != second[0]:
-        raise ValueError("Second-round assessment differs from the recovered sources")
+    combined = verify_assessment_composition(
+        second[0],
+        second_round_sources(baseline, recovered),
+        snapshot_id=SECOND_SNAPSHOT_ID,
+    )
     second_round = verify_round(*second)
     print(
         json.dumps(

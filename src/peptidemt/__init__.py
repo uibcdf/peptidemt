@@ -20,6 +20,7 @@ from .assessments import (
     AssessmentValue,
     OutputDefinition,
     compose_assessments,
+    verify_assessment_composition,
 )
 from .design_round import (
     prepare_manual_round,
@@ -66,6 +67,7 @@ __all__ = [
     "AssessmentValue",
     "OutputDefinition",
     "compose_assessments",
+    "verify_assessment_composition",
     "import_perseucpp_assessments",
     "perseucpp_assessment_profile",
     "perseucpp_method",
@@ -95,6 +97,8 @@ __all__ = [
     "prepare_manual_round",
     "verify_round",
     "review_assessments",
+    "PoseObservation",
+    "review_candidate_evidence",
     "review_round",
     "assess_round_action",
     "verify_round_assessment",
@@ -120,6 +124,10 @@ __all__ = [
 
 
 def __getattr__(name):
+    if name in ("PoseObservation", "review_candidate_evidence"):
+        from . import evidence_review
+
+        return getattr(evidence_review, name)
     if name in (
         "bind_round_docking",
         "import_round_docking_assessment",

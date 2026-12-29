@@ -4,6 +4,18 @@ from pathlib import Path
 
 PACKAGE_ROOT = Path(__file__).resolve().parents[2]
 CATALOG = {
+    "AssessmentCompositionMismatchError": {
+        "code": "PEP-ERR-DATA-002",
+        "source": "peptidemt.assessment.verification",
+        "category": "data",
+        "level": "ERROR",
+    },
+    "AssessmentPoolMismatchError": {
+        "code": "PEP-ERR-DATA-001",
+        "source": "peptidemt.assessment.composition",
+        "category": "data",
+        "level": "ERROR",
+    },
     "AssessmentFailureWarning": {
         "code": "PEP-WARN-RUN-003",
         "source": "peptidemt.assessment.execution",
@@ -42,6 +54,18 @@ CATALOG = {
     },
 }
 CODES = {
+    "PEP-ERR-DATA-002": {
+        "user_message": "The saved assessment differs from the reproduced composition ({location}).",
+        "user_hint": "Check the original sources, run order, snapshot ID and saved representation.",
+    },
+    "PEP-ERR-DATA-001": {
+        "user_message": (
+            "Assessment sources have different ordered candidate pools. "
+            "Source {source_number} first differs from source 1 at {token} ({differences}). "
+            "Input counts are {actual_count} in source {source_number} and {reference_count} in source 1."
+        ),
+        "user_hint": "Check the original records and their order before combining runs.",
+    },
     "PEP-WARN-RUN-003": {
         "user_message": "Assessment failed at {stage} ({cause_type}).",
         "user_hint": "Inspect the preserved run; no fallback or retry was attempted.",
@@ -68,6 +92,16 @@ CODES = {
     },
 }
 SIGNALS = {
+    "peptidemt.assessment.verification": {"extra_required": ["location"]},
+    "peptidemt.assessment.composition": {
+        "extra_required": [
+            "source_number",
+            "token",
+            "differences",
+            "actual_count",
+            "reference_count",
+        ]
+    },
     "peptidemt.assessment.execution": {"extra_required": ["stage", "cause_type"]},
     "peptidemt.hydramp.execution": {"extra_required": ["stage", "cause_type"]},
     "peptidemt.hydramp.attribution": {"extra_required": ["cause_type"]},

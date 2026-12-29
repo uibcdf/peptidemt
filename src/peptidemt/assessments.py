@@ -375,6 +375,14 @@ def _pack_profile(profile):
     }
 
 
+def _pack_run(run):
+    return {
+        **_pack(run),
+        "rows": tuple(_pack(row) for row in run.rows),
+        "provenance": _pack(run.provenance),
+    }
+
+
 @dataclass(frozen=True)
 class AssessmentSet:
     """Shared detached assessments with native profiles, no universal family enum.
@@ -567,14 +575,7 @@ class AssessmentSet:
             "snapshot_id": self.snapshot_id,
             "inputs": tuple(_pack_input(item) for item in self.inputs),
             "profiles": tuple(_pack_profile(profile) for profile in self.profiles),
-            "runs": tuple(
-                {
-                    **_pack(r),
-                    "rows": tuple(_pack(row) for row in r.rows),
-                    "provenance": _pack(r.provenance),
-                }
-                for r in self.runs
-            ),
+            "runs": tuple(_pack_run(run) for run in self.runs),
             "details": self.details,
         }
         return json.dumps(
@@ -636,6 +637,23 @@ def _encoded_key(value):
     return json.dumps(encode(value), sort_keys=True, allow_nan=False)
 
 
+def _first_pool_difference(reference, actual):
+    """Report only fixed field names, using the same typed encoding as composition."""
+    for left, right in zip(reference, actual, strict=False):
+        if _encoded_key(_pack_input(left)) == _encoded_key(_pack_input(right)):
+            continue
+        changed = [
+            field.name
+            for field in fields(SequenceRecord)
+            if _encoded_key(getattr(left.proposal, field.name))
+            != _encoded_key(getattr(right.proposal, field.name))
+        ]
+        return left.token, ", ".join(changed) or "proposal"
+    if len(actual) < len(reference):
+        return reference[len(actual)].token, "missing input"
+    return actual[len(reference)].token, "extra input"
+
+
 def compose_assessments(sources, *, snapshot_id: str) -> AssessmentSet:
     """Compose explicitly selected saved runs over identical ordered occurrences.
 
@@ -644,11 +662,13 @@ def compose_assessments(sources, *, snapshot_id: str) -> AssessmentSet:
     chemistry, context and ancestry. Runs keep their IDs and original views,
     rows and diagnostics. Require unique run IDs and compatible definitions
     of every referenced profile. Source identities and details are retained.
+    A pool mismatch identifies the source by position (starting at 1) and
+    the first differing input token, without showing the original values.
     """
     nonempty_text(snapshot_id, "snapshot_id")
     inputs = None
     profiles, runs, origins = {}, {}, []
-    for source, run_ids in sources:
+    for source_number, (source, run_ids) in enumerate(sources, 1):
         if not isinstance(source, AssessmentSet):
             raise TypeError("Each source must be an AssessmentSet")
         if snapshot_id == source.snapshot_id:
@@ -662,8 +682,18 @@ def compose_assessments(sources, *, snapshot_id: str) -> AssessmentSet:
             inputs = source.inputs
             pool = _encoded_key(tuple(_pack_input(item) for item in inputs))
         elif pool != _encoded_key(tuple(_pack_input(item) for item in source.inputs)):
-            raise ValueError(
-                "Assessment sources have different ordered candidate pools"
+            from smonitor.integrations import register_provider
+
+            from ._diagnostics import PACKAGE_ROOT, AssessmentPoolMismatchError
+
+            register_provider(PACKAGE_ROOT, provider="peptidemt")
+            token, differences = _first_pool_difference(inputs, source.inputs)
+            raise AssessmentPoolMismatchError(
+                source_number=source_number,
+                token=token,
+                differences=differences,
+                actual_count=len(source.inputs),
+                reference_count=len(inputs),
             )
 
         available = {run.run_id: run for run in source.runs}
@@ -700,3 +730,74 @@ def compose_assessments(sources, *, snapshot_id: str) -> AssessmentSet:
         tuple(runs.values()),
         {"composition": origins},
     )
+
+
+def _composition_difference(saved, expected):
+    """Locate a mismatch for display only. Never echo user keys or values."""
+    if isinstance(saved, bytes):
+        try:
+            saved = AssessmentSet.from_json(saved)
+        except (ValueError, TypeError, OverflowError, RecursionError):
+            return "assessment document"
+    if saved.snapshot_id != expected.snapshot_id:
+        return "snapshot_id"
+    origins = saved.details.get("composition")
+    reference = expected.details["composition"]
+    if not isinstance(origins, tuple) or len(origins) != len(reference):
+        return "composition sources"
+    for number, (source, original) in enumerate(
+        zip(origins, reference, strict=True), 1
+    ):
+        if not isinstance(source, Mapping):
+            return f"source {number}"
+        for key in ("snapshot_id", "run_ids", "assessment_sha256", "details"):
+            if key not in source or _encoded_key(source[key]) != _encoded_key(
+                original[key]
+            ):
+                return f"source {number} ({key})"
+    if _encoded_key(saved.details) != _encoded_key(expected.details):
+        return "details"
+    for group, pack in (
+        ("inputs", _pack_input),
+        ("profiles", _pack_profile),
+        ("runs", _pack_run),
+    ):
+        actual, original = getattr(saved, group), getattr(expected, group)
+        if len(actual) != len(original):
+            return group
+        for index, (left, right) in enumerate(zip(actual, original, strict=True)):
+            if _encoded_key(pack(left)) != _encoded_key(pack(right)):
+                return f"{group}[{index}]"
+    return "serialized representation"
+
+
+def verify_assessment_composition(
+    saved: AssessmentSet | bytes, sources, *, snapshot_id: str
+) -> AssessmentSet:
+    """Reproduce a saved composition from independently supplied direct sources.
+
+    Supply the original ordered ``(AssessmentSet, run_ids)`` pairs and expected
+    snapshot ID as for ``compose_assessments``. Pass the saved UTF-8 bytes to
+    check the exact file, or an AssessmentSet to compare its ``to_json()``
+    representation. Each recorded source digest covers the entire source
+    assessment, including runs omitted from the composition.
+
+    Return the rebuilt assessment on success. Raise ValueError on disagreement.
+    No provider runs, and no files are discovered from saved metadata.
+    """
+    if not isinstance(saved, (AssessmentSet, bytes)):
+        raise TypeError("saved must be an AssessmentSet or bytes")
+    expected = compose_assessments(sources, snapshot_id=snapshot_id)
+    actual = (
+        saved.to_json().encode("utf-8") if isinstance(saved, AssessmentSet) else saved
+    )
+    if actual != expected.to_json().encode("utf-8"):
+        from smonitor.integrations import register_provider
+
+        from ._diagnostics import PACKAGE_ROOT, AssessmentCompositionMismatchError
+
+        register_provider(PACKAGE_ROOT, provider="peptidemt")
+        raise AssessmentCompositionMismatchError(
+            location=_composition_difference(saved, expected)
+        )
+    return expected

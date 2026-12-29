@@ -9,11 +9,12 @@ from depdigest import dep_digest
 
 from ._data import load_json, nonempty_text
 from ._molsysmt import _load_molsysmt
+from ._pose_evidence import BINDING_SCHEMA as _SCHEMA
+from ._pose_evidence import POSE_OUTPUT as _POSE_OUTPUT
+from ._pose_evidence import POSE_PROFILE as _POSE_PROFILE
 from .assessments import (
-    AssessmentProfile,
     AssessmentRun,
     AssessmentSet,
-    OutputDefinition,
     _encoded_key,
     _pack_input,
 )
@@ -28,20 +29,6 @@ __all__ = [
     "reuse_round_docking_assessment",
     "verify_round_docking",
 ]
-_SCHEMA = "peptidemt.round_docking@1"
-_POSE_OUTPUT = "verified_ligand_pose"
-_POSE_PROFILE = AssessmentProfile(
-    "peptidemt.saved_ligand_pose@1",
-    (
-        OutputDefinition(
-            _POSE_OUTPUT,
-            _POSE_OUTPUT,
-            "An archived pose has a verified ligand mapping in the requested declared context",
-            kind="boolean",
-        ),
-    ),
-    version=2,
-)
 
 
 def bind_round_docking(

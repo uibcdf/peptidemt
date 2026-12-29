@@ -20,6 +20,7 @@ from test_peptide_evidence_pilot import (
 from devtools import cppsite3_evidence_index as catalogue
 from devtools import peptide_evidence_multisource as tool
 from devtools import peptide_evidence_pilot as receiving
+from peptidemt import AssessmentSet, prepare_sequences, review_candidate_evidence
 from peptidemt.evidence import RecordRef, SourceRef, open_snapshot
 
 
@@ -248,6 +249,23 @@ def test_source_selection_and_shared_observation(inputs, monkeypatch):
     assert empty["hits"] == []
     assert empty["coverage"][0]["scope"] == "selected_rows"
     assert empty["coverage"][0]["hit_count"] == 0
+
+
+def test_review_preserves_two_source_links_to_one_observation(inputs, monkeypatch):
+    cpp, data, _, directory = inputs
+    curated = reviewed_fixture(data, directory, monkeypatch)
+    path = tool.build(cpp, curated, directory / "store")["path"]
+    with open_snapshot(path) as snapshot:
+        result = snapshot.lookup("MNPQ")
+    pool = AssessmentSet("saved", prepare_sequences(["MNPQ"]))
+    review = review_candidate_evidence(pool, lookups={"input-0": result})
+    evidence = review["candidates"][0]["sequence_evidence"]
+    (obs,) = evidence["observations"]
+    assert obs["subject"]["locator"] == "actual-specimen"
+    assert [match["ref"] for match in obs["matched_records"]] == [
+        row["ref"] for row in evidence["hits"]
+    ]
+    assert len(obs["matched_records"]) == 2
 
 
 def test_unindexed_query_replay_and_atomic_reuse(inputs, monkeypatch):

@@ -174,6 +174,10 @@ Receiving and selecting results
 
 .. autofunction:: peptidemt.review_assessments
 
+.. autofunction:: peptidemt.review_candidate_evidence
+
+.. autoclass:: peptidemt.PoseObservation
+
 .. autofunction:: peptidemt.prepare_round
 
 .. autofunction:: peptidemt.prepare_manual_round
@@ -224,6 +228,8 @@ Common assessment receiving
    :members:
 
 .. autofunction:: peptidemt.compose_assessments
+
+.. autofunction:: peptidemt.verify_assessment_composition
 
 .. autoclass:: peptidemt.AssessmentValue
    :members:
