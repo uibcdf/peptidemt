@@ -7,7 +7,17 @@ proposed**, 2026-11-13 local date.
 [existing CPP survey and discussions](cpp_resource_survey.md) ·
 [PeptideMT #33](https://github.com/uibcdf/peptidemt/issues/33).
 
-## Current pause and investigator ordering — 2026-11-15
+## Portfolio update — 2026-12-27
+
+The [comparative reading note](scientific_resources/literature/cpp_classifier_comparison_2026_12_27.md)
+covers 18 more CPP classifiers alongside the three experimental resources.
+The investigators requested a broad review of graphs, language models and
+modified peptides. The [pilot plan](design_pilot_plan_2026_12_26.md#which-other-classifiers-belong-in-the-review)
+proposes reviewing chemical correspondence and shared data first. The
+earlier basket sizes and readiness ordering below record the November
+discussion. Catalogue inclusion supplies no new scientific acceptance.
+
+## Historical pause and investigator ordering — 2026-11-15
 
 **Paused by the investigators — 2026-11-15.** The [restart checkpoint](restart_checkpoint_2026_11_15.md) is the first reading for any future session. Preserve the active detached development worktree and all uncommitted work. No origin/GitHub interaction, auth probe, publication, source commit/push or scientific/provider work proceeds during the pause. After explicit resumption and account recovery, reconcile the partial catalogue before completing it; database discussion and additional predictor implementation remain later phases. Earlier GraphCPP/CPP2Vec readiness recommendations remain proposals for a later phase, not the immediate next execution. No additional classifier, benchmark, scientific call, calibration or training is commissioned by this pause checkpoint.
 

@@ -1,9 +1,28 @@
 # Scientific north star, differentiation and incremental trajectory
 
-Current progress is summarized in the [migration checkpoint](migration_checkpoint_2026_11_10.md).
-The design inventory below is dated 2026-10-27; its then-unexecuted milestones
-are historical, not the current qualification state. Preserve the strategic
-goals while following the later accepted, finite work records.
+The [workflow inventory](implemented_workflows_2026_12_05.md) records progress
+since the [migration checkpoint](migration_checkpoint_2026_11_10.md).
+The [target and CPP pilot proposal](design_pilot_plan_2026_12_26.md)
+connects the joint design goal in milestone 4 to the next proposed work.
+The [benchmarking work](benchmarking_2026_12_27.md) adds a second use
+for saved assessments, comparing algorithms independently of a design
+decision. Invented examples cover data availability, repeated reference
+observations, missing labels and declared prior use. The
+[D75 comparison](benchmark_statistics_2026_12_27.md#run-the-fixed-panel-comparison)
+adds descriptive paired ROC-AUC on a fixed panel and shows when
+coverage is the only available result. The
+[D76 example](benchmark_statistics_2026_12_27.md#compare-several-methods)
+tracks each pair's observations and prior uses. The
+[D77 example](benchmarking_2026_12_27.md#reproduce-a-comparison-and-inspect-costs)
+keeps time, memory and reuse visible when reproducing a comparison.
+The [D78 audit](benchmark_cost_audit_2026_12_27.md) checks the historical
+time and memory records and explains the limits of comparing them.
+The [D79 report](benchmark_report_2026_12_27.md) keeps the study's
+documentation gaps visible alongside its descriptive results.
+The investigators intend
+to [develop their own predictors](benchmarking_2026_12_27.md#future-predictors-developed-by-the-team)
+and compare them alongside external methods.
+The design inventory below preserves the historical 2026-10-27 assessment.
 
 Status: **investigator-requested strategic assessment and proposed scientific success trajectory**, 2026-10-27. This is guidance for maintaining the original intent, **not** a newly approved release requirement, revised W0–W4 assignment, selected engine, or evidence that scientific capability already exists.
 

@@ -28,12 +28,15 @@ scientific work.
 
 ## Sources
 
+- [Shi et al. (2024), balanced and imbalanced comparisons](https://doi.org/10.1093/bioinformatics/btae058)
+- [CPP classifier comparison, 2026-12-27](../literature/cpp_classifier_comparison_2026_12_27.md)
 - [Primary implementation/documentation](https://github.com/kexin21/PractiCPP/tree/05ba8ca4e420764e6969cf750effd5ae9e1a4ad8)
 - [Maintained PeptideMT review](../../cpp_ml_portfolio_review_2026_11_13.md)
 
 ## Related resources
 
 - [CPPsite / CPPsite2 / CPPsite3](../datasets/cppsite.md)
+- [CPP924, balanced comparison](../datasets/cpp924.md)
 
 ## Historical provenance
 

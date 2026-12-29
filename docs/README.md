@@ -19,9 +19,13 @@ python -m sphinx -b doctest -n -W --keep-going docs docs/_build/doctest
 
 Open `docs/_build/html/index.html`. The build validates navigation, API references
 and citations. Doctests exercise memory inputs only; ordinary code blocks and
-literal-included scripts are displayed, not executed. The saved-results download
-comes from the original committed JSON, without a duplicated fixture or model.
-No notebook, live inference, asset download or website deployment occurs.
+literal-included scripts are displayed as text. The [cookbook](content/showcase/index.md)
+links the original example files. Its [benchmark tutorial](content/showcase/benchmark_report.md)
+includes the paired table from the retained Markdown report. The
+[MDM2 notebook](content/showcase/mdm2_p53_review.md) and its two companion
+files are downloads. Building the documentation runs no notebook, benchmark
+command or predictor. See the [example checks](content/developer/index.md#find-the-controls-behind-an-example)
+for the separate source tests.
 The HydrAMP workflow tutorial displays a separately checked saved-data replay
 script. Its original H4 receipts require an authorized local copy and are not
 bundled downloads; building the page neither reads those receipts nor runs it.
@@ -29,7 +33,7 @@ bundled downloads; building the page neither reads those receipts nor runs it.
 - `index.md`: landing page and section navigation.
 - `content/about/`: scope, development installation and citation.
 - `content/user/`: inputs, results, selectors and evaluator documentation.
-- `content/showcase/`: cookbook recipes, tested flows and the saved Macrel case.
+- `content/showcase/`: runnable recipes, saved results and historical study interpretation.
 - `api/`: reference extracted from the installed public API.
 - `content/developer/`: contributor/build routes and links to design evidence.
 

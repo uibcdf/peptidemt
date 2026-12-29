@@ -49,6 +49,10 @@ repeated sequence strings as context-dependent records.
 - Referenced by [CellPPD](../tools/cellppd.md)
 - Referenced by [PerseuCPP](../tools/perseu.md)
 - Referenced by [PractiCPP](../tools/practicpp.md)
+- [DeepCPP by Guan et al.](../tools/deepcpp-guan.md) reports a CPPsite3-derived benchmark.
+- [TriplEP-CPP](../tools/triplep-cpp.md) uses filtered CPPsite 2.0 positives.
+- [ConvBoost-CPP](../tools/convboost-cpp.md) lists CPPsite 2.0 among its sources.
+- [POSEIDON](poseidon.md) includes measurements from studies cited by CPPsite 2.0.
 
 ## Historical provenance
 

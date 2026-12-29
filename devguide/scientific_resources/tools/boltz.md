@@ -1,7 +1,7 @@
 # Boltz-1 / Boltz-2
 
 [Section index](README.md) · [Catalogue](../README.md) ·
-[Historical provenance](../provenance.md).
+[Historical provenance](../provenance.md) · [Peptide model review](../literature/peptide_model_review_2026_12_28.md).
 
 - ID: `boltz`
 - Labels: `role:prediction`
@@ -29,6 +29,7 @@ Exact chemistry/precision/kernel/MSA/exposure and resources need receiving.
 
 ## Sources
 
+- [Passaro et al. (2025), Boltz-2 preprint](https://doi.org/10.1101/2025.06.14.659707)
 - [Primary implementation/documentation](https://github.com/jwohlwend/boltz/tree/b1ebfc46ecf57f5414e0d1a6f9027bbb122c53bc)
 - [Maintained PeptideMT review](../../complex_prediction_infrastructure_review_2026_11_10.md)
 

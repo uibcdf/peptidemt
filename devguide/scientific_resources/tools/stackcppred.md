@@ -27,6 +27,8 @@ the inspected tree. Subtool licences do not establish project/data-wide terms.
 
 ## Sources
 
+- [Fu et al. (2020), classification and uptake studies](https://doi.org/10.1093/bioinformatics/btaa131)
+- [CPP classifier comparison, 2026-12-27](../literature/cpp_classifier_comparison_2026_12_27.md)
 - [Primary implementation/documentation](https://github.com/Excelsior511/StackCPPred/tree/d41005634033b3c7c7865884b49190bae8f86907)
 - [Maintained PeptideMT review](../../cpp_ml_portfolio_review_2026_11_13.md)
 

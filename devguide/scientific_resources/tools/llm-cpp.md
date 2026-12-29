@@ -29,8 +29,14 @@ demonstrated delivery vehicles.
 
 ## Sources
 
+- [Yu et al. (2026), CPP924 study](https://doi.org/10.3389/fphar.2026.1845913)
+- [CPP classifier comparison, 2026-12-27](../literature/cpp_classifier_comparison_2026_12_27.md)
 - [Primary implementation/documentation](https://github.com/hhy507/LLM-CPP-prediction/tree/fa9a466798035f1fef8ddcf4263d20c54a82a1ec)
 - [Maintained PeptideMT review](../../cpp_resource_survey.md)
+
+## Related resources
+
+- [CPP924, source benchmark and negative labels](../datasets/cpp924.md)
 
 ## Historical provenance
 

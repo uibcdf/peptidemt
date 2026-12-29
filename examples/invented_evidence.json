@@ -1,0 +1,414 @@
+{
+  "schema": "peptidemt.assessments@1",
+  "data": {
+    "mapping": {
+      "snapshot_id": "invented-reader-example",
+      "inputs": [
+        {
+          "mapping": {
+            "occurrence": 0,
+            "proposal": {
+              "mapping": {
+                "sequence": "ACD",
+                "header": null,
+                "chemistry": {
+                  "mapping": {}
+                },
+                "context": {
+                  "mapping": {
+                    "parent": "first"
+                  }
+                },
+                "source": null,
+                "raw_record": null
+              }
+            }
+          }
+        },
+        {
+          "mapping": {
+            "occurrence": 1,
+            "proposal": {
+              "mapping": {
+                "sequence": "ACD",
+                "header": null,
+                "chemistry": {
+                  "mapping": {}
+                },
+                "context": {
+                  "mapping": {}
+                },
+                "source": null,
+                "raw_record": null
+              }
+            }
+          }
+        },
+        {
+          "mapping": {
+            "occurrence": 2,
+            "proposal": {
+              "mapping": {
+                "sequence": null,
+                "header": null,
+                "chemistry": {
+                  "mapping": {}
+                },
+                "context": {
+                  "mapping": {}
+                },
+                "source": null,
+                "raw_record": null
+              }
+            }
+          }
+        }
+      ],
+      "profiles": [
+        {
+          "mapping": {
+            "profile_id": "control",
+            "outputs": [
+              {
+                "mapping": {
+                  "key": "score",
+                  "native_field": "score",
+                  "meaning": "Score",
+                  "kind": "number",
+                  "minimum": null,
+                  "maximum": null,
+                  "allowed_values": [],
+                  "missing_values": [
+                    null
+                  ],
+                  "numeric_text": false,
+                  "expected_missing": false,
+                  "bindings": [],
+                  "details": {
+                    "mapping": {}
+                  }
+                }
+              }
+            ],
+            "version": 1,
+            "sequence_field": null,
+            "id_field": null,
+            "length_field": null,
+            "length_numeric_text": false,
+            "input_contract": {
+              "mapping": {}
+            },
+            "label_checks": [],
+            "details": {
+              "mapping": {}
+            }
+          }
+        },
+        {
+          "mapping": {
+            "profile_id": "peptidemt.saved_ligand_pose@1",
+            "outputs": [
+              {
+                "mapping": {
+                  "key": "verified_ligand_pose",
+                  "native_field": "verified_ligand_pose",
+                  "meaning": "An archived pose has a verified ligand mapping in the requested declared context",
+                  "kind": "boolean",
+                  "minimum": null,
+                  "maximum": null,
+                  "allowed_values": [],
+                  "missing_values": [
+                    null
+                  ],
+                  "numeric_text": false,
+                  "expected_missing": false,
+                  "bindings": [],
+                  "details": {
+                    "mapping": {}
+                  }
+                }
+              }
+            ],
+            "version": 2,
+            "sequence_field": null,
+            "id_field": null,
+            "length_field": null,
+            "length_numeric_text": false,
+            "input_contract": {
+              "mapping": {}
+            },
+            "label_checks": [],
+            "details": {
+              "mapping": {}
+            }
+          }
+        }
+      ],
+      "runs": [
+        {
+          "mapping": {
+            "run_id": "saved",
+            "profile_id": "control",
+            "rows": [
+              {
+                "mapping": {
+                  "token": "input-0",
+                  "values": {
+                    "mapping": {
+                      "score": {
+                        "float_hex": "0x1.999999999999ap-1"
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "mapping": {
+                  "token": "input-1",
+                  "values": {
+                    "mapping": {
+                      "score": {
+                        "float_hex": "0x1.6666666666666p-1"
+                      }
+                    }
+                  }
+                }
+              }
+            ],
+            "provenance": {
+              "mapping": {
+                "provider": "invented",
+                "bundle_id": "invented",
+                "evidence_kind": "controlled-fixture",
+                "qualification_reference": null,
+                "details": {
+                  "mapping": {}
+                }
+              }
+            },
+            "views": {
+              "mapping": {
+                "input-0": {
+                  "mapping": {
+                    "sequence": "ACD"
+                  }
+                },
+                "input-1": {
+                  "mapping": {
+                    "sequence": "ACD"
+                  }
+                }
+              }
+            },
+            "failures": {
+              "mapping": {}
+            },
+            "operation_failure": null,
+            "requested_tokens": null,
+            "details": {
+              "mapping": {}
+            }
+          }
+        },
+        {
+          "mapping": {
+            "run_id": "saved-poses",
+            "profile_id": "peptidemt.saved_ligand_pose@1",
+            "rows": [
+              {
+                "mapping": {
+                  "token": "input-1",
+                  "values": {
+                    "mapping": {
+                      "verified_ligand_pose": true
+                    }
+                  }
+                }
+              }
+            ],
+            "provenance": {
+              "mapping": {
+                "provider": "BindingMT",
+                "bundle_id": "sha256:e955e5c04f2ef393910e4ccdb1e0c143b2b43c703dc7529f6c4274ec613712ef",
+                "evidence_kind": "imported",
+                "qualification_reference": null,
+                "details": {
+                  "mapping": {}
+                }
+              }
+            },
+            "views": {
+              "mapping": {
+                "input-1": {
+                  "mapping": {
+                    "sequence": "ACD",
+                    "docking_bindings": [
+                      {
+                        "mapping": {
+                          "binding_sha256": "988a16d656b62c549bb47a4042c8d6676052767d26cbb2c5b33834d2deb6f157",
+                          "docking_binding": {
+                            "mapping": {
+                              "schema": "peptidemt.round_docking@1",
+                              "round_sha256": "9f00a5884c20de88d22f47b8cd5a71adb4d4f8deb28d516726f64956aca36db3",
+                              "candidate_token": "input-1",
+                              "archive_sha256": "958b402903f80cd0ed2b6d0c3007e0272b1dc4727e0283bd9b99c4257f18e690",
+                              "entry": "control",
+                              "pose_index": 0,
+                              "declared_target": {
+                                "mapping": {
+                                  "target": "Invented target",
+                                  "site": "B",
+                                  "reference": "Controlled fixture"
+                                }
+                              },
+                              "archive_profile": "docking_study",
+                              "archive_version": "0.1",
+                              "peptide_view": {
+                                "mapping": {
+                                  "sequence": "ACD",
+                                  "chain_index": 1,
+                                  "scope": "sequence_only"
+                                }
+                              },
+                              "native": {
+                                "mapping": {
+                                  "scores": {
+                                    "mapping": {
+                                      "control": {
+                                        "float_hex": "-0x1.4000000000000p+0"
+                                      }
+                                    }
+                                  },
+                                  "rank": null,
+                                  "score_definitions": {
+                                    "mapping": {}
+                                  }
+                                }
+                              },
+                              "pose_binding": {
+                                "mapping": {
+                                  "pose_index": 0,
+                                  "structure_index": 3,
+                                  "chemical_state_index": 0,
+                                  "verified_scope": "ligand"
+                                }
+                              }
+                            }
+                          },
+                          "context_issue": "declared_site_does_not_match"
+                        }
+                      },
+                      {
+                        "mapping": {
+                          "binding_sha256": "42e833651d39697d5a50c892a05a83158fca09b4bfaf642f366c130fa2fc5726",
+                          "docking_binding": {
+                            "mapping": {
+                              "schema": "peptidemt.round_docking@1",
+                              "round_sha256": "9f00a5884c20de88d22f47b8cd5a71adb4d4f8deb28d516726f64956aca36db3",
+                              "candidate_token": "input-1",
+                              "archive_sha256": "958b402903f80cd0ed2b6d0c3007e0272b1dc4727e0283bd9b99c4257f18e690",
+                              "entry": "control",
+                              "pose_index": 1,
+                              "declared_target": {
+                                "mapping": {
+                                  "target": "Invented target",
+                                  "site": "A",
+                                  "reference": "Controlled fixture"
+                                }
+                              },
+                              "archive_profile": "docking_study",
+                              "archive_version": "0.1",
+                              "peptide_view": {
+                                "mapping": {
+                                  "sequence": "ACD",
+                                  "chain_index": 1,
+                                  "scope": "sequence_only"
+                                }
+                              },
+                              "native": {
+                                "mapping": {
+                                  "scores": {
+                                    "mapping": {
+                                      "control": {
+                                        "float_hex": "-0x1.4000000000000p+0"
+                                      }
+                                    }
+                                  },
+                                  "rank": null,
+                                  "score_definitions": {
+                                    "mapping": {}
+                                  }
+                                }
+                              },
+                              "pose_binding": {
+                                "mapping": {
+                                  "pose_index": 1,
+                                  "structure_index": 3,
+                                  "chemical_state_index": 0,
+                                  "verified_scope": "ligand"
+                                }
+                              }
+                            }
+                          },
+                          "context_issue": null
+                        }
+                      }
+                    ]
+                  }
+                }
+              }
+            },
+            "failures": {
+              "mapping": {}
+            },
+            "operation_failure": null,
+            "requested_tokens": [
+              "input-1"
+            ],
+            "details": {
+              "mapping": {
+                "target_requirement": {
+                  "mapping": {
+                    "target": "Invented target",
+                    "reference": "Controlled fixture",
+                    "site": "A"
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "details": {
+        "mapping": {
+          "composition": [
+            {
+              "mapping": {
+                "snapshot_id": "control",
+                "assessment_sha256": "3d1cf735a27826710b756636f70ea6142a084d334e487dd1758708bf839e9265",
+                "run_ids": [
+                  "saved"
+                ],
+                "details": {
+                  "mapping": {}
+                }
+              }
+            },
+            {
+              "mapping": {
+                "snapshot_id": "pose-batch",
+                "assessment_sha256": "613d636256741db57dcb19959da1f6ff2a278a70a0bb585f30d40662783d4088",
+                "run_ids": [
+                  "saved-poses"
+                ],
+                "details": {
+                  "mapping": {}
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

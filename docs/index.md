@@ -13,9 +13,10 @@ scope. Saved experimental records and BindingMT pose context can accompany
 functional predictions. Each observation retains the evaluated view and
 original provenance.
 
-The {ref}`showcase` includes a bundled Macrel replay, two-round examples and
-recipes for reopening retained results. See the {ref}`user-guide` for
-configuration, input requirements and evidence limits.
+In the {ref}`showcase`, follow a published observation back to its
+[MDM2–p53 figure](content/showcase/mdm2_p53_review.md), replay a saved
+round or [read the case studies](content/showcase/case_studies.md).
+See the {ref}`user-guide` for configuration, inputs and evidence limits.
 
 ::::{grid} 1 2 2 3
 :gutter: 3
@@ -29,7 +30,13 @@ Prepare proposals and select from saved results without running a model.
 :::{grid-item-card} Cookbook and tested cases
 :link: showcase
 :link-type: ref
-Run a design round or reopen an existing assessment with its provenance.
+Find the files, expected results and access requirements for each example.
+:::
+
+:::{grid-item-card} Benchmark tutorial
+:link: benchmark-report-recipe
+:link-type: ref
+Compare three invented methods and check which observations they share.
 :::
 
 :::{grid-item-card} Macrel

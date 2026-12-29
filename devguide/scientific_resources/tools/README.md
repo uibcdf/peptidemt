@@ -4,7 +4,9 @@
 [Historical identity map](../provenance.md).
 
 Find tools by name, family or reviewed operation. Use the cards for access,
-scientific context and links to the applicable evidence.
+scientific context and links to the applicable evidence. The [fifteen-method review](../literature/peptide_model_review_2026_12_28.md)
+links [ModelMT's catalogue decisions](../literature/peptide_model_review_2026_12_28.md#what-has-modelmt-received)
+and distinguishes pair prediction from reverse target search.
 
 This index continues the navigation of [GitHub Discussions #9](https://github.com/uibcdf/peptidemt/discussions/9).
 
@@ -19,29 +21,36 @@ This index continues the navigation of [GitHub Discussions #9](https://github.co
 | [AMPGen (Jin et al., 2025)](ampgen-jin.md) | `family:amp`, `role:generation` | Sealed inventory |
 | [ARCADIAMP](arcadiamp.md) | `family:amp`, `role:generation` | [#18](../provenance.md#github-discussions-18) |
 | [AutoDock CrankPep (ADCP)](adcp.md) | `role:prediction` | Sealed inventory |
+| [BChemRF-CPPred](bchemrf-cppred.md) | `family:cpp`, `role:prediction` | Literature review 2026-12-27 |
 | [BindCraft](bindcraft.md) | `role:generation`, `role:search` | [#40](../provenance.md#github-discussions-40) |
 | [BindCraft2](bindcraft2.md) | `role:generation`, `role:search` | Sealed inventory |
+| [Bi-TEAM](bi-team.md) | `family:cpp`, `role:prediction` | Literature review 2026-12-27 |
 | [BioEmu / BioEmu2](bioemu.md) | `role:generation` | Sealed inventory |
 | [Boltz-1 / Boltz-2](boltz.md) | `role:prediction` | Sealed inventory |
 | [BoltzDesign1](boltzdesign.md) | `role:generation`, `role:search` | [#47](../provenance.md#github-discussions-47) |
 | [BoltzGen](boltzgen.md) | `role:generation` | [#43](../provenance.md#github-discussions-43) |
 | [BOND-PEP](bondpep.md) | `role:generation` | [#58](../provenance.md#github-discussions-58) |
 | [CABS-dock](cabsdock.md) | `role:prediction` | Sealed inventory |
+| [CAMP](camp.md) | `role:prediction` | Literature review 2026-12-28 |
 | [CellPPD](cellppd.md) | `family:cpp`, `role:prediction`, `role:search` | Sealed inventory |
 | [CellPPD-Mod](cellppdmod.md) | `family:cpp`, `role:prediction` | Sealed inventory |
 | [Chai-1](chai1.md) | `role:prediction` | Sealed inventory |
 | [Chaperone](chaperone.md) | — | Sealed inventory |
 | [Chroma](chroma.md) | `role:generation` | [#48](../provenance.md#github-discussions-48) |
 | [ColabFold](colabfold.md) | `role:prediction` | Sealed inventory |
+| [ConvBoost-CPP](convboost-cpp.md) | `family:cpp`, `role:prediction` | Literature review 2026-12-27 |
 | [CPP2Vec](cpp2vec.md) | `family:cpp`, `role:prediction` | Sealed inventory |
 | [CPP_Design](cppdesign.md) | `family:cpp`, `role:generation` | [#21](../provenance.md#github-discussions-21) |
 | [CPPpred-En](cpppred.md) | `family:cpp`, `role:prediction` | [#25](../provenance.md#github-discussions-25) |
+| [DeepCPP (Guan et al.)](deepcpp-guan.md) | `family:cpp`, `role:prediction` | Literature review 2026-12-27 |
+| [DeepCPP (Njimbouom et al.)](deepcpp-njimbouom.md) | `family:cpp`, `role:prediction` | Literature review 2026-12-27 |
 | [DiffAb](diffab.md) | `role:generation`, `role:prediction` | [#50](../provenance.md#github-discussions-50) |
 | [DiffPepBuilder](diffpepbuilder.md) | `role:generation` | [#54](../provenance.md#github-discussions-54) |
 | [DiffPepDock](diffpepdock.md) | `role:prediction` | Sealed inventory |
 | [ELP–EEP discovery](elp-eep.md) | `family:cpp`, `role:search` | [#26](../provenance.md#github-discussions-26) |
 | [ETFC](etfc.md) | `role:prediction` | Sealed inventory |
 | [EvoBind2](evobind2.md) | `role:generation`, `role:search` | [#53](../provenance.md#github-discussions-53) |
+| [FusPB-ESM2](fuspb-esm2.md) | `family:cpp`, `role:prediction` | Literature review 2026-12-27 |
 | [GalaxyPepDock](galaxypepdock.md) | `role:prediction` | Sealed inventory |
 | [GraphCPP](graphcpp.md) | `family:cpp`, `role:prediction` | Sealed inventory |
 | [HADDOCK3](haddock3.md) | `role:prediction` | Sealed inventory |
@@ -65,8 +74,10 @@ This index continues the navigation of [GitHub Discussions #9](https://github.co
 | [PepGLAD](pepglad.md) | `role:generation`, `role:prediction` | [#56](../provenance.md#github-discussions-56) |
 | [PepINVENT](pepinvent.md) | `role:generation`, `role:search` | Sealed inventory |
 | [PepMLM](pepmlm.md) | `role:generation` | [#51](../provenance.md#github-discussions-51) |
+| [PepOSX-AI: CPP](peposx-ai-cpp.md) | `family:cpp`, `role:prediction` | Literature review 2026-12-27 |
 | [PepPrCLIP](pepprclip.md) | `role:generation`, `role:search` | [#52](../provenance.md#github-discussions-52) |
 | [PeptideCLM-2](peptideclm2.md) | — | Sealed inventory |
+| [Peptriever](peptriever.md) | `role:search` | Literature review 2026-12-28 |
 | [PepTune](peptune.md) | `role:generation`, `role:search` | [#59](../provenance.md#github-discussions-59) |
 | [PerseuCPP](perseu.md) | `family:cpp`, `role:prediction` | Sealed inventory |
 | [pLM4CPPs](plm4cpp.md) | `family:cpp`, `role:prediction` | [#24](../provenance.md#github-discussions-24) |
@@ -85,7 +96,9 @@ This index continues the navigation of [GitHub Discussions #9](https://github.co
 | [Rosetta FlexPepDock / PIPER-FlexPepDock](flexpepdock.md) | `role:prediction` | Sealed inventory |
 | [SA-MTP](sa-mtp.md) | `role:prediction` | Sealed inventory |
 | [SeekTP](seektp.md) | `role:prediction` | Sealed inventory |
+| [SSEL-CPP](ssel-cpp.md) | `family:cpp`, `role:prediction` | Literature review 2026-12-27 |
 | [StackCPPred](stackcppred.md) | `family:cpp`, `role:prediction` | Sealed inventory |
+| [TriplEP-CPP](triplep-cpp.md) | `family:cpp`, `role:prediction` | Literature review 2026-12-27 |
 | [TACaPe](tacape.md) | `role:generation`, `role:prediction` | Sealed inventory |
 
 ## Target-directed reading paths

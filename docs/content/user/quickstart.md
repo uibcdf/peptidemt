@@ -23,7 +23,21 @@ incomplete view; `""` denotes an empty one. Neither implies a molecular realizat
 {func}`peptidemt.prepare_sequences` assigns run-local occurrence tokens; pair
 them with the result snapshot rather than treating them as global identities.
 
+(read-fasta-example)=
 ## Reading FASTA through its owner
+
+From the checkout root, run the
+{download}`FASTA example <../../../examples/fasta_ingestion.py>` with
+the MolSysMT reader installed.
+
+```bash
+python -B -I examples/fasta_ingestion.py
+```
+
+The script reports three preserved occurrences. It checks that joining the
+raw records recovers the original text, including mixed line endings. Two
+records share a header and sequence. The last header has no sequence text
+and the record keeps its `empty_sequence` diagnostic.
 
 The selected route requires the MolSysMT development capability delivered under
 [MolSysMT #513](https://github.com/uibcdf/molsysmt/issues/513). The provider used
@@ -51,6 +65,29 @@ as cause. Invalid UTF-8 remains `UnicodeDecodeError` with the owner diagnostic a
 cause; other file I/O failures propagate. Unsupported paths retain the owner
 argument error. An unavailable or broken provider is not replaced with a local
 parser. See {func}`peptidemt.parse_fasta` and {func}`peptidemt.read_fasta`.
+
+(replay-invented-values)=
+## Replay invented values for repeated inputs
+
+Run the {download}`five-occurrence example <../../../examples/w1_selection.py>`
+from the checkout root. This example needs only PeptideMT.
+
+```bash
+python -B -I examples/w1_selection.py
+```
+
+All five inputs have the same letters. The script attaches invented values
+to each occurrence and reopens the saved data in memory. Compare the tokens
+printed by the two policies.
+
+| Policy | Selected in order | Excluded |
+| --- | --- | --- |
+| `amp-first` | `input-2`, `input-3` | `input-4` |
+| `hemolysis-first` | `input-1`, `input-2` | `input-4` |
+
+The tied pair `input-2` and `input-3` keeps its original order. Both policies
+exclude `input-4` because the record lacks hemolysis data. An exclusion says
+which information is missing. It cannot establish the absent result.
 
 ## Replaying results
 
@@ -109,10 +146,12 @@ round combines the saved runs, applies a policy that requires both baseline
 and follow-up evidence, and records a proposed `redesign` action for
 `input-1`. All four occurrences stay in the assessment.
 
-Copy the whole directory to replay elsewhere. `replay` verifies both rounds,
-checks the saved follow-up's digest and reconstructs the assessment used in
-the second round using the saved method and execution records. Replay needs
-only the saved files and their expected digest. The proposed redesign stays in
+Copy the whole directory to replay elsewhere. `replay` verifies both rounds
+and checks the saved follow-up's digest. It uses
+{ref}`verify_assessment_composition <verify-a-saved-composition>` to check the
+second assessment byte for byte against the baseline and the recovered
+follow-up. Replay needs only the saved files and their expected digest.
+The proposed redesign stays in
 the request list for review. To adapt the example, replace the controlled
 methods, policies and requests with those for your study.
 
@@ -226,9 +265,19 @@ print(json.dumps(review, ensure_ascii=False, indent=2))
 ```
 
 The review identifies the run, output and provider behind each policy check.
-It lists the outcome and available value or unresolved reasons for each
-occurrence. The row indices point to the saved assessment rows. When a link
-was recorded during functional or pose reuse, `round_reuse` shows the source
+Use `review_round(*files, include_proposal_details=True)` for the original
+headers, sources, chemistry and context, including any redesign ancestry.
+Keep private proposal details within their authorized setting.
+
+Each check lists the outcome and available value or unresolved reasons for
+the occurrence. Compare the candidate's `sequence` with the check's
+`evaluated_sequence`. The row indices point to the saved assessment rows.
+For a version 2 profile, a provider can declare a `field_status` with
+its reason even when no row was received. An explicit abstention and an
+unexplained missing row can both be `unresolved`. Only the former carries
+the abstention. A reported zero or `False` remains a value.
+
+For recorded functional or pose reuse, `round_reuse` shows the source
 round, source occurrence and saved result digest. The four checked files
 remain the full record of the current round. The original receipt supplies
 the source evidence for any separate verification of that link.

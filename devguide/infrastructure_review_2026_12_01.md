@@ -174,6 +174,98 @@ zero model calls. The wheel, composed assessment and replay are in
 - Wheel SHA-256 `983031710c295df549d28b9b747f2fd050141f0644d0bb3acf4236858b8b2cd3`
 - Readback receipt SHA-256 `4ba4b729c710cc1647a8a55fe7c8980c99c23d687024603bb206f31e9177fef8`
 
+### Locating incompatible inputs and tracing saved runs
+
+**2026-12-27. Local source checks.** When two sources disagree,
+`compose_assessments` reports the source position, first differing token,
+field names and counts. The error omits record values and nested keys.
+The [composition example](../docs/content/user/common_assessments.md#combine-saved-assessment-runs)
+uses `include_composition_sources=True` independently of proposal details.
+Assessment and round reviews show direct sources only when the declared
+run groups cover the saved runs exactly in order. Checking the originals
+requires recomposing them. Default reviews and saved formats are unchanged.
+
+On the working tree based on [f2a0d16](https://git.uibcdf.org/MolI/peptidemt/commit/f2a0d160b8c7d7b42e03df7ce2535a23f46eab28),
+123 focused tests passed in two serial `python -m pytest --receptor=llm`
+runs under D49 in `MolI_dev@3.14` (Python 3.14.10). These covered
+[composition](../tests/test_assessment_composition.py), receiving, imports,
+diagnostics, reporting, [both round modes](../tests/test_design_round_api.py)
+and saved assessment and pose reuse. The guide example reproduced the
+combined file from invented inputs. Changing a source's details changed
+only that source's digest in the list. The checks used no models or GPU.
+
+| Local runtime file | SHA-256 |
+| --- | --- |
+| [assessments.py](../src/peptidemt/assessments.py) | `5049887b2adc4f4d145a8d4d1565c8010c1c64e24cbdc5825b5f2879659c11c4` |
+| [design_round.py](../src/peptidemt/design_round.py) | `6db79fb369750dfc18c3b4d00af8ca71abcaec1a70a610c0fe834368882df34d` |
+| [_diagnostics.py](../src/peptidemt/_diagnostics.py) | `333e964c9399d946b476c81072b25eaed5306947679940f2e454bdab5f1b2462` |
+| [catalog.py](../src/peptidemt/_private/smonitor/catalog.py) | `b66c38f8cba0429345afc65b8daec207581b613933db55973616683735359646` |
+
+### Verifying a composition against its original assessments
+
+**2026-12-27. Local source implementation.** The
+[two-round example](../examples/design_round_workflow.py) now calls
+[`verify_assessment_composition`](../docs/content/user/common_assessments.md#verify-a-saved-composition).
+The caller supplies the original pairs and expected snapshot ID independently.
+The function rebuilds the composition and compares the complete file bytes
+or the serialized assessment. Source digests cover unselected runs too.
+Verification checks agreement with the supplied direct originals. Their
+authenticity and any earlier compositions remain separate questions.
+
+On the working tree based on [f2a0d16](https://git.uibcdf.org/MolI/peptidemt/commit/f2a0d160b8c7d7b42e03df7ce2535a23f46eab28),
+136 focused tests passed in two serial `python -m pytest --receptor=llm`
+runs in `MolI_dev@3.14` under D49. The [composition controls](../tests/test_assessment_composition.py)
+cover changed data with intact references, forged references, run order
+and changed source content. A [fresh process](../tests/test_assessment_receiving.py)
+verified a composition with provider, support and network access blocked.
+
+The first example comparison stopped before execution because it used
+the December 1 example hash. Using the script from the base revision
+and the revised script with the current editable package produced ten
+byte-identical files and identical replay output, including after relocation.
+The new replay rejected a changed row and a trailing newline.
+
+The first Sphinx builds stopped on missing MyST. With hash-checked copies
+of cached documentation packages in scratch, strict HTML and 11 doctests
+passed. The download matched the example. PyData 0.24.0 was available
+locally, while the [clean fixture](../devtools/conda-envs/docs_env.yaml)
+specifies 0.22.x. The shared environment stayed unchanged. These were
+focused source checks with invented data and zero model calls.
+
+| Local file | SHA-256 |
+| --- | --- |
+| [assessments.py](../src/peptidemt/assessments.py) | `9586113b3f6922d37d3dfbe8c242cc64bbe8a680308b5b84ec115304c359bbd7` |
+| [__init__.py](../src/peptidemt/__init__.py) | `52f899c7b68859f2f8e568f4019f2de84603a8d596bcba6c53e2d94f456e38f1` |
+| [_diagnostics.py](../src/peptidemt/_diagnostics.py) | `dcca0ee753899feab93359df6cea4625c8dbb13d1cf5d3bf994a72a9a66e7f60` |
+| [catalog.py](../src/peptidemt/_private/smonitor/catalog.py) | `2bed633bd0abbf3299e8a09a1629089d9c692cc50f99863c4cbcf8262c53b4a0` |
+| [design_round_workflow.py](../examples/design_round_workflow.py) | `486901715c9a02a35a07ba5546d82cb0699729caf49ff83e171b509f74061ead` |
+
+### Reading the scope of a saved result
+
+**2026-12-27. Local reporting change.** The compact review preserved the
+output meaning but omitted the recorded relationship to a concept. For
+example, a classifier's original note about calibration remained in its
+profile. The [profile notes example](../docs/content/user/common_assessments.md#read-the-notes-behind-an-output)
+shows that note even in the absence of a measurement.
+
+`include_profile_notes=True` in `review_assessments` and `review_round`
+exposes selected text fields from the saved declarations. Policy rounds
+limit the notes to referenced runs and outputs. A missing profile stays
+explicit. Historical text, including an earlier qualification caveat,
+stays separate from current resource acceptance. The default summary,
+saved data and policy decisions retain their previous form.
+
+Under D49, 138 focused tests passed in `MolI_dev@3.14` on Python 3.14.10
+over [f2a0d16](https://git.uibcdf.org/MolI/peptidemt/commit/f2a0d160b8c7d7b42e03df7ce2535a23f46eab28).
+The [review controls](../tests/test_design_round_api.py) cover both round
+modes and omitted metadata. A [fresh reader](../tests/test_assessment_receiving.py)
+recovered the original wording with network and engine imports blocked.
+An invented record kept the same assessment and default summary digests
+before and after the change. The local [review module](../src/peptidemt/design_round.py)
+had SHA-256 `a2d05874650aa14eaf7b26fbc95a7ca92aa5d2181f46faad6537f251bcdc4c3a`.
+Strict HTML and 20 doctests passed with the same temporary documentation
+dependencies as the composition check above. No model or GPU ran.
+
 ## Verified round assessment and recovery
 
 **2026-12-01. The assessment path of the third milestone is implemented and
@@ -1079,6 +1171,266 @@ result and checks both fresh-process reopening and the exact policy-based
 files against the preceding revision. The focused suite exercises identical
 sequences at different occurrences, a changed assessment, empty requests
 and recovery through a controlled assessment adapter.
+
+### Reviewing saved evidence by occurrence
+
+**2026-12-28. Local implementation.** The [cookbook example](../docs/content/showcase/candidate_evidence.md)
+asks whether two statements about site A describe the same pose. The
+invented assessment has two entries with identical sequences, two poses
+on the second entry and an incomplete third input. Only one pose declares
+A. The observation mentioning A belongs to the other pose. The original
+availability field cannot answer the question on its own.
+
+`review_candidate_evidence` builds a detached view of an `AssessmentSet`
+using the existing profile notes, composition sources and occurrence
+order. Proposal details remain opt-in. Two optional inputs add context.
+
+- A detached `SequenceEvidence` belongs to the explicitly supplied input
+  token. The reader checks the sequence and links to matched records,
+  retains coverage and conflicts, and keeps each observation with all
+  its citations. A reference outside the source selection carries no
+  measurement. The reported specimen, assay, comparator and unit stay
+  with the observation. Matching a sequence establishes no chemical
+  equivalence. Omitting a lookup differs from a search with zero hits.
+- A `PoseObservation` identifies a current run and occurrence, the stored
+  binding digest, structure index, chemical state index and a source.
+  The view preserves the original token on reuse. It rejects ambiguous
+  or inconsistent links. Separate sources can disagree. A missing note
+  differs from a report that explicitly lists no regions. Partial,
+  unresolved and unevaluated reports each require a reason.
+
+The reader checks the supplied references in memory. It cannot authenticate
+external notes or reopen an archive. The assessment digest covers only
+the original assessment. Keep the lookup and note sources for replay.
+PeptideMT treats region labels as text. BindingMT retains responsibility
+for structural analysis. The reader computes no geometry, site overlap,
+consensus or selection. Existing assessment, round and selection formats
+and scientific criteria are unchanged.
+
+**Source identity.** Local files on the working tree based on
+[f2a0d16](https://git.uibcdf.org/MolI/peptidemt/commit/f2a0d160b8c7d7b42e03df7ce2535a23f46eab28)
+include these changes and preceding work.
+
+| File | SHA-256 |
+| --- | --- |
+| [Public imports](../src/peptidemt/__init__.py) | `a79f050ba1c5d022059bf381d35774da1b00f8e56853b8b377fbb294d820208d` |
+| [Snapshot links](../src/peptidemt/evidence.py) | `4e8e2018698bef0da8da704eeb10e2e750683c00495f0a3ad37bf3e165aaa2e2` |
+| [Saved pose references](../src/peptidemt/_pose_evidence.py) | `cfd27232be8231c33db9ee3349cb5ce391c81425d3bb6b070aef15dce4b90578` |
+| [Occurrence review](../src/peptidemt/evidence_review.py) | `9174ac31f8fc72171981ed2c943abb7e97a60d6393c6a6b1472d421cda9f07f2` |
+| [Python example](../examples/candidate_evidence.py) | `8d06e60628b0ac37a90fffa36eab3a0262562c6e2cabe7bdd961dcf2cce362d2` |
+| [Invented assessment](../examples/invented_evidence.json) | `0d77d39e3fd47a450d06a80569d26295dc97b7307f122cce11fdfcda42a7ca36` |
+
+**Source checks under D49.** Python 3.14.10 in `MolI_dev@3.14` imported
+the editable checkout. Serial jobs used CPUs 0 and 1, one numerical
+thread, a 768 MiB sampled aggregate RSS stop, an 8 GiB address space
+limit and reserves of 8 GiB available RAM and 2 GiB disk. Each job had
+72 seconds wall time, 55 CPU seconds per process and output limits of
+32 MiB per file and 96 MiB in total. No model loads, predictions, GPU,
+network access or new scientific evaluations were required.
+
+The initial missing-input fixture passed bare `None` to the sequence
+reader. The test now supplies `SequenceRecord(None)` under the existing
+input contract. All 174 cases in the final focused run passed, including
+[shared observations](../tests/test_peptide_evidence_multisource.py),
+[detached lookups](../tests/test_evidence.py), [pose reuse and stale links](../tests/test_round_docking.py)
+and [fresh-process examples](../tests/test_cookbook.py).
+
+```bash
+python -B -m pytest --receptor=llm \
+    tests/test_evidence.py tests/test_round_docking.py tests/test_cookbook.py \
+    tests/test_assessment_receiving.py tests/test_assessment_composition.py \
+    tests/test_design_round_api.py tests/test_import.py \
+    tests/test_w2_macrel.py::test_core_import_does_not_initialize_route_or_scientific_providers \
+    tests/test_reporting_protocol.py devtools/tests/test_pose_region_controls.py \
+    tests/test_peptide_evidence_multisource.py tests/test_peptide_evidence_refresh.py \
+    tests/test_dbaasp_evidence_intake.py
+```
+
+Ruff checks and formatting passed. All three Python snippets ran and the
+short example output matched the page exactly. The shared profile lacked
+`myst_parser` on the initial Sphinx attempts. Temporary copies of the
+missing extensions from the local Conda cache passed file digest checks.
+Strict HTML and doctest builds used Sphinx 9.2.0, MyST 5.1.0 and PyData
+Sphinx Theme 0.24.0. The HTML check followed 11 internal links including
+both byte-identical downloads. All 20 doctests passed. The
+[documentation environment](../devtools/conda-envs/docs_env.yaml) specifies
+PyData 0.22.x. These local checks leave that exact environment, the full
+manual Linux suite and installed-package qualification open.
+
+### Reviewing candidate identity and saved pose scope
+
+**2026-12-26. Local implementation and checks.** The
+[joint case](mdm2_cpp_pilot_feasibility_2026_12_26.md) exposed two
+occurrences with null sequences and identical input warnings. The
+[review controls](design_pilot_plan_2026_12_26.md#review-regressions)
+also exposed the loss of a field-level abstention and a missing site
+declaration in the compact policy summary.
+
+- [Candidate review](../docs/content/user/common_assessments.md#distinguish-candidates-with-the-same-or-missing-sequence)
+  accepts `include_proposal_details=True` before selection and after
+  reopening either kind of round. It carries the proposal's header, source,
+  chemistry and context, including recorded redesign ancestry. This is
+  opt-in because the source and context can contain private data. The raw
+  record stays in the assessment.
+- Input warnings identify the legacy Macrel scope. The summary shows each
+  run's request scope and failures separately. Policy review reads status
+  declarations by version 2 profile, run, token and bound output even
+  without a row. The row diagnostic and original outcome stay intact.
+- [Pose review](../docs/content/user/common_assessments.md#use-a-saved-pose-in-a-later-selection)
+  shows the requirement beside each occurrence. Every supplied binding
+  keeps its original token, declaration, scope, context diagnosis and pose
+  identifiers. A reused binding keeps the source token even when the
+  destination has a different index. Review uses detached data only.
+
+The changes affect summary dictionaries. Existing review printouts and
+their hashes belong to the original code. Assessment, selection, request
+and round formats, verification, scoring and scientific criteria remain
+unchanged. No dependency, provider, quantity or attribution boundary was
+added.
+
+**Source identification.** The local changes apply to
+[f2a0d16](https://git.uibcdf.org/MolI/peptidemt/commit/f2a0d160b8c7d7b42e03df7ce2535a23f46eab28).
+
+| Runtime file | SHA-256 |
+| --- | --- |
+| [design_round.py](../src/peptidemt/design_round.py) | `4d704cb161eebbac640195c18f86c70b64c6c4f43c643b71ce0bfa6fdd839dfa` |
+| [round_docking.py](../src/peptidemt/round_docking.py) | `8d4bfb3774b4643d0551010ee61436655486838005949e6137369c495289e637` |
+| [_pose_evidence.py](../src/peptidemt/_pose_evidence.py) | `458b0fb7eab62ac33483c7e354419c28e7eb09c53f78dc8e470df297784c73da` |
+
+**Verification.** Eight of the first 53 focused cases reproduced the
+missing review features on the base revision. All 53 passed after the
+change. The expanded run passed 231 tests, including swapped source
+contexts, a version 1 control, zero and false values, mixed pose batches
+and the [documentary pair](../devtools/tests/test_mdm2_cpp_pilot.py).
+
+```bash
+python -m pytest --receptor=llm \
+  tests/test_import.py tests/test_design_round_api.py \
+  tests/test_round_assessment.py tests/test_round_redesign.py \
+  tests/test_round_docking.py tests/test_selection_report.py \
+  tests/test_assessment_composition.py tests/test_assessment_methods.py \
+  tests/test_assessment_receiving.py tests/test_w1_core.py \
+  devtools/tests/test_design_round.py devtools/tests/test_design_selection.py \
+  devtools/tests/test_mdm2_cpp_pilot.py
+```
+
+Fresh processes generated four manual and policy fixtures with empty
+and nonempty choices plus the [mixed example](../examples/mixed_design_round.py)
+at threshold 0.7. All 34 files matched the Git base byte for byte.
+The scratch wheel included all 49 source files unchanged. A fresh
+interpreter imported it directly and reopened seven relocated baseline
+rounds, preserving the mixed selection of `input-1` and `input-2`. The
+wheel used the source export's fallback version. This checks packaging
+and replay only. Setuptools warned about the existing license table.
+
+**Saved BindingMT case.** The [December 2 receipt and review](#inspect-a-saved-round-for-continuation)
+and all eight input files matched their recorded SHA-256 values. The new
+review preserved every original field, type and value in both summaries.
+The two poses stayed in order 1, 0 on `input-2` with source `input-0`.
+Both summaries agreed on the original target declarations, binding and
+archive digests, context findings and ligand-only scope. The other two
+occurrences had no poses and stayed unresolved. The check blocked molecular
+archive reads, provider imports, subprocesses and network use.
+
+The [BindingMT reader](https://git.uibcdf.org/MolI/bindingmt/src/commit/4bcdfd642b80b3f917153f496e4558cd59d5c76b/bindingmt/h5bdm.py)
+still verifies the ligand. Its [whole-complex control](https://git.uibcdf.org/MolI/bindingmt/src/commit/4bcdfd642b80b3f917153f496e4558cd59d5c76b/devguide/validation/haddock3_saved_pose_receiving.md#rehearsal-of-the-peptidemt-evaluation)
+requires the native archive. The [separate readback](#checking-both-participants-in-the-saved-tutorial)
+below follows the same two bindings back to the original receptor frames.
+
+The shared `MolI_dev@3.14` profile supplied Python 3.14.10, pytest-receptor
+`1.2.3+6.g4687c72` and Sphinx 9.2.0. Missing documentation extensions
+were copied from the local Conda cache to scratch after checking their
+file hashes. The available PyData theme was 0.24.0. The clean
+[documentation fixture](../devtools/conda-envs/docs_env.yaml) specifies
+0.22.x. The first strict build identified an unresolved local redesign
+link. Using its MyST label fixed the link. Strict HTML, eleven doctests
+and all three download comparisons passed locally.
+
+Serial checks on CPUs 0/1 used one numerical thread, an 8 GiB host reserve,
+a sampled 512 MiB aggregate RSS stop and an 8 GiB address-space limit.
+Worker wall limits were 23 seconds for tests and replay and 44 seconds
+for documentation. No model, docking engine or GPU ran. The
+[complete Linux validation](pause_checkpoint_2026_12_05.md#validation-and-deferred-work)
+retains its separate site coordination requirement.
+
+### Checking both participants in the saved tutorial
+
+**2026-12-26. Local source check for [PeptideMT #8](https://git.uibcdf.org/MolI/peptidemt/issues/8)
+and [BindingMT #54](https://git.uibcdf.org/MolI/bindingmt/issues/54).** Both
+mouse MDM2–p53 poses in the [two-round review](#reviewing-candidate-identity-and-saved-pose-scope)
+match their original receptor and peptide coordinates. Exchanging only the
+receptors preserves both ligand checks and breaks the complex check.
+This answers the file correspondence question in [step 2](design_pilot_plan_2026_12_26.md#2-check-both-participants-and-the-requested-region).
+Neither pose declares a site. Regional placement remains unresolved.
+
+The [consumer test](../devtools/tests/test_haddock3_saved_complex.py)
+checks the eight round files against both December 2 receipts. It reopens
+each original binding with `verify_round_docking` and matches the entire
+binding and its file digest to the assessment behind `review_round`.
+The evidence belongs to `first/input-0` and follows its explicit link to
+`review/input-2`. Both other occurrences stay unresolved.
+
+| Saved order | Pose index | HADDOCK3 native ID | H5MSM frame | Local state |
+| --- | ---: | --- | ---: | ---: |
+| First | 1 | `run1/03_flexref/flexref_2.pdb` | 0 | 0 |
+| Second | 0 | `run1/03_flexref/flexref_1.pdb` | 1 | 0 |
+
+The [BindingMT verifier](https://git.uibcdf.org/MolI/bindingmt/src/commit/bc40121693131cc9904779cec7f6821bfdc0afcd/devguide/validation/data/haddock3_saved_poses/verify_peptide_evaluation.py)
+compares the original embedded PDBs with the MolSysMT carrier. All 849
+receptor and 144 peptide atom identities and positions match per pose.
+The maximum coordinate difference was zero for both roles in both frames.
+The two fit measurements reproduced the [owner receipt](https://git.uibcdf.org/MolI/bindingmt/src/commit/bc40121693131cc9904779cec7f6821bfdc0afcd/devguide/validation/data/haddock3_saved_poses/peptide_evaluation_2026-12-01.json)
+within its 0.000001 nm tolerance. The fit compares two tutorial outputs.
+It supplies no accuracy estimate against human 1YCR.
+
+Both native and carrier index lists match the [stage maps](https://git.uibcdf.org/MolI/bindingmt/src/commit/bc40121693131cc9904779cec7f6821bfdc0afcd/devguide/validation/data/haddock3_saved_poses/stage_lineage_2026-12-01.json.gz)
+in participant order. The [earlier preparation](https://git.uibcdf.org/MolI/bindingmt/src/commit/bc40121693131cc9904779cec7f6821bfdc0afcd/devguide/validation/haddock3_saved_pose_receiving.md#atom-correspondence-through-the-archived-stages)
+retains partial identity coverage. The receptor has 158 unmatched prepared
+hydrogens. The peptide has 117 unmatched submitted and 20 unmatched prepared
+hydrogens. State IDs refer to saved geometry. Chemical equivalence across
+preparation remains open.
+
+**Control.** The test confirms directly that the peptide coordinates stay
+fixed and the receptor coordinates exchange frames. The old bindings reject
+the changed archive digest. With the control's own digest,
+`bind_round_docking` reproduces both bindings apart from that digest.
+The owner verifier rejects the receptor coordinates on the first visited
+pose, `flexref_2.pdb`. The public `verified_ligand_pose` result keeps its
+original scope. This development check adds no general complex reader,
+selector or contact rule.
+
+**Reproduction.** Use the editable sources above with
+[BindingMT bc40121](https://git.uibcdf.org/MolI/bindingmt/src/commit/bc40121693131cc9904779cec7f6821bfdc0afcd/bindingmt/h5bdm.py),
+[MolSysMT 942c848](https://git.uibcdf.org/MolI/molsysmt/src/commit/942c8483cfcd63ad5dc864c6caf76323359f27c1/molsysmt/__init__.py)
+and Gemmi 0.7.5. Set `PEPTIDEMT_TUTORIAL_ROUNDS` to PeptideMT's
+[shared data root](README.md#shared-development-data) and
+`PEPTIDEMT_TUTORIAL_ARCHIVES` to BindingMT's [shared data root](https://git.uibcdf.org/MolI/bindingmt/src/commit/bc40121693131cc9904779cec7f6821bfdc0afcd/devguide/shared_development_data.md#data-locations).
+The test reads `round-review-2026-12-02`, `joint-round-review-2026-12-02`
+and the `validation-data-2026-12-04` manifest. It checks the pinned bytes
+before using scratch copies. With both variables unset it skips. Supplying
+only one fails. Both paths were checked with provider imports and archive
+access blocked. Keep temporary files and diagnostics private.
+
+```bash
+python -m pytest --receptor=llm devtools/tests/test_haddock3_saved_complex.py
+```
+
+| Input | SHA-256 |
+| --- | --- |
+| Original H5BDM | `42357ca1c57157b4472f3238c64a16697d8e25b9408c1675a9bf1ba701bd175c` |
+| Crossed H5BDM | `5f088ab1deb285b5695ac53f6b95a642e7d29320b09142cfc06a641f138e336b` |
+| Shared `native_pose_evidence` with both atom maps | `a63edf4d6e1ac65958f5e861e38f0c0408b48c2dd444b9c3efc650c37942b1d0` |
+| Final local test | `972259bf9073d10c9e3b460bbcd1b877dd5cdeca7846386e9b2831b17f574114` |
+
+The initial correspondence test passed. The extended check against the
+compressed stage maps passed with one test and zero skips. Both runs used
+[process supervision](../src/peptidemt/_hydramp_process.py) under D49 in
+`MolI_dev@3.14` with Python 3.14.10, offline. Each ran on
+CPUs 0/1 with one numerical thread, 90 s wall and 65 s CPU limits, an
+8 GiB host reserve, 8 GiB address-space limit, 2 GiB sampled aggregate RSS
+stop and 48 MiB output limit. The final run took 5.27 s and peaked at
+229,855,232 sampled bytes. No new docking, learned predictions, GPU use,
+contact calculation or change to the historical inputs occurred.
 
 ### Ixtlilton validation of the mixed round
 

@@ -11,6 +11,12 @@ records. Of these, 45 map to historical resource discussions and 78 were
 prepared in the sealed plan. Five former navigation threads are represented
 by these indexes. The literature index retains the historical reading leads.
 
+The [review of fifteen methods](literature/peptide_model_review_2026_12_28.md) adds
+[CAMP](tools/camp.md) for a specified peptide and protein and
+[Peptriever](tools/peptriever.md) for possible partners of a given peptide.
+It links each method to the evidence and the corresponding
+[ModelMT decision](literature/peptide_model_review_2026_12_28.md#what-has-modelmt-received).
+
 Each card describes a source and its evidence boundary. The `Labels:` line
 supports lookup by family and role. Formal use and qualification decisions
 belong to their linked work orders and evidence. Run these searches from the
@@ -62,22 +68,36 @@ Family view for `amp`. Historical navigation [GitHub Discussions #10](https://gi
 
 Family view for `cpp`. Historical navigation [GitHub Discussions #11](https://github.com/uibcdf/peptidemt/discussions/11).
 
+The [December 27 classifier comparison](literature/cpp_classifier_comparison_2026_12_27.md)
+covers 18 further classifiers alongside the three experimental resources.
+It distinguishes chemical representations, shared data and assay endpoints.
+Nine new tool cards and the POSEIDON data card extend the historical inventory.
+
 ### Tools
 
+- [BChemRF-CPPred](tools/bchemrf-cppred.md)
+- [Bi-TEAM](tools/bi-team.md)
 - [CellPPD](tools/cellppd.md)
 - [CellPPD-Mod](tools/cellppdmod.md)
+- [ConvBoost-CPP](tools/convboost-cpp.md)
 - [CPP2Vec](tools/cpp2vec.md)
 - [CPP_Design](tools/cppdesign.md)
 - [CPPpred-En](tools/cpppred.md)
+- [DeepCPP (Guan et al.)](tools/deepcpp-guan.md)
+- [DeepCPP (Njimbouom et al.)](tools/deepcpp-njimbouom.md)
 - [ELP–EEP discovery](tools/elp-eep.md)
+- [FusPB-ESM2](tools/fuspb-esm2.md)
 - [GraphCPP](tools/graphcpp.md)
 - [LightCPPgen](tools/lightcpp.md)
 - [LLM-CPP-prediction](tools/llm-cpp.md)
 - [MLCPP 2.0](tools/mlcpp.md)
+- [PepOSX-AI: CPP](tools/peposx-ai-cpp.md)
 - [PerseuCPP](tools/perseu.md)
 - [pLM4CPPs](tools/plm4cpp.md)
 - [PractiCPP](tools/practicpp.md)
+- [SSEL-CPP](tools/ssel-cpp.md)
 - [StackCPPred](tools/stackcppred.md)
+- [TriplEP-CPP](tools/triplep-cpp.md)
 
 ### Data and benchmarks
 
@@ -99,6 +119,7 @@ Family view for `cpp`. Historical navigation [GitHub Discussions #11](https://gi
 - [MLCPP2.0 layer-specific training and evaluation data](datasets/mlcpp-data.md)
 - [PeptiVerse / PepLand task data](datasets/peptiverse.md)
 - [PerseuCPP published training and validation collections](datasets/perseu-data.md)
+- [POSEIDON uptake data and associated predictor](datasets/poseidon.md)
 - [Ramaker et al. HeLa FAM-conjugate uptake data](datasets/ramaker.md)
 - [Sanders 2011b experimental-negative compilation](datasets/sanders.md)
 - [Stalmans et al. CP-response compilation and negative lineage](datasets/stalmans-cp-response.md)

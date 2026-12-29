@@ -1,5 +1,15 @@
 # Target-directed design demonstrator: active preparation
 
+**Proposed connection to CPP design, 2026-12-26.** The
+[target and CPP pilot](design_pilot_plan_2026_12_26.md) would use the saved
+structural work to test how PeptideMT distinguishes a declared site, a
+mapped placement and evidence of competition. The [first joint review](mdm2_cpp_pilot_feasibility_2026_12_26.md)
+compares two published compounds and separates cellular interference
+from direct evidence of access and placement. The [CPP comparison proposal](design_pilot_plan_2026_12_26.md#can-cpp-predictions-narrow-a-search-for-binders)
+asks whether CPP predictions change a fixed selection and whether they
+improve a search. The existing D52 preparation and its accepted K/N inputs
+retain their original scope.
+
 **BindingMT consumer handoff, 2026-11-25.** The [case disposition](d52_bindingmt_consumer_case_disposition_2026_11_24.md)
 records the inputs, evidence and remaining export boundaries for the supplied
 and independently absent Site cases and Interface P1/P2/P3. P2 and P3
@@ -230,6 +240,13 @@ HADDOCK3, evaluation of the receptor–peptide fit, complete 1YCR chemistry
 and effective K/N provider inputs retain their separate gates.
 [Infrastructure check](infrastructure_review_2026_12_01.md#saved-target-evidence-alongside-functional-results) ·
 [BindingMT #54](https://git.uibcdf.org/MolI/bindingmt/issues/54).
+
+**Consumer follow-up, 2026-12-26.** The [saved complex check](infrastructure_review_2026_12_01.md#checking-both-participants-in-the-saved-tutorial)
+recovered both tutorial geometries through their round bindings. A control
+with exchanged receptors passed both ligand checks and failed the native
+coordinate comparison. This closes the local file correspondence check
+for these two mouse poses. Their fit to one another provides no evidence
+of recognition of the human C15 region. See the [regional evidence proposal](design_pilot_plan_2026_12_26.md#regional-evidence-for-review).
 
 ## Objective and scientific boundary
 

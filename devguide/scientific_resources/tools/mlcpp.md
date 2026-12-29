@@ -28,6 +28,7 @@ service.
 
 ## Sources
 
+- [CPP classifier comparison, 2026-12-27](../literature/cpp_classifier_comparison_2026_12_27.md)
 - [Official server](https://balalab-skku.org/mlcpp2/)
 - [Output help](https://balalab-skku.org/mlcpp2/help/)
 - [Dataset page](https://balalab-skku.org/mlcpp2/download/)

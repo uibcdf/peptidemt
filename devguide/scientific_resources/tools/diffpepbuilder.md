@@ -1,7 +1,7 @@
 # DiffPepBuilder
 
 [Section index](README.md) · [Catalogue](../README.md) ·
-[Historical provenance](../provenance.md).
+[Historical provenance](../provenance.md) · [Peptide model review](../literature/peptide_model_review_2026_12_28.md).
 
 - ID: `diffpepbuilder`
 - Labels: `role:generation`
@@ -30,6 +30,7 @@ DiffPepDock is a separate given-sequence operation.
 
 ## Sources
 
+- [Wang et al. (2024), journal article](https://doi.org/10.1021/acs.jcim.4c00975)
 - [Official source](https://github.com/YuzheWangPKU/DiffPepBuilder/tree/c19eb4f0cd2419d3bcc116184c0868243b6c4169)
 - [Primary preprint version](https://arxiv.org/abs/2405.00128v2)
 - [Generator checkpoint metadata](https://zenodo.org/records/12794439)

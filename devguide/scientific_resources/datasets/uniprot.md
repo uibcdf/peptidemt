@@ -39,6 +39,7 @@ separate from a code licence.
 - Referenced by [AlphaFold 3](../tools/af3.md)
 - Referenced by [AlphaFold2 / Multimer](../tools/af2.md)
 - Referenced by [Boltz-1 / Boltz-2](../tools/boltz.md)
+- [CAMP](../tools/camp.md) cites UniProt for protein sequence records.
 - Referenced by [Chai-1](../tools/chai1.md)
 - Referenced by [ColabFold](../tools/colabfold.md)
 - Referenced by [EvoBind2](../tools/evobind2.md)

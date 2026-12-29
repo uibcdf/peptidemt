@@ -2,19 +2,20 @@
 # Evaluators and functional evidence
 
 An evaluator contributes method-specific evidence about a supplied peptide view.
-PeptideMT preserves that view, the resource's identity and original outputs,
-then applies an explicitly selected computational policy.
+PeptideMT preserves that view, the resource's identity and original outputs.
+You can inspect the evidence before making a decision.
 
-Macrel is the first accepted optional resource. It predicts native AMP and
-hemolysis labels/scores for compatible sequence views. Hemolysis is an additional
-adverse-effect prediction; it does not define every bioactive family. Other
-resources may later assess other families or complement the same family.
-Scores from different resources are not automatically calibrated,
-interchangeable, independent or suitable for averaging.
+| Resource | What a saved result describes | Where to start |
+| --- | --- | --- |
+| Macrel | Native antimicrobial peptide and hemolysis labels and scores for compatible sequence views | [Replay the bundled assessment](../../showcase/macrel_replay.md) and read the [qualification record](macrel_qualification.md). |
+| LightCPPgen | A cell-penetrating peptide (CPP) class score for the recorded sequence view | [Read the invented CSV example](../common_assessments.md) and inspect missing output fields. |
+| PerseuCPP | A CPP class score and a separate conditional efficiency result | [Trace duplicate occurrences](../perseucpp_receiving.md) and see when the extra result is absent. |
+| CPP2Vec | A class-1 score from the May 2025 resource | [Check the score interpretation](../assessment_execution.md) and the [BaggingCPP follow-up](../../showcase/case_studies.md). |
 
-This catalog documents implemented resources only. A new evaluator needs its own
-scientific role, representation/domain limits, original outputs, provenance and
-qualification evidence. No universal evaluator/plugin API is introduced here.
+Each resource has its own supported inputs and experimental use limits.
+Class scores alone establish neither measured uptake nor comparability
+across methods. The [benchmark tutorial](../../showcase/benchmark_report.md)
+uses invented data to show why the set of observations matters.
 
 ```{toctree}
 :maxdepth: 1

@@ -45,6 +45,7 @@ classification, uptake and cargo-specific delivery have distinct endpoints.
 
 ## Sources
 
+- [CPP classifier comparison, 2026-12-27](../literature/cpp_classifier_comparison_2026_12_27.md)
 - [Primary implementation/documentation](https://github.com/SSvolou/CPP2Vec/tree/49c8f058ca6d8b95b1fc005ad7d38fda281ed3df)
 - [Original task/data Methods](https://doi.org/10.1371/journal.pcbi.1014118)
 - [Classification readiness review](../../cpp2vec_readiness_2026_11_26.md)

@@ -26,8 +26,17 @@ Conditional classifier candidate: native scaling/batch composition,
 pooling/padding, exact embedding/CNN identity and artifacts/terms remain open.
 Existing issues #1/#2 are not silently repaired.
 
+## Further literature · 2026-12-27
+
+The published dataset excludes modified residues. Its 1,399 positives
+and 4,080 negatives match the class counts reported in the CPP section
+of [Bi-TEAM](bi-team.md). The studies describe negative provenance
+differently. Their degree of record overlap remains open.
+
 ## Sources
 
+- [Kumar, Du and Li (2025), final article](https://doi.org/10.1021/acs.jcim.4c01338)
+- [CPP classifier comparison, 2026-12-27](../literature/cpp_classifier_comparison_2026_12_27.md)
 - [Frozen source](https://github.com/drkumarnandan/pLM4CPPs/tree/2d648806c241f1dc64d9e4ff9d9f4baeb28a5d1f)
 - [Author-hosted primary paper](https://www.grains.k-state.edu/research/ccl/files/publication_pdf/2025_JCIM_Nandan_PLM%20CPPs.pdf)
 - [Local/web discrepancy #1](https://github.com/drkumarnandan/pLM4CPPs/issues/1)

@@ -35,9 +35,11 @@ newly qualified.
 
 ## Related resources
 
+- [CAMP](../tools/camp.md) reports residue annotations from this collection.
 - Referenced by [PepFlow (Li et al., ICML 2024)](../tools/pepflow.md)
 - Referenced by [PepGLAD](../tools/pepglad.md)
 - Referenced by [PepMLM](../tools/pepmlm.md)
+- [Peptriever](../tools/peptriever.md) cites this collection as a source of training pairs.
 
 ## Historical provenance
 

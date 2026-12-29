@@ -29,6 +29,8 @@ scores are not independent validation.
 
 ## Sources
 
+- [Jang et al. (2025), CPP924 and MLCPP 2.0 comparisons](https://doi.org/10.1016/j.compbiomed.2025.110590)
+- [CPP classifier comparison, 2026-12-27](../literature/cpp_classifier_comparison_2026_12_27.md)
 - [Frozen source](https://github.com/YE-MJ/CPPpred-En/tree/339eed196edd2e62a97c8bc0b1f0458f86e5f34d)
 - [Maintained PeptideMT review](../../tools_catalog.md)
 

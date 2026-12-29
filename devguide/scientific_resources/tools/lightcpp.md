@@ -30,6 +30,7 @@ search workflow remains a separate candidate.
 
 ## Sources
 
+- [CPP classifier comparison, 2026-12-27](../literature/cpp_classifier_comparison_2026_12_27.md)
 - [Frozen source](https://github.com/gabribg88/LightCPPgen/tree/4834b0744bb70126e165968bfd110d252eead66a)
 - [Published study](https://www.sciencedirect.com/science/article/pii/S0924857925001669)
 - [Existing model-access issue](https://github.com/gabribg88/LightCPPgen/issues/1)

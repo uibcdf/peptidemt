@@ -7,6 +7,11 @@ read-only view open for your queries. For a reproducible notebook or workflow,
 retain that identity with the query, source selection and PeptideMT version.
 Obtain the snapshot separately through your project's data custody.
 
+If the paper gives a compound name and the chemical identity is unresolved,
+see {ref}`mdm2-p53-reading`. That offline example reads a fixed sheet of
+figure citations and preserves the distinction between labelled specimens
+and the original parents.
+
 ## Search an exact sequence
 
 ```python
@@ -43,6 +48,14 @@ matched catalogue record has a reviewed link to an observation outside the
 source selection, `result.observation_references` holds its provenance. A
 source label is available through `hit.annotations` along with its recorded
 context. A zero-hit search reports zero indexed matches within its scope.
+
+## Read reported observations alongside a saved assessment
+
+Pass a detached result to {func}`peptidemt.review_candidate_evidence` by
+occurrence token. The {ref}`invented example <candidate-evidence>` shows
+how the source specimen, conditions and conflicts stay separate from
+the proposal and model outputs. A lookup can be read after the snapshot
+closes. Two occurrences with the same sequence keep separate records.
 
 ## Retrieve a native source record
 

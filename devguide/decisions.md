@@ -384,6 +384,30 @@ formulation for discussion**, not as an immutable scientific or API contract.
 Initial MIT licensing and English documentation follow existing suite conventions;
 they are repository setup choices, not scientific decisions.
 
+### Current development priority
+
+**Investigator direction, recorded 2026-12-28.** PeptideMT's current
+scientific priority is AI-assisted peptide binder design for a supplied
+protein target with an additional functional requirement. Cell penetration
+is the motivating example. The investigator may also have a particular
+region or interaction in mind.
+
+The [scientific questions](design_pilot_plan_2026_12_26.md#two-distinct-questions)
+concern both the proposals a method makes and the interpretation of
+proposals already available. Evidence about one question does not settle
+the other. Benchmarking, infrastructure and tutorials support this priority.
+
+The [specific pilot](#pending-proposals), choice of method, scientific
+criteria and any new execution remain open.
+
+**Investigator request, 2026-12-28.** PeptideMT will keep a [review of
+fifteen methods](scientific_resources/literature/peptide_model_review_2026_12_28.md). The investigators
+asked [ModelMT](https://git.uibcdf.org/MolI/modelmt/issues/12) to manage their
+common records. Provider decisions remain with ModelMT. PeptideMT records
+the [open questions about evidence](design_pilot_plan_2026_12_26.md#questions-about-the-evidence)
+and tracks [reverse target search](https://git.uibcdf.org/MolI/peptidemt/issues/23)
+separately. This request adopts no model, scoring rule or redesign policy.
+
 ## Accepted conceptual architecture
 
 Earlier rows' statements that P04 remained open describe their approval stage.
@@ -455,6 +479,11 @@ D32 closes that conceptual question without retroactively changing those decisio
 | D72 | Accept C1 as a bounded three-core CPP-classification case, with model-assigned percentage display and explicit calibration/chemistry limits. | Investigator accepts the C1 proposal and clarifies sequence CPP-class probability rather than quantitative physicochemical prediction, 2026-11-15. Two original LightCPP rows reused; one new LightCPP Tat and three Perseu CPP/three conditional efficiency rows complete with three artifact-file loads and seven spent sequence-stage evaluations. New matching LightCPP route received model-free without engine installation or old-prefix changes; D70 Perseu worker unchanged. Exact fresh engine-free saved replay and original provenance/attribution retained. Model-free output-alias/admission/replay diagnostics preserved with diagnosed corrections, zero scientific retry. Both providers give high CPP scores with differing descriptive orders; no calibration, independent benchmark, quantitative uptake/full chemistry, threshold/selector/consensus/winner or new resource acceptance. Optional Arg-fraction heuristic omitted. No new open allowance, GPU/training/publication/commit/push/release/contact. |
 | D73 | Accept the exact May 2025 CPP2Vec resource for local exploratory sequence CPP scores and commission the finite eight-view BaggingCPP extension. | The investigator explicitly approves both decisions on 2026-11-27. [Acceptance and results](cpp2vec_experimental_acceptance_2026_11_27.md). Preserve the original helper, Word2Vec and `C=1.0` SVC, the exact received CPU worker and the native class-1 continuous score. The approved two loads, one probability batch and eight rows complete with the scikit-learn warning preserved. Exact replay of CPP2Vec and the two saved comparators adds zero calls. Independent validation, calibration, thresholds and the later CPP2Vec variants retain separate scopes. The case allowance is closed. |
 | D74 | Approve the first P4 retrospective affinity-ordering comparison and proceed with data-only verification. | On 2026-11-29 the investigator approves the 12 full-length PMI–MDM2 evidence records in Li et al. Table 1, the reported SPR competition Kd and descriptive Kendall τ-b. Retain the A4 repeat as an alias, use exact central-value ties and withhold the full-panel statistic when any score is unavailable. [Approved comparison and artificial qualification](mdm2_pmi_retrospective_question_2026_11_12.md#d74-approval-and-data-only-qualification). Method selection, chemical admission and real scoring remain separate decisions. |
+| D75 | Start with a descriptive fixed-panel benchmark using coverage and paired ROC-AUC. | On 2026-12-27 the investigator directs proceeding with this recommendation. The [development comparison](benchmark_statistics_2026_12_27.md#run-the-fixed-panel-comparison) uses invented records and existing assessment checks. The contrast concerns shared labelled observations. No scientific panel, provider execution, calibration, independent validation, confidence interval or selection policy follows. |
+| D76 | Audit the archived Sanders panel and extend descriptive benchmarking to several methods on invented data. | On 2026-12-27 the investigator agrees to both priorities. The [Sanders audit](benchmark_reference_panel_2026_12_27.md#retrospective-audit-of-sanders) checks the existing record. The [development example](benchmark_statistics_2026_12_27.md#compare-several-methods) applies D75 per pair. The investigators intend to work with several well-supported predictors and [develop their own in future](benchmarking_2026_12_27.md#future-predictors-developed-by-the-team). No general ranking, model development, training, new predictions, scientific acceptance or change to prior allowances follows. |
+| D77 | Continue the benchmark with reproducible reports and accounting for recorded execution costs. | On 2026-12-27 the investigator directs proceeding with this step. The [development tools](benchmarking_2026_12_27.md#reproduce-a-comparison-and-inspect-costs) check saved reports and separate observed costs, missing measurements, failures and reuse on invented data. The D75 and D76 comparisons and prior allowances stand. Actual resource measurements for scientific methods, provider execution, training and selection rules remain separate work. |
+| D78 | Audit the recorded computational costs of Chu U2OS, BaggingCPP and Sanders. | On 2026-12-27 the investigator directs proceeding with the retrospective documentary audit. The [cost report](benchmark_cost_audit_2026_12_27.md) reconciles eight original operations and four closed receipts, keeping the BaggingCPP follow-up separate. This covers historical accounting only. No new calls, method ranking, independent validation or change to scientific contracts follows. |
+| D79 | Combine the benchmark plan, review of independence, coverage, results, costs and limitations in one report. | On 2026-12-27 the investigator directs continuing with the [unified report](benchmark_report_2026_12_27.md). The development tool checks the full planned review on replay, preserves the original descriptive comparisons and keeps D78 in a separate optional appendix. This leaves scientific admission, provider execution, selection and the public API open. |
 
 On 2026-11-05, following the D49 paired-codec checkpoint, the investigator
 directs continuing the unchanged fixed historical comparison. A separate
@@ -569,6 +598,74 @@ individual targets, chemistry envelopes and plans are not approved architecture;
 the semantic responsibilities adopted through P07 are recorded under D15–D16.
 
 ## Pending proposals
+
+**Modified peptide representation, 2026-12-28.** The investigator prefers
+to explore this next. The [terminal chemistry example](modified_peptides.md)
+applies D15–D16 to partial source records. The proposed comparison, first
+supported chemical forms and implementation remain open under
+[Q3](open_questions.md#q3-candidate-chemistry-and-representation).
+
+**Target and CPP pilot, 2026-12-26.** The [development priority](#current-development-priority)
+is confirmed. The specific pilot remains a proposal. Region-specific
+inhibition of an interaction is one intended use.
+The [revised plan](design_pilot_plan_2026_12_26.md) moves C1 penetratin
+from the proposed first pilot to a separate attribution check because it
+cannot establish binding to a requested region. The [December handoff](pause_checkpoint_2026_12_05.md#first-work-after-the-pause)
+left case selection open. The [first joint feasibility review](mdm2_cpp_pilot_feasibility_2026_12_26.md)
+applies the proposal to ATSP-7041 and ATSP-7342. It keeps the strict
+shortlist empty and assigns ATSP-7041 to document review only. These are
+illustrative manual decisions on published evidence.
+The [policy control](design_pilot_plan_2026_12_26.md#3-make-two-decisions-on-the-same-evidence)
+shows how one assessment can support separate decisions for shortlisting
+and requesting evidence. Testing selection on a fixed pool first would
+separate its contribution from that of a future generator. The investigator
+also asks whether CPP predictors could narrow the search for binders.
+The [comparison proposal](design_pilot_plan_2026_12_26.md#can-cpp-predictions-narrow-a-search-for-binders)
+records disagreement in two existing panels and a synthetic counterexample
+to inferring search quality from the guiding scores. The [coverage review](cpp_binder_coverage_2026_12_26.md)
+found a matched affinity and exposure readout on the labelled reference
+MP-081, outside the four scored CPP panels. The real pilot,
+criteria and use of CPP evidence in selection or generation remain open.
+D52, D72 and all existing execution records retain their scope.
+
+**Reference comparison, 2026-12-27.** The [data review](cpp_reference_coverage_2026_12_27.md)
+found no exact link from the Li MDM2 displays to the reviewed CPP panels
+or indexed CPP records. Published training and evaluation collections
+overlap across methods. Their overlap does not resolve the fit history
+of an individual model. The [supplement review](cpp_mdm2_supplement_2026_12_27.md)
+found 206 peptide IDs with paired measurements. That count establishes
+neither chemical correspondence to classifier inputs nor classifier
+performance. The question of how CPP evidence should affect selection
+remains open.
+
+**CPP classifier coverage, 2026-12-27.** The investigators request inclusion
+of graph-based, language-model and modified-peptide classifiers in the
+portfolio review. The [literature comparison](scientific_resources/literature/cpp_classifier_comparison_2026_12_27.md)
+covers 18 additional records. The [order of study](design_pilot_plan_2026_12_26.md#which-other-classifiers-belong-in-the-review)
+is a proposal. Technical integration, scientific acceptance and any use of
+combined scores remain open. D60, D71 and D73 retain their original scope.
+
+**Benchmarking beyond the first descriptive comparison, 2026-12-27.**
+The investigators want PeptideMT to support reproducible algorithm
+comparisons alongside design. D75 resolves the initial metric question.
+D76 extends the development examples to several methods and commissions
+a separate retrospective audit. D77 adds [report verification and cost
+accounting](benchmarking_2026_12_27.md#reproduce-a-comparison-and-inspect-costs).
+D78 checks the [historical supervisor records](benchmark_cost_audit_2026_12_27.md)
+and preserves the original ledgers and totals. D79 presents the
+[review and comparison together](benchmark_report_2026_12_27.md)
+with a verifiable plan and a readable summary.
+The [study record prototype](benchmarking_2026_12_27.md#check-the-study-before-and-after-results)
+and [paired replay](benchmark_statistics_2026_12_27.md#plan-and-replay)
+exercise the workflow on invented records. A [new scientific panel](benchmark_reference_panel_2026_12_27.md#decision-for-the-investigators)
+still requires its own decision. The
+[documentation prototype](benchmark_reference_panel_2026_12_27.md#check-the-documentation-for-an-independent-benchmark)
+distinguishes an independent study proposal from a descriptive comparison.
+It can identify contradictions and gaps,
+[check for cited records](benchmark_reference_panel_2026_12_27.md#check-the-cited-records)
+and reproduce the report. The scientific population,
+endpoint, criteria for accepting independence, inference and any public
+comparison interface remain open.
 
 | ID | Proposal | Decision still needed |
 | --- | --- | --- |

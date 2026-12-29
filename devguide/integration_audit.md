@@ -63,6 +63,11 @@ retained. Pin provisional boundaries. A classifier score is not measured affinit
 
 ### MolSysMT
 
+**Later source check, 2026-12-28.** The [terminal chemistry comparison](modified_peptides.md#molsysmt-support-by-revision)
+documents the addition of ACE, NHE and NME to the peptide template and
+the different revision pinned in PeptideMT CI. The observations below
+refer to the original October snapshot.
+
 Implemented molecular operations include get/select/convert/extract and adapters.
 [Public exports/loading](https://github.com/uibcdf/molsysmt/blob/e395e52646dab2ecb480d3d67aa7254be99b8524/molsysmt/__init__.py).
 

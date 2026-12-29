@@ -4,6 +4,11 @@ Status: **published-evidence-anchored design and verification case; proposed fut
 
 Navigation: [index](README.md) · [five worked cases](design_examples.md) · [scientific trajectory](scientific_trajectory.md) · [families](functional_families.md) · [capabilities](capabilities_and_composition.md) · [horizons](future_horizons.md) · [roadmap](roadmap.md).
 
+**Focused review, 2026-12-26.** The [MDM2 and CPP brief](mdm2_cpp_pilot_feasibility_2026_12_26.md)
+uses ATSP-7041 and its published control ATSP-7342 to check which evidence
+can be attributed to each compound. It leaves the dual-target and
+anticancer objectives below open.
+
 ## 1. Why this case, and what the literature actually establishes
 
 **Design question:** Can we use computational peptide design to propose an intracellularly active peptide that antagonizes the **MDM2/MDMX–p53 interactions** in a **TP53-wild-type** cancer context, while separately reasoning about **cellular entry**, **target engagement** and **anticancer phenotype**?

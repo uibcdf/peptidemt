@@ -1,0 +1,43 @@
+{
+  "scope": "Retrospective reading of selected figures for the human MDM2-p53 question. Cross-study links are by reported name only.",
+  "sources": {
+    "Chang": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3767549/",
+    "Li": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4269221/",
+    "Wachter": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5386833/"
+  },
+  "candidates": [
+    {
+      "name": "ATSP-7041",
+      "role": "published reference",
+      "chemistry": "Reported stapled peptide, parent as named in Chang Fig. 1A",
+      "observations": [
+        {"source": "Chang", "panel": "1A", "endpoint": "MDM2 competition Ki", "reported": "0.9 nM"},
+        {"source": "Chang", "panel": "1B", "endpoint": "MDM2 Biacore KD", "reported": "0.91 nM"},
+        {"source": "Li", "panel": "4B", "endpoint": "preformed p53-Mdm2 ReBiL", "reported": "delayed inhibition"},
+        {"source": "Wachter", "panel": "2d", "endpoint": "SAOS-2 p53-HDM2 ReBiL", "reported": "disruption observed"},
+        {"source": "Wachter", "panel": "2f", "endpoint": "SAOS-2 BRCA1-BARD1 ReBiL", "reported": "no disruption observed"}
+      ]
+    },
+    {
+      "name": "ATSP-7342",
+      "role": "matched cellular assay control",
+      "chemistry": "Reported stapled peptide, control as named in Chang Fig. 1A",
+      "observations": [
+        {"source": "Chang", "panel": "1A", "endpoint": "MDM2 competition Ki", "reported": "536 nM"},
+        {"source": "Wachter", "panel": "2g", "endpoint": "SAOS-2 p53-HDM2 ReBiL", "reported": "no disruption observed"},
+        {"source": "Wachter", "panel": "2i", "endpoint": "SAOS-2 BRCA1-BARD1 ReBiL", "reported": "no disruption observed"}
+      ]
+    }
+  ],
+  "separate_specimens": [
+    {"name": "FAM-ATSP-7041", "source": "Chang", "panel": "3A", "context": "HCT-116", "reported": "intracellular fluorescence"},
+    {"name": "FAM-mt-7041", "source": "Chang", "panel": "3A", "context": "HCT-116", "reported": "intracellular fluorescence", "related_control": "ATSP-7342"},
+    {"name": "FITC-ATSP-7041", "source": "Wachter", "panel": "3d-e", "context": "SJSA-1 and SJSA-X", "reported": "nuclear accumulation of fluorescence"},
+    {"name": "FITC-ATSP-7342", "source": "Wachter", "panel": "3d-e", "context": "SJSA-1 and SJSA-X", "reported": "no nuclear accumulation observed"}
+  ],
+  "structures": [
+    {"entry": "1YCR", "version": "1.5", "receptor": "human MDM2", "ligand": "p53 fragment"},
+    {"entry": "4N5T", "version": "2.1", "receptor": "modified zebrafish Mdm4", "ligand": "ATSP-7041"},
+    {"entry": "3V3B", "version": "2.1", "receptor": "human MDM2", "ligand": "SAH-p53-8"}
+  ]
+}

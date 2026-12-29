@@ -1,7 +1,7 @@
 # AlphaFold 3
 
 [Section index](README.md) · [Catalogue](../README.md) ·
-[Historical provenance](../provenance.md).
+[Historical provenance](../provenance.md) · [Peptide model review](../literature/peptide_model_review_2026_12_28.md).
 
 - ID: `af3`
 - Labels: `role:prediction`
@@ -28,6 +28,7 @@ Confidence is not affinity.
 
 ## Sources
 
+- [Abramson et al. (2024), AlphaFold 3](https://doi.org/10.1038/s41586-024-07487-w)
 - [Primary implementation/documentation](https://github.com/google-deepmind/alphafold3/tree/54a34137824b74525f5d4baed916109814044562)
 - [Maintained PeptideMT review](../../complex_prediction_infrastructure_review_2026_11_10.md)
 

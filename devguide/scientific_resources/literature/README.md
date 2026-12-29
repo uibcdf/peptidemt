@@ -3,6 +3,23 @@
 [Catalogue](../README.md) · [Reading note instructions](AGENTS.md) ·
 [Historical identity map](../provenance.md).
 
+## What can a model tell us about a peptide and its partners?
+
+The [2026-12-28 review of fifteen methods](peptide_model_review_2026_12_28.md)
+links each publication to a tool card, a question about its evidence
+and the [ModelMT catalogue decision](peptide_model_review_2026_12_28.md#what-has-modelmt-received).
+A [reverse search example](peptide_model_review_2026_12_28.md#given-a-peptide-which-proteins-might-bind-it)
+shows why a missing protein and an experimental negative are different.
+
+## Which CPP classifiers contribute different evidence?
+
+The [2026-12-27 review](cpp_classifier_comparison_2026_12_27.md) compares 18 additional
+classifiers with the scope of PeptideMT's three experimental resources.
+It examines modified chemistry, shared benchmarks, the source of negative
+labels and the distinction between measured uptake and a CPP prediction.
+
+## Historical reading leads
+
 This index carries forward the reading questions and primary sources from the
 November 15 backup. It links tool-specific studies to their resource cards. The
 three leads below were listed in the historical reading guide, [GitHub

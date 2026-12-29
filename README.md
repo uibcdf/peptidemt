@@ -24,10 +24,15 @@ redesign are equally within the intended scope. A computational campaign can
 finish without experimental validation; predicted properties, experimental
 evidence and demonstrated activity must remain distinguishable.
 
-Start with the [user guide](docs/content/user/quickstart.md), the
-[cookbook and tested cases](docs/content/showcase/index.md) and the
-[documentation build instructions](docs/README.md). The [design guide](devguide/README.md)
-retains scientific decisions and evidence. W1 supplies
+Start with the [user guide](docs/content/user/quickstart.md) or pick a
+[recipe from the cookbook](docs/content/showcase/index.md). You can
+[read the MDM2–p53 papers with Python](docs/content/showcase/mdm2_p53_review.md),
+[replay an invented benchmark](docs/content/showcase/benchmark_report.md)
+or [work through the case studies](docs/content/showcase/case_studies.md)
+without running a predictor. See the [documentation build instructions](docs/README.md)
+and [design guide](devguide/README.md) for local development and evidence.
+
+W1 supplies
 [ordered sequence/FASTA inputs, attributed saved results and two reproducible
 selectors](devguide/w1_core.md), usable without Macrel. Its public boundary is
 provisional. D37 accepts the executed Macrel 1.6.1 bundle for bounded exploratory
@@ -60,9 +65,10 @@ exhausted execution allowance.
 
 The accepted conceptual architecture separates scientific design intent,
 computational plans and execution evidence. Functional families remain independent
-of their models. See the [four worked cases](devguide/design_examples.md), including
-target-free CPP + AMP design, and the [working methodology](devguide/design_methodology.md);
-class names, APIs and storage representations remain open.
+of their models. The [five worked problems](devguide/design_examples.md)
+include four conceptual cases and a published reference. The
+[working methodology](devguide/design_methodology.md) explains which
+implementation and scientific decisions remain open.
 
 The provisional [common assessment data route](docs/content/user/common_assessments.md)
 now receives results for extensible peptide functions under D54, using AMP and

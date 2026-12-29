@@ -1,7 +1,7 @@
 # PepPrCLIP
 
 [Section index](README.md) · [Catalogue](../README.md) ·
-[Historical provenance](../provenance.md).
+[Historical provenance](../provenance.md) · [Peptide model review](../literature/peptide_model_review_2026_12_28.md).
 
 - ID: `pepprclip`
 - Labels: `role:generation`, `role:search`

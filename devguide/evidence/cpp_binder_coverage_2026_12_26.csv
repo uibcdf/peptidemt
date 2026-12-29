@@ -1,0 +1,33 @@
+study,specimen,locator,form,mdm2_binding,cell_context,cell_endpoint,cell_observation,scored_core,core_methods
+Chang,ATSP-7041,1A|1B,stapled,Ki|KD,unresolved,unresolved,unresolved,none,none
+Chang,ATSP-7342,1A,stapled,Ki,unresolved,unresolved,unresolved,none,none
+Chang,FAM-ATSP-7041,3A,FAM-stapled,unresolved,HCT-116,fluorescence,intracellular fluorescence,none,none
+Chang,FAM-mt-7041,3A,FAM-stapled,unresolved,HCT-116,fluorescence,intracellular fluorescence,none,none
+Li,ATSP-7041,4B,stapled,unresolved,preformed p53-Mdm2 reporter,ReBiL,delayed inhibition,none,none
+Wachter,ATSP-7041,2d|2f,stapled,unresolved,SAOS-2,ReBiL,disruption observed|no disruption observed,none,none
+Wachter,ATSP-7342,2g|2i,stapled,unresolved,SAOS-2,ReBiL,no disruption observed|no disruption observed,none,none
+Wachter,FITC-ATSP-7041,3d-e,FITC-stapled,unresolved,SJSA-1 and SJSA-X,localization,nuclear accumulation of fluorescence,none,none
+Wachter,FITC-ATSP-7342,3d-e,FITC-stapled,unresolved,SJSA-1 and SJSA-X,localization,no nuclear accumulation observed,none,none
+Chandramohan,MP-081,1b|2a|3a,azide-stapled,KD,NanoLuc-HaloTag cells,NanoClick,relative cytosolic exposure at 4 h,none,none
+Wender,L-R9,Table 1,fluorescein-Ahx-amide,unresolved,Jurkat,uptake kinetics,uptake fit,C1-R9,LightCPPgen|PerseuCPP
+Wender,Antennapedia43–58,Table 1,fluorescein-Ahx-amide,unresolved,Jurkat,uptake kinetics,uptake fit,C1-Penetratin,LightCPPgen|PerseuCPP
+Wender,Tat49–57,Table 1,fluorescein-Ahx-amide,unresolved,Jurkat,uptake kinetics,uptake fit,C1-Tat49-57,LightCPPgen|PerseuCPP
+Sanders,Peptide-1,Table 10|Fig 1,FITC-amide,unresolved,SOgE,internalization,observed,Peptide-1,LightCPPgen|PerseuCPP
+Sanders,Peptide-2,Table 10|Fig 1,FITC-amide,unresolved,SOgE,internalization,observed,Peptide-2,LightCPPgen|PerseuCPP
+Sanders,Peptide-3,Table 10|Fig 1,FITC-amide,unresolved,SOgE,internalization,observed,Peptide-3,LightCPPgen|PerseuCPP
+Sanders,Peptide-4,Table 10|Fig 1,FITC-amide,unresolved,SOgE,internalization,observed,Peptide-4,LightCPPgen|PerseuCPP
+Sanders,Peptide-5,Table 10|Fig 1,FITC-amide,unresolved,SOgE,internalization,reported nonpenetrating,Peptide-5,LightCPPgen|PerseuCPP
+Sanders,Peptide-6,Table 10|Fig 1,FITC-amide,unresolved,SOgE,internalization,observed,Peptide-6,LightCPPgen|PerseuCPP
+BaggingCPP,row-1,Table 4,FITC,unresolved,HeLa,fluorescence,higher than rows 3 and 6,row-1,LightCPPgen|PerseuCPP|CPP2Vec
+BaggingCPP,row-2,Table 4,FITC,unresolved,HeLa,fluorescence,higher than rows 3 and 6,row-2,LightCPPgen|PerseuCPP|CPP2Vec
+BaggingCPP,row-3,Table 4,FITC,unresolved,HeLa,fluorescence,below both negative-check means,row-3,LightCPPgen|PerseuCPP|CPP2Vec
+BaggingCPP,row-4,Table 4,FITC,unresolved,HeLa,fluorescence,measured outside contrast,row-4,LightCPPgen|PerseuCPP|CPP2Vec
+BaggingCPP,row-5,Table 4,FITC,unresolved,HeLa,fluorescence,measured outside contrast,row-5,LightCPPgen|PerseuCPP|CPP2Vec
+BaggingCPP,row-6,Table 4,FITC,unresolved,HeLa,fluorescence,below both negative-check means,row-6,LightCPPgen|PerseuCPP|CPP2Vec
+BaggingCPP,row-7,Table 4,FITC,unresolved,HeLa,fluorescence,measured outside contrast,row-7,LightCPPgen|PerseuCPP|CPP2Vec
+BaggingCPP,row-8,Table 4,FITC,unresolved,HeLa,fluorescence,measured outside contrast,row-8,LightCPPgen|PerseuCPP|CPP2Vec
+Chu,D8,Table S1,FITC-β-alanine,unresolved,U2OS,fluorescence,lower group in declared contrasts,D8,LightCPPgen|PerseuCPP|CPP2Vec
+Chu,J45,Table S1,FITC-β-alanine,unresolved,U2OS,fluorescence,lower group in declared contrasts,J45,LightCPPgen|PerseuCPP|CPP2Vec
+Chu,R17,Table S1,FITC-β-alanine,unresolved,U2OS,fluorescence,higher group in declared contrasts,R17,LightCPPgen|PerseuCPP|CPP2Vec
+Chu,R20,Table S1,FITC-β-alanine,unresolved,U2OS,fluorescence,higher group in declared contrasts,R20,LightCPPgen|PerseuCPP|CPP2Vec
+Chu,R22,Table S1,FITC-β-alanine,unresolved,U2OS,fluorescence,higher group in declared contrasts,R22,LightCPPgen|PerseuCPP|CPP2Vec

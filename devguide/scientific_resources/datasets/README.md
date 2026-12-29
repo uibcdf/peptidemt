@@ -49,6 +49,7 @@ This index continues the navigation of [GitHub Discussions #12](https://github.c
 | [PepTune peptide-SMILES training collection](peptune-data.md) | — | Sealed inventory |
 | [PerseuCPP published training and validation collections](perseu-data.md) | `family:cpp` | [#68](../provenance.md#github-discussions-68) |
 | [PLUM published input datasets](plum-data.md) | `family:amp` | Sealed inventory |
+| [POSEIDON uptake data and associated predictor](poseidon.md) | `family:cpp` | Literature review 2026-12-27 |
 | [PrMFTP multifunctional benchmark lineage](prmftp-data.md) | — | Sealed inventory |
 | [Propedia peptide–protein interaction collections](propedia.md) | — | Sealed inventory |
 | [ProPepBA reported peptide–protein affinity data](propepba.md) | — | Sealed inventory |

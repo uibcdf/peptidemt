@@ -29,6 +29,8 @@ submitted.
 
 ## Sources
 
+- [Gautam et al. (2013), original CellPPD study](https://doi.org/10.1186/1479-5876-11-74)
+- [CPP classifier comparison, 2026-12-27](../literature/cpp_classifier_comparison_2026_12_27.md)
 - [Primary implementation/documentation](https://webs.iiitd.edu.in/raghava/cellppd/)
 - [Maintained PeptideMT review](../../cpp_dataset_resources_2026_11_15.md)
 

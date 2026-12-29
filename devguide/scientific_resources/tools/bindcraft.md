@@ -1,7 +1,7 @@
 # BindCraft
 
 [Section index](README.md) · [Catalogue](../README.md) ·
-[Historical provenance](../provenance.md).
+[Historical provenance](../provenance.md) · [Peptide model review](../literature/peptide_model_review_2026_12_28.md).
 
 - ID: `bindcraft`
 - Labels: `role:generation`, `role:search`
@@ -31,6 +31,7 @@ qualify arbitrary protocols.
 
 ## Sources
 
+- [Pacesa et al. (2025), original BindCraft study](https://doi.org/10.1038/s41586-025-09429-6)
 - [Original implementation](https://github.com/martinpacesa/BindCraft/tree/7713aa0d0d351e4117a8befeb8541f3a8ebd3368)
 - [Short-peptide MDM2 study](https://doi.org/10.1021/acschembio.5c00774)
 - [BindCraft2 comparison](https://github.com/PacesaLab/BindCraft2/tree/8c1a858fdc1bfc94c60846ff11a0d01c9aa44136)

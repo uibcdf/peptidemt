@@ -37,6 +37,7 @@ relevant.
 ## Related resources
 
 - Referenced by [CellPPD-Mod](../tools/cellppdmod.md)
+- [FusPB-ESM2](../tools/fuspb-esm2.md) samples records lacking a CPP annotation.
 
 ## Historical provenance
 

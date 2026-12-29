@@ -1,10 +1,100 @@
 # PeptideMT design guide
 
-**Resume at the [December 5 pause checkpoint](pause_checkpoint_2026_12_05.md).**
-It records the delivered design workflow, validation and first work after
-the pause. Use the [implemented workflow and study inventory](implemented_workflows_2026_12_05.md)
-to trace tested cases, or the [cookbook](../docs/content/showcase/index.md)
-to run an example.
+**[Current development priority](decisions.md#current-development-priority).**
+PeptideMT focuses on AI-assisted design of peptide binders for a chosen
+protein. The peptide has an additional functional requirement, such as
+cell penetration. The [two scientific questions](design_pilot_plan_2026_12_26.md#two-distinct-questions)
+concern how that requirement affects design and what we can learn from
+an existing set of proposals. The [follow-up questions](design_pilot_plan_2026_12_26.md#questions-about-the-evidence)
+cover source changes, interpretation of saved results and the evidence for variants.
+
+**Next design discussion.** [Representing modified peptides](modified_peptides.md)
+uses five records with the same sequence to show how to distinguish a
+primary amide, an N-methylamide and missing terminal information. The
+example runs with the current library. The comparison is proposed.
+
+**Model coverage.** The [review of fifteen methods](scientific_resources/literature/peptide_model_review_2026_12_28.md)
+links each paper and ModelMT's catalogue decision. The
+[coverage summary](scientific_resources/literature/peptide_model_review_2026_12_28.md#what-has-modelmt-received)
+distinguishes the fifteen records from the three experimental profiles for
+one of those methods. For a supplied peptide,
+see [reverse target search](scientific_resources/literature/peptide_model_review_2026_12_28.md#given-a-peptide-which-proteins-might-bind-it)
+and [PeptideMT #23](https://git.uibcdf.org/MolI/peptidemt/issues/23).
+
+Use the [roadmap](roadmap.md) for priorities and the [December 5 checkpoint](pause_checkpoint_2026_12_05.md)
+for the earlier handoff. The [workflow and study inventory](implemented_workflows_2026_12_05.md)
+links tested cases and the [cookbook](../docs/content/showcase/index.md)
+explains how to read or reproduce them.
+
+**Evidence available so far.** The [target and CPP design plan](design_pilot_plan_2026_12_26.md)
+distinguishes site evidence from evidence of disrupting an interaction. The
+[first correspondence check](cpp_mdm2_supplement_2026_12_27.md#do-the-two-measurements-and-the-cpp-score-refer-to-the-same-material)
+explains the limits of interpreting CPP scores for the published materials.
+The [specimen review](cpp_binder_coverage_2026_12_26.md) found one tagged
+reference with paired binding and cytosolic exposure measurements. None
+of the 22 scored cores in the four CPP panels has both measurements here.
+The [reference comparison](cpp_reference_coverage_2026_12_27.md) found no
+exact match for the 35 Li MDM2 sequence displays in the four pilots,
+the searched CPP index or six archived studies. A [separate workbook](cpp_mdm2_supplement_2026_12_27.md)
+contains 206 peptide IDs with both a binding and a NanoClick result.
+The chemistry of those materials remains outside the verified classifier
+comparison. The [classifier literature review](scientific_resources/literature/cpp_classifier_comparison_2026_12_27.md)
+compares 18 additional methods. The [pilot plan](design_pilot_plan_2026_12_26.md#which-other-classifiers-belong-in-the-review)
+explains which could distinguish chemical forms and where they share data.
+The [first MDM2 review](mdm2_cpp_pilot_feasibility_2026_12_26.md) compares
+two published peptides and replays two manual decisions. The
+[review update](infrastructure_review_2026_12_01.md#reviewing-candidate-identity-and-saved-pose-scope)
+shows proposal details on request and distinguishes the declared site from
+the recorded pose scope. The [saved complex check](infrastructure_review_2026_12_01.md#checking-both-participants-in-the-saved-tutorial)
+detects exchanged receptors in the mouse tutorial. The [regional controls](design_pilot_plan_2026_12_26.md#regional-evidence-for-review)
+use invented observations to keep evidence tied to each pose.
+The investigators still choose the criteria and any prospective design case.
+
+**Working with saved assessments.** Start with the
+[two-pose example](../docs/content/showcase/candidate_evidence.md) to read
+saved estimates, a reported measurement and independent notes on the poses
+of one input. The [implementation record](infrastructure_review_2026_12_01.md#reviewing-saved-evidence-by-occurrence)
+explains how the reader keeps repeated sequences separate. The
+[profile notes](../docs/content/user/common_assessments.md#read-the-notes-behind-an-output)
+show the declared meaning and limits of an output, even when no value was
+reported. The
+[composition example](../docs/content/user/common_assessments.md#combine-saved-assessment-runs)
+shows how to locate a mismatch between records and trace runs back to
+their recorded sources. Use [composition verification](../docs/content/user/common_assessments.md#verify-a-saved-composition)
+to check the saved assessment against the originals.
+
+<details>
+<summary>Optional benchmarking tools and worked examples</summary>
+
+Start with
+`python -m devtools.benchmark_report --example` for the
+[unified report](benchmark_report_2026_12_27.md) or open the
+[worked example with the historical appendix](evidence/benchmark_report_example_2026_12_27.md).
+The [benchmark guide](benchmarking_2026_12_27.md)
+includes a runnable coverage audit for saved assessments. Compare
+individual, paired and shared counts with
+`python -m devtools.assessment_coverage --example`. The [study example](benchmarking_2026_12_27.md#check-the-study-before-and-after-results)
+checks the reference register before results and replays it with saved
+data. Run `python -m devtools.benchmark_study --example --with-results`
+to see how shared records relate to distinct observations. Add
+`--history` to inspect [prior use across methods](benchmark_reference_panel_2026_12_27.md#inspect-use-before-results).
+For [descriptive paired ROC-AUC](benchmark_statistics_2026_12_27.md#run-the-fixed-panel-comparison),
+run `python -m devtools.benchmark_comparison --example`. Add `--all-pairs`
+to [compare three invented methods](benchmark_statistics_2026_12_27.md#compare-several-methods).
+Run `python -m devtools.benchmark_comparison --example costs` to
+[inspect recorded costs and verify a saved report](benchmarking_2026_12_27.md#reproduce-a-comparison-and-inspect-costs).
+The [historical cost audit](benchmark_cost_audit_2026_12_27.md) checks
+eight operations in Chu U2OS, BaggingCPP and Sanders.
+The [Sanders audit](benchmark_reference_panel_2026_12_27.md#retrospective-audit-of-sanders)
+and [future predictor plan](benchmarking_2026_12_27.md#future-predictors-developed-by-the-team)
+explain how the evidence limits what can be concluded. For a
+[review of independence evidence](benchmark_reference_panel_2026_12_27.md#check-the-documentation-for-an-independent-benchmark),
+run `python -m devtools.benchmark_independence --example xy` to see
+conflicts and gaps before receiving results. The same command can
+[check local citations](benchmark_reference_panel_2026_12_27.md#check-the-cited-records)
+and [verify a saved report](benchmark_reference_panel_2026_12_27.md#reproduce-a-saved-review).
+
+</details>
 
 **Local scientific catalogue.** The investigators approved migrating the
 Discussions material into `scientific_resources/`. The index links resource
@@ -15,7 +105,7 @@ the source baseline and custody. [Scientific catalogue](scientific_resources/REA
 [Issue tracking](ISSUE_TRACKING.md) records the internal tracker,
 GitHub issue mappings and recovery status.
 
-Updated: **2026-12-05**. This is the maintained design source of truth.
+Updated **2026-12-27**. This is the maintained design source of truth.
 It supports scientific discussion rather than replacing it with a completed
 specification. The bounded W1 core is implemented; one installed Macrel CPU
 bundle is accepted for exploratory assessment/ranking under D37, with its
@@ -1159,9 +1249,11 @@ require demonstrating a complete biological mechanism.
 PeptideMT is registered as a primary incubating scientific Python component at
 `uibcdf/molsyssuite@8a94e16f1ba26122304df264e89c4eca15afaf5a`. The official
 starter is integrated and W0 engineering receiving is complete in
-uibcdf/molsyssuite#146 and the expressly authorized uibcdf/peptidemt#1. Routine development uses the
-shared `molsyssuite@uibcdf_3.14` environment; member Conda recipes remain clean
-qualification fixtures. The [governance map](governance.md) explains normal owning-issue reporting,
+uibcdf/molsyssuite#146 and the expressly authorized uibcdf/peptidemt#1.
+Routine development uses `MolI_dev@3.14` as recorded in the
+[current checkpoint](pause_checkpoint_2026_12_05.md#resume-from-this-checkout).
+Member Conda recipes remain clean qualification fixtures.
+The [governance map](governance.md) explains normal owning-issue reporting,
 authorized internal direct pushes, required PRs and domain owners. Reporting
 is not restricted to W0; scientific scope changes and publication retain their
 own authorization.

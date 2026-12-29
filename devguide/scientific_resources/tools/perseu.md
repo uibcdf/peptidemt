@@ -28,8 +28,18 @@ a 522-feature main variant. Exact fit lineage, correspondence to published
 performance, and record-level efficiency assay labels remain unresolved. The
 outputs lack calibration as uptake measurements and omit explicit chemistry.
 
+## Published variants · 2026-12-27
+
+Table 3 of the paper distinguishes PerseuCPP, a CPP1708 refit
+(`PerseuCPP*`) and language-model comparisons (`PerseuESM` and
+`PerseuESM*`). The starred results concern [CPP1708](../datasets/cpp1708.md)
+training. The [DeepCPP comparison](deepcpp-njimbouom.md) cites the starred
+PerseuCPP result. Keep these paper variants separate from the exact D71
+acceptance and its own feature provenance.
+
 ## Sources
 
+- [CPP classifier comparison, 2026-12-27](../literature/cpp_classifier_comparison_2026_12_27.md)
 - [Primary implementation/documentation](https://github.com/goalmeida05/PERSEU/tree/e838b63fdb8125ac155048e75ef7df00b03e059b)
 - [Final paper](https://doi.org/10.1093/bioadv/vbaf213)
 - [D70 technical receiving](../../perseucpp_cpu_adapter_2026_11_15.md)

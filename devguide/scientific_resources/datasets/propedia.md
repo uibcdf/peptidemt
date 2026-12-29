@@ -37,6 +37,7 @@ or full table downloaded.
 ## Related resources
 
 - Referenced by [PepMLM](../tools/pepmlm.md)
+- [Peptriever](../tools/peptriever.md) cites Propedia as a source of training pairs. The exact release remains unverified.
 
 ## Historical provenance
 

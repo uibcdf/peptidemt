@@ -75,6 +75,11 @@ How do model-specific label semantics affect multifamily requests?
 
 ## Q3. Candidate chemistry and representation
 
+**First case for discussion, 2026-12-28.** Can two partial records be
+compared on their declared terminal groups alone? The
+[modified peptide example](modified_peptides.md) distinguishes agreement on
+one field from agreement on the molecule and from a shared specimen.
+
 **Resolved conceptually (D15–D16):** P07 alternative III permits incomplete
 proposals, explicit realizations and evaluated-view relationships. Supported
 direct evaluations and evaluations of explicit hypothetical chemical realizations

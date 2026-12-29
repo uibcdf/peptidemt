@@ -221,6 +221,69 @@ assessment encoding. Keep the original assessment for complete provenance
 and replay. If you decide to select candidates, apply your own policy to that
 same assessment.
 
+(read-saved-profile-notes)=
+### Read the notes behind an output
+
+Use `review_assessments(assessments, include_profile_notes=True)` to see
+how the saved profile describes each result. Look up the run ID in
+`review["profile_notes"]` and the output key under `outputs`. The notes
+belong to the definition, so you can read them even when the run has no rows.
+
+```{doctest}
+>>> from peptidemt import AssessmentRun, AssessmentSet, Provenance, review_assessments
+>>> from peptidemt import perseucpp_assessment_profile
+>>> profile = perseucpp_assessment_profile()
+>>> origin = Provenance("example", "no-model", "controlled-fixture")
+>>> run = AssessmentRun("example-run", profile.profile_id, (), origin)
+>>> example = AssessmentSet("reading", (), (profile,), (run,))
+>>> review = review_assessments(example, include_profile_notes=True)
+>>> fields = review["profile_notes"]["example-run"]["outputs"]
+>>> fields["cpp_score"]["bindings"][0]["relation"]
+'native classification proxy, not calibrated uptake or delivery'
+```
+
+The profile can describe its `scope`, `input_scope` and `chemistry`.
+Each output has a meaning, any recorded concept and relation pairs in
+`bindings`, and an optional `representation` note. An unavailable profile
+gives `None` for that run. Missing text stays absent. These notes reflect
+what the file declared when it was written. Check current qualification
+and the specific specimen separately. Review any notes before sharing them.
+
+`review_round(..., include_profile_notes=True)` includes all runs for a
+manual round. For a policy round it includes only the runs and fields
+referenced by the verified checks. The option leaves the original decisions
+and review values unchanged.
+
+### Distinguish candidates with the same or missing sequence
+
+Pass `include_proposal_details=True` to `review_assessments` or `review_round`
+to see each original `header`, `source`, `chemistry` and `context` alongside
+its token and sequence. These fields can contain private notes, paths or
+generation history, so the default summary omits them. The proposal's
+`raw_record` stays in the assessment. Review the contents before sharing
+either summary.
+
+```{doctest}
+>>> from peptidemt import AssessmentSet, SequenceRecord, prepare_sequences, review_assessments
+>>> records = [SequenceRecord(None, header="Reference", source="Study A"),
+...            SequenceRecord(None, header="Control", source="Study B")]
+>>> pool = AssessmentSet("reading", prepare_sequences(records))
+>>> review = review_assessments(pool, include_proposal_details=True)
+>>> [(c["token"], c["header"], c["source"]) for c in review["candidates"]]
+[('input-0', 'Reference', 'Study A'), ('input-1', 'Control', 'Study B')]
+```
+
+Use the token within this assessment to identify an occurrence. For a child
+received from a redesign round, `context["redesign_action"]` records its
+parent token, parent snapshot, action index and round digest. Keep this
+origin separate from the view evaluated by each method.
+
+The candidate's `input_issues_scope` is `macrel_increment_1`. Its
+`input_issues` describe that legacy sequence route. For each run inspect
+`requested`, the occurrence-specific `failure`, the evaluated `view` and
+the output checks. The run summary also lists any `operation_failure`.
+Request scope alone cannot establish that a provider executed.
+
 ## Apply your own selection policy
 
 {func}`peptidemt.select_assessments` applies an explicit policy to an
@@ -293,15 +356,13 @@ you want them to appear, and give the result a new snapshot ID.
 ```python
 from pathlib import Path
 
-from peptidemt import AssessmentSet, compose_assessments
+from peptidemt import AssessmentSet, compose_assessments, review_assessments
 
 activity = AssessmentSet.from_json(Path("activity.json").read_bytes())
 second = AssessmentSet.from_json(Path("second-method.json").read_bytes())
-combined = compose_assessments(
-    [(activity, ["activity-run"]), (second, ["second-run"])],
-    snapshot_id="combined-review",
-)
-Path("assessments.json").write_text(combined.to_json(), encoding="utf-8")
+sources = [(activity, ["activity-run"]), (second, ["second-run"])]
+combined = compose_assessments(sources, snapshot_id="combined-review")
+Path("assessments.json").write_bytes(combined.to_json().encode("utf-8"))
 ```
 
 Use the actual run IDs from your inputs. The complete proposals must match,
@@ -311,8 +372,59 @@ and conflicting definitions of a shared profile ID are refused. A missing
 definition remains unavailable unless the other selected runs expose a
 conflicting definition, in which case composition is refused. The result
 records the source snapshot IDs, canonical assessment digests and source
-details. Inspect the combined evidence with `review_assessments`. You can apply
-or revise a policy with explicit run/output bindings against the same saved file.
+details. You can apply or revise a policy with explicit run/output bindings
+against the same saved file.
+
+If composition raises a `ValueError` mentioning `Source 2` and
+`input-1 (context, source)`, compare the second record in the second
+assessment with the second record in the first. The message names the
+differing fields without displaying their values. A missing or extra
+input after a shared prefix is reported with both counts. Keep repeated
+records in their original order.
+
+To see which runs came from each saved assessment, request the source list.
+The same option works with `review_round` for manual and policy rounds.
+
+```python
+saved = AssessmentSet.from_json(Path("assessments.json").read_bytes())
+review = review_assessments(saved, include_composition_sources=True)
+origins = review["composition_sources"]
+if origins is None:
+    raise ValueError("The recorded sources are inconsistent or incomplete")
+for origin in origins:
+    print(origin["snapshot_id"], origin["run_ids"], origin["assessment_sha256"])
+```
+
+An empty list means the assessment declares no composition. The list shows
+only the direct sources in run order. Snapshot names can repeat, so use the
+canonical assessment digests to distinguish them.
+
+(verify-a-saved-composition)=
+### Verify a saved composition
+
+Use the original assessments, selected run IDs and snapshot ID from your
+own records. Taking these from the file under review would allow a changed
+run list to define its own check.
+
+```python
+from peptidemt import verify_assessment_composition
+
+verified = verify_assessment_composition(
+    Path("assessments.json").read_bytes(), sources, snapshot_id="combined-review"
+)
+```
+
+The function rebuilds the assessment and returns it if the file matches
+byte for byte. Even a trailing newline matters. To compare the serialized
+content of a previously opened `AssessmentSet`, pass `saved` as the first
+argument. This compares `to_json()` output, so whitespace in the original
+file no longer matters. Mapping order within stored metadata still matters.
+
+If a source changes, even in a run you left out, its recorded digest
+changes. A mismatch raises `ValueError`. For example, `source 2` refers to
+the second source you supplied, and `runs[0]` refers to the first combined
+run. Verification checks agreement with the supplied direct sources.
+It makes no model calls and cannot establish the authenticity of those sources.
 
 (save-and-verify-a-design-round)=
 ## Save and verify a design round
@@ -559,9 +671,9 @@ each recorded link alongside the candidate's check outcomes.
 
 When the destination pool also contains new proposals, prepare a round with
 an explicit `assess` action for each proposal you want to evaluate. For
-example, receive children from a saved [redesign
-receipt](analogue_redesign.md#dispatch-a-redesign-action) and include the
-chosen child with the unchanged proposals in the destination pool.
+example, receive children from a saved
+{ref}`redesign receipt <dispatch-a-redesign-action>` and include the chosen
+child with the unchanged proposals in the destination pool.
 Execute the child's action with `assess_round_action` using the same method
 and execution settings as the saved results. Save the returned assessment
 and record its digest. Pass it to `reuse_round_assessments` alongside the
@@ -655,6 +767,10 @@ An occurrence without a received binding stays unresolved. If you
 require a declared site, pass `site`. Missing or different declarations
 stay unresolved with their reason in the check evidence.
 
+For a read-only report that also includes independently supplied region
+notes and assay records, see {ref}`candidate-evidence`. The example shows
+how a region declaration and an observation can belong to different poses.
+
 ```python
 from peptidemt import (
     AssessmentSet,
@@ -705,6 +821,18 @@ your review admits candidates with pending pose evidence. The check's
 evaluated view retains the exact binding digest, archived pose and
 frame references and original scores. Save the combined assessment with
 the selection report to replay both checks from detached data.
+
+In a policy round, inspect `candidate["checks"]["pose"]["pose_context"]`
+for this example. In an assessment or manual review, use
+`candidate["runs"]["saved-pose"]["pose_context"]`. The
+`target_requirement` records the requested target, reference and optional
+site, even for an occurrence with an empty `poses` list. Each pose shows
+its own `declared_target`, `verified_scope`, `context_issue`, original
+occurrence token, archive and binding digests, entry and pose index.
+A matching declaration with scope `ligand` establishes ligand mapping
+availability. Receptor mapping, contacts at the site and competition
+would require further evidence. Review reads the saved data without
+reopening the archive.
 
 ## Use several saved poses in one assessment
 

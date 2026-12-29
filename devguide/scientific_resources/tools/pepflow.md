@@ -1,7 +1,7 @@
 # PepFlow (Li et al., ICML 2024)
 
 [Section index](README.md) · [Catalogue](../README.md) ·
-[Historical provenance](../provenance.md).
+[Historical provenance](../provenance.md) · [Peptide model review](../literature/peptide_model_review_2026_12_28.md).
 
 - ID: `pepflow`
 - Labels: `role:generation`
@@ -30,6 +30,7 @@ must be declared.
 
 ## Sources
 
+- [Li et al. (2024), ICML proceedings](https://proceedings.mlr.press/v235/li24o.html)
 - [Official source](https://github.com/Ced3-han/PepFlowww/tree/16e0d267c2dbd96cdacbe5ac07c4dada0d61169b)
 - [Primary paper](https://arxiv.org/abs/2406.00735)
 - [Maintained PeptideMT review](../../tools_catalog.md)

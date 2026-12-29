@@ -1,9 +1,105 @@
 # Preliminary roadmap
 
-For the current delivered state and immediate continuation, use the
-[pause checkpoint](pause_checkpoint_2026_12_05.md). The staged roadmap
-below preserves the earlier design trajectory; dated preparation language is
-not a request to repeat completed W0–W4 or HydrAMP qualification.
+**Current direction, recorded 2026-12-28.** The investigator has made
+[peptide binder design with an additional functional requirement](decisions.md#current-development-priority)
+the priority for PeptideMT. The [two open questions](design_pilot_plan_2026_12_26.md#two-distinct-questions)
+concern the effect of that requirement on AI proposals and the evidence
+available after design. Cell penetration is the motivating example.
+The [follow-up](design_pilot_plan_2026_12_26.md#questions-about-the-evidence) also
+distinguishes the evidence for a variant from that for its parent.
+
+**Next topic, 2026-12-28.** The investigator favours
+[representing modified peptides](modified_peptides.md). Start the discussion
+with terminal chemistry on a shared residue sequence. The proposed path
+then checks MolSysMT correspondence and extends to modifications at
+individual residues and links between sites. The
+[first case and acceptance checks](modified_peptides.md#proposed-order-and-acceptance-checks)
+are open for review.
+
+**Provider inventory, 2026-12-28.** ModelMT [recorded a decision](https://git.uibcdf.org/MolI/modelmt/src/commit/e66304a38ae27f0948304b01e2e58a96b890de35/devguide/peptidemt_inventory.md)
+for each of the [fifteen methods](scientific_resources/literature/peptide_model_review_2026_12_28.md)
+in [ModelMT #12](https://git.uibcdf.org/MolI/modelmt/issues/12). Only Boltz-2
+has experimental profiles among them. ModelMT cannot execute any of the
+fifteen at the reviewed revision. See the [limits of the saved reader](design_pilot_plan_2026_12_26.md#where-modelmt-fits).
+The separate [reverse target search question](https://git.uibcdf.org/MolI/peptidemt/issues/23)
+starts with a known peptide. The [worked example](scientific_resources/literature/peptide_model_review_2026_12_28.md#given-a-peptide-which-proteins-might-bind-it)
+distinguishes a suggested partner from a measured result and a gap in coverage.
+
+Benchmarking remains a secondary use of PeptideMT. Infrastructure and
+tutorials support the scientific work. The [December 5 checkpoint](pause_checkpoint_2026_12_05.md)
+records the earlier handoff. Completed qualifications retain their
+original scope.
+
+**Target and CPP design review, 2026-12-27.** A site-specific question
+may also concern disruption of an interaction. The
+[proposed route](design_pilot_plan_2026_12_26.md#route-and-responsibilities)
+starts by checking whether the available records describe the same
+candidates. The [MDM2 feasibility review](mdm2_cpp_pilot_feasibility_2026_12_26.md)
+identified gaps in chemical correspondence, access and placement.
+The [first review changes](infrastructure_review_2026_12_01.md#reviewing-candidate-identity-and-saved-pose-scope)
+expose candidate identity and the scope of saved pose evidence. The
+[two-pose readback](infrastructure_review_2026_12_01.md#checking-both-participants-in-the-saved-tutorial)
+verified both participants in the mouse tutorial and rejected exchanged
+receptors. The [regional controls](design_pilot_plan_2026_12_26.md#regional-evidence-for-review)
+now distinguish a matching declaration and an observed overlap on different poses.
+The [coverage audit](cpp_binder_coverage_2026_12_26.md) found paired
+measurements for MP-081 but no overlap with the scored CPP panels.
+The [reference comparison](cpp_reference_coverage_2026_12_27.md) found
+no exact match for the 35 Li MDM2 identities in the indexed CPP records.
+Evaluation files share sequences with training files across methods.
+The [supplementary series](cpp_mdm2_supplement_2026_12_27.md) has 172
+peptide IDs with two numerical results and 34 with one limit. The
+[first correspondence check](cpp_mdm2_supplement_2026_12_27.md#do-the-two-measurements-and-the-cpp-score-refer-to-the-same-material)
+shows why these pairs cannot establish the probability of both functions
+in an intact molecule. The [expanded review](scientific_resources/literature/cpp_classifier_comparison_2026_12_27.md)
+covers 18 additional classifier records. Its first open question is which
+modified forms the published comparisons actually distinguish. An independent
+[selection comparison](design_pilot_plan_2026_12_26.md#what-would-answer-the-question)
+would also need outcomes for candidates a CPP filter would exclude. The
+[ModelMT review](design_pilot_plan_2026_12_26.md#where-modelmt-fits) describes
+a possible future contribution. No ModelMT installation is required.
+
+**Reviewing individual inputs, 2026-12-28.** The new
+[read-only review](infrastructure_review_2026_12_01.md#reviewing-saved-evidence-by-occurrence)
+places saved outputs, a source lookup and independent pose observations
+under the corresponding input token. The [cookbook](../docs/content/showcase/candidate_evidence.md)
+illustrates two ways to misattribute evidence by confusing identical
+sequences or different poses of the same input.
+
+**Saved assessment work, 2026-12-27.** The investigator asked to prioritize
+the main library workflow over further benchmarking work.
+[Saved assessment composition](infrastructure_review_2026_12_01.md#saved-assessment-composition)
+now identifies incompatible records and lets readers trace the origin of
+each run in a combined assessment or a saved round. The
+[two-round example](../examples/design_round_workflow.py) uses
+`verify_assessment_composition` to check the second assessment against the
+two original sources before reopening the round.
+
+**Benchmarking as a second use of PeptideMT, 2026-12-27.** The
+[coverage audit](benchmarking_2026_12_27.md#try-the-coverage-audit)
+is available in the checkout. The [study prototype](benchmarking_2026_12_27.md#check-the-study-before-and-after-results)
+checks a single-source register with invented observations. The
+[first paired comparison](benchmark_statistics_2026_12_27.md#run-the-fixed-panel-comparison)
+reports coverage and descriptive ROC-AUC under D75. D76 extends this
+to [each pair of selected methods](benchmark_statistics_2026_12_27.md#compare-several-methods)
+on invented data. The separate [Sanders audit](benchmark_reference_panel_2026_12_27.md#retrospective-audit-of-sanders)
+keeps the historical panel retrospective. The
+[documentation checks](benchmark_reference_panel_2026_12_27.md#three-examples)
+flag conflicts and missing evidence for a proposed independent study.
+Researchers can [replay the review](benchmark_reference_panel_2026_12_27.md#reproduce-a-saved-review)
+against a specific local evidence snapshot.
+[D77](benchmarking_2026_12_27.md#reproduce-a-comparison-and-inspect-costs)
+adds report verification and accounts for recorded time, memory and
+reuse on invented data. [D78](benchmark_cost_audit_2026_12_27.md)
+checks the archived costs of eight operations across three studies.
+[D79](benchmark_report_2026_12_27.md) links the study review, coverage,
+comparison, limitations and costs in one verifiable report. The
+historical figures remain in a separate optional appendix.
+The [benchmark plan](benchmarking_2026_12_27.md#proposed-route-to-a-scientific-benchmark)
+leaves scientific panel review and controlled timing comparisons open.
+The team intends to
+[develop predictors of its own](benchmarking_2026_12_27.md#future-predictors-developed-by-the-team)
+in future.
 
 Status: **V0.1 direction/first coverage/order and increment-1 scientific contract
 accepted under D33–D35; W0–W4 delivered under D36 and the exact Macrel bundle

@@ -42,6 +42,7 @@ subsets remain model-specific.
 - Referenced by [BoltzDesign1](../tools/boltzdesign.md)
 - Referenced by [BoltzGen](../tools/boltzgen.md)
 - Referenced by [CABS-dock](../tools/cabsdock.md)
+- [CAMP](../tools/camp.md) reports complexes from the archive.
 - Referenced by [Chai-1](../tools/chai1.md)
 - Referenced by [Chroma](../tools/chroma.md)
 - Referenced by [ColabFold](../tools/colabfold.md)

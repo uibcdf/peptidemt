@@ -1,5 +1,10 @@
 # PeptideMT handoff before the pilot
 
+**Resumption update, 2026-12-28.** Start with the investigator's
+[current development priority](decisions.md#current-development-priority)
+and the [roadmap](roadmap.md). The December 5 handoff below preserves
+the state and validation at the pause.
+
 **2026-12-05.** The investigator asked to finish the current engineering
 work, put the completed changes on private Forgejo `main`, and pause before
 choosing a concrete real design case. On resumption, define that case and

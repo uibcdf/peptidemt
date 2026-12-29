@@ -8,15 +8,32 @@ outputs. Existing `assess_macrel`, readers and selectors retain their contracts.
 
 ## Interpreting CPP class scores
 
-For the accepted LightCPPgen and PerseuCPP CPP outputs, a finite native value
-within [0,1] may be displayed as `100 * score` percent while preserving the raw
-value. This is a model-assigned CPP class score/probability, with biological
-calibration unestablished. It does not predict a percentage of cells internalizing
-a peptide, quantitative uptake or a physicochemical property. Do not average
-providers, invent a LightCPP binary cutoff or interpret rounded 100% as certainty.
-Other scores, labels, quantities and peptide functions retain their own profiles;
-percentage display is not universal normalization or a new `assess` option.
-The [D72 case](https://git.uibcdf.org/MolI/peptidemt/src/commit/b2843be9c4c4e8a860ba8b91e2b0e75e507bcd5e/devguide/cpp_C1_2026_11_15.md) records a finite received use.
+**What does a high CPP score tell me about a binder?** It describes how
+strongly the model associates the supplied sequence with the CPP class.
+The percentage cannot tell you what fraction of the intact peptide
+reaches the cytosol, whether it binds a target or whether it disrupts
+an interaction.
+
+| Recorded result | Meaning in the accepted experimental profiles |
+| --- | --- |
+| LightCPPgen `cpp_score` | Native classification score. PeptideMT has established no binary cutoff. |
+| PerseuCPP `cpp_score` | Native classification score. The conditional efficiency output is a separate model result. |
+| CPP2Vec `cpp_probability` | Class-1 score from the accepted May 2025 resource. Biological calibration remains unestablished. |
+
+For these outputs a finite native value within [0, 1] may be displayed
+as `100 * score` percent while preserving the raw value. Keep the methods
+separate. Rounding to 100% does not establish certainty.
+
+To read the qualifications stored alongside a result, request
+{ref}`the saved profile notes <read-saved-profile-notes>`. For example,
+the LightCPPgen receiving profile describes the limits of interpreting an
+imported file. That text alone cannot establish which model produced it.
+
+For example, in the [C1 study](https://git.uibcdf.org/MolI/peptidemt/src/commit/b2843be9c4c4e8a860ba8b91e2b0e75e507bcd5e/devguide/cpp_C1_2026_11_15.md)
+the prediction described a sequence and the experiment measured a labelled
+specimen. The score cannot establish exposure of the unlabelled parent.
+The [CPP2Vec acceptance record](https://git.uibcdf.org/MolI/peptidemt/src/commit/4d4ea8ac37b31711be85833c5ea8d6f664f838a3/devguide/cpp2vec_experimental_acceptance_2026_11_27.md)
+documents the same distinction for the May resource.
 
 ## A complete model-free example
 
